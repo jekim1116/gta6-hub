@@ -8,7 +8,7 @@ const getData=f=>fetch('/data/'+f).then(r=>r.ok?r.json():null).catch(()=>null);
 let toastT;const toast=(m,err)=>{const t=$('#toast');t.textContent=m;t.className='on'+(err?' err':'');clearTimeout(toastT);toastT=setTimeout(()=>t.className='',2600)};
 const STATUS_KO={new:'대기',approved:'승인',rejected:'거절'};
 
-const S={items:[],gaz:[],places:[],filter:'new',q:'',cur:null,pick:null,pickFrom:null,names:[],map:null};window.__review=S;   // for tests and the console
+const S={items:[],gaz:[],places:[],filter:'new',q:'',cur:null,pick:null,pickFrom:null,names:[],map:null,learned:[],extra:[]};window.__review=S;   // for tests and the console
 
 // ---------- map ----------
 function toFC(geo){if(!geo)return {type:'FeatureCollection',features:[]};if(!GEOMETRY_IS_XY)return geo;
@@ -44,6 +44,16 @@ function renderPick(){S.map?.getSource('pick')?.setData(pointsFC(S.pick?[[S.pick
 // The AI-read map position (tools/video-batch/locate.mjs), when good enough to start from.
 const aiPoint=x=>x?.located&&x.located.point&&x.located.quality!=='poor'?x.located.point:null;
 function renderAi(){S.map?.getSource('ai')?.setData(pointsFC(aiPoint(S.cur)?[[aiPoint(S.cur)]]:[]))}
+// Names beyond the poster: confirmed by reviewers (gazetteer, source review) and learned by AI from 2+ videos
+// (map-labels.json, re-learned by the server after every approve/reset). Different looks so nobody mistakes one for the other.
+function renderExtraLabels(){if(!S.map)return;S.extra.forEach(m=>m.remove());S.extra=[];
+ const add=(name,xy,cls)=>{const el=document.createElement('div');el.className='label-marker '+cls;el.textContent=name;S.extra.push(new maplibregl.Marker({element:el}).setLngLat(toLngLat(xy)).addTo(S.map))};
+ for(const e of S.gaz)if(e.source?.type==='review'&&e.status==='approved'&&e.points?.length){const n=e.points.length;add(e.name,[e.points.reduce((t,p)=>t+p[0],0)/n,e.points.reduce((t,p)=>t+p[1],0)/n],'reviewed')}
+ const known=new Set(S.gaz.map(e=>norm(e.name)));
+ for(const l of S.learned)if(!known.has(norm(l.name)))add(l.name,[l.x,l.y],'learned')}
+async function refreshLearned(){try{const [m,q]=await Promise.all([api('/api/map-labels'),api('/api/queue')]);S.learned=m.labels||[];
+ const loc=new Map((q.items||[]).map(x=>[x.id,x.located]));for(const x of S.items)if(loc.get(x.id))x.located=loc.get(x.id);
+ renderExtraLabels();renderList();const n=S.learned.length;$('#legend-learned').textContent=n?`AI가 읽은 지명 ${n}`:'AI가 읽은 지명 (아직 없음)'}catch{}}
 function renderSugg(list){S.map?.getSource('sugg')?.setData(pointsFC(list.map(s=>[s.point,{kind:s.kind}])))}
 
 // ---------- queue ----------
@@ -107,13 +117,13 @@ async function approve(){
  else body.new_place=makePlace({id:newPlaceId($('#pname').value,S.places),name:$('#pname').value.trim(),group:$('#pgroup').value,kind:$('#pkind').value,xy:S.pick,video:x});
  try{const r=await api('/api/approve',body);if(gaz)S.gaz=gaz;if(body.new_place)S.places.push({...body.new_place,created_by_video:x.id});
   x.review={status:'approved',place_id:r.place_id,created_place:r.created_place,point:S.pick,located_by:body.located_by,reviewed_at:new Date().toISOString().slice(0,10)};
-  toast(`승인: ${r.place_id}${names.length?` · 지명 ${names.length}개 등록`:''}`);renderPlaces();step(1);renderList()}
+  toast(`승인: ${r.place_id}${names.length?` · 지명 ${names.length}개 등록`:''}`);renderPlaces();step(1);renderList();refreshLearned()}
  catch(e){toast('승인 실패: '+e.message,true)}
 }
 async function reject(){const x=S.cur;if(!x)return;const reason=prompt('거절 이유 (선택)','')??null;if(reason===null)return;
  try{await api('/api/reject',{video_id:x.id,reason});x.review={status:'rejected',reason,reviewed_at:new Date().toISOString().slice(0,10)};toast('거절했어요');step(1);renderList()}catch(e){toast('거절 실패: '+e.message,true)}}
 async function reset(){const x=S.cur;if(!x||!confirm('대기 상태로 되돌릴까요? 승인했다면 사이트의 영상 연결과, 이 영상이 만든 장소(다른 영상이 쓰지 않으면)를 지웁니다. 등록한 지명은 남습니다.'))return;
- try{const r=await api('/api/reset',{video_id:x.id});if(r.removed_place)S.places=S.places.filter(p=>p.id!==r.removed_place);x.review={status:'new'};renderPlaces();select(x.id);toast('되돌렸어요')}catch(e){toast('실패: '+e.message,true)}}
+ try{const r=await api('/api/reset',{video_id:x.id});if(r.removed_place)S.places=S.places.filter(p=>p.id!==r.removed_place);x.review={status:'new'};renderPlaces();select(x.id);toast('되돌렸어요');refreshLearned()}catch(e){toast('실패: '+e.message,true)}}
 
 // ---------- events ----------
 document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-play],[data-act],[data-sugg],[data-filter]');if(!t)return;
@@ -135,4 +145,6 @@ document.addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(e.target
  if(!S.gaz.length&&labels){S.gaz=fromLabels(labels);if(S.gaz.length){await api('/api/gazetteer',{entries:S.gaz});toast(`포스터 지명 ${S.gaz.length}개로 지명 사전을 만들었어요`)}}
  if(!status.files.includes('land.json'))toast('지도 파일이 아직 없어요: '+status.data_dir,true);
  renderList();await initMap();renderPlaces();
+ $('#map').insertAdjacentHTML('beforeend','<div id="legend"><span class="lg poster">포스터 지명</span><span class="lg reviewed">검토로 확인한 지명</span><span class="lg learned" id="legend-learned">AI가 읽은 지명</span></div>');
+ refreshLearned();
 })();

@@ -7,6 +7,7 @@
 Reads  tools/video-batch/review-queue.json (made by tools/video-batch/run.mjs)
        tools/video-batch/gazetteer.json    (place names; seeded from the poster labels)
        <data>/land.json, roads.json, surface.json, rails.json, labels.json, locations.json, videos.json
+       tools/video-batch/map-labels.json  (in-game labels learned by locate.mjs; re-learned after approve/reset)
 Writes only when the reviewer clicks a button:
        approve -> appends a place to <data>/locations.json (or reuses one), adds the video to <data>/videos.json,
                   marks the queue item approved, saves the names the reviewer confirmed into gazetteer.json
@@ -14,7 +15,7 @@ Writes only when the reviewer clicks a button:
        reset   -> back to "new"; removes the video from videos.json and the place it created, if nothing else uses it
 Every write is atomic (temp file + rename) and done under one lock. Binds to 127.0.0.1 only. Stdlib only.
 """
-import datetime, http.server, json, os, pathlib, re, sys, threading, urllib.parse
+import datetime, http.server, json, os, pathlib, re, shutil, subprocess, sys, threading, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1].parent
 HERE = pathlib.Path(__file__).resolve().parent
@@ -22,6 +23,7 @@ BATCH = ROOT / 'tools' / 'video-batch'
 DATA = pathlib.Path(os.environ.get('LEONIDA_DATA') or ROOT / 'units' / 'map-data' / 'data')
 QUEUE = pathlib.Path(os.environ.get('LEONIDA_QUEUE') or BATCH / 'review-queue.json')
 GAZ = pathlib.Path(os.environ.get('LEONIDA_GAZETTEER') or BATCH / 'gazetteer.json')
+MAP_LABELS = pathlib.Path(os.environ.get('LEONIDA_MAP_LABELS') or BATCH / 'map-labels.json')   # AI-learned in-game labels
 DATA_FILES = {'land.json', 'roads.json', 'surface.json', 'rails.json', 'labels.json', 'locations.json', 'videos.json'}
 STATIC = {'/': HERE / 'index.html', '/review.js': HERE / 'review.js', '/review.css': HERE / 'review.css',
           '/gazetteer.mjs': BATCH / 'gazetteer.mjs', '/schema.mjs': HERE / 'schema.mjs',
@@ -164,7 +166,28 @@ def save_gazetteer(body):
     return {'ok': True}
 
 
-POST = {'/api/approve': approve, '/api/reject': reject, '/api/reset': reset, '/api/gazetteer': save_gazetteer}
+def relearn():
+    """After a decision, re-learn in-game map labels from the cache (no API calls): approved points are known
+    marker positions, so each approval can place more labels. Failure only costs the hint, never the decision."""
+    node = shutil.which('node')
+    if not node: return
+    env = {**os.environ, 'LEONIDA_QUEUE': str(QUEUE), 'LEONIDA_MAP_LABELS': str(MAP_LABELS)}
+    try:
+        subprocess.run([node, str(BATCH / 'locate.mjs'), '--all', '--offline'], env=env, cwd=ROOT, timeout=60,
+                       capture_output=True, check=False)
+    except (OSError, subprocess.SubprocessError) as e:
+        print('relearn failed:', e, file=sys.stderr)
+
+
+def after(fn):
+    def run(body):
+        out = fn(body)
+        relearn()
+        return out
+    return run
+
+
+POST = {'/api/approve': after(approve), '/api/reject': reject, '/api/reset': after(reset), '/api/gazetteer': save_gazetteer}
 
 
 class H(http.server.BaseHTTPRequestHandler):
@@ -186,6 +209,7 @@ class H(http.server.BaseHTTPRequestHandler):
         if path in STATIC: return self.file(STATIC[path])
         if path == '/api/queue': return self.send(200, read(QUEUE, {'version': 1, 'items': []}))
         if path == '/api/gazetteer': return self.send(200, read(GAZ, {'version': 1, 'entries': []}))
+        if path == '/api/map-labels': return self.send(200, read(MAP_LABELS, {'version': 1, 'labels': []}))
         if path == '/api/status':
             return self.send(200, {'data_dir': str(DATA), 'files': sorted(f.name for f in DATA.glob('*.json')) if DATA.is_dir() else []})
         if path.startswith('/data/') and path[6:] in DATA_FILES: return self.file(DATA / path[6:])

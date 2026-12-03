@@ -14,14 +14,14 @@ const HERE=path.dirname(fileURLToPath(import.meta.url)),ROOT=path.resolve(HERE,'
 export const LOCATE_MODEL=process.env.GEMINI_MODEL||'gemini-3.5-flash-lite';
 const RES='MEDIA_RESOLUTION_HIGH';
 const OUT=path.join(HERE,'.cache/locate',`${LOCATE_MODEL}-${RES.toLowerCase()}-box`);
-const QUEUE=path.join(HERE,'review-queue.json');
+const QUEUE=process.env.LEONIDA_QUEUE||path.join(HERE,'review-queue.json');
 // Anchors: poster labels, minus counties and the state name. Those are spread over huge areas and the game also
 // prints the current county as a HUD caption, which Gemini reads as a map label.
 const POSTER=JSON.parse(fs.readFileSync(path.join(ROOT,'units/map-data/data/labels.json'),'utf8')).map(r=>({name:r[0],x:r[1],y:r[2],src:'poster'}))
  .filter(l=>!/COUNTY$/.test(l.name)&&l.name!=='LEONIDA');
 // In-game map labels that are not on the poster (Draper Bay, Casanova Island...), positioned from frames that were
 // already located well and confirmed by 2+ videos. Rebuilt by `--all` from the cache; never published (ADR-003).
-const LEARNED_FILE=path.join(HERE,'map-labels.json');
+const LEARNED_FILE=process.env.LEONIDA_MAP_LABELS||path.join(HERE,'map-labels.json');
 let LEARNED=fs.existsSync(LEARNED_FILE)?JSON.parse(fs.readFileSync(LEARNED_FILE,'utf8')).labels.map(l=>({...l,src:'learned'})):[];
 const X_RANGE=[177,625],Y_RANGE=[177,802];
 
@@ -39,6 +39,8 @@ const PROMPT=`This clip comes from a GTA VI guide video and shows the in-game pa
 const ctr=b=>[(b[0]+b[2])/2,(b[1]+b[3])/2];   // [y, x]
 const same=(a,b)=>{const p=words(a),q=words(b);return p.length===q.length&&p.every((x,i)=>near1(x,q[i]))};
 const isCounty=t=>/county$/i.test(t.trim())||/^leonida$/i.test(t.trim());
+// Not place labels: menu/HUD words, and open-water names spread over hundreds of units.
+const NOT_A_PLACE=/^(map|legend|waypoint|destination|recenter|3d view|add marker)$|\b(ocean|gulf of|sea)\b/i;
 const matchLabel=(t,learned)=>POSTER.find(l=>same(l.name,t))||learned.find(l=>same(l.name,t));
 
 // x = s*(px-mu)+mx, y = s*(py-mv)+my
@@ -61,9 +63,11 @@ function robust(anchors){let best=null;
 function grade(n,F,reach,poster){if(n>=3&&F.rms<=4&&poster)return 'good';if(n>=2&&F.rms<=6&&reach<=1.5)return 'fair';return 'poor'}
 
 // Pure: turn a cached Gemini answer into a located record (and the fitted transform, for learning labels).
-function solveFull(r,learned=LEARNED){
+// truth: the reviewer-approved map point of the marker, if any. It joins the fit as an exact anchor.
+function solveFull(r,learned=LEARNED,truth=null){
  const a=r.result,W=(a.frame_w||1000)/1000,H=(a.frame_h||1000)/1000;
  const anchors=[];for(const l of a.labels||[]){if(isCounty(l.text))continue;const m=matchLabel(l.text,learned);if(!m||anchors.some(x=>x.name===m.name))continue;const [v,u]=ctr(l.box_2d);anchors.push({name:m.name,src:m.src,u:u*W,v:v*H,x:m.x,y:m.y})}
+ if(truth&&a.marker){const [v,u]=ctr(a.marker);anchors.push({name:'(검토한 위치)',src:'reviewed',u:u*W,v:v*H,x:truth[0],y:truth[1]})}
  const R=a.map_visible&&anchors.length>=2?robust(anchors):null,F=R?.F;
  let point=null,reach=Infinity;
  if(F){const [mv,mu]=ctr(a.marker);point=F.f(mu*W,mv*H).map(v=>+v.toFixed(1));
@@ -77,29 +81,32 @@ function solveFull(r,learned=LEARNED){
   labels:(a.labels||[]).map(l=>l.text),marker_kind:a.marker_kind||'',frame:[a.frame_w||null,a.frame_h||null],
   clip_s:r.clip,model:r.model||LOCATE_MODEL,located_at:r.located_at||null};
  return {rec,F,W,H}}
-export const solve=(r,learned)=>solveFull(r,learned).rec;
+export const solve=(r,learned,truth)=>solveFull(r,learned,truth).rec;
 
-// Learn labels the poster lacks: project every unmatched label of each good/fair frame onto the map, keep names
-// seen in 2+ videos whose projections agree within AGREE units, at their mean.
+// Learn labels the poster lacks: project every unmatched label of each good/fair frame, and of each frame whose
+// marker a reviewer placed (that point joins the fit), onto the map; keep names seen in 2+ videos whose projections
+// agree within AGREE units, at their mean. More approvals -> more frames with a known point -> more labels.
 const AGREE=8;
 export function learnLabels(cached,learned){
  const seen=[];
- for(const {id,r} of cached){const {rec,F,W,H}=solveFull(r,learned);if(!F||rec.quality==='poor')continue;
-  for(const l of r.result.labels||[]){if(isCounty(l.text)||POSTER.some(p=>same(p.name,l.text)))continue;
-   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y})}}
+ for(const {id,r,truth} of cached){const {rec,F,W,H}=solveFull(r,learned,truth);const usesTruth=rec.anchors.some(x=>x.src==='reviewed'&&x.used);
+  if(!F||(rec.quality==='poor'&&!usesTruth))continue;
+  for(const l of r.result.labels||[]){if(isCounty(l.text)||NOT_A_PLACE.test(l.text.trim())||POSTER.some(p=>same(p.name,l.text)))continue;
+   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y,reviewed:usesTruth})}}
  const groups=[];for(const s of seen){const g=groups.find(g=>same(g.name,s.name));if(g)g.items.push(s);else groups.push({name:s.name,items:[s]})}
  const out=[];
  for(const g of groups){let best=[];for(const c of g.items){const near=g.items.filter(o=>Math.hypot(o.x-c.x,o.y-c.y)<=AGREE);
    const ids=new Set(near.map(o=>o.id));if(ids.size>best.length)best=[...ids].map(id=>near.find(o=>o.id===id))}
   if(best.length<2)continue;const mx=best.reduce((t,o)=>t+o.x,0)/best.length,my=best.reduce((t,o)=>t+o.y,0)/best.length;
-  out.push({name:g.name,x:+mx.toFixed(1),y:+my.toFixed(1),n:best.length,spread:+Math.max(...best.map(o=>Math.hypot(o.x-mx,o.y-my))).toFixed(1),refs:best.map(o=>o.id)})}
+  out.push({name:g.name,x:+mx.toFixed(1),y:+my.toFixed(1),n:best.length,spread:+Math.max(...best.map(o=>Math.hypot(o.x-mx,o.y-my))).toFixed(1),refs:best.map(o=>o.id),reviewed:best.filter(o=>o.reviewed).length})}
  return out.sort((a,b)=>a.name.localeCompare(b.name))}
 
 // Ask Gemini (or read the cache) for one queue item. Returns null when the video has no map scene.
-export async function locate(item){
+export async function locate(item,{offline=false}={}){
  const s=item.analysis?.map_scene_s;if(s==null)return null;
  fs.mkdirSync(OUT,{recursive:true});const f=path.join(OUT,item.id+'.json');let r;
  if(fs.existsSync(f))r=JSON.parse(fs.readFileSync(f,'utf8'));
+ else if(offline)return null;
  else{const start=Math.max(0,s-3),end=Math.min(item.duration_s,s+4);
   const j=await gemini(LOCATE_MODEL,{contents:[{parts:[{fileData:{fileUri:`https://www.youtube.com/watch?v=${item.id}`},videoMetadata:{startOffset:start+'s',endOffset:end+'s',fps:4}},{text:PROMPT}]}],
    generationConfig:{responseMimeType:'application/json',responseSchema:SCHEMA,temperature:0,mediaResolution:RES}});
@@ -110,24 +117,25 @@ export async function locate(item){
 
 // ---------- CLI ----------
 if(process.argv[1]&&fileURLToPath(import.meta.url)===path.resolve(process.argv[1])){
- const args=process.argv.slice(2),all=args.includes('--all'),conc=+(args.find(a=>a.startsWith('--conc='))||'--conc=3').slice(7);
+ const args=process.argv.slice(2),all=args.includes('--all'),conc=+(args.find(a=>a.startsWith('--conc='))||'--conc=3').slice(7),offline=args.includes('--offline');   // --offline: cache only, no API
  const queue=JSON.parse(fs.readFileSync(QUEUE,'utf8'));
  const todo=all?queue.items.filter(x=>x.analysis?.map_scene_s!=null):args.filter(a=>!a.startsWith('--')).map(id=>queue.items.find(x=>x.id===id)).filter(Boolean);
  let i=0,stop=false;const out=new Map();
  await Promise.all(Array.from({length:conc},async()=>{while(!stop&&i<todo.length){const x=todo[i++];
-  try{const L=await locate(x);out.set(x.id,L);console.log(x.id.padEnd(12),x.topic.padEnd(24),L.quality.padEnd(5),'rms',String(L.rms).padEnd(5),'pt',L.point?.join(',')||'-',L.anchors.map(a=>(a.used?'':'x')+a.name).join('|'),'reach',L.reach)}
+  try{const L=await locate(x,{offline});if(!L)continue;out.set(x.id,L);if(!offline)console.log(x.id.padEnd(12),x.topic.padEnd(24),L.quality.padEnd(5),'rms',String(L.rms).padEnd(5),'pt',L.point?.join(',')||'-',L.anchors.map(a=>(a.used?'':'x')+a.name).join('|'),'reach',L.reach)}
   catch(e){if(e.daily)stop=true;console.log(x.id,'FAILED',String(e.message).split('\n')[0])}}}));
  if(all){// re-read the queue so review decisions made meanwhile are kept; touch only item.located
   // bootstrap: learn non-poster labels from good frames, re-solve everything from the cache, until stable
-  const cached=todo.map(x=>({id:x.id,f:path.join(OUT,x.id+'.json')})).filter(c=>fs.existsSync(c.f)).map(c=>({id:c.id,r:JSON.parse(fs.readFileSync(c.f,'utf8'))}));
+  const truthOf=x=>x.review?.status==='approved'&&Array.isArray(x.review.point)?x.review.point:null;
+  const cached=todo.map(x=>({id:x.id,truth:truthOf(x),f:path.join(OUT,x.id+'.json')})).filter(c=>fs.existsSync(c.f)).map(c=>({...c,r:JSON.parse(fs.readFileSync(c.f,'utf8'))}));
   let learned=[];for(let round=1;round<=5;round++){const next=learnLabels(cached,learned);const key=l=>l.map(x=>x.name+x.x+x.y).join();
-   const stable=key(next)===key(learned);learned=next;console.log(`round ${round}: ${learned.length} learned labels`);if(stable)break}
+   const stable=key(next)===key(learned);learned=next;if(!offline)console.log(`round ${round}: ${learned.length} learned labels`);if(stable)break}
   LEARNED=learned.map(l=>({...l,src:'learned'}));
   fs.writeFileSync(LEARNED_FILE,JSON.stringify({version:1,updated:new Date().toISOString().slice(0,10),
-   note:'In-game map labels missing from the poster, positioned by locate.mjs from 2+ well-located videos. AI-derived; used only as anchors for estimates.',labels:learned},null,1)+'\n');
-  for(const c of cached)out.set(c.id,solve(c.r,LEARNED));
+   note:'In-game map labels missing from the poster, positioned by locate.mjs from 2+ videos (well located by AI, or placed by a reviewer). AI-derived: anchors for estimates and hints in the review tool, not site data.',labels:learned},null,1)+'\n');
+  for(const c of cached)out.set(c.id,solve(c.r,LEARNED));   // the estimate itself never uses the reviewer's point
   const q=JSON.parse(fs.readFileSync(QUEUE,'utf8'));for(const x of q.items)if(out.has(x.id))x.located=out.get(x.id);
   fs.writeFileSync(QUEUE+'.tmp',JSON.stringify(q,null,1)+'\n');fs.renameSync(QUEUE+'.tmp',QUEUE);
   const c=k=>[...out.values()].filter(L=>L.quality===k).length;
-  console.log(`review-queue.json: located ${out.size}/${todo.length} (good ${c('good')}, fair ${c('fair')}, poor ${c('poor')})`)}
+  console.log(`${path.basename(QUEUE)}: ${learned.length} learned labels, located ${out.size}/${todo.length} (good ${c('good')}, fair ${c('fair')}, poor ${c('poor')})`)}
 }
