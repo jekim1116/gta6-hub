@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pfister Growler"
+  ],
+  "shows_map": true,
+  "area": "Vice-Dale County",
+  "landmarks": [
+   "Sunrise"
+  ],
+  "location_desc": "A Pfister Growler is parked outside the Sunrise building in Vice-Dale County.",
+  "map_position": "Vice-Dale County, south-east area",
+  "how_to_get": "Interact with the vehicle to unlock and enter it.",
+  "location_ko": "Pfister Growler는 Vice-Dale County의 Sunrise 건물 바깥에 주차되어 있습니다.",
+  "how_to_get_ko": "차량과 상호작용하여 잠금을 해제하고 탑승하세요.",
+  "evidence": "Map shown at 00:09, vehicle interaction and name shown on screen at 00:31.",
+  "confidence": 0.95,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 5312,
+  "candidatesTokenCount": 246,
+  "totalTokenCount": 5558,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5196
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

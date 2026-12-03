@@ -1,0 +1,68 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7.5,
+  "marker": [
+   616,
+   579
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Lake Leonida",
+    "point": [
+     25,
+     642
+    ]
+   },
+   {
+    "text": "Frogwater",
+    "point": [
+     455,
+     138
+    ]
+   },
+   {
+    "text": "Emerald Springs",
+    "point": [
+     910,
+     169
+    ]
+   },
+   {
+    "text": "Belville",
+    "point": [
+     849,
+     838
+    ]
+   },
+   {
+    "text": "Greenleaf Canyon",
+    "point": [
+     47,
+     74
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2135,
+  "candidatesTokenCount": 238,
+  "totalTokenCount": 2373,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

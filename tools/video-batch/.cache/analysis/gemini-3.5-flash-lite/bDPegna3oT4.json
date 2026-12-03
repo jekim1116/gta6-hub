@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Piccia Furia"
+  ],
+  "shows_map": true,
+  "area": "Vice Dale County",
+  "landmarks": [
+   "Peacock Estates"
+  ],
+  "location_desc": "The Piccia Furia vehicle is located inside a garage of a mansion in Peacock Estates, Vice Dale County.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Steal the Piccia Furia from a mansion in Peacock Estates as part of Randy's Wish List.",
+  "location_ko": "Piccia Furia 차량은 Vice Dale County의 Peacock Estates에 있는 저택의 차고 안에 있습니다.",
+  "how_to_get_ko": "Randy's Wish List 미션의 일환으로 Peacock Estates의 저택에서 Piccia Furia를 훔치세요.",
+  "evidence": "On-screen map and text at 00:00 showing 'Piccia Furia' and 'Steal the Piccia Furia from a mansion in Peacock Estates', narration from 00:02, and garage scene at 01:08.",
+  "confidence": 1,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 10763,
+  "candidatesTokenCount": 301,
+  "totalTokenCount": 11064,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 10647
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

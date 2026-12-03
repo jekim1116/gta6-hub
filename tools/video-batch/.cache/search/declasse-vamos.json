@@ -1,0 +1,467 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Cbs_Rdh_0X8m5AnB4kkq6cPBjU0",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 61977,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "foKvKHf9_vdiJ8EbJW1K5UANhTg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4Tb8ffokDjU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T13:45:06Z",
+    "channelId": "UC9tQ4xnyIP4jK6wcv9JE1hg",
+    "title": "How To STEAL DECLASSE VAMOS FOR MOSES In GTA 6! (Full Guide)",
+    "description": "How To STEAL DECLASSE VAMOS FOR MOSES In GTA 6! (Full Guide) This video will give you a rundown of how to record your ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4Tb8ffokDjU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4Tb8ffokDjU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4Tb8ffokDjU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4Tb8ffokDjU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4Tb8ffokDjU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NoobBlox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T13:45:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FXMv4Cj2aM7cqABwddgItRxAnCY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rjAl9QALLYM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T21:30:38Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – DECLASSE 74 VAMOS LOCATION! 🚗 How to Find This Supercar!",
+    "description": "Looking for the DECLASSE 74 VAMOS in GTA 6? In this video, we'll show you where to find this classic American muscle car ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rjAl9QALLYM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rjAl9QALLYM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rjAl9QALLYM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rjAl9QALLYM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rjAl9QALLYM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T21:30:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kSCpRPmOrO62r0pSlt7gvlCUT_Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "b5sQEF7QKqg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T17:36:36Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – ‘74 Declasse Vamos Location 🚗 | Vehicle Location Guide #GTA6",
+    "description": "GTA VI | '74 Declasse Vamos – Vehicle Location Guide Looking for the '74 Declasse Vamos in GTA VI? In this video, I'll show ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/b5sQEF7QKqg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/b5sQEF7QKqg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/b5sQEF7QKqg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/b5sQEF7QKqg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/b5sQEF7QKqg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T17:36:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rk1oPEWPJnhMk_hfvBuHiYHA1n0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Grwy9htZPC8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T16:26:15Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Declasse Vamos Location Guide (Steal Vehicles for Moses)",
+    "description": "GTA 6 - Declasse Vamos Location Guide (Steal Vehicles for Moses) - Where to Find You can find the Declasse Vamos up in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Grwy9htZPC8/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T16:26:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6SK2kDpHeVxgWGjy9wPMnMtuD0E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yR5NulCfzms"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T03:00:37Z",
+    "channelId": "UCi8Gk3fYpKJEe3BoA6iakKg",
+    "title": "DECLASSE VAMOS GARAGE CODE! Secret Wall Clue for Moses in GTA 6! #GTA6 #GTAVI #GTA6Guide",
+    "description": "Stuck on the locked garage keypad when stealing the supercharged Declasse Vamos for Moses in Southwest Lummox County ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yR5NulCfzms/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yR5NulCfzms/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yR5NulCfzms/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yR5NulCfzms/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yR5NulCfzms/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Chappie",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T03:00:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MnG2SG86xftVj9fBHUegLDpxn94",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HiexmrZgFl8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T22:12:35Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Declasse &#39;74 Vamos Location 🚗 | Vehicle Location Guide",
+    "description": "GTA 6 – Declasse '74 Vamos Location | Vehicle Location Guide Want to know where to find the Declasse '74 Vamos in GTA 6?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HiexmrZgFl8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HiexmrZgFl8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HiexmrZgFl8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HiexmrZgFl8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HiexmrZgFl8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T22:12:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "XtC1lRjhZ7hZd7lGd6f0yQ5ri_c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "SvJiJVdur9o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T17:13:32Z",
+    "channelId": "UC-v5jwmDhSNF9m6aMrOfWwQ",
+    "title": "GTA 6 – Declasse Vamos Location &amp; Hidden Garage PIN Code | Moses Vehicle Delivery (Port Gellhorn)",
+    "description": "Looking to steal the Declasse Vamos and deliver it to Moses in GTA 6? This quick guide shows you exactly where to find the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SvJiJVdur9o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SvJiJVdur9o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SvJiJVdur9o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SvJiJVdur9o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/SvJiJVdur9o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Maxemilio Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T17:13:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zSdeGgQI65xp6uHeCObC49t9P6s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZtZb3g2CbcA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T13:00:32Z",
+    "channelId": "UCi8Gk3fYpKJEe3BoA6iakKg",
+    "title": "DECLASSE VAMOS GARAGE CODE! Where to Find the Secret Wall Clue (Moses Car Steal) | GTA 6 Guide",
+    "description": "Stuck trying to find the locked garage keypad code to steal the supercharged Declasse Vamos for Moses in Grand Theft Auto VI ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/ZtZb3g2CbcA/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Chappie",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T13:00:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "k922SYkpvkfgrcy8vbB24XY4zH4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bFKhj2xy7wA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T23:04:53Z",
+    "channelId": "UCmVfQU9Cv4w2KkJju09-pTQ",
+    "title": "GTA 6 Garage Code 2727 — How to Steal the Declasse Vamos! 🚗",
+    "description": "Trying to steal the Declasse Vamos for Moses in GTA 6 but can't find the garage code? Here's exactly where to find the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/bFKhj2xy7wA/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "The Sixth Signal ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T23:04:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aXaFlzrjJGzT5d_NpUD_OezomN0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "u7IrrisvsWs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T09:54:57Z",
+    "channelId": "UCA44gkEsGMx-63EAJK6rFVA",
+    "title": "GTA 6 Declasse Vamos Location + Garage Code 2727",
+    "description": "GTA 6 Declasse Vamos (Chevrolet Nova SS-style muscle car): where to find it and the garage keypad code 2727. Open the map ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/u7IrrisvsWs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/u7IrrisvsWs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/u7IrrisvsWs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/u7IrrisvsWs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/u7IrrisvsWs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GTA6Info",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T09:54:57Z"
+   }
+  }
+ ]
+}

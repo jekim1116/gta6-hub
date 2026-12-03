@@ -1,0 +1,47 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "weapon",
+  "items": [
+   "Cold War 556 AR",
+   "President's 1922 Pistol",
+   "tank"
+  ],
+  "shows_map": true,
+  "area": "Vice City, Leonard County, Mariana County",
+  "landmarks": [
+   "Downtown",
+   "Millport Basin",
+   "Leonard County",
+   "Mariana County",
+   "Tola Bay",
+   "Bobcat Rex"
+  ],
+  "location_desc": "The video shows multiple locations including a monument in Vice City, an apartment nearby, a bunker in Leonard County on an island in Millport Basin, and another bunker in Mariana County near Tola Bay and Bobcat Rex.",
+  "map_position": "Vice City (Downtown), Leonard County (top-right island), Mariana County (bottom-left near Tola Bay)",
+  "how_to_get": "Talk to the guy at the monument until he falls asleep, go to his apartment and interact with items in the room, go to the island bunker in Millport Basin and enter code 010317, open the safe with code 2975, and go to the Mariana County bunker and enter code 085355 on the tree keypad.",
+  "location_ko": "비디오는 Vice City의 기념비, 근처 아파트, Millport Basin의 섬에 있는 Leonard County의 벙커, 그리고 Tola Bay와 Bobcat Rex 근처 Mariana County의 또 다른 벙커를 포함한 여러 장소를 보여줍니다.",
+  "how_to_get_ko": "기념비에 있는 남자에게 잠들 때까지 말을 걸고, 그의 아파트로 가서 방 안의 아이템들과 상호작용하고, Millport Basin의 섬 벙커로 가서 코드 010317을 입력하고, 금고를 코드 2975로 열고, Mariana County 벙커로 가서 나무에 있는 키패드에 코드 085355를 입력하세요.",
+  "evidence": "On-screen map and narration throughout the video, specifically at 0:19, 0:26, 0:37, and 1:01 showing map locations and in-game interactions.",
+  "confidence": 0.95,
+  "map_scene_s": 37
+ },
+ "usage": {
+  "promptTokenCount": 8134,
+  "candidatesTokenCount": 545,
+  "totalTokenCount": 8679,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8018
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

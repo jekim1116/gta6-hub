@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Bravado Banshee"
+  ],
+  "shows_map": true,
+  "area": "Southside",
+  "landmarks": [
+   "Sunrise",
+   "Sunrise Premium Autos"
+  ],
+  "location_desc": "The Bravado Banshee is located inside the Sunrise Premium Autos dealership in Southside.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Walk up to the Bravado Banshee inside the Sunrise Premium Autos dealership and hotwire it.",
+  "location_ko": "Bravado Banshee는 Southside의 Sunrise Premium Autos 전시장 내부에 있습니다.",
+  "how_to_get_ko": "Sunrise Premium Autos 전시장에 있는 Bravado Banshee로 다가가 차량털이를 하세요.",
+  "evidence": "Map shown at 00:00-00:10, entering Sunrise Premium Autos at 00:23, entering the Bravado Banshee at 00:34, vehicle name Bravado Banshee displayed at 00:41.",
+  "confidence": 1,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 4844,
+  "candidatesTokenCount": 287,
+  "totalTokenCount": 5131,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4728
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

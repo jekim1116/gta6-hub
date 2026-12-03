@@ -1,0 +1,18 @@
+{
+ "id": "0OHtp5pB-MM",
+ "topic": "Canis Crawler",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Draper Island",
+  "Draper Bay",
+  "Wild Hog Point"
+ ],
+ "anchors": [
+  "DRAPER ISLAND",
+  "WILD HOG POINT"
+ ],
+ "rms": null,
+ "scale": null,
+ "point": null,
+ "marker_kind": "waypoint pin"
+}

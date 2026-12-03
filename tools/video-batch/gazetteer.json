@@ -1,0 +1,1264 @@
+{
+ "version": 1,
+ "updated": "2026-12-03",
+ "entries": [
+  {
+   "id": "poster-lummox-county",
+   "name": "LUMMOX COUNTY",
+   "aliases": [],
+   "kind": "county",
+   "points": [
+    [
+     399.6,
+     292.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-kelly-county",
+   "name": "KELLY COUNTY",
+   "aliases": [],
+   "kind": "county",
+   "points": [
+    [
+     364.2,
+     420.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-leonard-county",
+   "name": "LEONARD COUNTY",
+   "aliases": [],
+   "kind": "county",
+   "points": [
+    [
+     496.7,
+     396.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-vice-dale-county",
+   "name": "VICE-DALE COUNTY",
+   "aliases": [],
+   "kind": "county",
+   "points": [
+    [
+     507.9,
+     537.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-mariana-county",
+   "name": "MARIANA COUNTY",
+   "aliases": [],
+   "kind": "county",
+   "points": [
+    [
+     358.3,
+     640
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-vice-city",
+   "name": "VICE CITY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     482.1,
+     502.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-vice-beach",
+   "name": "VICE BEACH",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     569.6,
+     481.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-port-gellhorn",
+   "name": "PORT GELLHORN",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     305.8,
+     395.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-hamlet",
+   "name": "HAMLET",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     429.6,
+     610.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-ambrosia",
+   "name": "AMBROSIA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     427.1,
+     394.6
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-capri",
+   "name": "CAPRI",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     298.3,
+     506.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-draper-island",
+   "name": "DRAPER ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     278.8,
+     357.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-watson-bay",
+   "name": "WATSON BAY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     367.9,
+     622.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-key-lento",
+   "name": "KEY LENTO",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     433.3,
+     707.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-waning-sands",
+   "name": "WANING SANDS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     515.8,
+     372.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-millport",
+   "name": "MILLPORT",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     476.7,
+     311.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-grayson",
+   "name": "GRAYSON",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     343.3,
+     303.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-bonanza",
+   "name": "BONANZA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     391.7,
+     253.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-belville",
+   "name": "BELVILLE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     476.7,
+     420.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-grassrivers",
+   "name": "GRASSRIVERS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     376.7,
+     596.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-southwind",
+   "name": "SOUTHWIND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     317.9,
+     721.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-mile-zero-air-station",
+   "name": "MILE ZERO AIR STATION",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     292.9,
+     732.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-vcia",
+   "name": "VCIA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     432.1,
+     535
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-gloriana-key",
+   "name": "GLORIANA KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     537.1,
+     571.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-tequesta",
+   "name": "TEQUESTA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     483.8,
+     551.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-downtown",
+   "name": "DOWNTOWN",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     497.9,
+     511.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-little-cuba",
+   "name": "LITTLE CUBA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     477.5,
+     510.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-rockridge",
+   "name": "ROCKRIDGE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     473.8,
+     487.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-salton",
+   "name": "SALTON",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     458.8,
+     515.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-stockyard",
+   "name": "STOCKYARD",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     507.9,
+     455.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-la-perle",
+   "name": "LA PERLE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     487.1,
+     465.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-bayside",
+   "name": "BAYSIDE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     505.4,
+     470.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-crosstown",
+   "name": "CROSSTOWN",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     495.4,
+     486.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-balsero",
+   "name": "BALSERO",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     441.7,
+     488.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-peacock-bay",
+   "name": "PEACOCK BAY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     479.6,
+     580.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-southside",
+   "name": "SOUTHSIDE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     460,
+     587.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-bluegrass",
+   "name": "BLUEGRASS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     429.6,
+     575.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-big-pine",
+   "name": "BIG PINE",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     348.8,
+     569.6
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-emerald-springs",
+   "name": "EMERALD SPRINGS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     381.2,
+     436.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-buckskin-swamp",
+   "name": "BUCKSKIN SWAMP",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     390.8,
+     470.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-frogswater",
+   "name": "FROGSWATER",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     373.3,
+     385.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-gellhorn",
+   "name": "GELLHORN",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     329.6,
+     454.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-pelican-valley",
+   "name": "PELICAN VALLEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     410.8,
+     641.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-shoeless-keys",
+   "name": "SHOELESS KEYS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     451.2,
+     658.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-corsair-key",
+   "name": "CORSAIR KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     485,
+     645.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-catalan-key",
+   "name": "CATALAN KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     510,
+     582.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-dalton-island",
+   "name": "DALTON ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     564.2,
+     551.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-port-vice-city",
+   "name": "PORT VICE CITY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     547.5,
+     525.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-ocean-beach",
+   "name": "OCEAN BEACH",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     574.6,
+     503.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-washington-beach",
+   "name": "WASHINGTON BEACH",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     574.6,
+     452.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-decor-district",
+   "name": "DECOR DISTRICT",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     509.2,
+     445
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-tequesta-retreat",
+   "name": "TEQUESTA RETREAT",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     510.8,
+     549.6
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-bobcat-key",
+   "name": "BOBCAT KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     318.3,
+     582.1
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-belpoint",
+   "name": "BELPOINT",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     245,
+     520.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-sandbars",
+   "name": "SANDBARS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     228.8,
+     425.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-crude-islands",
+   "name": "CRUDE ISLANDS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     250.8,
+     447.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-zephyr-islands",
+   "name": "ZEPHYR ISLANDS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     280,
+     327.5
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-featherstone-islands",
+   "name": "FEATHERSTONE ISLANDS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     337.1,
+     262.9
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-hyde-island",
+   "name": "HYDE ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     436.7,
+     235.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-frampton-islands",
+   "name": "FRAMPTON ISLANDS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     469.6,
+     256.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-little-hardin-island",
+   "name": "LITTLE HARDIN ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     532.9,
+     323.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-manifest-canyon",
+   "name": "MANIFEST CANYON",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     347.5,
+     353.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-moreau",
+   "name": "MOREAU",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     407.5,
+     269.2
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-leaf-links",
+   "name": "LEAF LINKS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     532.1,
+     434.6
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-mount-kalaga",
+   "name": "MOUNT KALAGA",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     399.6,
+     308.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-abismo-key",
+   "name": "ABISMO KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     376.7,
+     746.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-maroon-key",
+   "name": "MAROON KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     376.7,
+     726.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-riquezas-keys",
+   "name": "RIQUEZAS KEYS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     265.4,
+     705.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-permit-keys",
+   "name": "PERMIT KEYS",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     335.4,
+     715
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-goose-key",
+   "name": "GOOSE KEY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     294.2,
+     716.7
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-waxman-island",
+   "name": "WAXMAN ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     530.4,
+     510.4
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-starfish-island",
+   "name": "STARFISH ISLAND",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     537.9,
+     498.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-breakwater-quarry",
+   "name": "BREAKWATER QUARRY",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     374.6,
+     543.3
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  },
+  {
+   "id": "poster-wild-hog-point",
+   "name": "WILD HOG POINT",
+   "aliases": [],
+   "kind": "district",
+   "points": [
+    [
+     278.8,
+     415.8
+    ]
+   ],
+   "status": "approved",
+   "source": {
+    "type": "poster",
+    "note": "official poster label"
+   }
+  }
+ ]
+}

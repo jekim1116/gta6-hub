@@ -1,0 +1,111 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 5.75,
+  "marker": [
+   475,
+   495
+  ],
+  "marker_kind": "blip icon",
+  "labels": [
+   {
+    "text": "North Kelly County",
+    "point": [
+     55,
+     880
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "point": [
+     435,
+     915
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     415,
+     550
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "point": [
+     335,
+     515
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     375,
+     435
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     665,
+     445
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "point": [
+     795,
+     355
+    ]
+   },
+   {
+    "text": "Sandbars",
+    "point": [
+     845,
+     55
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "point": [
+     965,
+     415
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "point": [
+     965,
+     250
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "point": [
+     750,
+     850
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 6598,
+  "candidatesTokenCount": 221,
+  "totalTokenCount": 11026,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6486
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 4207,
+  "serviceTier": "standard"
+ }
+}

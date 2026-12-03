@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Grotti Itali RSX"
+  ],
+  "shows_map": true,
+  "area": "Bayside, Vice City",
+  "landmarks": [
+   "Status Auto Imports",
+   "RON gas station",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The Grotti Itali RSX is located inside the Status Auto Imports showroom in the Bayside district of Vice City.",
+  "map_position": "central-east Vice City",
+  "how_to_get": "Steal the vehicle from the Status Auto Imports showroom by cloning the key or smashing the window, then deliver it to Randy at Leonida Auto World.",
+  "location_ko": "Grotti Itali RSX는 Vice City의 Bayside 지구에 있는 Status Auto Imports 전시장 안에 있습니다.",
+  "how_to_get_ko": "Status Auto Imports 전시장으로 가서 열쇠를 복제하거나 창문을 깨고 차량을 훔친 후, Leonida Auto World에 있는 Randy에게 전달하세요.",
+  "evidence": "The map at 0:14 shows the location in Bayside. On-screen text at 0:38 identifies the vehicle as Grotti Itali RSX. The showroom is labeled Status Auto Imports at 0:16.",
+  "confidence": 1,
+  "map_scene_s": 14
+ },
+ "usage": {
+  "promptTokenCount": 10848,
+  "candidatesTokenCount": 329,
+  "totalTokenCount": 11933,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 10732
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 756,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

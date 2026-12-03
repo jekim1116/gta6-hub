@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Yosemite 1500"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Bastion St",
+   "Watkins Auto Parts"
+  ],
+  "location_desc": "The Declasse Yosemite 1500 is found on Bastion St in Port Gellhorn.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Kill the truck driver or shoot the tires from the truck, then steal the car.",
+  "location_ko": "Declasse Yosemite 1500은 Port Gellhorn의 Bastion St에 있습니다.",
+  "how_to_get_ko": "트럭 운전사를 죽이거나 트럭의 타이어를 쏜 다음 차량을 훔치세요.",
+  "evidence": "On-screen text at 00:02 shows the map with a marker on Bastion St in Port Gellhorn and text 'Declasse Yosemite 1500 - There's a Yosemite 1500 on Bastion St.'",
+  "confidence": 1,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 9141,
+  "candidatesTokenCount": 297,
+  "totalTokenCount": 9438,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 9025
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

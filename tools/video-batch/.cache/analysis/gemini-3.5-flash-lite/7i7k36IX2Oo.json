@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Annis Hellion"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Orchard Ave",
+   "Cavalry St",
+   "Watkins Auto Parts"
+  ],
+  "location_desc": "An Annis Hellion is parked at one of the houses on Orchard Ave in Port Gellhorn.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Steal the Annis Hellion parked at one of the houses on Orchard Ave and deliver it to Moses at Watkins Auto Parts.",
+  "location_ko": "Port Gellhorn의 Orchard Ave에 있는 주택가 중 한 곳에 Annis Hellion이 주차되어 있습니다.",
+  "how_to_get_ko": "Orchard Ave의 주택가에 주차된 Annis Hellion을 훔쳐서 Watkins Auto Parts에 있는 Moses에게 가져다줍니다.",
+  "evidence": "Map shown at 00:03 with marker on Orchard Ave, gameplay shows stealing Annis Hellion from a house on Orchard Ave and delivering it to Watkins Auto Parts at 01:10.",
+  "confidence": 1,
+  "map_scene_s": 3
+ },
+ "usage": {
+  "promptTokenCount": 9209,
+  "candidatesTokenCount": 313,
+  "totalTokenCount": 9522,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 9093
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

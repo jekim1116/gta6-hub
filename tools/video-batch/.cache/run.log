@@ -1,0 +1,104 @@
+03:28:28 search Pfister Growler: 10 found, 2 kept
+03:28:28 search Pegassi Lustrous Toros: 10 found, 2 kept
+03:28:28 search Emperor Sultan: 10 found, 2 kept
+03:28:28 search Pegassi Vitello: 10 found, 2 kept
+03:28:28 search Declasse Endurance Mamba GT: 10 found, 1 kept
+03:28:28 search Declasse Vamos: 10 found, 2 kept
+03:28:28 search Pegassi Tempesta: 10 found, 2 kept
+03:28:28 search Karin Futo: 10 found, 2 kept
+03:28:28 search Canis Crawler: 10 found, 2 kept
+03:28:28 search Western Nightblade: 10 found, 2 kept
+03:28:28 search Declasse Yosemite 1500: 10 found, 2 kept
+03:28:28 search Ascot Paragon: 10 found, 2 kept
+03:28:28 search Annis Hellion: 10 found, 2 kept
+03:28:28 search BF Bandito: 10 found, 2 kept
+03:28:28 search Pegassi Infernus: 10 found, 2 kept
+03:28:28 search Invetero Coquette D10: 10 found, 2 kept
+03:28:28 search Granforma Zorrusso: 10 found, 2 kept
+03:28:28 search Bravado Banshee: 10 found, 2 kept
+03:28:28 search Piccia Furia: 10 found, 2 kept
+03:28:28 search Bravado Gauntlet Hellfire: 10 found, 2 kept
+03:28:28 search Mammatus: 10 found, 2 kept
+03:28:28 search Fighter Jets: 10 found, 2 kept
+03:28:28 search Stainer: 10 found, 2 kept
+03:28:28 search Helicopter: 10 found, 2 kept
+03:28:28 search Military Helicopter: 10 found, 1 kept
+03:28:28 search Tanks: 10 found, 2 kept
+03:28:28 search Dodo Seaplanes: 10 found, 2 kept
+03:28:28 search Ocelot Jugular: 10 found, 2 kept
+03:28:28 search Grotti Itali RSX: 10 found, 2 kept
+03:28:28 search Benefactor Dubsta: 10 found, 2 kept
+03:28:28 58 videos to analyse with gemini-3.5-flash-lite
+03:28:31 [1/58] zQuGITZvm5s Pfister Growler: Pfister Growler @ Vice-Dale County conf 0.95 -> pending - (3s)
+03:28:32 [2/58] YMnOtuAbqZQ Pfister Growler: Pfister Growler @ Vice Beach conf 0.98 -> pending - (4s)
+03:28:33 [3/58] iZvDQBOi4Gc Pegassi Lustrous Toros: Pegassi @ Vice City conf 0.95 -> pending - (5s)
+03:28:35 [4/58] 5JhTlwzc0tE Pegassi Lustrous Toros: Pegassi Lustrous Toros @ Vespucci Island conf 1 -> pending - (4s)
+03:28:36 [5/58] SBRrLsJJdbk Emperor Sultan: Emperor Sultan @ Port Gellhorn conf 1 -> auto standout-vehicle-200 (4s)
+03:28:36 [6/58] UZx_bD6pL2A Emperor Sultan: Emperor Sultan @ Port Gellhorn conf 0.95 -> auto standout-vehicle-200 (4s)
+03:28:40 [9/58] MuvwrTAZ3GE Declasse Endurance Mamba GT: Declasse Endurance Mamba GT @ Vice City conf 0.9 -> pending - (3s)
+03:28:40 [8/58] _l5_2UEKF0E Pegassi Vitello: Pegassi Vitello @ Waning Sands conf 1 -> auto vehicle-request-006 (4s)
+03:28:42 [7/58] X35luUWomA8 Pegassi Vitello: Pegassi Vitello @ Vice Beach conf 1 -> pending - (6s)
+03:28:45 [11/58] rjAl9QALLYM Declasse Vamos: Declasse @ Capri conf 0.95 -> pending vehicle-spawn-050 (5s)
+03:28:48 [12/58] R4mmjSkN6zQ Pegassi Tempesta: Pegassi Tempesta @ Lummox County conf 0.99 -> auto vehicle-request-002 (6s)
+03:28:48 [10/58] 4Tb8ffokDjU Declasse Vamos: Declasse Vamos @ Grayson conf 0.99 -> auto vehicle-request-001 (9s)
+03:28:51 [13/58] ATfzL23LiTE Pegassi Tempesta: Pegassi Tempesta @ Vice City conf 0.95 -> auto vehicle-spawn-007 (6s)
+03:28:54 [15/58] XEtNXlv0TAs Karin Futo: Karim Futo @ Draper Island conf 0.95 -> pending - (5s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:28:54 [14/58] bRkcMuXasZg Karin Futo: Karin Futo @ Draper Island conf 0.99 -> auto vehicle-request-003 (7s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:28:58 [16/58] kLTJOxmjeAA Canis Crawler: Canis Crawler @ Port Gellhorn conf 0.95 -> auto vehicle-request-004 (7s)
+03:29:03 [19/58] Q8rOixBA_ek Western Nightblade: Western Nightblade @ Ambrosia conf 0.95 -> auto vehicle-request-005 (5s)
+03:29:09 [20/58] v6pQFWwjh7c Declasse Yosemite 1500: Declasse Yosemite 1500 @ Port Gellhorn conf 1 -> auto vehicle-request-007 (5s)
+03:29:14 [21/58] pbBBuTfavBM Declasse Yosemite 1500: Declasse Yosemite 1500/Vapid Caracara 4X4/Bravado Sojourn/Übermacht Apoc/Greta @ Key Lento conf 0.95 -> pending - (5s)
+03:29:17 [18/58] vVhbjTGm-bI Western Nightblade: Western Nightblade @ Ambrosia conf 1 -> auto vehicle-request-005 (23s)
+03:29:17 [17/58] 0OHtp5pB-MM Canis Crawler: Canis Crawler @ Port Gellhorn conf 0.95 -> auto vehicle-request-004 (24s)
+03:29:19 [22/58] pUVLTec-FvE Ascot Paragon: Ascot Queen Bee Paragon @ Vice City conf 1 -> pending - (5s)
+03:29:20 [23/58] aHNzuK0grWI Ascot Paragon: Ascot Paragon @ Starfish Island conf 1 -> auto vehicle-spawn-137 (3s)
+03:29:21 [24/58] ySFiJrlv4yM Annis Hellion: Annis '95 Hellion @ Key Lento conf 1 -> pending - (4s)
+03:29:23 [25/58] 61kxK4_eWPs Annis Hellion: Annis Hellion @ Kelly County conf 0.95 -> pending - (4s)
+03:29:25 [26/58] S6qmqOP--Yk BF Bandito: BF Bandito @ Buckskin Swamp conf 1 -> auto vehicle-request-010 (4s)
+03:29:27 [27/58] Ip_ZVouwj_I BF Bandito: BF Bandito @ Vice-Dale County conf 1 -> pending - (6s)
+03:29:28 [28/58] 2bjZ_2WLWhw Pegassi Infernus: 96 Infernus @ Capri conf 0.95 -> pending - (6s)
+03:29:30 [29/58] THRicyjwypU Pegassi Infernus: Pegassi Infernus @ Vice City conf 1 -> auto vehicle-request-011 (5s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:29:33 [31/58] YNJ63aLXXcQ Invetero Coquette D10: Coquette D10 @ Vice City conf 0.95 -> auto vehicle-request-012 (5s)
+03:29:33 [30/58] rEymMfnZbLQ Invetero Coquette D10: Coquette D10/Invetero Coquette D10 @ Waxman Island conf 1 -> auto vehicle-request-012 (6s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:29:48 [32/58] ajTwtnZQNOk Granforma Zorrusso: Tsunami Zorrusso @ Vice Dale conf 0.95 -> pending - (18s)
+03:29:52 [35/58] R8rGD3YIY80 Bravado Banshee: Bravado Banshee @ Southside conf 1 -> pending - (4s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:29:55 [34/58] yEyw8K459iw Bravado Banshee: Bravado Banshee @ Southside conf 1 -> auto vehicle-request-014 (21s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:29:55 [33/58] 0W6zWVpx0mc Granforma Zorrusso: Granfarma Zorusso @ Vice-Dale County conf 1 -> pending vehicle-request-013 (22s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:30:13 [36/58] bDPegna3oT4 Piccia Furia: Piccia Furia @ Vice Dale County conf 1 -> pending - (21s)
+03:30:15 [37/58] Bg_JV5Mp8fM Piccia Furia: Furia @ Downtown conf 0.95 -> pending vehicle-request-015 (21s)
+03:30:16 [38/58] gV4iHdaMbgg Bravado Gauntlet Hellfire: Bravado Gauntlet Hellfire @ Hamlet conf 1 -> auto vehicle-request-016 (21s)
+03:30:19 [39/58] XOGPo3XX7sQ Bravado Gauntlet Hellfire: Gauntlet Hellfire @ Vice City conf 1 -> pending - (7s)
+03:30:20 [40/58] 3BIggvXOMPY Mammatus: Pussycat Mammatus @ Mariana County conf 1 -> pending - (5s)
+03:30:21 [41/58] _hGIC4duwLw Mammatus: Mammatus @ Port Gellhorn conf 1 -> pending - (4s)
+03:30:23 [42/58] Hfk1AyUAls8 Fighter Jets: jet @ Southwind conf 1 -> pending vehicle-spawn-002 (4s)
+03:30:24 [43/58] NSlE-UXAyOg Fighter Jets: fighter jet @ Leonida Keys conf 0.95 -> auto vehicle-spawn-002 (3s)
+03:30:25 [44/58] AhNpe1cRJDY Stainer: 98 Vapid Stanier @ Port Gellhorn conf 0.95 -> pending - (4s)
+03:30:28 [45/58] 1tsxEaKWOAg Stainer: '98 Vapid Stanier @ Key Lento conf 0.95 -> pending - (4s)
+03:30:30 [46/58] HuoexIwbEMk Helicopter: Buckingham Volatus @ Vice-Dale County conf 0.95 -> pending - (6s)
+03:30:30 [47/58] P9s5_uvMHms Helicopter: helicopter/Buzzard/armored Buzzard @ Vice City conf 0.95 -> pending - (5s)
+03:30:34 [49/58] zhsH-xAf73Q Tanks: APC/Horners APC @ Mile Zero Air Station conf 0.99 -> pending vehicle-spawn-044 (4s)
+03:30:36 [48/58] DlpcRPdwSPs Military Helicopter: jets/tanks/Buckingham Valkyrie/helicopters @ Mile Zero Air Station conf 1 -> pending - (8s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:30:36 [50/58] Xl0cSscFAkE Tanks: Cold War 556 AR/President's 1922 Pistol/tank @ Vice City, Leonard County, Mariana County conf 0.95 -> pending - (6s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:30:38 [51/58] htmmaG7wcPk Dodo Seaplanes: Dodo Seaplane @ Capri conf 0.95 -> pending - (4s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 30s
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 30s
+03:30:55 [52/58] MEbUtG4vEZs Dodo Seaplanes: Mammoth Dodo seaplane @ Southwind conf 0.95 -> pending - (19s)
+  gemini 429 (You exceeded your current quota, please check your plan and billing details. For), retry in 15s
+03:31:16 [55/58] 7GoFfm5tR8Y Grotti Itali RSX: Itali RSX @ Vespucci Island conf 1 -> auto vehicle-spawn-111 (20s)
+03:31:22 [56/58] 5SCPjpWB8PU Grotti Itali RSX: Itali RSX @ Vice City conf 0.95 -> auto vehicle-spawn-111 (6s)
+03:31:27 [53/58] EK0moMtLmGY Ocelot Jugular: Ocelot Bloodless Jugular @ Leonora County conf 1 -> pending - (51s)
+03:31:28 [57/58] 1JdNaPpL-HE Benefactor Dubsta: Benefactor Gilded Dubsta @ Starfish Island conf 1 -> pending - (6s)
+03:31:29 [54/58] vvwMxJOQfjU Ocelot Jugular: Ocelot Bloodless Jugular @ Belville conf 1 -> pending - (51s)
+03:31:31 [58/58] 7V4EfLeG1IA Benefactor Dubsta: Benefactor Dubsta @ Starfish Island conf 1 -> auto vehicle-spawn-112 (4s)
+03:31:31 videos.json: 58 videos (auto 23, pending 35); 0 failed

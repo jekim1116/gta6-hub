@@ -1,0 +1,766 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "WuSvyqgG9o_AVuUJGWw2ThQofko",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "5I0ir6-rU_o8LoAF39D46nOiL-E",
+   "id": "YshQY2G_lE8",
+   "snippet": {
+    "publishedAt": "2026-11-28T01:05:28Z",
+    "channelId": "UCxjilPe0ilo82RCvqYihZtw",
+    "title": "DECLASSE MAMBA GT LOCATION IN GTA 6 #gta6 #gtavi",
+    "description": "DECLASSE MAMBA GT LOCATION IN GTA 6 #gta6 #gtavi\nMore links! 🔗\n►I am LIVE on Kick every day at 2:30pm EST https://kick.com/lordkebun\n►Follow my Twitter https://twitter.com/LordKebun\n►Follow my Instagram https://www.instagram.com/lordkebun/\n►Follow my TikTok https://www.tiktok.com/@lordkebun",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/YshQY2G_lE8/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "LordKebun",
+    "tags": [
+     "grand theft auto",
+     "lordkebun",
+     "mr k",
+     "mr kebun",
+     "mr k getaway",
+     "mr k 200 iq",
+     "lord kebun 200 iq",
+     "chang gang",
+     "gta6",
+     "grand theft auto 6",
+     "gta 6",
+     "gta 6 intro",
+     "gta 6 trailer",
+     "gta 6 first look",
+     "gta 6 react",
+     "gta 6 insane",
+     "gta 6 jason",
+     "gta 6 lucia",
+     "gta 6 funny moments",
+     "gta 6 funny",
+     "gta 6 moments",
+     "gta 6 npc",
+     "gta 6 highlights",
+     "SECRET LAMBO AND FERRARI LOCATION IN GTA 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "DECLASSE MAMBA GT LOCATION IN GTA 6 #gta6 #gtavi",
+     "description": "DECLASSE MAMBA GT LOCATION IN GTA 6 #gta6 #gtavi\nMore links! 🔗\n►I am LIVE on Kick every day at 2:30pm EST https://kick.com/lordkebun\n►Follow my Twitter https://twitter.com/LordKebun\n►Follow my Instagram https://www.instagram.com/lordkebun/\n►Follow my TikTok https://www.tiktok.com/@lordkebun"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT56S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "AEuzAOiajimNT62BucJWflTFFRE",
+   "id": "WYtLLfSAYeY",
+   "snippet": {
+    "publishedAt": "2026-11-24T00:15:52Z",
+    "channelId": "UC_zLc4F5Wdtos7iFuQyGWkg",
+    "title": "How to Find Mamba GT Locations For Wyman in GTA 6",
+    "description": "Helping you to beat any game, find any item, or discover any collectible. That is what I am here to achieve in the shortest time possible!\n\nFollow me on Twitter ► https://twitter.com/MonkeyKingHero\nWe also stream on Twitch ► https://www.twitch.tv/monkeykinghero",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WYtLLfSAYeY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WYtLLfSAYeY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WYtLLfSAYeY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WYtLLfSAYeY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "MonkeyKingHero",
+    "tags": [
+     "MonkeyKingHero",
+     "nintendo",
+     "pokemon",
+     "switch",
+     "guide",
+     "how to",
+     "location",
+     "sony",
+     "microsoft",
+     "xbox",
+     "playstation",
+     "games",
+     "game",
+     "video game"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Find Mamba GT Locations For Wyman in GTA 6",
+     "description": "Helping you to beat any game, find any item, or discover any collectible. That is what I am here to achieve in the shortest time possible!\n\nFollow me on Twitter ► https://twitter.com/MonkeyKingHero\nWe also stream on Twitch ► https://www.twitch.tv/monkeykinghero"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT3M19S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "o5Gt0B7iPth6FQ7kW-aFV6TwBSU",
+   "id": "W9jAHe9atY8",
+   "snippet": {
+    "publishedAt": "2026-11-24T08:00:10Z",
+    "channelId": "UCEC0TQdwbETqikWy5YRZCmg",
+    "title": "GTA 6: All 4 '64 Mamba GT Wreck Locations (Wyman's 3rd Car)",
+    "description": "GTA 6's '64 Mamba GT is Wyman's third classic car, based on the Shelby Daytona Coupe, and you build it from four wrecks. Wreck one: a farmhouse just off Route 183, north of the prison, in the garage. Wreck two: Ambrosia, at the shop by the tractor supply store. Check the alleys; it's behind a roller garage door. Wreck three: the TMC race track, sitting in the pond. Wreck four: up the coast in Moreau, washed up in the planks by the water. Scan each one with your phone, pay Wyman $1,500 for labor, and the Declasse Endurance Mamba GT waits at his scrapyard. Ultimate Edition only. Have you built yours yet? 👇\n\nMusic: Phase Shift by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au\n\n#GTA6 #GTAVI #GTA6Secrets #GTA6Cars #MambaGT #Shelby #Gaming #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/W9jAHe9atY8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/W9jAHe9atY8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/W9jAHe9atY8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/W9jAHe9atY8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/W9jAHe9atY8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Vexodyn",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6: All 4 '64 Mamba GT Wreck Locations (Wyman's 3rd Car)",
+     "description": "GTA 6's '64 Mamba GT is Wyman's third classic car, based on the Shelby Daytona Coupe, and you build it from four wrecks. Wreck one: a farmhouse just off Route 183, north of the prison, in the garage. Wreck two: Ambrosia, at the shop by the tractor supply store. Check the alleys; it's behind a roller garage door. Wreck three: the TMC race track, sitting in the pond. Wreck four: up the coast in Moreau, washed up in the planks by the water. Scan each one with your phone, pay Wyman $1,500 for labor, and the Declasse Endurance Mamba GT waits at his scrapyard. Ultimate Edition only. Have you built yours yet? 👇\n\nMusic: Phase Shift by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au\n\n#GTA6 #GTAVI #GTA6Secrets #GTA6Cars #MambaGT #Shelby #Gaming #Shorts"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "H5Wjl1qX4tj-AwRXUCafEJ3RuyY",
+   "id": "bFPR2cZ6m6U",
+   "snippet": {
+    "publishedAt": "2026-11-26T22:30:17Z",
+    "channelId": "UCfBkWehuFPzaSMInaqq1dZw",
+    "title": "64 Mamba GT: All Scan/Wreck Locations | GTA 6",
+    "description": "#gta6 #gta #grandtheftauto6",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/bFPR2cZ6m6U/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "GTAnt ",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-GB",
+    "localized": {
+     "title": "64 Mamba GT: All Scan/Wreck Locations | GTA 6",
+     "description": "#gta6 #gta #grandtheftauto6"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "DaH_1cPAqY7ofgsw16W_KV3dsgw",
+   "id": "bGXNlX7AzyQ",
+   "snippet": {
+    "publishedAt": "2026-11-23T23:20:27Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - how to Steal the declasse mamba gt (key Location) | Find the Mamba GT key in the mansion",
+    "description": "how to Steal the declasse mamba gt gta 6 mamba gt key location \nFind the Mamba GT key in the mansion\nSTEAL THE DECLASSE MAMBA GT\nGo to Leaf Links and call Randy. He'll share more info about the Mamba GT he's after",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/bGXNlX7AzyQ/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "tags": [
+     "how to Steal the declasse mamba gt",
+     "where to Steal the declasse mamba gt",
+     "Steal the declasse mamba gt",
+     "gta",
+     "gta 6",
+     "declasse mamba gt location",
+     "declasse mamba gt",
+     "Find the Mamba GT key in the mansion"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Gta 6 - how to Steal the declasse mamba gt (key Location) | Find the Mamba GT key in the mansion",
+     "description": "how to Steal the declasse mamba gt gta 6 mamba gt key location \nFind the Mamba GT key in the mansion\nSTEAL THE DECLASSE MAMBA GT\nGo to Leaf Links and call Randy. He'll share more info about the Mamba GT he's after"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT3M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "6SW6KpO7LpTfYcbSBB1vOmQfuOI",
+   "id": "XVjr3E9fEeo",
+   "snippet": {
+    "publishedAt": "2026-11-25T15:00:31Z",
+    "channelId": "UCD387pET6bK5M_G0_JE_ICQ",
+    "title": "All 4 Mamba GT Wreck Locations in GTA 6 (Map + Scan)",
+    "description": "Every Mamba GT wreck location in GTA 6, with the map pin and the scan for each one. A garage near Gellhorn, a workshop behind a Xero station in Ambrosia, a pond in Frogswater, and a river under a broken wooden bridge in Saint Attaway. Which wreck took you longest to find?\n\n#gta6 #gta6gameplay #grandtheftauto6 #gaming #shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XVjr3E9fEeo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XVjr3E9fEeo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XVjr3E9fEeo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XVjr3E9fEeo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XVjr3E9fEeo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ManishortsEN",
+    "tags": [
+     "Declasse Mamba GT",
+     "GTA 6",
+     "GTA 6 gameplay",
+     "GTA 6 guide",
+     "GTA 6 map",
+     "GTA 6 wreck locations",
+     "Grand Theft Auto VI",
+     "Mamba GT",
+     "Mamba GT locations",
+     "Mamba GT wrecks"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "All 4 Mamba GT Wreck Locations in GTA 6 (Map + Scan)",
+     "description": "Every Mamba GT wreck location in GTA 6, with the map pin and the scan for each one. A garage near Gellhorn, a workshop behind a Xero station in Ambrosia, a pond in Frogswater, and a river under a broken wooden bridge in Saint Attaway. Which wreck took you longest to find?\n\n#gta6 #gta6gameplay #grandtheftauto6 #gaming #shorts"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT1M4S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "9OP1IyElZyzqFGh3FPn08SyTe0w",
+   "id": "MuvwrTAZ3GE",
+   "snippet": {
+    "publishedAt": "2026-12-02T00:13:37Z",
+    "channelId": "UCsIR0EwVY2FcjecvxdVCjGA",
+    "title": "How to FIND the Endurance Mamba GT in GTA6! (Exact Location)",
+    "description": "Declasse Endurance Mamba GT Location GTA VI\n\nStriking Pfister Comet S2 belonging to a real estate agent. Found outside a motel in Salton. Here is the exact location where you can find the Gentrifier Comet in GTA 6\n\nSubscribe to Chill Will Arcade for more GTA vehicle guides and performance breakdowns, and let me know in the comments: what is your favorite car to drive in Los Santos?\n\n#gta6 #gta6tips #comet #gta6cars #gtaguides",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MuvwrTAZ3GE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MuvwrTAZ3GE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MuvwrTAZ3GE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MuvwrTAZ3GE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MuvwrTAZ3GE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Chill Will Arcade",
+    "tags": [
+     "Grand Theft Auto",
+     "GTA guides",
+     "GTA car locations",
+     "Gta6",
+     "gta supercars",
+     "Comet",
+     "Grand Theft Auto 6",
+     "gta tips and tricks"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to FIND the Endurance Mamba GT in GTA6! (Exact Location)",
+     "description": "Declasse Endurance Mamba GT Location GTA VI\n\nStriking Pfister Comet S2 belonging to a real estate agent. Found outside a motel in Salton. Here is the exact location where you can find the Gentrifier Comet in GTA 6\n\nSubscribe to Chill Will Arcade for more GTA vehicle guides and performance breakdowns, and let me know in the comments: what is your favorite car to drive in Los Santos?\n\n#gta6 #gta6tips #comet #gta6cars #gtaguides"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT7S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "llQTPgEYftZ2Bsg-LuIXDC1mHrY",
+   "id": "QIyVlclz0ow",
+   "snippet": {
+    "publishedAt": "2026-11-26T01:26:16Z",
+    "channelId": "UCQO6Or9IjFKQ49mPR9Bq7fA",
+    "title": "GTA 6 Wyman Car Guide - 64 Mamba GT ",
+    "description": "Here’s how to UNLOCK the 64 Mamba GT in GTA 6 through Wyman!\n\nIn this guide I’ll show you all 4 locations to unlock the 64 Mamba GT step-by-step.\n\nIf you find this guide helpful please like and subscribe for more GTA 6 content \n\n#gta6 #gta6cars #gta6guide",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QIyVlclz0ow/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QIyVlclz0ow/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QIyVlclz0ow/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QIyVlclz0ow/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QIyVlclz0ow/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TheNamesRiddell",
+    "tags": [
+     "GTA 6 mamba GT",
+     "How to unlock wymans cars",
+     "How to unlock mamba GT"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Wyman Car Guide - 64 Mamba GT ",
+     "description": "Here’s how to UNLOCK the 64 Mamba GT in GTA 6 through Wyman!\n\nIn this guide I’ll show you all 4 locations to unlock the 64 Mamba GT step-by-step.\n\nIf you find this guide helpful please like and subscribe for more GTA 6 content \n\n#gta6 #gta6cars #gta6guide"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "mYZmNMOnN-_pfNWMkcaIWRUwRgo",
+   "id": "4ppkf5Dmiec",
+   "snippet": {
+    "publishedAt": "2026-11-24T14:08:48Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Steal the Declasse Mamba GT - Full Walkthrough",
+    "description": "GTA 6 - Steal the Declasse Mamba GT - Full Walkthrough\n\n🖥️ GTA 6 // ALL GUIDES PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLHKGdZCBcSi8\n\n🧾 GTA 6 // ALL MISSIONS PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLFyJ-KhinnjI\n\n🚗 GTA 6 // VEHICLE LOCATIONS\nhttps://www.youtube.com/playlist?list=PLYgijQtWz2kY\n\n───────────────────\n\n💵SUPPORT:\nhttps://ko-fi.com/trophytom\n\n👍WRITTEN GUIDES:\nhttps://www.trophy-tom.com/\n\n───────────────────\n\n💚 THANKS FOR THE LOVE AND SUPPORT - TROPHY TOM 💚",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4ppkf5Dmiec/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4ppkf5Dmiec/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4ppkf5Dmiec/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4ppkf5Dmiec/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4ppkf5Dmiec/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "tags": [
+     "platin",
+     "platinum",
+     "trophy",
+     "gameplay",
+     "guide",
+     "walkthrough",
+     "how to",
+     "puzzle",
+     "level",
+     "solution",
+     "achievement",
+     "unlock",
+     "trophy tom",
+     "100%",
+     "gta 6",
+     "gta vi",
+     "grand theft auto 6",
+     "grand theft auto",
+     "mission walkthrough",
+     "Steal The Coquette D10"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Steal the Declasse Mamba GT - Full Walkthrough",
+     "description": "GTA 6 - Steal the Declasse Mamba GT - Full Walkthrough\n\n🖥️ GTA 6 // ALL GUIDES PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLHKGdZCBcSi8\n\n🧾 GTA 6 // ALL MISSIONS PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLFyJ-KhinnjI\n\n🚗 GTA 6 // VEHICLE LOCATIONS\nhttps://www.youtube.com/playlist?list=PLYgijQtWz2kY\n\n───────────────────\n\n💵SUPPORT:\nhttps://ko-fi.com/trophytom\n\n👍WRITTEN GUIDES:\nhttps://www.trophy-tom.com/\n\n───────────────────\n\n💚 THANKS FOR THE LOVE AND SUPPORT - TROPHY TOM 💚"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "oqOIwEIbJr2OHEis3h_r5iXyAdo",
+   "id": "xLLFJz_ddg0",
+   "snippet": {
+    "publishedAt": "2026-11-22T14:49:35Z",
+    "channelId": "UCzhA79D6nSN_7iFcG_Yix2w",
+    "title": "Steal the Declasse Mamba GT for Randy - Key Location | GTA 6 (Grand Theft Auto VI)",
+    "description": "Be sure to like and subscribe! It helps me out way more than you know.\n\nIf you would like to use my videos on external sites like trophy/achievement guides or in a walkthrough then as long as it's an embedded link you are welcome to do so without asking permission.\n\nFor more of my recent content check here:\nhttps://www.youtube.com/@PerfectParadox/videos\n\nNeed more videos from this game? My videos are sorted by the game in the playlist section:\nhttps://www.youtube.com/@PerfectParadox/playlists\n\nIf you own the copyright to this game and would like the content altered or taken down please feel free to contact me. No copyright infringement is intended and all is made with the assumption that free advertisement is appreciated.\n\nPerfectParadox Channel Information:\nThis channel has a main focus on creating quick and easy guides without any filler or bull. These videos can include individual objectives, walkthroughs, general information and in some cases general gameplay and content. \nIf you would like me to play your game on my channel feel free to contact me through the about section. Preferred platform is PS5 EU but all platforms and regions can be accepted.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xLLFJz_ddg0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xLLFJz_ddg0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xLLFJz_ddg0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/xLLFJz_ddg0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/xLLFJz_ddg0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PerfectParadox",
+    "tags": [
+     "guide",
+     "how to",
+     "where to",
+     "location",
+     "puzzle"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Steal the Declasse Mamba GT for Randy - Key Location | GTA 6 (Grand Theft Auto VI)",
+     "description": "Be sure to like and subscribe! It helps me out way more than you know.\n\nIf you would like to use my videos on external sites like trophy/achievement guides or in a walkthrough then as long as it's an embedded link you are welcome to do so without asking permission.\n\nFor more of my recent content check here:\nhttps://www.youtube.com/@PerfectParadox/videos\n\nNeed more videos from this game? My videos are sorted by the game in the playlist section:\nhttps://www.youtube.com/@PerfectParadox/playlists\n\nIf you own the copyright to this game and would like the content altered or taken down please feel free to contact me. No copyright infringement is intended and all is made with the assumption that free advertisement is appreciated.\n\nPerfectParadox Channel Information:\nThis channel has a main focus on creating quick and easy guides without any filler or bull. These videos can include individual objectives, walkthroughs, general information and in some cases general gameplay and content. \nIf you would like me to play your game on my channel feel free to contact me through the about section. Preferred platform is PS5 EU but all platforms and regions can be accepted."
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT3M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

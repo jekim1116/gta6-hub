@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "96 Infernus"
+  ],
+  "shows_map": true,
+  "area": "Capri",
+  "landmarks": [],
+  "location_desc": "The vehicle is parked in the driveway of a modern house in Capri.",
+  "map_position": "west coast, island/key area",
+  "how_to_get": "Walk up to the car and enter it.",
+  "location_ko": "차량은 Capri에 위치한 현대식 주택의 차도에 주차되어 있습니다.",
+  "how_to_get_ko": "차량으로 걸어가 탑승합니다.",
+  "evidence": "Map shown at 00:06 with a marker in Capri; gameplay shows the car in a driveway at 00:50.",
+  "confidence": 0.95,
+  "map_scene_s": 6
+ },
+ "usage": {
+  "promptTokenCount": 6398,
+  "candidatesTokenCount": 228,
+  "totalTokenCount": 6626,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6282
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

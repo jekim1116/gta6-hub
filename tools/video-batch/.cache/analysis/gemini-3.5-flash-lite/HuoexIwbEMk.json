@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Buckingham Volatus"
+  ],
+  "shows_map": true,
+  "area": "Vice-Dale County",
+  "landmarks": [
+   "SE 2nd Ave",
+   "Bayside Dr",
+   "SW 3rd St"
+  ],
+  "location_desc": "Helicopters can be found on rooftops in Vice-Dale County, specifically accessible by taking the elevator up buildings marked with an 'H' on the map.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Take the elevator to the top of the building where a helipad and helicopter are located.",
+  "location_ko": "Vice-Dale County의 옥상에서 헬리콥터를 찾을 수 있으며, 특히 지도에 'H'로 표시된 건물의 엘리베이터를 타고 올라갈 수 있습니다.",
+  "how_to_get_ko": "헬리패드와 헬리콥터가 있는 건물의 꼭대기로 엘리베이터를 타고 올라갑니다.",
+  "evidence": "At 00:16-00:50 and 02:01-02:10 the in-game map shows the location in Vice-Dale County near SE 2nd Ave, Bayside Dr, and SW 3rd St; at 01:22 the name Buckingham Volatus appears on screen.",
+  "confidence": 0.95,
+  "map_scene_s": 17
+ },
+ "usage": {
+  "promptTokenCount": 16220,
+  "candidatesTokenCount": 364,
+  "totalTokenCount": 16584,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16104
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

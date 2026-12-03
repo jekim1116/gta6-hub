@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Tempesta"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Peacock Estate"
+  ],
+  "location_desc": "The Pegassi Tempesta is located inside a garage of an estate in the Peacock Estate area.",
+  "map_position": "east side, near Vice City",
+  "how_to_get": "",
+  "location_ko": "Pegassi Tempesta는 Peacock Estate 지역의 저택 차고 안에 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen text shows 'NEW HIDDEN LAMBORGHINI SUPERCAR (PEGASSI TEMPESTA)' from 00:00 to 00:05, and the map shows the location in Peacock Estate at 00:06-00:15.",
+  "confidence": 0.95,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 1482,
+  "candidatesTokenCount": 250,
+  "totalTokenCount": 1732,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1366
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

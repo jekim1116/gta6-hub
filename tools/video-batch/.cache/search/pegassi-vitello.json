@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "YFx_CR2mvYnMbxnkfvorDYMboIA",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 92395,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "KJVrqByFHAYQ9gIMZl69VPHuefM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "X35luUWomA8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T15:41:36Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a  Pegassi vitello (Location) | randy&#39;s wishlist",
+    "description": "where to find Pegassi vitello Gta 6 location steal a Pegassi vitello and sell it to randy Pegassi vitellor drop location UNKNOWN ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/X35luUWomA8/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T15:41:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9IJuhYbF6YRqKGkhXNXxv8VnrgI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_l5_2UEKF0E"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T21:23:22Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to steal the PEGASSI VITELLO (PEGASSI VITELLO Location) | Randy&#39;s wishlist",
+    "description": "How to steal the PEGASSI VITELLO gta 6 pegassi vitello location to steal for randys wishlist search the area for the pegassi Vitelli ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/_l5_2UEKF0E/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T21:23:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Qf1Jxw2Pqw7ruOj3Y0GH8DqUyy4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LJs981miHZE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T01:04:46Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pegassi Vitello Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Pegassi Vitello Location Guide (Randy's Wish List) - Where to Find You can find a spawn location for the Pegassi Vitello ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/LJs981miHZE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T01:04:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "605G8xV7pIJpOVXkBLTdVd_6WbQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "JajEr2rXYmg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T14:33:35Z",
+    "channelId": "UC4xRhW5I4J_DN3zNu444HZA",
+    "title": "How to get the Lamborghini Aventador SV in GTA 6 (Pegassi Vitello)",
+    "description": "The Pegassi Vitello is on Randy's Wish List: steal it from the villa off Flamingo Pkwy in Waning Sands with the Key Cloner, then ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JajEr2rXYmg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JajEr2rXYmg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JajEr2rXYmg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JajEr2rXYmg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JajEr2rXYmg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Daily GTA VI",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T14:33:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "h6SfUuJBHuoNducWc425Ce0K5cg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-BXC6cbaBOU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T13:03:58Z",
+    "channelId": "UCM4cg8hf_jwGPez7Gj6ZJqg",
+    "title": "HOW TO GET PEGASSI VITELLO LOCATION GTA 6!",
+    "description": "Looking for the Pegassi Vitello location in GTA 6? In this video, I'll show you how to find and get the secret Pegassi Vitello in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-BXC6cbaBOU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-BXC6cbaBOU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-BXC6cbaBOU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-BXC6cbaBOU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-BXC6cbaBOU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Imack Studios",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T13:03:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WvCdvCNSO9zgelIa3MFI_2dLg_Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dkxLABs-jKQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T14:33:43Z",
+    "channelId": "UCKKMcwjn78s5-jGmw5WJb8A",
+    "title": "GTA 6 – 2 Pegassi Vitello Locations! 🔥 #GTA6 #GTAVI #Shorts",
+    "description": "Two Pegassi Vitello locations in GTA 6! Find this supercar worth $18865 in Randy's Wanted List. Save these locations and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/dkxLABs-jKQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "GREED",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T14:33:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Bjh8BtD9V1EbTY-sAR9D8XI0tDc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "tNMDmQB8a4I"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T22:59:26Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND PEGASSI VITELLO in GTA 6 (ALL SPAWN LOCATIONS)",
+    "description": "Learn how to find the Pegassi Vitello in GTA 6 and discover all possible spawn locations. This guide covers where to search for ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/tNMDmQB8a4I/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T22:59:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BrhFhttvnhMDOyxYI1B_DocO1gw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Vm8HzWoxE_A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T15:30:08Z",
+    "channelId": "UCtZSx0Z0y6RVw-Xb7QgNXLA",
+    "title": "Comment Trouver la PEGASSI VITELLO GTA 6 (5 Emplacements)",
+    "description": "Je vous montre où et comment trouver la voiture Pegassi Vitello qui est la Lamborgini toutes les méthodes dans GTA 6, il y a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vm8HzWoxE_A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vm8HzWoxE_A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vm8HzWoxE_A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vm8HzWoxE_A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vm8HzWoxE_A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ARCHIS",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T15:30:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "C0Y_il_QsJh_M-fuUmPOQKFTHpk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "L7PgiZ6DhVk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T11:30:14Z",
+    "channelId": "UC9MtBNcpiFJwFTkt__BDulg",
+    "title": "ROCKSTAR FINALLY DID IT!",
+    "description": "gta6 #gta #gta6online Tags: gta 6 pegassi vitello, pegassi vitello, gta 6 vitello, gta 6 lamborghini aventador, gta 6 lamborghini, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/L7PgiZ6DhVk/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "HarmNone",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T11:30:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "0F1BLRAXLb8jOG-YMixxsQSUAVQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rCGr9Fatslk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T13:35:43Z",
+    "channelId": "UCslUPE8gv4YMgLlNpVUuSsA",
+    "title": "GTA 6 Pegassi Vitello location (Secret #6)",
+    "description": "GTA 6 Pegassi Vitello location Save this before you play. Randy's wish list: it's at the villa on Flamingo Pkwy, Waning Sands ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rCGr9Fatslk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rCGr9Fatslk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rCGr9Fatslk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rCGr9Fatslk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rCGr9Fatslk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Mission Passed News",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T13:35:43Z"
+   }
+  }
+ ]
+}

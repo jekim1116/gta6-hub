@@ -1,0 +1,97 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3.5,
+  "marker": [
+   495,
+   500
+  ],
+  "marker_kind": "blip icon",
+  "labels": [
+   {
+    "text": "VCIA",
+    "point": [
+     15,
+     300
+    ]
+   },
+   {
+    "text": "Tequesta",
+    "point": [
+     100,
+     710
+    ]
+   },
+   {
+    "text": "Tequesta Retreat",
+    "point": [
+     100,
+     850
+    ]
+   },
+   {
+    "text": "Catalan Key",
+    "point": [
+     320,
+     930
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "point": [
+     640,
+     720
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "point": [
+     675,
+     100
+    ]
+   },
+   {
+    "text": "Southside",
+    "point": [
+     770,
+     410
+    ]
+   },
+   {
+    "text": "South Vice-Dale Co",
+    "point": [
+     950,
+     400
+    ]
+   },
+   {
+    "text": "Peacock Estates",
+    "point": [
+     950,
+     700
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 4436,
+  "candidatesTokenCount": 186,
+  "totalTokenCount": 67535,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4324
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 62913,
+  "serviceTier": "standard"
+ }
+}

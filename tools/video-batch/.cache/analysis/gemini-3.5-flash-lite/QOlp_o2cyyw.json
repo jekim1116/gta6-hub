@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Gauntlet Hellfire"
+  ],
+  "shows_map": true,
+  "area": "Ocean Beach",
+  "landmarks": [
+   "The Buchanhan"
+  ],
+  "location_desc": "The Bravado Gauntlet Hellfire spawns in the parking lot at the bottom of Ocean Beach next to The Buchanhan.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Go to the parking lot in Ocean Beach, find the Bravado Gauntlet Hellfire, get in, and deliver it to Randy's workshop.",
+  "location_ko": "브라바도 Gauntlet Hellfire는 The Buchanhan 옆 Ocean Beach 하단의 주차장에 스폰됩니다.",
+  "how_to_get_ko": "Ocean Beach의 주차장으로 가서 Bravado Gauntlet Hellfire를 찾아 탑승한 뒤 랜디의 작업장으로 전달하세요.",
+  "evidence": "On-screen map and narration from 00:00 to 00:09, and gameplay showing the parking lot and The Buchanhan hotel from 00:19 to 00:35.",
+  "confidence": 0.99,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 7957,
+  "candidatesTokenCount": 311,
+  "totalTokenCount": 8268,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7841
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

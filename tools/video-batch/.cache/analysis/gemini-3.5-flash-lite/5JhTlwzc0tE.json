@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Lustrous Toros"
+  ],
+  "shows_map": true,
+  "area": "Vespucci Island",
+  "landmarks": [],
+  "location_desc": "The Pegassi Lustrous Toros is located inside a residential garage on Vespucci Island.",
+  "map_position": "east coast, middle, Vice Beach area",
+  "how_to_get": "Requires the Key Cloner at 1:00 PM",
+  "location_ko": "Pegassi Lustrous Toros는 Vespucci Island의 주거용 차고 안에 있습니다.",
+  "how_to_get_ko": "오후 1시(1:00 PM)에 Key Cloner가 필요합니다.",
+  "evidence": "Map shown at 0:11 with destination marker on Vespucci Island, vehicle and title card shown at 0:19 with text 'Pegassi Lustrous Toros Requires the Key Cloner Time: 1:00 PM'.",
+  "confidence": 1,
+  "map_scene_s": 11
+ },
+ "usage": {
+  "promptTokenCount": 7398,
+  "candidatesTokenCount": 275,
+  "totalTokenCount": 7673,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7282
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

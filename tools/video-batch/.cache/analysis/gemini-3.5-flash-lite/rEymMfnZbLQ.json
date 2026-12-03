@@ -1,0 +1,44 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Coquette D10",
+   "Invetero Coquette D10"
+  ],
+  "shows_map": true,
+  "area": "Waxman Island",
+  "landmarks": [
+   "Panos Plaza",
+   "Bowsprit St",
+   "Admiral Dr",
+   "Chatfield"
+  ],
+  "location_desc": "The Invetero Coquette D10 is located on Waxman Island in Vice City.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Steal the Invetero Coquette D10 for Randy from the Venezuelans operating on Waxman Island.",
+  "location_ko": "Invetero Coquette D10은 Vice City의 Waxman Island에 있습니다.",
+  "how_to_get_ko": "Waxman Island에서 활동하는 베네수엘라 조직원들로부터 랜드리를 위해 Invetero Coquette D10을 훔치세요.",
+  "evidence": "On-screen map text and narration at 00:23 states \"STEAL THE COQUETTE D10: Randy wants the Invetero Coquette D10 stolen from the Venezuelans operating on Waxman Island.\", and map shown clearly around 00:20.",
+  "confidence": 1,
+  "map_scene_s": 20
+ },
+ "usage": {
+  "promptTokenCount": 9123,
+  "candidatesTokenCount": 340,
+  "totalTokenCount": 9463,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 9007
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

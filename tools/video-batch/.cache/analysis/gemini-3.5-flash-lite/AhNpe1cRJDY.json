@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "98 Vapid Stanier"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Draper Bay"
+  ],
+  "location_desc": "A '98 Vapid Stanier is parked in a parking lot near Draper Bay in Port Gellhorn.",
+  "map_position": "north-west coast",
+  "how_to_get": "Save and Load until it shows up if it's not there",
+  "location_ko": "Port Gellhorn의 Draper Bay 근처 주차장에 '98 Vapid Stanier가 주차되어 있습니다.",
+  "how_to_get_ko": "해당 차량이 보이지 않을 경우, 나타날 때까지 저장 후 불러오기를 반복하세요.",
+  "evidence": "Map shown at 00:11-00:16 marking Port Gellhorn; vehicle inspection shown at 00:17-00:30 with on-screen text '98 VAPID STANIER'; instruction 'Save and Load until it shows up' at 00:00-00:16.",
+  "confidence": 0.95,
+  "map_scene_s": 15
+ },
+ "usage": {
+  "promptTokenCount": 6301,
+  "candidatesTokenCount": 315,
+  "totalTokenCount": 6616,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6185
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Western Nightblade"
+  ],
+  "shows_map": true,
+  "area": "Ambrosia",
+  "landmarks": [],
+  "location_desc": "The Western Nightblade is located inside a warehouse in Ambrosia.",
+  "map_position": "",
+  "how_to_get": "Go to the warehouse in Ambrosia, climb onto the green container to jump over the fence, wait for the guard to move, open the gate, enter the warehouse, deal with the guards, and find the Western Nightblade in the far corner.",
+  "location_ko": "Western Nightblade는 Ambrosia에 있는 창고 내부에 있습니다.",
+  "how_to_get_ko": "Ambrosia의 창고로 가서 초록색 컨테이너를 타고 울타리를 넘어간 뒤 경비원이 이동하기를 기다리고 문을 열고 창고 안으로 들어가 경비원들을 처리한 후 구석에서 Western Nightblade를 찾으세요.",
+  "evidence": "On-screen map and text at 00:06 showing Ambrosia and Western Nightblade, and narration describing how to enter the warehouse.",
+  "confidence": 0.95,
+  "map_scene_s": 6
+ },
+ "usage": {
+  "promptTokenCount": 5849,
+  "candidatesTokenCount": 301,
+  "totalTokenCount": 6150,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5733
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "yEyw8K459iw",
+ "topic": "Bravado Banshee",
+ "area": "Southside",
+ "labels": [
+  "Bluegrass",
+  "South Side",
+  "Peacock Bay"
+ ],
+ "anchors": [
+  "BLUEGRASS",
+  "PEACOCK BAY"
+ ],
+ "rms": 0,
+ "scale": [
+  0.079,
+  -0.025
+ ],
+ "point": [
+  460,
+  585.3
+ ],
+ "marker_kind": "waypoint pin"
+}

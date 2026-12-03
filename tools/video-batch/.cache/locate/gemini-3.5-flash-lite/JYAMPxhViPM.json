@@ -1,0 +1,47 @@
+{
+ "clip": [
+  3,
+  10
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 6.25,
+  "marker": [
+   375,
+   493
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "VICEDALE COUNTY",
+    "point": [
+     508,
+     502
+    ]
+   },
+   {
+    "text": "ONIDA",
+    "point": [
+     250,
+     143
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2136,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 2272,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "id": "THRicyjwypU",
+ "topic": "Pegassi Infernus",
+ "area": "Vice City",
+ "labels": [
+  "Vice City",
+  "Vice Beach",
+  "Leonard County"
+ ],
+ "anchors": [
+  "VICE CITY",
+  "VICE BEACH",
+  "LEONARD COUNTY"
+ ],
+ "rms": 29.8,
+ "scale": [
+  0.229,
+  0.204
+ ],
+ "point": [
+  454.1,
+  511.8
+ ],
+ "marker_kind": "waypoint pin"
+}

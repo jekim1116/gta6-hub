@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "fighter jet"
+  ],
+  "shows_map": false,
+  "area": "Leonida Keys",
+  "landmarks": [
+   "Mile Zero Air Station"
+  ],
+  "location_desc": "The fighter jet is parked on the runway at the Mile Zero Air Station in Leonida Keys.",
+  "map_position": "",
+  "how_to_get": "Head straight over to the Mile Zero Air Station, breach the airbase, floor it down the main runway until you spot the parked jets, hop into the cockpit, and pull up hard to take off before the military can react.",
+  "location_ko": "파이터 제트는 Leonida Keys의 Mile Zero Air Station 활주로에 주차되어 있습니다.",
+  "how_to_get_ko": "Mile Zero Air Station으로 바로 이동하여 기지를 돌파한 후 주차된 제트기가 보일 때까지 메인 활주로를 따라 전력 질주하고, 조종석에 탑승하여 군사들이 대응하기 전에 힘껏 당겨 이륙하세요.",
+  "evidence": "Narration and on-screen text state to head over to the Mile Zero Air Station to find and steal the fighter jet parked on the runway, shown from 00:05 to 00:18.",
+  "confidence": 0.95,
+  "map_scene_s": null
+ },
+ "usage": {
+  "promptTokenCount": 2938,
+  "candidatesTokenCount": 335,
+  "totalTokenCount": 3273,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2822
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

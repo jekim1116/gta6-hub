@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Bravado Gauntlet Hellfire"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Auto Parts",
+   "Imports",
+   "Stata's Exotic Imports",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The vehicle is located in a parking lot across from an Auto Parts store in Vice City.",
+  "map_position": "central Vice City, east of the main highway",
+  "how_to_get": "Save and load the game repeatedly until the car spawns at the location.",
+  "location_ko": "Vice City의 Auto Parts 상점 맞은편 주차장에 위치해 있습니다.",
+  "how_to_get_ko": "해당 위치에 차가 나타날 때까지 게임을 반복해서 저장하고 불러오세요.",
+  "evidence": "The vehicle name 'Bravado Gauntlet Hellfire' appears on screen at 0:24, and the map location is shown at 0:18.",
+  "confidence": 1,
+  "map_scene_s": 18
+ },
+ "usage": {
+  "promptTokenCount": 16213,
+  "candidatesTokenCount": 285,
+  "totalTokenCount": 17181,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16097
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 683,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

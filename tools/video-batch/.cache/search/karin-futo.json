@@ -1,0 +1,472 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Yt1K7Mfx-G5s5uBAkSwtt5MotvI",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 53836,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EHGFga7AQlNoAqAt0QYBpUGHWiY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bRkcMuXasZg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T23:15:37Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Karin Futo Location - Steal Car for Moses",
+    "description": "GTA 6 - Karin Futo Location - Steal Car for Moses 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bRkcMuXasZg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bRkcMuXasZg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bRkcMuXasZg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bRkcMuXasZg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bRkcMuXasZg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T23:15:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "y1ydYCjSg1E_BuTuIKIar3b9h-w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XEtNXlv0TAs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T09:08:28Z",
+    "channelId": "UCngwQD86RXSs45ulheLK8nQ",
+    "title": "GTA 6 Karin Futo Location | Where to Find &amp; Steal the Futo for Moses | PS5 Pro 4K",
+    "description": "GTA 6 Karin Futo location guide: find the Futo at Draper Island Docks and collect it for Moses in Port Gellhorn. PS5 Pro gameplay ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XEtNXlv0TAs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XEtNXlv0TAs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XEtNXlv0TAs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XEtNXlv0TAs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XEtNXlv0TAs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ZeeRAJ Gaming ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T09:08:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aaYZUXb5Ky_6hiwu_lIlaDrcn2w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "WAzFrBinhlw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T00:12:38Z",
+    "channelId": "UC11FHL61ZyG7-bPf7ZydLkg",
+    "title": "GTA 6 Karin Futo Location - Steal Car for Moses - Fast + Undetected - Easy Strategy Guide",
+    "description": "GTA IV Karin Futo Location - Steal Car for Moses - Fast + Undetected - Easy Strategy Guide - Grand Theft Auto 6 GTA 6 Guides: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/WAzFrBinhlw/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "360GameTV",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T00:12:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "o7Bz8Ci9-AM64VylTjtE-322cvk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "tZDryb_TGPY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T07:13:16Z",
+    "channelId": "UC5XvwQ-UX39WDgjw_V06pPA",
+    "title": "GTA 6 TOYOTAE86 SPAWN LOCATION - KARIN FUTO ",
+    "description": "initiald #toyotaae86 #gta6 #grandtheftauto #grandtheftauto6 #gtavi #karinfuto.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/tZDryb_TGPY/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "ghostmisfit",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T07:13:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "dzGBabLEl8i_3XkbXZy-0McPolQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_SE6BNPNfak"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T08:25:40Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Karin Futo Location, Steal Vehicles For Moses, Steal Karin Futo, Moses Car Missions",
+    "description": "In this GTA 6 Karin Futo Location guide, I'll show you exactly where the Futo is locked up on Draper Island, how to get in, and how ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_SE6BNPNfak/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_SE6BNPNfak/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_SE6BNPNfak/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_SE6BNPNfak/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_SE6BNPNfak/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T08:25:40Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6OmRK7Sh5tlSm0y0tOdICR10pjU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "gIc0CqDeCzU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T09:17:22Z",
+    "channelId": "UC3dd-BB68HU2rs0yCmBoAeA",
+    "title": "GTA 6 How to Steal Karin Futo For Moses Guid. Perfect Condition Full Stealth and Karin Futo Location",
+    "description": "I show how to steal the karin futo for moses in this guide. I show how to get into the door with the karin futo undetected and how to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gIc0CqDeCzU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gIc0CqDeCzU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gIc0CqDeCzU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gIc0CqDeCzU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gIc0CqDeCzU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ape Knight Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T09:17:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "c6XAIzbLfDzjpCxqXhZZVHh6DmM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BfnxH0Jkz_w"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T06:11:27Z",
+    "channelId": "UCzmZ4nG1bMsAZAeA2dxQTmA",
+    "title": "GTA 6 Karin Futo Location (Tip #43)",
+    "description": "GTA 6 Karin Futo: train tracks, or the roof? The GTA 6 Karin Futo, the red '85 coupe Moses asks you to steal, is locked inside a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BfnxH0Jkz_w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BfnxH0Jkz_w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BfnxH0Jkz_w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BfnxH0Jkz_w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/BfnxH0Jkz_w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Vice City Munchies",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T06:11:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rkj_Y49z8hj6SQRsIj5naU1wHXw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "P23RcmW3V3Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T05:04:07Z",
+    "channelId": "UCQ5Pmuh-ao0cQYFQHfJ7Uug",
+    "title": "How to Find the Karin Futo in GTA 6 Draper Island Docks | LeonidaVault",
+    "description": "Locating this elusive vehicle is a must for any collection in the new game, have you found it yet? Credit: @Christian Konopatzki + ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/P23RcmW3V3Q/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Leonida Vault",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T05:04:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wK4ZzAKw_ifCN9j_GcR0EFXub5g",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NEwZtzNbP54"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T13:22:34Z",
+    "channelId": "UCTIfmE73hfqUKSEx4U7tQHg",
+    "title": "How to Get Karin Futo for Moses in GTA 6 - Karin Futo Location in Draper Island Docks",
+    "description": "How to Steal Karin Futo for Moses in Grand Theft Auto 6 guide shows where to find Karin Futo location in Draper Island Docks so ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/NEwZtzNbP54/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Watermaron",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T13:22:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gyZ2f0m0bzjG_Hl0rMf1Fz3KmHo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fzmOYTKlO-Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T20:18:08Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Karin &#39;85 Futo Location 🚗 | Vehicle Location Guide",
+    "description": "GTA 6 – Karin '85 Futo Location | Vehicle Location Guide Want to know where to find the Karin '85 Futo in GTA 6? In this Grand ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fzmOYTKlO-Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fzmOYTKlO-Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fzmOYTKlO-Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fzmOYTKlO-Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fzmOYTKlO-Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T20:18:08Z"
+   }
+  }
+ ]
+}

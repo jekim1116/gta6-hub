@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Ascot Queen Bee Paragon"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Flamingo Pkwy"
+  ],
+  "location_desc": "The vehicle is located in the driveway of a residential mansion near Flamingo Pkwy.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Go to the mansion location and steal the car from the driveway.",
+  "location_ko": "차량은 Flamingo Pkwy 근처 주택가 저택의 차도에 위치해 있습니다.",
+  "how_to_get_ko": "해당 저택 위치로 가서 차도에 있는 차량을 훔치면 됩니다.",
+  "evidence": "On-screen text 'ASCOT PARAGON ALWAYS SPAWNS AT THIS LOCATION' and map shown at 00:00 to 00:08.",
+  "confidence": 1,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 4674,
+  "candidatesTokenCount": 260,
+  "totalTokenCount": 4934,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4558
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

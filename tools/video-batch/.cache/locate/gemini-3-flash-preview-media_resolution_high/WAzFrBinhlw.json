@@ -1,0 +1,83 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "marker": [
+   535,
+   635
+  ],
+  "marker_kind": "blip icon",
+  "labels": [
+   {
+    "text": "Zephyr Islands",
+    "point": [
+     10,
+     545
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "point": [
+     395,
+     545
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     675,
+     545
+    ]
+   },
+   {
+    "text": "Kelly County",
+    "point": [
+     670,
+     735
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     850,
+     850
+    ]
+   },
+   {
+    "text": "Manifest Canyon",
+    "point": [
+     445,
+     925
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "point": [
+     985,
+     485
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 7679,
+  "candidatesTokenCount": 314,
+  "totalTokenCount": 70903,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7567
+   }
+  ],
+  "thoughtsTokenCount": 62910,
+  "serviceTier": "standard"
+ }
+}

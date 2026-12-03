@@ -1,0 +1,452 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "zNht2gEsIF_jAkalpd0zAvlsI-I",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 12011,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "y_h-vaRSLOjG9smF5HCQ53shurU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "htmmaG7wcPk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T13:00:01Z",
+    "channelId": "UCPBMOVXC9gox4gHp9CKK3TQ",
+    "title": "How to Get a Dodo Seaplane in GTA 6 | Capri Location",
+    "description": "Locate the Dodo at the Flying Whale waterfront hangar, south of Capri. Use the actual map overview, coastal road and hangar ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/htmmaG7wcPk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/htmmaG7wcPk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/htmmaG7wcPk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/htmmaG7wcPk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/htmmaG7wcPk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "EclaireGamer",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T13:00:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zAwvCcGeoC60e4n4xbhhmcSN4OA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qNrqIuGJNCk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T04:59:46Z",
+    "channelId": "UC4crvDuoADoPEdQE5ojhQPg",
+    "title": "GTA 6: EARLY &quot;Helicopter&quot; &amp; &quot;DoDo&quot; Plane Location! FAST &amp; EASY Money &amp; Missions",
+    "description": "Welcome back to Another GTA 6 Video, Today well be showing you How To find a EARLY \"Helicopter\" & \"DoDo\" Plane! time ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qNrqIuGJNCk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qNrqIuGJNCk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qNrqIuGJNCk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qNrqIuGJNCk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qNrqIuGJNCk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Karpo Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T04:59:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "s8xOttDQmVcSICihTwndoYyEd8o",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MEbUtG4vEZs"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T03:21:33Z",
+    "channelId": "UCdJqg-AqPXay4PcQMTx18Ug",
+    "title": "How to Get a FREE Seaplane in GTA 6 — Mammoth Dodo Location!",
+    "description": "Want a free plane in GTA 6? The Mammoth Dodo seaplane is sitting at Southwind, and it costs you nothing. Here is how to get it.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MEbUtG4vEZs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MEbUtG4vEZs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MEbUtG4vEZs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MEbUtG4vEZs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MEbUtG4vEZs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TrickyGTA6",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T03:21:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "oj70KSy55Pe19a0HkTTESwjhGHQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7GgkZTiQP9g"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T12:00:19Z",
+    "channelId": "UCeiUuDkgs7NLaliwhKJhd2Q",
+    "title": "FREE Mammoth Dodo Seaplane Location in GTA 6! (0 Wanted Stars) 🛩️🌊 #gta6 #shorts",
+    "description": "Need a free plane with zero wanted stars in GTA 6? Head to this wooden pier on the eastern shore of Lake Leonida to grab a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7GgkZTiQP9g/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7GgkZTiQP9g/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7GgkZTiQP9g/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7GgkZTiQP9g/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7GgkZTiQP9g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ViceCityKey",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T12:00:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zWXJUfQ73PUA7WdUt8Q9JkT0VqA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Me5fZEN7U5Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T21:00:11Z",
+    "channelId": "UCEJytPIyWtPOFfU2s_144Jg",
+    "title": "GTA 6: Where to Find a Free Seaplane (Dodo) #GTA6 #Shorts",
+    "description": "Mammoth Dodo seaplanes sit at the Sherwin Boatworks hangar in Southwind. Drive one into the water, speed up, then lift the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Me5fZEN7U5Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Me5fZEN7U5Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Me5fZEN7U5Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Me5fZEN7U5Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Me5fZEN7U5Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "KiloDonk",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T21:00:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CIRemozWlsJOd0921rdMJO0Ye84",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BrVxUqUU_EY"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T16:17:52Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Mammoth Dodo Location ✈️ | Vehicle Location Guide",
+    "description": "GTA 6 – Mammoth Dodo Location ✈️ | Vehicle Location Guide Want to know where to find the Mammoth Dodo in GTA 6?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BrVxUqUU_EY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BrVxUqUU_EY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BrVxUqUU_EY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BrVxUqUU_EY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/BrVxUqUU_EY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T16:17:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "2l0aX1hUfX-mKZLZdx5lxh4ZLHY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MD19jEg3vKY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T23:28:06Z",
+    "channelId": "UC2K7hK5fop4J343gUaLmGwg",
+    "title": "How to Get a FREE Helicopter &amp; Plane Early in GTA 6 (Right Next to Your House)",
+    "description": "Want to fly in GTA 6 right away? There's a helicopter AND a seaplane sitting 2.5 miles from Jason's house in Key Lento, and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MD19jEg3vKY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MD19jEg3vKY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MD19jEg3vKY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MD19jEg3vKY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MD19jEg3vKY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GTA6SecretsDaily",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T23:28:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "L3_bmRvwojgN5xON9xuBBMf_1Zo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mrPmpp_QmfM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T10:51:52Z",
+    "channelId": "UCQ34nkduwQZxRe4X4UoQzng",
+    "title": "GTA 6 Helicopter Location: Free Maverick Early (+ Seaplane) #gta6 #shorts",
+    "description": "GTA 6 helicopter location: get a free Buckingham Maverick early, no story mission needed. 1. Start at Jason's house in Key Lento.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mrPmpp_QmfM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mrPmpp_QmfM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mrPmpp_QmfM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mrPmpp_QmfM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/mrPmpp_QmfM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Six Ledger",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T10:51:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EkIkAcCiGQonx5yMJjN0oVngBjc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "gUM8Xa7BAQM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T00:00:09Z",
+    "channelId": "UCMe1cCHxMGB2L94vDx0Arcg",
+    "title": "GTA 6 How to Get a Plane Early ✈️ Seaplane Location #GTA6 #GTAVI #Shorts #gta6tips #shorts #ps5",
+    "description": "GTA 6's first plane is right next to Jason's house: a Mammoth Dodo seaplane at the dock that takes off from the water. #GTA6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gUM8Xa7BAQM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gUM8Xa7BAQM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gUM8Xa7BAQM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gUM8Xa7BAQM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gUM8Xa7BAQM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ViceMoments",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T00:00:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xgExrPx2KwYbqVsqxS7cLcFAtFU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0C5Jq1WrJY4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T02:15:06Z",
+    "channelId": "UCLTqDhw1yg6FALRGaWJwAxw",
+    "title": "How to Find a Seaplane in GTA 6",
+    "description": "How to find and fly a seaplane in GTA 6: open the map, zoom in on Mile Zero Air Station, climb aboard the parked seaplane, see ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0C5Jq1WrJY4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0C5Jq1WrJY4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0C5Jq1WrJY4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0C5Jq1WrJY4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0C5Jq1WrJY4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GTA 6 Survival",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T02:15:06Z"
+   }
+  }
+ ]
+}

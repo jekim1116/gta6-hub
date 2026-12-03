@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Ocelot Bloodless Jugular"
+  ],
+  "shows_map": true,
+  "area": "Belville",
+  "landmarks": [],
+  "location_desc": "The vehicle is located inside a residential garage in the Belville area of South Leonard County.",
+  "map_position": "middle-west, South Leonard County",
+  "how_to_get": "Open the garage door and clone the key or smash the window to enter the Ocelot Bloodless Jugular.",
+  "location_ko": "차량은 South Leonard County의 Belville 지역에 있는 주택 차고 안에 있습니다.",
+  "how_to_get_ko": "차고 문을 열고 키를 복제하거나 창문을 부수어 Ocelot Bloodless Jugular에 탑승합니다.",
+  "evidence": "Map shown at 00:08, gameplay showing the house and garage at 00:30, vehicle name Ocelot Bloodless Jugular shown at 00:51.",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 5760,
+  "candidatesTokenCount": 277,
+  "totalTokenCount": 6037,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5644
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

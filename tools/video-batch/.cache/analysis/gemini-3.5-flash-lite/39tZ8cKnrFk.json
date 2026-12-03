@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Grotti Itali RSX"
+  ],
+  "shows_map": true,
+  "area": "Kelly County",
+  "landmarks": [
+   "Port Gellhorn Raceway"
+  ],
+  "location_desc": "Grotti Itali RSX is located at the Port Gellhorn Raceway in Kelly County.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Find a suitable vehicle to attempt the challenge.",
+  "location_ko": "Grotti Itali RSX는 Kelly County의 Port Gellhorn Raceway에 위치해 있습니다.",
+  "how_to_get_ko": "도전을 시도하기에 적합한 차량을 찾으세요.",
+  "evidence": "On-screen text shows Grotti Itali RSX at Port Gellhorn Raceway on the map at 00:42 and in the progress menu at 00:56.",
+  "confidence": 1,
+  "map_scene_s": 42
+ },
+ "usage": {
+  "promptTokenCount": 5575,
+  "candidatesTokenCount": 252,
+  "totalTokenCount": 5827,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5459
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

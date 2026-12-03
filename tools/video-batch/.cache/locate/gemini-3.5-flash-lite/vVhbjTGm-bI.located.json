@@ -1,0 +1,27 @@
+{
+ "id": "vVhbjTGm-bI",
+ "topic": "Western Nightblade",
+ "area": "Ambrosia",
+ "labels": [
+  "Lake Leonida",
+  "Frogwater",
+  "Emerald Springs",
+  "Belville",
+  "Greenleaf Canyon"
+ ],
+ "anchors": [
+  "FROGSWATER",
+  "EMERALD SPRINGS",
+  "BELVILLE"
+ ],
+ "rms": 4.3,
+ "scale": [
+  0.145,
+  0.103
+ ],
+ "point": [
+  439.1,
+  401.7
+ ],
+ "marker_kind": "waypoint pin"
+}

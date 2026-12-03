@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Buckingham Volatus"
+  ],
+  "shows_map": true,
+  "area": "Tequasta",
+  "landmarks": [
+   "Tequasta Retreat",
+   "Catalan Blvd",
+   "SE 3rd St",
+   "Tide Bar"
+  ],
+  "location_desc": "Helicopters are located on various rooftops in the Tequasta district of Vice-Dale County.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Take the elevator to the rooftop of buildings marked with an 'H' icon on the map.",
+  "location_ko": "Vice-Dale County의 Tequasta 지구에 있는 여러 건물 옥상에서 헬리콥터를 찾을 수 있습니다.",
+  "how_to_get_ko": "지도에 'H' 아이콘으로 표시된 건물의 엘리베이터를 타고 옥상으로 올라가면 얻을 수 있습니다.",
+  "evidence": "The narrator shows the pause map at 00:16 and 02:01, highlighting multiple helipad icons in the Tequasta area. The vehicle name 'Buckingham Volatus' is displayed on-screen at 01:22.",
+  "confidence": 1,
+  "map_scene_s": 121
+ },
+ "usage": {
+  "promptTokenCount": 16216,
+  "candidatesTokenCount": 327,
+  "totalTokenCount": 17031,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16100
+   }
+  ],
+  "thoughtsTokenCount": 488,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

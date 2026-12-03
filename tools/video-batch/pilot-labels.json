@@ -1,0 +1,524 @@
+{
+ "_about": "Manual review of the 2026-12-03 pilot (gemini-3.5-flash-lite, 58 videos). reading: does what Gemini read from the video agree with the sourced record in verified.json? agree = same place; other = a different spot (another spawn, variant or a different car; not necessarily wrong); na = no sourced record to compare. pin: the correct pin to link, null = none of our pins is that spot (linking would be wrong), \"?\" = cannot tell without watching. Judged from Gemini's text plus verified.json and locations.json, not by watching the videos. set: tune = the 58 videos used to tune match.mjs; holdout = 28 third-ranked videos, labelled before looking at their link results.",
+ "labels": {
+  "zQuGITZvm5s": {
+   "reading": "other",
+   "pin": null,
+   "note": "Randy's wish list Growler; our only Growler pin is Vanessa's garage",
+   "set": "tune"
+  },
+  "YMnOtuAbqZQ": {
+   "reading": "other",
+   "pin": null,
+   "note": "Ocean Drive, Vice Beach; our only Growler pin is Vanessa's garage",
+   "set": "tune"
+  },
+  "iZvDQBOi4Gc": {
+   "reading": "na",
+   "pin": "?",
+   "note": "only 'a gold Pegassi in a garage in Vice City'; too vague",
+   "set": "tune"
+  },
+  "5JhTlwzc0tE": {
+   "reading": "agree",
+   "pin": "standout-vehicle-140",
+   "note": "Vespucci Island is one of the Rialto Islands named by the source",
+   "set": "tune"
+  },
+  "SBRrLsJJdbk": {
+   "reading": "agree",
+   "pin": "standout-vehicle-200",
+   "note": "Port Gellhorn (area level; source says next to Moses' shop, video says Bastion St)",
+   "set": "tune"
+  },
+  "UZx_bD6pL2A": {
+   "reading": "agree",
+   "pin": "standout-vehicle-200",
+   "note": "Port Gellhorn (area level)",
+   "set": "tune"
+  },
+  "X35luUWomA8": {
+   "reading": "other",
+   "pin": null,
+   "note": "hotel in Vice Beach; sources and another video say Waning Sands villa",
+   "set": "tune"
+  },
+  "_l5_2UEKF0E": {
+   "reading": "agree",
+   "pin": "vehicle-request-006",
+   "note": "Waning Sands villa, Flamingo Pkwy: same as source",
+   "set": "tune"
+  },
+  "MuvwrTAZ3GE": {
+   "reading": "na",
+   "pin": "?",
+   "note": "7 s clip; 'near a stadium and park'",
+   "set": "tune"
+  },
+  "4Tb8ffokDjU": {
+   "reading": "agree",
+   "pin": "vehicle-request-001",
+   "note": "Grayson, Rockledge Rd, keypad code 2727: all match the source",
+   "set": "tune"
+  },
+  "rjAl9QALLYM": {
+   "reading": "other",
+   "pin": "vehicle-spawn-050",
+   "note": "Capri garage; we have a Declasse Vamos (1974) spawn pin in Capri",
+   "set": "tune"
+  },
+  "R4mmjSkN6zQ": {
+   "reading": "na",
+   "pin": "vehicle-request-002",
+   "note": "Tallaloko Resort, Angler's Retreat; our pin is next to 'Safe - Angler's Retreat' (verified.json had this record unconfirmed)",
+   "set": "tune"
+  },
+  "ATfzL23LiTE": {
+   "reading": "na",
+   "pin": "?",
+   "note": "two places: Rialto Islands driveways or Stockyard dealership",
+   "set": "tune"
+  },
+  "bRkcMuXasZg": {
+   "reading": "agree",
+   "pin": "vehicle-request-003",
+   "note": "Draper Island Docks lockup",
+   "set": "tune"
+  },
+  "XEtNXlv0TAs": {
+   "reading": "agree",
+   "pin": "vehicle-request-003",
+   "note": "Draper Island warehouse",
+   "set": "tune"
+  },
+  "kLTJOxmjeAA": {
+   "reading": "agree",
+   "pin": "vehicle-request-004",
+   "note": "old Trader's Union building, Port Gellhorn",
+   "set": "tune"
+  },
+  "0OHtp5pB-MM": {
+   "reading": "agree",
+   "pin": "vehicle-request-004",
+   "note": "Port Gellhorn yard",
+   "set": "tune"
+  },
+  "vVhbjTGm-bI": {
+   "reading": "agree",
+   "pin": "vehicle-request-005",
+   "note": "Final Chapter MC, Ambrosia",
+   "set": "tune"
+  },
+  "Q8rOixBA_ek": {
+   "reading": "agree",
+   "pin": "vehicle-request-005",
+   "note": "warehouse in Ambrosia",
+   "set": "tune"
+  },
+  "v6pQFWwjh7c": {
+   "reading": "agree",
+   "pin": "vehicle-request-007",
+   "note": "Bastion St, Port Gellhorn",
+   "set": "tune"
+  },
+  "pbBBuTfavBM": {
+   "reading": "other",
+   "pin": null,
+   "note": "Key Lento, several vehicles in one video",
+   "set": "tune"
+  },
+  "pUVLTec-FvE": {
+   "reading": "na",
+   "pin": "?",
+   "note": "mansion near Flamingo Pkwy",
+   "set": "tune"
+  },
+  "aHNzuK0grWI": {
+   "reading": "na",
+   "pin": null,
+   "note": "east tip of Starfish Island; our Paragon pins are elsewhere",
+   "set": "tune"
+  },
+  "ySFiJrlv4yM": {
+   "reading": "other",
+   "pin": null,
+   "note": "Peach Palm Dr, Key Lento; source says Orchard Ave, Port Gellhorn",
+   "set": "tune"
+  },
+  "61kxK4_eWPs": {
+   "reading": "na",
+   "pin": "?",
+   "note": "'Kelly County' only",
+   "set": "tune"
+  },
+  "S6qmqOP--Yk": {
+   "reading": "agree",
+   "pin": "vehicle-request-010",
+   "note": "Buckskin Swamp",
+   "set": "tune"
+  },
+  "Ip_ZVouwj_I": {
+   "reading": "agree",
+   "pin": "vehicle-request-010",
+   "note": "Buckskin Swamp",
+   "set": "tune"
+  },
+  "2bjZ_2WLWhw": {
+   "reading": "other",
+   "pin": null,
+   "note": "Capri driveway; source says Crosstown police parking",
+   "set": "tune"
+  },
+  "THRicyjwypU": {
+   "reading": "agree",
+   "pin": "vehicle-request-011",
+   "note": "police station parking; video read as level 8, source says 7th floor",
+   "set": "tune"
+  },
+  "rEymMfnZbLQ": {
+   "reading": "agree",
+   "pin": "vehicle-request-012",
+   "note": "Waxman Island, Venezuelans",
+   "set": "tune"
+  },
+  "YNJ63aLXXcQ": {
+   "reading": "other",
+   "pin": "?",
+   "note": "covered parking near Velo Fino Dr; not the Waxman Island spot",
+   "set": "tune"
+  },
+  "ajTwtnZQNOk": {
+   "reading": "other",
+   "pin": null,
+   "note": "custom blue variant in Peacock Estates",
+   "set": "tune"
+  },
+  "0W6zWVpx0mc": {
+   "reading": "agree",
+   "pin": "vehicle-request-013",
+   "note": "Hathaway Apartments, Ocean Beach (name misspelt 'Granfarma Zorusso')",
+   "set": "tune"
+  },
+  "yEyw8K459iw": {
+   "reading": "agree",
+   "pin": "vehicle-request-014",
+   "note": "Sunrise Premium Autos, Southside",
+   "set": "tune"
+  },
+  "R8rGD3YIY80": {
+   "reading": "agree",
+   "pin": "vehicle-request-014",
+   "note": "Sunrise Autos, Southside",
+   "set": "tune"
+  },
+  "bDPegna3oT4": {
+   "reading": "agree",
+   "pin": "vehicle-request-015",
+   "note": "mansion in Peacock Estates",
+   "set": "tune"
+  },
+  "Bg_JV5Mp8fM": {
+   "reading": "other",
+   "pin": "?",
+   "note": "car park outside Nine1Nine, 'high chance to spawn'",
+   "set": "tune"
+  },
+  "gV4iHdaMbgg": {
+   "reading": "agree",
+   "pin": "vehicle-request-016",
+   "note": "M7 junkyard, Hamlet",
+   "set": "tune"
+  },
+  "XOGPo3XX7sQ": {
+   "reading": "other",
+   "pin": null,
+   "note": "Leonida Auto World, Balsero",
+   "set": "tune"
+  },
+  "3BIggvXOMPY": {
+   "reading": "na",
+   "pin": "?",
+   "note": "airstrip hangar, Mariana County",
+   "set": "tune"
+  },
+  "_hGIC4duwLw": {
+   "reading": "na",
+   "pin": "?",
+   "note": "Wild Hog Airfield",
+   "set": "tune"
+  },
+  "Hfk1AyUAls8": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-002",
+   "note": "Mile Zero Air Station",
+   "set": "tune"
+  },
+  "NSlE-UXAyOg": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-002",
+   "note": "Mile Zero Air Station runway",
+   "set": "tune"
+  },
+  "AhNpe1cRJDY": {
+   "reading": "other",
+   "pin": null,
+   "note": "'98 Vapid Stanier, a different car from our '55 Stainer",
+   "set": "tune"
+  },
+  "1tsxEaKWOAg": {
+   "reading": "other",
+   "pin": null,
+   "note": "'98 Vapid Stanier, a different car from our '55 Stainer",
+   "set": "tune"
+  },
+  "HuoexIwbEMk": {
+   "reading": "other",
+   "pin": null,
+   "note": "rooftop helipads in Vice-Dale; our pin is Southwind",
+   "set": "tune"
+  },
+  "P9s5_uvMHms": {
+   "reading": "na",
+   "pin": "?",
+   "note": "five spots in one video",
+   "set": "tune"
+  },
+  "DlpcRPdwSPs": {
+   "reading": "na",
+   "pin": "?",
+   "note": "military base overview",
+   "set": "tune"
+  },
+  "zhsH-xAf73Q": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-044",
+   "note": "Mile Zero Air Station",
+   "set": "tune"
+  },
+  "Xl0cSscFAkE": {
+   "reading": "na",
+   "pin": "?",
+   "note": "several items and places",
+   "set": "tune"
+  },
+  "htmmaG7wcPk": {
+   "reading": "other",
+   "pin": null,
+   "note": "Flying Whale hangar south of Capri; our pin is Southwind",
+   "set": "tune"
+  },
+  "MEbUtG4vEZs": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-079",
+   "note": "Sherwin Boatworks, Chicki's Tiki Bar, Southwind",
+   "set": "tune"
+  },
+  "EK0moMtLmGY": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-082",
+   "note": "Belville",
+   "set": "tune"
+  },
+  "vvwMxJOQfjU": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-082",
+   "note": "Belville",
+   "set": "tune"
+  },
+  "7GoFfm5tR8Y": {
+   "reading": "agree",
+   "pin": [
+    "vehicle-spawn-111",
+    "vehicle-spawn-103"
+   ],
+   "note": "north end of Vespucci Island",
+   "set": "tune"
+  },
+  "5SCPjpWB8PU": {
+   "reading": "other",
+   "pin": null,
+   "note": "Status Auto Imports showroom, not the island garage",
+   "set": "tune"
+  },
+  "1JdNaPpL-HE": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-112",
+   "note": "Starfish Island mansion garage",
+   "set": "tune"
+  },
+  "7V4EfLeG1IA": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-112",
+   "note": "Starfish Island mansion garage",
+   "set": "tune"
+  },
+  "G3YF3QnbwbY": {
+   "reading": "other",
+   "pin": null,
+   "note": "Sunrise Premium Autos; our only Growler pin is Vanessa's garage",
+   "set": "holdout"
+  },
+  "xVL4W_1jlSE": {
+   "reading": "na",
+   "pin": "?",
+   "note": "gold 'Eurus' in a Casanova Island garage",
+   "set": "holdout"
+  },
+  "ARWJeTNXfyI": {
+   "reading": "agree",
+   "pin": "standout-vehicle-200",
+   "note": "gift from Moses at his garage, Port Gellhorn",
+   "set": "holdout"
+  },
+  "LJs981miHZE": {
+   "reading": "other",
+   "pin": null,
+   "note": "outside NINE1NINE, Downtown Vice City; no Vitello pin there",
+   "set": "holdout"
+  },
+  "b5sQEF7QKqg": {
+   "reading": "other",
+   "pin": null,
+   "note": "police impound in Hamlet near Boone Speedway",
+   "set": "holdout"
+  },
+  "k4yQd93gv90": {
+   "reading": "na",
+   "pin": "?",
+   "note": "estate garage in Peacock Estate",
+   "set": "holdout"
+  },
+  "WAzFrBinhlw": {
+   "reading": "agree",
+   "pin": "vehicle-request-003",
+   "note": "Draper Island Docks lockup",
+   "set": "holdout"
+  },
+  "m5nm_6L7okw": {
+   "reading": "other",
+   "pin": "?",
+   "note": "hangar at an airfield in Kelly County",
+   "set": "holdout"
+  },
+  "92AwhNkGMEo": {
+   "reading": "agree",
+   "pin": "vehicle-request-005",
+   "note": "warehouse in Ambrosia",
+   "set": "holdout"
+  },
+  "XwSitf0XB6c": {
+   "reading": "agree",
+   "pin": "vehicle-request-007",
+   "note": "Bastion St, Port Gellhorn",
+   "set": "holdout"
+  },
+  "5laDbSkoqdU": {
+   "reading": "na",
+   "pin": null,
+   "note": "hotel block at the north end of Vice Beach; our Paragon pins are Waning Sands and Ambrosia",
+   "set": "holdout"
+  },
+  "7i7k36IX2Oo": {
+   "reading": "agree",
+   "pin": "vehicle-request-009",
+   "note": "Orchard Ave, Port Gellhorn",
+   "set": "holdout"
+  },
+  "Om74H2yAq2Q": {
+   "reading": "agree",
+   "pin": "vehicle-request-010",
+   "note": "Buckskin Swamp",
+   "set": "holdout"
+  },
+  "JYAMPxhViPM": {
+   "reading": "agree",
+   "pin": "vehicle-request-011",
+   "note": "Crosstown Police garage level 7, code 5270 in title",
+   "set": "holdout"
+  },
+  "ye7p76oKrP0": {
+   "reading": "other",
+   "pin": "?",
+   "note": "streets near Fairview Dr, Leonard County",
+   "set": "holdout"
+  },
+  "UaCZI_kTdT0": {
+   "reading": "other",
+   "pin": null,
+   "note": "Tsunami variant in Peacock Estates",
+   "set": "holdout"
+  },
+  "_3HEth1ZsJM": {
+   "reading": "agree",
+   "pin": "vehicle-request-014",
+   "note": "Sunrise Premium Autos, Southside",
+   "set": "holdout"
+  },
+  "yCpO5J6ZO_4": {
+   "reading": "agree",
+   "pin": "vehicle-request-015",
+   "note": "mansion in Peacock Estates",
+   "set": "holdout"
+  },
+  "QOlp_o2cyyw": {
+   "reading": "other",
+   "pin": null,
+   "note": "Ocean Beach car park; our Hellfire pins are Hamlet, Key Lento, Port Gellhorn",
+   "set": "holdout"
+  },
+  "6SKi7klbHQw": {
+   "reading": "na",
+   "pin": "?",
+   "note": "dirt airstrip near Sycamore Ave",
+   "set": "holdout"
+  },
+  "idpGnMXQVW8": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-002",
+   "note": "Mile Zero Air Station",
+   "set": "holdout"
+  },
+  "LwMJanezcYo": {
+   "reading": "other",
+   "pin": null,
+   "note": "Stanier G2 and other cars in Key Lento",
+   "set": "holdout"
+  },
+  "Ob1mqwosCOM": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-006",
+   "note": "helipad at a dock in Southwind",
+   "set": "holdout"
+  },
+  "cuGE-yUGHaI": {
+   "reading": "other",
+   "pin": null,
+   "note": "weapon bunker, not a tank",
+   "set": "holdout"
+  },
+  "7GgkZTiQP9g": {
+   "reading": "other",
+   "pin": null,
+   "note": "pier on East Lake Leonida",
+   "set": "holdout"
+  },
+  "uaIY5pjhpsg": {
+   "reading": "agree",
+   "pin": "vehicle-spawn-082",
+   "note": "garage in Belville",
+   "set": "holdout"
+  },
+  "39tZ8cKnrFk": {
+   "reading": "other",
+   "pin": null,
+   "note": "Port Gellhorn Raceway",
+   "set": "holdout"
+  },
+  "MHEmgC4k-G0": {
+   "reading": "other",
+   "pin": null,
+   "note": "parking garage in Tequesta Retreat",
+   "set": "holdout"
+  }
+ }
+}

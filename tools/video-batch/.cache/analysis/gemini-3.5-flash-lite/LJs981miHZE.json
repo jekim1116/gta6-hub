@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Vitello"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "NINE1NINE",
+   "Panos Plaza"
+  ],
+  "location_desc": "The Pegassi Vitello spawns outside the NINE1NINE building in Downtown Vice City.",
+  "map_position": "Downtown, near Panos Plaza",
+  "how_to_get": "Spawns outside NINE1NINE. If it's not there, save game, reload the save.",
+  "location_ko": "Pegassi Vitello는 Downtown Vice City의 NINE1NINE 건물 외부에서 스폰됩니다.",
+  "how_to_get_ko": "NINE1NINE 외부에 스폰됩니다. 없으면 게임을 저장하고 저장된 파일을 다시 불러오세요.",
+  "evidence": "Map shown at 00:11 with marker near NINE1NINE, and on-screen text at 00:15 says Spawns outside NINE1NINE.",
+  "confidence": 1,
+  "map_scene_s": 11
+ },
+ "usage": {
+  "promptTokenCount": 4947,
+  "candidatesTokenCount": 294,
+  "totalTokenCount": 5241,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4831
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

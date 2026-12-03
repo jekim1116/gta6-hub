@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Vitello"
+  ],
+  "shows_map": true,
+  "area": "Vice Beach",
+  "landmarks": [
+   "Pay 'N' Spray - Ocean Beach"
+  ],
+  "location_desc": "The Pegassi Vitello spawns parked outside in the parking lot/lobby area of a hotel located in Vice Beach.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Unlock the clone key option, go to the hotel parking lot in Vice Beach, clone the key of the Pegassi Vitello, and drive it to Randy's garage.",
+  "location_ko": "Pegassi Vitello는 Vice Beach에 위치한 호텔의 주차장/로비 외부 공간에 주차되어 있습니다.",
+  "how_to_get_ko": "클론 키 옵션을 해제한 뒤 Vice Beach의 호텔 주차장으로 가서 Pegassi Vitello의 키를 복제하고 랜디의 차고로 운전해 가져갑니다.",
+  "evidence": "On-screen map shows the destination marked near Vice Beach at 0:22 and 0:36, and narration explains finding the car for Randy's wishlist.",
+  "confidence": 1,
+  "map_scene_s": 22
+ },
+ "usage": {
+  "promptTokenCount": 6574,
+  "candidatesTokenCount": 319,
+  "totalTokenCount": 6893,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6458
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

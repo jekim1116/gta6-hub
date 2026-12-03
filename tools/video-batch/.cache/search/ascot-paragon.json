@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "9rYSujp8FsFhwpoiByhQE3HlYqs",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 29938,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "q96pnvokWTo6k6Rj455z_ojToRw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pUVLTec-FvE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T13:05:42Z",
+    "channelId": "UC7vh5uwVUU9yGYDzy8n39qw",
+    "title": "Ascot Paragon Location Randy&#39;s Wish List GTA 6",
+    "description": "Where To Find Ascot Paragon for Randy's Wishlist GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Jumpycode",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T13:05:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kT2XJ1WOo8aEcVogzLRwPSXEtLk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "aHNzuK0grWI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T13:45:54Z",
+    "channelId": "UCdiWmb8tjBDY2ZycyUHnXuw",
+    "title": "FREE Ascot Paragon location in GTA 6 💰 (Starfish Island)",
+    "description": "Where to find the Ascot Paragon in GTA 6 Starfish Island - garage on the east tip Sells for $15050 (costs $31400 to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "M K B",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T13:45:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "W8-x7xlxpcxbf4mQUbe5HFv94IA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5laDbSkoqdU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T01:42:19Z",
+    "channelId": "UCiNPQXWUDC84yVbVEBryjAg",
+    "title": "GTA 6 Ascot Paragon Location (Bentley for Randy) #gta6 #shorts",
+    "description": "GTA 6 Ascot Paragon location: where to find the Ascot Paragon in GTA 6, the white Bentley Continental look-alike coupe from ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Off Radar Six",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T01:42:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SdS5MdyQGOpZXHgYFOYogVIJbQU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZaMxwfebJ6M"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T05:59:14Z",
+    "channelId": "UCzhA79D6nSN_7iFcG_Yix2w",
+    "title": "Where to find an Ascot Paragon for Randy | GTA 6 (Grand Theft Auto VI)",
+    "description": "Be sure to like and subscribe! It helps me out way more than you know. If you would like to use my videos on external sites like ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PerfectParadox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T05:59:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZFNBjvtIUSquwCnCzSECEsvO4ro",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FfhY4qK2np4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T06:38:09Z",
+    "channelId": "UC_rqLZVSqhD4IKjzahdm6PQ",
+    "title": "GTA 6: Ascot Paragon Location (Randy&#39;s Wish List)",
+    "description": "This is the Gameplay Walkthrough of GTA 6 (Grand Theft Auto VI). This Guide will show you the Location of Ascot Paragon, and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Gamerpillar",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T06:38:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JfWnq0iEhefN5moE6XQBeeNH4NE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "8s0QVNgJs6M"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T22:30:02Z",
+    "channelId": "UC9tQ4xnyIP4jK6wcv9JE1hg",
+    "title": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location &amp; Full Guide)",
+    "description": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location & Full Guide) This video will give you a rundown of ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NoobBlox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T22:30:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6AhXmynDWMC4AqeR5uY3D7RUkfg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Vs6ehjgvmT0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T05:14:06Z",
+    "channelId": "UCCV9HsqY9pvi2ooIY32UXbQ",
+    "title": "Ascot Paragon Location",
+    "description": "SPOILER ALERT Silver Ascot Paragon just sitting in a mansion driveway Randy wants this one. Advanced tracker on it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "SilentReaper611",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T05:14:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cazR_XVH312zvsSs48Yh6twzDJs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HQgE8MaPEWI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T04:15:26Z",
+    "channelId": "UCCjMmFTH9CC1lcxTnfkUd3w",
+    "title": "CLONING THE KEY ON THE ASCOT PARAGON IN GTA 6",
+    "description": "Randy wants the Ascot Queen Bee Paragon, and the map shows you where to look before you clone the key and take it for a night ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Vice City Harvest",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T04:15:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YO5HtUgGQE4yNkT06-u7ibAEXG8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Vb8Qete-H3s"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T00:53:17Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to Steal an ascot paragon (ascot paragon location) | Randys wishlist",
+    "description": "where to steal an ascot paragon gta 6 location randys wishlist guide to find and deliver ascot paragon location steal an ascot ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T00:53:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-vHQyd1aOhHPclfoMN7f-7aS6qc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "09yzIl3a7Rc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T15:44:45Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Ascot Paragon Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Ascot Paragon Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location of the Ascot ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T15:44:45Z"
+   }
+  }
+ ]
+}

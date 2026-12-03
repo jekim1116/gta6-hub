@@ -1,0 +1,935 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "YZWqAxyfMz3xdgq5tfmvvi4z0GI",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "6Lo5PAex7FS9R7so0sVcFEGbZFw",
+   "id": "P9s5_uvMHms",
+   "snippet": {
+    "publishedAt": "2026-11-20T16:16:43Z",
+    "channelId": "UCy7OsypJpDUw0Bx3G_ggm0g",
+    "title": "5 FREE Helicopters You Can Steal in GTA 6!",
+    "description": "This video shows 5 locations where to find helicopters to travel across the map fast in GTA 6.\n\n------------------------------------------------\n\nFollow FastTest and See you in Vice City.\n\n#GTA6 #GTA6free #ViceCity #RockstarGames #GTA6helicopter #GTA6heist",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "FastTest ",
+    "tags": [
+     "fasttest",
+     "gta6",
+     "fasttest gta6",
+     "gtaonline",
+     "gta6heist",
+     "free helicopter gta 6",
+     "spawn location",
+     "gta 6 helicopter",
+     "gta 6 guide",
+     "jason",
+     "lucia"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "5 FREE Helicopters You Can Steal in GTA 6!",
+     "description": "This video shows 5 locations where to find helicopters to travel across the map fast in GTA 6.\n\n------------------------------------------------\n\nFollow FastTest and See you in Vice City.\n\n#GTA6 #GTA6free #ViceCity #RockstarGames #GTA6helicopter #GTA6heist"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "oiLCB1reuAKiSdZRjFAJIjOftNg",
+   "id": "DlpcRPdwSPs",
+   "snippet": {
+    "publishedAt": "2026-11-19T00:44:21Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Military Base Location Early Game, How to Get Helicopter, Jet, Tank, etc",
+    "description": "If you’ve been eyeing the GTA 6 military base vehicles like the GTA 6 military helicopter, this GTA 6 military base early game guide will cover GTA 6 how to get to military base and obtain the GTA 6 military base jet and GTA 6 military base tank.\n\n\nSocials:\nTwitch: https://twitch.tv/kibblesbits\nDiscord: https://discord.gg/SBQsaQzyM2\n\nOther GTA 6 Videos:\nGone Fishing Guide: https://youtu.be/zaWdLxlC1mI\nJet Location Early Game: https://youtu.be/tLDMTonC3HM\nTank Location Early Game, How to Get Tank and Six Star Wanted: https://youtu.be/Omz37bCDadM\n\n\nFollow us to the GTA 6 military base location to score a GTA 6 military jet and learn GTA 6 how to get tank and helicopter, all covered in this Grand Theft Auto 6 military base guide.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "tags": [
+     "gta 6 military base",
+     "gta 6 military base location",
+     "gta 6 military base early game",
+     "gta 6 how to get to military base",
+     "gta 6 military base vehicles",
+     "gta 6 military base helicopter",
+     "gta 6 military base jet",
+     "gta 6 military base tank",
+     "gta 6 how to get helicopter",
+     "gta 6 how to get jet",
+     "gta 6 how to get tank",
+     "gta 6 helicopter location",
+     "gta 6 jet location",
+     "gta 6 tank location",
+     "grand theft auto 6 military base",
+     "grand theft auto 6 military base location",
+     "gta 6 military base guide"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Military Base Location Early Game, How to Get Helicopter, Jet, Tank, etc",
+     "description": "If you’ve been eyeing the GTA 6 military base vehicles like the GTA 6 military helicopter, this GTA 6 military base early game guide will cover GTA 6 how to get to military base and obtain the GTA 6 military base jet and GTA 6 military base tank.\n\n\nSocials:\nTwitch: https://twitch.tv/kibblesbits\nDiscord: https://discord.gg/SBQsaQzyM2\n\nOther GTA 6 Videos:\nGone Fishing Guide: https://youtu.be/zaWdLxlC1mI\nJet Location Early Game: https://youtu.be/tLDMTonC3HM\nTank Location Early Game, How to Get Tank and Six Star Wanted: https://youtu.be/Omz37bCDadM\n\n\nFollow us to the GTA 6 military base location to score a GTA 6 military jet and learn GTA 6 how to get tank and helicopter, all covered in this Grand Theft Auto 6 military base guide."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT2M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Luxu9wnKLHxJHYSMPEVDl-mPNJU",
+   "id": "HuoexIwbEMk",
+   "snippet": {
+    "publishedAt": "2026-11-24T01:00:22Z",
+    "channelId": "UC07rNeWO01xLjyNMY5cLo2A",
+    "title": "GTA 6: Helicopter Locations & How to Steal Them",
+    "description": "Grand Theft Auto VI #gta6 Chopper",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Tech & Design",
+    "tags": [
+     "GTA 6",
+     "grand theft auto",
+     "GTA V",
+     "GTA VI",
+     "GTA lV",
+     "gta 5",
+     "gta VI",
+     "GTA IV",
+     "PS4",
+     "Pc",
+     "Windows",
+     "Mobile",
+     "iPhone",
+     "Samsung",
+     "android",
+     "android",
+     "Android",
+     "iPad",
+     "iPod touch",
+     "Wii mini",
+     "Wii U",
+     "Nintendo switch",
+     "switch",
+     "laptop",
+     "PlayStation",
+     "Xbox",
+     "xbox360",
+     "tutorial",
+     "Xbox X",
+     "Xbox S",
+     "Xbox one S",
+     "Xbox One X",
+     "Xbox Game",
+     "Free",
+     "xbox Live gold",
+     "Xbox Series X",
+     "Xbox Series S",
+     "Free Game",
+     "Pro gamer",
+     "ps3",
+     "PS4 pro",
+     "ps3",
+     "ps5",
+     "mac",
+     "MacBook",
+     "iMac",
+     "gaming pc",
+     "ps5",
+     "ps6",
+     "xbox series x/s",
+     "switch 2"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6: Helicopter Locations & How to Steal Them",
+     "description": "Grand Theft Auto VI #gta6 Chopper"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT2M57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "YfOu94nl8797HUDTVrw2Nx6Vr48",
+   "id": "qSyVsUjsmVc",
+   "snippet": {
+    "publishedAt": "2026-12-01T20:35:47Z",
+    "channelId": "UCsoTqA-WkP1zCSskbzXhwgw",
+    "title": "How to Steal an Attack Helicopter in GTA 6! #shorts",
+    "description": "Stealing an Attack Helicopter in GTA 6 (Grand Theft Auto 6) free roam! Tap the Related Video link on this Short for the full guide with both exact map locations and the easiest method to get in without getting shredded.\n\nWatch the full tutorial on my channel for more GTA 6 vehicle locations, military base escapes, and easy free roam guides!\n\n#GTA6 #GrandTheftAuto6 #GTA6Gameplay #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "WildChild99",
+    "tags": [
+     "GTA 6",
+     "Grand Theft Auto 6",
+     "Grand Theft Auto VI",
+     "GTA VI",
+     "GTA 6 gameplay",
+     "GTA 6 walkthrough",
+     "GTA 6 playthrough",
+     "GTA 6 story mode",
+     "GTA 6 PS5 Pro",
+     "GTA 6 PS5 gameplay",
+     "Lucia Caminos",
+     "Jason Duval",
+     "Vice City",
+     "Leonida",
+     "GTA 6 live commentary",
+     "Wildchild99",
+     "Grand Theft Auto 6 PS5 Pro",
+     "Grand Theft Auto 6 Gameplay",
+     "Grand Theft Auto 6 Online"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Steal an Attack Helicopter in GTA 6! #shorts",
+     "description": "Stealing an Attack Helicopter in GTA 6 (Grand Theft Auto 6) free roam! Tap the Related Video link on this Short for the full guide with both exact map locations and the easiest method to get in without getting shredded.\n\nWatch the full tutorial on my channel for more GTA 6 vehicle locations, military base escapes, and easy free roam guides!\n\n#GTA6 #GrandTheftAuto6 #GTA6Gameplay #Shorts"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT47S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "of_6VcQqyszhMSBKllkJe3lRO2A",
+   "id": "ixaIFQmvZO4",
+   "snippet": {
+    "publishedAt": "2026-11-19T17:19:25Z",
+    "channelId": "UC6DF_IZVCxeV9YZNDuX7ZCg",
+    "title": "GTA 6: How to Get Helicopter at Start of the Game",
+    "description": "How to get a free and easy Helicopter right after the start of GTA 6. You can get this at pretty much the start of Chapter 1 and use it to explore wherever you want in GTA 6\n\nTimestamps:\n0:00 - Overview / When you can get a Helicopter\n0:11 - Where to get the Helicopter and what you can do with it\n\nLINKS:\nMarshmallow Merch Store: https://itsshatter.myspreadshop.com/\nTwitter: https://twitter.com/its_shatter\nDonations (Paypal): https://www.paypal.com/donate?hosted_button_id=3DNTWFS29CN7U\n\nGREAT GUIDES TO FOLLOW:\nElden Ring Ultimate Guide Series (Part 1): https://youtu.be/uJh0LLO8QEA\nPlaylist Link: https://www.youtube.com/playlist?list=PL5octn-l9KEX31HGPCZRqUt_a0mJcYN-a\n\nHave a great day, and as always, thanks for watching!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Its Shatter",
+    "tags": [
+     "Elden",
+     "Ring",
+     "best",
+     "location",
+     "where",
+     "to",
+     "find",
+     "how",
+     "get",
+     "obtain",
+     "acquire",
+     "locations",
+     "map",
+     "reach",
+     "item",
+     "items",
+     "rare",
+     "unique",
+     "guide",
+     "walkthrough",
+     "its shatter",
+     "secret",
+     "hidden",
+     "of",
+     "new",
+     "npc",
+     "questline",
+     "the",
+     "endings",
+     "all",
+     "place",
+     "boss",
+     "quest",
+     "quests",
+     "rewards",
+     "options",
+     "choices",
+     "armor",
+     "set",
+     "for",
+     "in",
+     "miss",
+     "missable",
+     "no",
+     "npcs",
+     "interactions",
+     "dialogue",
+     "unlock",
+     "abilities",
+     "exploration",
+     "op",
+     "gta",
+     "grand",
+     "theft",
+     "auto",
+     "vi",
+     "VI",
+     "jason",
+     "lucia",
+     "love",
+     "romance",
+     "cores",
+     "core",
+     "stats",
+     "health",
+     "stamina",
+     "dead",
+     "eye",
+     "cardio",
+     "punching",
+     "bag",
+     "fishing",
+     "helicopter",
+     "helo",
+     "heli",
+     "helipad"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6: How to Get Helicopter at Start of the Game",
+     "description": "How to get a free and easy Helicopter right after the start of GTA 6. You can get this at pretty much the start of Chapter 1 and use it to explore wherever you want in GTA 6\n\nTimestamps:\n0:00 - Overview / When you can get a Helicopter\n0:11 - Where to get the Helicopter and what you can do with it\n\nLINKS:\nMarshmallow Merch Store: https://itsshatter.myspreadshop.com/\nTwitter: https://twitter.com/its_shatter\nDonations (Paypal): https://www.paypal.com/donate?hosted_button_id=3DNTWFS29CN7U\n\nGREAT GUIDES TO FOLLOW:\nElden Ring Ultimate Guide Series (Part 1): https://youtu.be/uJh0LLO8QEA\nPlaylist Link: https://www.youtube.com/playlist?list=PL5octn-l9KEX31HGPCZRqUt_a0mJcYN-a\n\nHave a great day, and as always, thanks for watching!"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M42S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "6q8MejIrPCRpShszRImfmF9e8IE",
+   "id": "Ob1mqwosCOM",
+   "snippet": {
+    "publishedAt": "2026-11-19T09:30:06Z",
+    "channelId": "UC1rXtuX38TseXy6bOXi1WAw",
+    "title": "Most GTA 6 players will miss this hidden helicopter location! 🚁🔥 #GTA6 #GamingSecrets",
+    "description": "Ever wondered where to find the rarest vehicles in GTA 6? 🌴 I tracked down this hidden helicopter at the Southwind docks, but it might be more of a trap than a treasure. 🚁💥 Is it a cursed mystery or just a flight you weren't meant to take? Watch until the end to see the \"catch\"! 😱\n#GTA6 #GamingSecrets #GrandTheftAutoVI #GTA6Leaks #GamingFails\nKeywords Related\nGTA 6, Grand Theft Auto VI, GTA 6 Gameplay, Vice City, Southwind GTA, Hidden Locations, Secret Vehicles, GTA 6 Mystery, Helicopter Glitch, Gaming Tips, Rockstar Games, GTA 6 Map, Open World Games.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Bhavesh gamer 7",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-US",
+    "localized": {
+     "title": "Most GTA 6 players will miss this hidden helicopter location! 🚁🔥 #GTA6 #GamingSecrets",
+     "description": "Ever wondered where to find the rarest vehicles in GTA 6? 🌴 I tracked down this hidden helicopter at the Southwind docks, but it might be more of a trap than a treasure. 🚁💥 Is it a cursed mystery or just a flight you weren't meant to take? Watch until the end to see the \"catch\"! 😱\n#GTA6 #GamingSecrets #GrandTheftAutoVI #GTA6Leaks #GamingFails\nKeywords Related\nGTA 6, Grand Theft Auto VI, GTA 6 Gameplay, Vice City, Southwind GTA, Hidden Locations, Secret Vehicles, GTA 6 Mystery, Helicopter Glitch, Gaming Tips, Rockstar Games, GTA 6 Map, Open World Games."
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "c-zZeKnVYZPg50tSa_kHuebKZUw",
+   "id": "ZsbTplT2nTc",
+   "snippet": {
+    "publishedAt": "2026-11-19T13:28:58Z",
+    "channelId": "UCsQnERFeOIko-57RSjpljRA",
+    "title": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6",
+    "description": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6\n\nEn esta guía de GTA VI te enseño la ubicación del helicóptero militar Hauners Cargobob, una aeronave de transporte pesado que puedes encontrar en la base militar Mile Zero Air Station. Descubre dónde está aparcado, cómo acceder al recinto y qué debes tener en cuenta para despegar antes de que te alcance el ejército.\n\n📍 UBICACIÓN DEL HAUNERS CARGOBOB\n\nEl helicóptero se encuentra en Mile Zero Air Station, la base militar situada en Goose Key, dentro del condado de Mariana, en el extremo suroeste del mapa de Leonida.\n\nBusca el Cargobob en la plataforma de estacionamiento junto a la pista de aterrizaje. No lo confundas con el Bottcher Buzzard, otro helicóptero militar que aparece en la zona de helipuertos.\n\n🚁 CÓMO CONSEGUIR EL HELICÓPTERO MILITAR\n\nPASO 1. VE A MILE ZERO AIR STATION\nDirígete a Goose Key y sigue las carreteras y puentes hasta llegar a la base militar.\n\nPASO 2. ENTRA EN LA BASE\nPuedes intentar cruzar el acceso principal o aprovechar el salto acrobático situado junto a la entrada sureste para superar la valla con un vehículo.\n\nPASO 3. BUSCA LA PLATAFORMA DE LA PISTA\nUna vez dentro, avanza hacia la zona de estacionamiento de aeronaves junto a la pista y los hangares.\n\nPASO 4. SUBE AL HAUNERS CARGOBOB\nLocaliza el helicóptero de transporte militar y acércate para ocupar el asiento del piloto.\n\nPASO 5. DESPEGA Y ABANDONA LA BASE\nEleva el Cargobob en cuanto puedas y aléjate de la zona militar. La entrada al recinto puede activar un nivel de búsqueda y provocar una respuesta armada.\n\n⚠️ CONSEJOS IMPORTANTES\n\nLa base está vigilada. Lleva un vehículo rápido para la entrada, evita detenerte a combatir y ten presente que el Cargobob es un helicóptero de carga, no el Buzzard de ataque.\n\n📋 CLASIFICACIÓN DEL VÍDEO\n\nJuego: GTA VI\nFormato del vídeo: Guía de ubicación\nTipo de vídeo: Localización de vehículo militar\nEtiqueta principal: Vehículos\nElemento principal: Hauners Cargobob\nZona: Mile Zero Air Station, Goose Key, condado de Mariana\nCantidad: 1 helicóptero\n\n🎥 Lista de reproducción completa de GTA VI:\n➡️ https://www.youtube.com/playlist?list=PLZCxXoZ74ttg\n\n🏆 Guía de trofeos, logros y roadmap 100% de GTA VI:\n➡️ https://guslok.com/gta-vi-guia-trofeos-roadmap/\n\nConsulta la sección de productos para encontrar la consola, accesorios, saldo o merchandising oficial, entre otros.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎮 OFERTAS Y APOYO AL CANAL\n\nAlgunos enlaces son de afiliado y ayudan al canal sin coste extra para ti.\n\n⭐ Hazte miembro del canal\n➡️ https://www.youtube.com/channel/UCsQnERFeOIko-57RSjpljRA/join\n\n🛒 Juegos, tarjetas de saldo y ofertas más baratas en Eneba\n➡️ https://www.eneba.com/es/?af_id=Guslok5&utm_medium=infl&utm_source=Guslok5\n\n📦 Cualquier producto en Amazon\n➡️ https://amzn.to/4a8xTso\n\n☕ Ko-Fi – Acceso a checklists 100% en Excel\n➡️ https://ko-fi.com/guslok\n\n💖 Patreon – Acceso a checklists 100% en Excel\n➡️ https://patreon.com/guslok\n\n━━━━━━━━━━━━━━━━━━━━\n\n💬 ¿TE HAN SERVIDO ESTAS GUÍAS?\n\n👍 Dale like\n🗨️ Comenta si te han ayudado\n🔔 Suscríbete y activa la campana\n📣 Compártelo con tus amigos\n\n━━━━━━━━━━━━━━━━━━━━\n\n🌐 COMUNIDAD GUSLOK\n\n🌐 Web oficial\n➡️ https://guslok.com\n\n💬 Discord\n➡️ https://discord.gg/QAMr6MUXUE\n\n🧭 Todos mis enlaces\n➡️ https://linktr.ee/guslok\n\n━━━━━━━━━━━━━━━━━━━━\n\n📺 Twitch\n➡️ https://www.twitch.tv/guslok\n\n📺 Kick\n➡️ https://kick.com/guslok\n\n📸 Instagram\n➡️ http://www.instagram.com/guslok.94\n\n🐦 X / Twitter\n➡️ https://x.com/Guslok94\n\n📧 Contacto\n➡️ guslokyt@gmail.com\n\n#HelicopteroMilitar #UbicacionGTAVI #GTA6Guia #HaunersCargobob #GTA6Helicopter #GUSLOK",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Guslok - Guías 100%",
+    "tags": [
+     "GTA VI",
+     "GTA 6",
+     "Helicóptero Militar",
+     "Helicoptero Militar GTA VI",
+     "Hauners Cargobob",
+     "Hauners Cargobob GTA 6",
+     "Cargobob Ubicación",
+     "GTA VI helicóptero",
+     "GTA 6 helicopter location",
+     "GTA VI helicoptero militar",
+     "Military Helicopter GTA 6",
+     "Hauners Cargobob Location",
+     "Mile Zero Air Station",
+     "Goose Key",
+     "Mariana County",
+     "Base Militar GTA VI",
+     "GTA VI base militar",
+     "GTA VI aviones y helicópteros",
+     "GTA VI vehículos militares",
+     "GTA 6 military base",
+     "GTA VI guía español",
+     "GUSLOK",
+     "gta 6 military base"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "es",
+    "localized": {
+     "title": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6",
+     "description": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6\n\nEn esta guía de GTA VI te enseño la ubicación del helicóptero militar Hauners Cargobob, una aeronave de transporte pesado que puedes encontrar en la base militar Mile Zero Air Station. Descubre dónde está aparcado, cómo acceder al recinto y qué debes tener en cuenta para despegar antes de que te alcance el ejército.\n\n📍 UBICACIÓN DEL HAUNERS CARGOBOB\n\nEl helicóptero se encuentra en Mile Zero Air Station, la base militar situada en Goose Key, dentro del condado de Mariana, en el extremo suroeste del mapa de Leonida.\n\nBusca el Cargobob en la plataforma de estacionamiento junto a la pista de aterrizaje. No lo confundas con el Bottcher Buzzard, otro helicóptero militar que aparece en la zona de helipuertos.\n\n🚁 CÓMO CONSEGUIR EL HELICÓPTERO MILITAR\n\nPASO 1. VE A MILE ZERO AIR STATION\nDirígete a Goose Key y sigue las carreteras y puentes hasta llegar a la base militar.\n\nPASO 2. ENTRA EN LA BASE\nPuedes intentar cruzar el acceso principal o aprovechar el salto acrobático situado junto a la entrada sureste para superar la valla con un vehículo.\n\nPASO 3. BUSCA LA PLATAFORMA DE LA PISTA\nUna vez dentro, avanza hacia la zona de estacionamiento de aeronaves junto a la pista y los hangares.\n\nPASO 4. SUBE AL HAUNERS CARGOBOB\nLocaliza el helicóptero de transporte militar y acércate para ocupar el asiento del piloto.\n\nPASO 5. DESPEGA Y ABANDONA LA BASE\nEleva el Cargobob en cuanto puedas y aléjate de la zona militar. La entrada al recinto puede activar un nivel de búsqueda y provocar una respuesta armada.\n\n⚠️ CONSEJOS IMPORTANTES\n\nLa base está vigilada. Lleva un vehículo rápido para la entrada, evita detenerte a combatir y ten presente que el Cargobob es un helicóptero de carga, no el Buzzard de ataque.\n\n📋 CLASIFICACIÓN DEL VÍDEO\n\nJuego: GTA VI\nFormato del vídeo: Guía de ubicación\nTipo de vídeo: Localización de vehículo militar\nEtiqueta principal: Vehículos\nElemento principal: Hauners Cargobob\nZona: Mile Zero Air Station, Goose Key, condado de Mariana\nCantidad: 1 helicóptero\n\n🎥 Lista de reproducción completa de GTA VI:\n➡️ https://www.youtube.com/playlist?list=PLZCxXoZ74ttg\n\n🏆 Guía de trofeos, logros y roadmap 100% de GTA VI:\n➡️ https://guslok.com/gta-vi-guia-trofeos-roadmap/\n\nConsulta la sección de productos para encontrar la consola, accesorios, saldo o merchandising oficial, entre otros.\n\n━━━━━━━━━━━━━━━━━━━━\n\n🎮 OFERTAS Y APOYO AL CANAL\n\nAlgunos enlaces son de afiliado y ayudan al canal sin coste extra para ti.\n\n⭐ Hazte miembro del canal\n➡️ https://www.youtube.com/channel/UCsQnERFeOIko-57RSjpljRA/join\n\n🛒 Juegos, tarjetas de saldo y ofertas más baratas en Eneba\n➡️ https://www.eneba.com/es/?af_id=Guslok5&utm_medium=infl&utm_source=Guslok5\n\n📦 Cualquier producto en Amazon\n➡️ https://amzn.to/4a8xTso\n\n☕ Ko-Fi – Acceso a checklists 100% en Excel\n➡️ https://ko-fi.com/guslok\n\n💖 Patreon – Acceso a checklists 100% en Excel\n➡️ https://patreon.com/guslok\n\n━━━━━━━━━━━━━━━━━━━━\n\n💬 ¿TE HAN SERVIDO ESTAS GUÍAS?\n\n👍 Dale like\n🗨️ Comenta si te han ayudado\n🔔 Suscríbete y activa la campana\n📣 Compártelo con tus amigos\n\n━━━━━━━━━━━━━━━━━━━━\n\n🌐 COMUNIDAD GUSLOK\n\n🌐 Web oficial\n➡️ https://guslok.com\n\n💬 Discord\n➡️ https://discord.gg/QAMr6MUXUE\n\n🧭 Todos mis enlaces\n➡️ https://linktr.ee/guslok\n\n━━━━━━━━━━━━━━━━━━━━\n\n📺 Twitch\n➡️ https://www.twitch.tv/guslok\n\n📺 Kick\n➡️ https://kick.com/guslok\n\n📸 Instagram\n➡️ http://www.instagram.com/guslok.94\n\n🐦 X / Twitter\n➡️ https://x.com/Guslok94\n\n📧 Contacto\n➡️ guslokyt@gmail.com\n\n#HelicopteroMilitar #UbicacionGTAVI #GTA6Guia #HaunersCargobob #GTA6Helicopter #GUSLOK"
+    },
+    "defaultAudioLanguage": "es"
+   },
+   "contentDetails": {
+    "duration": "PT1M33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "4csKMOY-bhVxNys6tlLeLi0kgW8",
+   "id": "uFEIWA_bXTI",
+   "snippet": {
+    "publishedAt": "2026-11-19T14:45:45Z",
+    "channelId": "UC11FHL61ZyG7-bPf7ZydLkg",
+    "title": "GTA 6 Helicopter + Seaplane Location Early Guide",
+    "description": "GTA IV Helicopter + Seaplane Location Early Guide - Grand Theft Auto 6\n\nGTA 6:\nhttps://www.youtube.com/playlist?list=PLYFQZsA-TVX4\n\nSpecial Thanks to the Patreon / Channel Membership Donors:\nValomek Phata, Vinkerdoodles, cptObbes, Poozlius, Tony Cruickshank, York Harris, Fabio, Andy Yang, Richard Downer, Petr VOLF, Raphael Bacmeister, Adnan Chowdhury, Marcell Juhász, Orodruin, David , Jeff Christoff, John de Largentaye, Justin Winchester, David Harkness, Phil Ross, John Scott, Broken Cans, Daniell Yancey, bigchewy321, JunkAnimeGRX\n---\nm a x , James Fleeting, Adnan Chowdhury, Felix D., Volodymyr Ihovin, Tucko McTuckerpants, SykotikCortana, Undefined Undefined, bigwizzle45, arnig, Will Brackman, Luke Norris, Thomas Chernicky, René Pedersen, Jose Resendiz, Vik Singh, Howsyer, Jamaican4ever, Nicholas Cheong, Marilyn Salyer\n---\nThanks and Credit to the awesome Reddit community who find out all these stuff. I'm only a presenter ;)\n\nSupport / Donate:\n\nPaypal: https://paypal.me/360GameTV\nPatreon: https://www.patreon.com/360gametv\nKofi: https://ko-fi.com/360gametv\nYoutube Channel Membership - https://www.youtube.com/360GameTV/join\nDiscord: https://discord.gg/GbeBESmquY\nAmazon Wishlist: https://www.amazon.de/hz/wishlist/ls/2HGV3D4T0R2E5\nSubreddit: https://www.reddit.com/r/360GameTV/\nTwitch: https://www.twitch.tv/360gametv\n\nSubscribe: http://www.youtube.com/subscription_center?add_user=360GameTV",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "360GameTV",
+    "tags": [
+     "Locations Guide",
+     "Collectibles",
+     "Grand Theft Auto 6",
+     "GTA6",
+     "GTA 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-US",
+    "localized": {
+     "title": "GTA 6 Helicopter + Seaplane Location Early Guide",
+     "description": "GTA IV Helicopter + Seaplane Location Early Guide - Grand Theft Auto 6\n\nGTA 6:\nhttps://www.youtube.com/playlist?list=PLYFQZsA-TVX4\n\nSpecial Thanks to the Patreon / Channel Membership Donors:\nValomek Phata, Vinkerdoodles, cptObbes, Poozlius, Tony Cruickshank, York Harris, Fabio, Andy Yang, Richard Downer, Petr VOLF, Raphael Bacmeister, Adnan Chowdhury, Marcell Juhász, Orodruin, David , Jeff Christoff, John de Largentaye, Justin Winchester, David Harkness, Phil Ross, John Scott, Broken Cans, Daniell Yancey, bigchewy321, JunkAnimeGRX\n---\nm a x , James Fleeting, Adnan Chowdhury, Felix D., Volodymyr Ihovin, Tucko McTuckerpants, SykotikCortana, Undefined Undefined, bigwizzle45, arnig, Will Brackman, Luke Norris, Thomas Chernicky, René Pedersen, Jose Resendiz, Vik Singh, Howsyer, Jamaican4ever, Nicholas Cheong, Marilyn Salyer\n---\nThanks and Credit to the awesome Reddit community who find out all these stuff. I'm only a presenter ;)\n\nSupport / Donate:\n\nPaypal: https://paypal.me/360GameTV\nPatreon: https://www.patreon.com/360gametv\nKofi: https://ko-fi.com/360gametv\nYoutube Channel Membership - https://www.youtube.com/360GameTV/join\nDiscord: https://discord.gg/GbeBESmquY\nAmazon Wishlist: https://www.amazon.de/hz/wishlist/ls/2HGV3D4T0R2E5\nSubreddit: https://www.reddit.com/r/360GameTV/\nTwitch: https://www.twitch.tv/360gametv\n\nSubscribe: http://www.youtube.com/subscription_center?add_user=360GameTV"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M8S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "TcKBNcBnyAvaQ_dTrJMtFYv8xgs",
+   "id": "LxmShGlW8B8",
+   "snippet": {
+    "publishedAt": "2026-11-20T12:00:24Z",
+    "channelId": "UCkbPVo1JMnPk_4_1Dsgf6RQ",
+    "title": "HELICOPTER LOCATION GTA 6 | Easy Guide #shorts #GTA6",
+    "description": "Found a helicopter in GTA 6? Here’s the location. Watch until the end to see exactly where to find it.\n\nSubscribe to ALPHA COLONEL for more GTA 6 gameplay and locations.\n\n#GTA6 #GTAVI #Rockstar #GTA6Helicopter #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "ALPHA COLONEL",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "GTA 6 helicopter",
+     "GTA 6 helicopter location",
+     "GTA 6 helicopter spawn",
+     "GTA 6 locations",
+     "GTA 6 gameplay",
+     "GTA 6 secrets",
+     "helicopter location GTA 6",
+     "GTA 6 guide",
+     "gaming shorts",
+     "YouTube Shorts",
+     "ALPHA COLONEL",
+     "GTA 6 plane"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "HELICOPTER LOCATION GTA 6 | Easy Guide #shorts #GTA6",
+     "description": "Found a helicopter in GTA 6? Here’s the location. Watch until the end to see exactly where to find it.\n\nSubscribe to ALPHA COLONEL for more GTA 6 gameplay and locations.\n\n#GTA6 #GTAVI #Rockstar #GTA6Helicopter #Shorts"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "iutk8ag1xz88UlQx4j8hiZPApY0",
+   "id": "MbcnTh_plhY",
+   "snippet": {
+    "publishedAt": "2026-11-19T13:16:12Z",
+    "channelId": "UCSySWBSPjfiWxNxJOqtG7wg",
+    "title": "How to get a HELICOPTER Early in GTA 6!",
+    "description": "Want to get a HELICOPTER early in GTA 6?\n\nIn this quick guide, I'll show you how to find and get your hands on a helicopter early in the game so you can take to the skies and explore Vice City! \n\n#GTA6 #GTAVI #GTA6Helicopter #GTA6Secrets #Shorts\n\nSubscribe for more GTA 6 secrets, hidden weapons, tips, tricks and discoveries!\n\n❤️Become a Member to support the channel https://www.youtube.com/channel/UCSySWBSPjfiWxNxJOqtG7wg/join\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬\n👉SOCIAL MEDIA LINKS👈\n📲 Twitter: https://twitter.com/megandmoshow/\n📸 Instagram: https://www.instagram.com/megandmoshow/\n▬▬▬▬▬▬▬▬▬▬▬▬▬",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "The Meg and Mo Show",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "GTA 6 money",
+     "GTA 6 easy money",
+     "GTA 6 $10000",
+     "GTA 6 10000 dollars",
+     "GTA 6 fast money",
+     "GTA 6 money guide",
+     "GTA 6 money locations",
+     "GTA 6 early game money",
+     "GTA 6 how to make money",
+     "GTA 6 tips and tricks",
+     "GTA 6 secrets",
+     "GTA 6 beginners guide",
+     "GTA 6 gameplay",
+     "GTA 6 guide",
+     "GTA 6 hidden money",
+     "GTA 6 money making",
+     "GTA 6 shorts",
+     "Grand Theft Auto 6",
+     "Vice City",
+     "Mega Squad Gaming"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to get a HELICOPTER Early in GTA 6!",
+     "description": "Want to get a HELICOPTER early in GTA 6?\n\nIn this quick guide, I'll show you how to find and get your hands on a helicopter early in the game so you can take to the skies and explore Vice City! \n\n#GTA6 #GTAVI #GTA6Helicopter #GTA6Secrets #Shorts\n\nSubscribe for more GTA 6 secrets, hidden weapons, tips, tricks and discoveries!\n\n❤️Become a Member to support the channel https://www.youtube.com/channel/UCSySWBSPjfiWxNxJOqtG7wg/join\n\n▬▬▬▬▬▬▬▬▬▬▬▬▬\n👉SOCIAL MEDIA LINKS👈\n📲 Twitter: https://twitter.com/megandmoshow/\n📸 Instagram: https://www.instagram.com/megandmoshow/\n▬▬▬▬▬▬▬▬▬▬▬▬▬"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT55S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

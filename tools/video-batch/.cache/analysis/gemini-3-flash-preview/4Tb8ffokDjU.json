@@ -1,0 +1,46 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Vamos"
+  ],
+  "shows_map": true,
+  "area": "Grayson",
+  "landmarks": [
+   "San Malo Bay",
+   "Rockledge Rd",
+   "Moreau",
+   "Highway 45",
+   "Highway 73",
+   "Amigas billboard",
+   "Lennies sign"
+  ],
+  "location_desc": "The car is inside a locked garage at a house decorated with numerous stop signs in Grayson.",
+  "map_position": "north-west, near the coast",
+  "how_to_get": "Find the code 2727 inside the house and enter it into the keypad next to the garage door.",
+  "location_ko": "Grayson에 있는 수많은 정지 표지판으로 장식된 집의 잠긴 차고 안에 있습니다.",
+  "how_to_get_ko": "집 안에서 코드 2727을 찾아 차고 문 옆의 키패드에 입력하세요.",
+  "evidence": "The map at 0:08 clearly shows the location in Grayson with the text 'Declasse Vamos'. The narrator explains the process and shows the keypad entry at 1:48.",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 15047,
+  "candidatesTokenCount": 322,
+  "totalTokenCount": 15762,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 14931
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 393,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

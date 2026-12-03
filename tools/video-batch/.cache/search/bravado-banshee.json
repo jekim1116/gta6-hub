@@ -1,0 +1,472 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "rgz65tioIxmW66ivhya1Thv5UAc",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 50839,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PlisNEeO4YFqQ3LmZMuu01tbMS4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yEyw8K459iw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T16:00:09Z",
+    "channelId": "UC9tQ4xnyIP4jK6wcv9JE1hg",
+    "title": "How To STEAL BRAVADO BANSHEE In GTA 6! (Location &amp; Full Guide)",
+    "description": "How To STEAL BRAVADO BANSHEE In GTA 6! (Location & Full Guide) This video will give you a rundown of how to record your ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yEyw8K459iw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yEyw8K459iw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yEyw8K459iw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yEyw8K459iw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yEyw8K459iw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NoobBlox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T16:00:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Ws9Njlm1rrpRJfjuw-9JCE6_guM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "R8rGD3YIY80"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T22:00:05Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Bravado Banshee Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Where to find the Bravado Banshee for Randy in GTA 6 - Randy's Wish List / Randy's cars: the Banshee is a guaranteed spawn ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/R8rGD3YIY80/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T22:00:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IJP0hZ67EREIsafwd_uZjKJjA40",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_3HEth1ZsJM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T16:49:58Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Bravado Banshee Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Bravado Banshee Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location of the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/_3HEth1ZsJM/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T16:49:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4mWSGrf5HGSdU-8QORg0YFDx9BE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "R6MCesiLJv0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T22:00:05Z",
+    "channelId": "UCZojkqUeuaZyAQc8KaBNrJw",
+    "title": "GTA 6 - Capital Offense (Banshee Car Location) Achievement/Trophy Guide",
+    "description": "GTA 6 (Grand Theft Auto VI) - Capital Offense (Bravado Banshee Car Location) Achievement/Trophy Guide - Smash your way out ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/R6MCesiLJv0/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Maka91Productions",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T22:00:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tQHMbqgm9DAa0MVNLqGTLCdPNTE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "sXFo0Bg-q78"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T17:30:26Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Bravado Banshee Location Guide, How to Get Bravado Banshee For Randy Undamaged Bonus Money",
+    "description": "In this GTA 6 Bravado Banshee Location Guide, I'll show you where to find the Bravado Banshee and how to get it to Randy ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/sXFo0Bg-q78/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/sXFo0Bg-q78/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/sXFo0Bg-q78/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/sXFo0Bg-q78/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/sXFo0Bg-q78/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T17:30:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SiXqOA8MU0ATsoOelkmCKP788oA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "czGWqDG67-E"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T19:20:22Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a  Bravado Banshee  (Location) | randy&#39;s wishlist",
+    "description": "where to find Bravado Banshe Gta 6 location steal a Bravado Bansheand sell it to randy Bravado Banshe drop location ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/czGWqDG67-E/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T19:20:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_Rc_AjiyojIDclY46Uv5bjXNXWg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HaPuYwM-LWs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T14:54:45Z",
+    "channelId": "UCPnPgDPqs4eBTTbcPI0q_FQ",
+    "title": "Where to Find The Bravado Banshee Supercar in GTA 6—Randy’s Wishlist Car Locations",
+    "description": "Looking to complete Randy's wishlist for supercars? In this guide, we'll show you where to find the Bravado Banshee in GTA 6, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HaPuYwM-LWs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HaPuYwM-LWs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HaPuYwM-LWs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HaPuYwM-LWs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HaPuYwM-LWs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Insider Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T14:54:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yXd7bx6gQsIkoH3yi0Zo7NLZjL0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "aL3BSMeogas"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T17:09:43Z",
+    "channelId": "UCX2tHrgdOPDtQRidMS946Fw",
+    "title": "GTA 6 Capital Offense Trophy Guide - Banshee Location!",
+    "description": "GTA 6 Trophy Guide. You can acquire Retail Therapy by Smashing your way out of a vehicle showroom in classic style. This GTA ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/aL3BSMeogas/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/aL3BSMeogas/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/aL3BSMeogas/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/aL3BSMeogas/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/aL3BSMeogas/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PS5Trophies",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T17:09:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BF_ri_MPT01FxOu3Wfz3-t-TSWI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "oJUr9t7Zr1Y"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T17:59:45Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Driveshaft Banshee (Bravado Banshee) Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Driveshaft Banshee (Bravado Banshee) – Vehicle Location Guide Looking for the Driveshaft Banshee (Bravado ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/oJUr9t7Zr1Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/oJUr9t7Zr1Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/oJUr9t7Zr1Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/oJUr9t7Zr1Y/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/oJUr9t7Zr1Y/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T17:59:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6LE2h1JnZBzt0MBquWMZYNjEWlM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Tmx7QA8xfbk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T03:32:57Z",
+    "channelId": "UCiNPQXWUDC84yVbVEBryjAg",
+    "title": "GTA 6 Banshee Location (Dodge Viper, No Cops) #gta6 #shorts",
+    "description": "GTA 6 Banshee location: where to find the Bravado Banshee in GTA 6, the Dodge Viper look-alike in blue with a white racing ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Tmx7QA8xfbk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Tmx7QA8xfbk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Tmx7QA8xfbk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Tmx7QA8xfbk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Tmx7QA8xfbk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Off Radar Six",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T03:32:57Z"
+   }
+  }
+ ]
+}

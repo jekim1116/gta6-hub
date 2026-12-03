@@ -1,0 +1,47 @@
+{
+ "clip": [
+  2,
+  9
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 4.5,
+  "marker": [
+   535,
+   339
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     438,
+     551
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     383,
+     289
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2135,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 2270,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

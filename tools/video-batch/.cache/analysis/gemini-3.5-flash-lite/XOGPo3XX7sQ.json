@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Gauntlet Hellfire"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Balsero",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The Gauntlet Hellfire is parked outside the Leonida Auto World building in Balsero.",
+  "map_position": "west-central Vice City area, near Balsero",
+  "how_to_get": "Save and load until the car shows up, then deliver it to the garage.",
+  "location_ko": "Gauntlet Hellfire는 Balsero에 위치한 Leonida Auto World 건물 바깥 주차장에 있습니다.",
+  "how_to_get_ko": "차량이 나타날 때까지 저장과 불러오기를 반복한 후 차고로 전달하세요.",
+  "evidence": "Map shown at 00:58, gameplay showing the car and Leonida Auto World exterior at 02:07-02:16, garage delivery at 02:30-02:43.",
+  "confidence": 1,
+  "map_scene_s": 58
+ },
+ "usage": {
+  "promptTokenCount": 16217,
+  "candidatesTokenCount": 292,
+  "totalTokenCount": 16509,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 16101
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

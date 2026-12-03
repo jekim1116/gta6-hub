@@ -1,0 +1,821 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "hgpM0s5ehElGqt2n9z8vqvPtXUY",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "3FImCYaPH1HeLE8vMK-94zEoESw",
+   "id": "ajTwtnZQNOk",
+   "snippet": {
+    "publishedAt": "2026-11-23T12:44:06Z",
+    "channelId": "UC5DYQVrgAgbCshxMeGqeuDA",
+    "title": "How to Get the Custom Blue Zorrusso in GTA 6 😮",
+    "description": "Looking for the custom Granforma Zorrusso in GTA 6? This Short shows how to find and get it.\n\n#gta6 #gta6cars #gta6guide",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "HELLOO",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "Grand Theft Auto 6",
+     "Granforma Zorrusso",
+     "GTA 6 custom Zorrusso",
+     "GTA 6 Zorrusso location",
+     "GTA 6 supercar",
+     "gta6 shorts",
+     "gta6 guide",
+     "gta6 tips"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Get the Custom Blue Zorrusso in GTA 6 😮",
+     "description": "Looking for the custom Granforma Zorrusso in GTA 6? This Short shows how to find and get it.\n\n#gta6 #gta6cars #gta6guide"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "EOaS8hz6A3ICi3YAgSuMZJ6u6ws",
+   "id": "0W6zWVpx0mc",
+   "snippet": {
+    "publishedAt": "2026-11-23T09:52:24Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+    "description": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough\n\n🖥️ GTA 6 // ALL GUIDES PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLHKGdZCBcSi8\n\n🧾 GTA 6 // ALL MISSIONS PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLFyJ-KhinnjI\n\n🚗 GTA 6 // VEHICLE LOCATIONS\nhttps://www.youtube.com/playlist?list=PLYgijQtWz2kY\n\n───────────────────\n\n💵SUPPORT:\nhttps://ko-fi.com/trophytom\n\n👍WRITTEN GUIDES:\nhttps://www.trophy-tom.com/\n\n───────────────────\n\n💚 THANKS FOR THE LOVE AND SUPPORT - TROPHY TOM 💚",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "tags": [
+     "platin",
+     "platinum",
+     "trophy",
+     "gameplay",
+     "guide",
+     "walkthrough",
+     "how to",
+     "puzzle",
+     "level",
+     "solution",
+     "achievement",
+     "unlock",
+     "trophy tom",
+     "100%",
+     "gta 6",
+     "gta vi",
+     "grand theft auto 6",
+     "grand theft auto",
+     "mission walkthrough",
+     "Steal the Zorrusso for Randy"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+     "description": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough\n\n🖥️ GTA 6 // ALL GUIDES PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLHKGdZCBcSi8\n\n🧾 GTA 6 // ALL MISSIONS PLAYLIST:\nhttps://www.youtube.com/playlist?list=PLFyJ-KhinnjI\n\n🚗 GTA 6 // VEHICLE LOCATIONS\nhttps://www.youtube.com/playlist?list=PLYgijQtWz2kY\n\n───────────────────\n\n💵SUPPORT:\nhttps://ko-fi.com/trophytom\n\n👍WRITTEN GUIDES:\nhttps://www.trophy-tom.com/\n\n───────────────────\n\n💚 THANKS FOR THE LOVE AND SUPPORT - TROPHY TOM 💚"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT2M15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "esbdo9MSGBENRU6ZsLw51ZWEU44",
+   "id": "UaCZI_kTdT0",
+   "snippet": {
+    "publishedAt": "2026-11-22T20:02:01Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location",
+    "description": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location. This guide shows exactly how to find Granforma Tsunami Zorrusso Location in Grand Theft Auto 6.\nGrand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games.\nTsunami Zorrusso requires a key cloner - unlocks in chapter 3 Clonin' Keys, Makin' GS mission\n\nAll Unique Car / Vehicle Locations playlist: https://www.youtube.com/playlist?list=PLQ0djQAZMrn0\n\n#GTA6 #Guide",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "tags": [
+     "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location",
+     "Granforma Tsunami Zorrusso Location",
+     "Tsunami Zorrusso"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location",
+     "description": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location. This guide shows exactly how to find Granforma Tsunami Zorrusso Location in Grand Theft Auto 6.\nGrand Theft Auto VI is a 2026 action-adventure game developed and published by Rockstar Games.\nTsunami Zorrusso requires a key cloner - unlocks in chapter 3 Clonin' Keys, Makin' GS mission\n\nAll Unique Car / Vehicle Locations playlist: https://www.youtube.com/playlist?list=PLQ0djQAZMrn0\n\n#GTA6 #Guide"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "ZslxHiz1m5pbbmN9C5JCdLTxRp4",
+   "id": "cQOekL3fTX4",
+   "snippet": {
+    "publishedAt": "2026-11-20T17:02:10Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "gta 6 - how to search the area for the zorrusso (zurrusso location) | steal the zorrusso for randy",
+    "description": "how to search the area for the zorrusso gta 6 zurrusso location \nSTEAL THE ZORRUSSO FOR RANDY\nRandy wants a Granforma Zorrusso for his export list. There's often one parked at Hathaway Apartments in Ocean Beach. Randy will give you access to a key cloner once you're there.\n\nsteal the zorrusso for randy",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "tags": [
+     "how to search the area for the zorrusso",
+     "where to search the area for the zorrusso",
+     "search the area for the zorrusso",
+     "gta",
+     "gta6",
+     "gta 6",
+     "zurrusso location",
+     "where to find zorrusso",
+     "how to find zorrusso",
+     "zorrusso location",
+     "Randy wants a Granforma Zorrusso for his export list",
+     "spawn location",
+     "location",
+     "guide",
+     "waljthroug h",
+     "walkthrough",
+     "how to complete",
+     "steal the zorrusso for randy"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "gta 6 - how to search the area for the zorrusso (zurrusso location) | steal the zorrusso for randy",
+     "description": "how to search the area for the zorrusso gta 6 zurrusso location \nSTEAL THE ZORRUSSO FOR RANDY\nRandy wants a Granforma Zorrusso for his export list. There's often one parked at Hathaway Apartments in Ocean Beach. Randy will give you access to a key cloner once you're there.\n\nsteal the zorrusso for randy"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "kqLLuxZn2iZYdMwrQWuwXRw6MrI",
+   "id": "s1p2VRrR0ek",
+   "snippet": {
+    "publishedAt": "2026-11-21T04:32:33Z",
+    "channelId": "UCOfZgO0qtibRDAWAw-7z_Jg",
+    "title": "GTA 6 - Granforma Tsunami Zorrusso Location (Standout Car)",
+    "description": "Where to find the Granforma Tsunami Zorrusso Standout Car in GTA 6 (Grand Theft Auto 6) on the Playstation 5.\n\nTo steal this car you will need the Key Cloner which you get automatically during Chapter 3 of the Main Story.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Gamer Guru",
+    "tags": [
+     "gta 6 granforma tsunami zorrusso location",
+     "gta 6 granforma tsunami zorrusso",
+     "how to get the granforma tsunami zorrusso in gta 6",
+     "granforma tsunami zorrusso location",
+     "granforma tsunami zorrusso",
+     "gta 6 hidden car",
+     "gta 6 early cars",
+     "gta 6 best cars",
+     "gta 6 car locations",
+     "secret car locations in gta 6",
+     "granforma tsunami zorrusso location in gta 6",
+     "grand theft auto 6 granforma tsunami zorrusso",
+     "grand theft auto 6",
+     "gta 6",
+     "where to find the granforma tsunami zorrusso"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Granforma Tsunami Zorrusso Location (Standout Car)",
+     "description": "Where to find the Granforma Tsunami Zorrusso Standout Car in GTA 6 (Grand Theft Auto 6) on the Playstation 5.\n\nTo steal this car you will need the Key Cloner which you get automatically during Chapter 3 of the Main Story."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M17S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Aj4XEQeWHUok3Vu33IPEEmcGFlE",
+   "id": "P80lmleaFac",
+   "snippet": {
+    "publishedAt": "2026-11-25T21:00:15Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – GRANFORMA ZORRUSSO LOCATION! 🚗 How to Find This Supercar!",
+    "description": "Looking for the GRANFORMA ZORRUSSO in GTA 6? 🚗🔥 In this video, we'll show you where to find this incredible supercar in Grand Theft Auto VI!\n\nDiscover the Granforma Zorrusso and explore its location in GTA 6. If you're hunting for rare supercars, exotic vehicles, luxury rides, and hidden car locations across Vice City and Leonida, this GTA 6 vehicle location guide is for you!\n\n🔥 IN THIS VIDEO:\n\nGranforma Zorrusso Location\nHow to Find the Granforma Zorrusso\nGTA 6 Supercar Location Guide\nZorrusso Vehicle Showcase\nRare & Exotic GTA 6 Cars\nGTA 6 Supercar Hunting\nGrand Theft Auto VI Vehicle Exploration\n🎮 Game: Grand Theft Auto VI (GTA 6)\n🚗 Vehicle: Granforma Zorrusso\n📍 Content: Supercar Location Guide\n\nWould you add the Granforma Zorrusso to your GTA 6 supercar collection? Let us know in the comments!\n\n👍 LIKE the video\n💬 COMMENT your favorite GTA 6 supercar\n🔔 SUBSCRIBE for more GTA 6 rare cars, exotic supercars, hidden vehicle locations, secret vehicles, and exclusive gameplay!\n\n#GTA6 #GranformaZorrusso #Zorrusso #GTA6Supercars #GTA6Cars #GTA6Vehicles #GTA6Location #GrandTheftAuto6 #GTA6Guide #ViceCity",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "tags": [
+     "gta 6 granforma zorrusso",
+     "gta 6 zorrusso location",
+     "granforma zorrusso gta 6",
+     "gta 6 granforma",
+     "gta 6 supercar location",
+     "gta 6 rare supercars",
+     "gta 6 supercar locations",
+     "gta 6 hidden supercars",
+     "gta 6 rare vehicles",
+     "gta 6 hidden vehicles",
+     "gta 6 secret vehicles",
+     "gta 6 car locations",
+     "gta 6 vehicle locations",
+     "gta 6 granforma cars",
+     "gta 6 sports cars",
+     "gta 6 how to find zorrusso",
+     "gta 6 vehicle guide",
+     "gta 6 car collection",
+     "gta 6 free cars",
+     "gta 6 walkthrough",
+     "grand theft auto 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 – GRANFORMA ZORRUSSO LOCATION! 🚗 How to Find This Supercar!",
+     "description": "Looking for the GRANFORMA ZORRUSSO in GTA 6? 🚗🔥 In this video, we'll show you where to find this incredible supercar in Grand Theft Auto VI!\n\nDiscover the Granforma Zorrusso and explore its location in GTA 6. If you're hunting for rare supercars, exotic vehicles, luxury rides, and hidden car locations across Vice City and Leonida, this GTA 6 vehicle location guide is for you!\n\n🔥 IN THIS VIDEO:\n\nGranforma Zorrusso Location\nHow to Find the Granforma Zorrusso\nGTA 6 Supercar Location Guide\nZorrusso Vehicle Showcase\nRare & Exotic GTA 6 Cars\nGTA 6 Supercar Hunting\nGrand Theft Auto VI Vehicle Exploration\n🎮 Game: Grand Theft Auto VI (GTA 6)\n🚗 Vehicle: Granforma Zorrusso\n📍 Content: Supercar Location Guide\n\nWould you add the Granforma Zorrusso to your GTA 6 supercar collection? Let us know in the comments!\n\n👍 LIKE the video\n💬 COMMENT your favorite GTA 6 supercar\n🔔 SUBSCRIBE for more GTA 6 rare cars, exotic supercars, hidden vehicle locations, secret vehicles, and exclusive gameplay!\n\n#GTA6 #GranformaZorrusso #Zorrusso #GTA6Supercars #GTA6Cars #GTA6Vehicles #GTA6Location #GrandTheftAuto6 #GTA6Guide #ViceCity"
+    },
+    "defaultAudioLanguage": "zxx"
+   },
+   "contentDetails": {
+    "duration": "PT1M12S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "RUKW3tX1gHHR9HMrWaFUlAfcsyA",
+   "id": "JcrnMRhuoOw",
+   "snippet": {
+    "publishedAt": "2026-11-28T12:16:12Z",
+    "channelId": "UCoXOZjdjFDi4_6KHQFUJ08Q",
+    "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+    "description": "Want to steal the Pegassi Zorrusso for Randy in GTA 6? In this video, I'll show you the complete step-by-step walkthrough to find and steal the Zorrusso supercar and complete Randy's mission!\n\nFollow this full GTA 6 gameplay guide to discover the Zorrusso's location, learn how to steal this rare supercar, and successfully complete Randy's car-stealing mission.\n\nIn this video, you'll learn:\n\nWhere to find the Pegassi Zorrusso in GTA 6\n\nHow to steal the Zorrusso for Randy\n\nHow to complete Randy's mission\n\nFull walkthrough with easy-to-follow gameplay\n\nIf you're looking for the GTA 6 Zorrusso location or want to complete Randy's mission, this guide will help you follow along and get the job done.\n\nEnjoying the video? Don't forget to LIKE, COMMENT, and SUBSCRIBE for more GTA 6 gameplay, mission guides, rare car locations, and exciting walkthroughs!\n\n🔔 Turn on notifications so you never miss a new GTA 6 guide.\n\n#GTA6 #GTA6Walkthrough #GTA6Gameplay #Zorrusso #GTA6Cars\n\nDisclaimer: This video is intended for entertainment and educational purposes. Gameplay footage is used to demonstrate in-game mechanics and mission completion.\n\nCopyright Disclaimer: All GTA 6 gameplay, characters, vehicles, and related assets belong to their respective copyright holders. This video is not affiliated with or endorsed by Rockstar Games.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "OP GAME GUIDES",
+    "tags": [
+     "Op Game Guides",
+     "Opgameguides",
+     "GTA 6",
+     "GTA 6 Zorrusso",
+     "GTA 6 Zorrusso location",
+     "GTA 6 steal Zorrusso",
+     "GTA 6 steal the Zorrusso for Randy",
+     "GTA 6 Randy mission",
+     "GTA 6 Randy car mission",
+     "GTA 6 full walkthrough",
+     "GTA 6 mission walkthrough",
+     "GTA 6 gameplay",
+     "GTA 6 car stealing mission",
+     "GTA 6 rare cars",
+     "GTA 6 supercars",
+     "Pegassi Zorrusso GTA 6",
+     "Zorrusso GTA 6 location",
+     "GTA 6 guide",
+     "GTA 6 tips and tricks",
+     "GTA 6 story mode",
+     "GTA 6 car location",
+     "GTA 6 walkthrough guide"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+     "description": "Want to steal the Pegassi Zorrusso for Randy in GTA 6? In this video, I'll show you the complete step-by-step walkthrough to find and steal the Zorrusso supercar and complete Randy's mission!\n\nFollow this full GTA 6 gameplay guide to discover the Zorrusso's location, learn how to steal this rare supercar, and successfully complete Randy's car-stealing mission.\n\nIn this video, you'll learn:\n\nWhere to find the Pegassi Zorrusso in GTA 6\n\nHow to steal the Zorrusso for Randy\n\nHow to complete Randy's mission\n\nFull walkthrough with easy-to-follow gameplay\n\nIf you're looking for the GTA 6 Zorrusso location or want to complete Randy's mission, this guide will help you follow along and get the job done.\n\nEnjoying the video? Don't forget to LIKE, COMMENT, and SUBSCRIBE for more GTA 6 gameplay, mission guides, rare car locations, and exciting walkthroughs!\n\n🔔 Turn on notifications so you never miss a new GTA 6 guide.\n\n#GTA6 #GTA6Walkthrough #GTA6Gameplay #Zorrusso #GTA6Cars\n\nDisclaimer: This video is intended for entertainment and educational purposes. Gameplay footage is used to demonstrate in-game mechanics and mission completion.\n\nCopyright Disclaimer: All GTA 6 gameplay, characters, vehicles, and related assets belong to their respective copyright holders. This video is not affiliated with or endorsed by Rockstar Games."
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT1M39S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "uC4a6B3n9IkW-hUOk_8cqM3UqtU",
+   "id": "ZpJex9yK-4o",
+   "snippet": {
+    "publishedAt": "2026-11-20T18:45:25Z",
+    "channelId": "UCXoglpo-gSKjqoU4YI6nkPw",
+    "title": "Grand Theft Auto VI: How To Find The Zorrusso",
+    "description": "It is pretty easy to find but some may drive out of the garage to look for it when it's parking lot at the back #grandtheftautovi",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Golden Touch Gaming",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Grand Theft Auto VI: How To Find The Zorrusso",
+     "description": "It is pretty easy to find but some may drive out of the garage to look for it when it's parking lot at the back #grandtheftautovi"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "x8Z1jAhnOiuxqMfdJIuELG1h8GY",
+   "id": "5hwaaydoQtI",
+   "snippet": {
+    "publishedAt": "2026-11-22T20:59:36Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND ZORRUSSO FOR RANDY in GTA 6 (HATHAWAY APARTMENTS LOCATION)",
+    "description": "Learn how to find the Zorrusso for Randy in GTA 6 at the Hathaway Apartments. This guide covers the Zorrusso location, where to search around the apartment complex and how to obtain the supercar to complete Randy's vehicle collection objective in Grand Theft Auto 6.\n\nRustbrook: https://store.steampowered.com/app/5193290/Rustbrook/?utm_source=youtube&utm_medium=simdex\n\n\nThis channel focuses on clear and practical guides for GTA 6, made for players who want to understand the game without guessing or wasting time. New tutorials cover cars, jobs, mechanics, and systems that are easy to miss or confusing at first. If there is anything in GTA 6 you want explained, leave a comment and suggest a topic. Player feedback directly shapes future guides, so your ideas and questions are always welcome.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "tags": [
+     "simdex",
+     "gta 6",
+     "gta vi",
+     "gta 6 zorrusso",
+     "gta 6 randy",
+     "gta 6 hathaway apartments",
+     "how to find zorrusso gta 6",
+     "gta 6 zorrusso location",
+     "gta 6 randy cars",
+     "gta 6 hathaway apartments location",
+     "gta 6 pegassi zorrusso",
+     "gta 6 randy mission",
+     "gta 6 supercar location",
+     "gta 6 find zorrusso",
+     "gta 6 vehicle locations",
+     "gta 6 randy car collection",
+     "gta 6 car locations",
+     "gta 6 zorrusso guide",
+     "gta 6 vehicle guide"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "HOW TO FIND ZORRUSSO FOR RANDY in GTA 6 (HATHAWAY APARTMENTS LOCATION)",
+     "description": "Learn how to find the Zorrusso for Randy in GTA 6 at the Hathaway Apartments. This guide covers the Zorrusso location, where to search around the apartment complex and how to obtain the supercar to complete Randy's vehicle collection objective in Grand Theft Auto 6.\n\nRustbrook: https://store.steampowered.com/app/5193290/Rustbrook/?utm_source=youtube&utm_medium=simdex\n\n\nThis channel focuses on clear and practical guides for GTA 6, made for players who want to understand the game without guessing or wasting time. New tutorials cover cars, jobs, mechanics, and systems that are easy to miss or confusing at first. If there is anything in GTA 6 you want explained, leave a comment and suggest a topic. Player feedback directly shapes future guides, so your ideas and questions are always welcome."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "2IeLkDaI0CV7NT0qeA-qAhOHQmY",
+   "id": "fyAhtznytqw",
+   "snippet": {
+    "publishedAt": "2026-11-22T00:30:21Z",
+    "channelId": "UCOZGp6iLblq-lgydrASCUfQ",
+    "title": "Where to Find the Tsunami Zorrusso in GTA 6",
+    "description": "Head to the mansion on the south side of Peacock Estates. Once you’re past the front gate, follow the driveway and check the garage on your left. The blue supercar inside is the Granforma Tsunami Zorrusso.\n\nBring a Key Cloner. This two-seater has an alarm and an advanced tracker. Its listed sale value is $23,375. Registering it costs $87,400. Would you take the cash or keep the car?\n\nSubscribe to RagyRush for the next GTA 6 vehicle find.\n\n#GTA6 #GTA6Vehicles #Zorrusso #RagyRush\n\nTrophy Tom\nhttps://www.youtube.com/watch?v=0CG5neHGsYE",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ragy44",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Where to Find the Tsunami Zorrusso in GTA 6",
+     "description": "Head to the mansion on the south side of Peacock Estates. Once you’re past the front gate, follow the driveway and check the garage on your left. The blue supercar inside is the Granforma Tsunami Zorrusso.\n\nBring a Key Cloner. This two-seater has an alarm and an advanced tracker. Its listed sale value is $23,375. Registering it costs $87,400. Would you take the cash or keep the car?\n\nSubscribe to RagyRush for the next GTA 6 vehicle find.\n\n#GTA6 #GTA6Vehicles #Zorrusso #RagyRush\n\nTrophy Tom\nhttps://www.youtube.com/watch?v=0CG5neHGsYE"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

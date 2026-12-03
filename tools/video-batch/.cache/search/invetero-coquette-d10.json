@@ -1,0 +1,467 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "BLw7K7d5cdeUYnS7KowcEwRKMOw",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 435,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "m-WmjLp3KaO4NvaRHY-vNzvpTYg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rEymMfnZbLQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T03:00:29Z",
+    "channelId": "UCWdCOEFAsnzUJQgQOw3vu5Q",
+    "title": "How To Locate &amp; Steal The Coquette D10 In GTA 6 - Tutorial",
+    "description": "Learn how to locate and steal the coquette d10 in gta 6 in this video. For more videos like this then please leave a like.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/rEymMfnZbLQ/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuideRealm",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T03:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TdGW0y0xCntKCVQ3L0wLXH-m4rY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "YNJ63aLXXcQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T15:30:02Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – INVETERO COQUETTE D10 LOCATION! 🚗 How to Find the SECRET Graffiti Car!",
+    "description": "Discover how to get the SECRET INVETERO COQUETTE D10 in GTA 6 and find another stunning graffiti-style sports car in Grand ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/YNJ63aLXXcQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/YNJ63aLXXcQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/YNJ63aLXXcQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/YNJ63aLXXcQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/YNJ63aLXXcQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T15:30:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aJtiwDASluvoVOQu2_0sKuiuKA4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ye7p76oKrP0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T22:12:51Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Invetero Coquette D10 Location 🚗 | Vehicle Location Guide",
+    "description": "GTA 6 – Invetero Coquette D10 Location | Vehicle Location Guide Want to know where to find the Invetero Coquette D10 in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ye7p76oKrP0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ye7p76oKrP0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ye7p76oKrP0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ye7p76oKrP0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ye7p76oKrP0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T22:12:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6E8yhTq2PAApXsoAq7qeNMxe9D0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QSGbzxm-Xvw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T12:48:54Z",
+    "channelId": "UCCqxVWn52uutZnEDlYdKJlQ",
+    "title": "Where to Find the Invetero Coquette D10 in GTA 6 (Location Guide)",
+    "description": "In this video, I'll show you where to find the Invetero Coquette D10 in GTA 6. Follow this location guide to find this stunning sports ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QSGbzxm-Xvw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QSGbzxm-Xvw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QSGbzxm-Xvw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QSGbzxm-Xvw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QSGbzxm-Xvw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "TyphoonX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T12:48:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pIPFLsPyIAFGE_J2m0dgZVKjrRU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9g-QUF3wKm4"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T03:00:16Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Invetero Coquette D10 Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Randy coquette d10 in GTA 6 - where to find Coquette D10 for Randy's Wish List: the Invetero Coquette D10 is parked on the dock ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/9g-QUF3wKm4/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T03:00:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wSj8wLFrUnvJcuRadBmjfN6VqbE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "DeRS82aC9Io"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-03T01:54:12Z",
+    "channelId": "UCsIR0EwVY2FcjecvxdVCjGA",
+    "title": "How to FIND the Coquette D10 in GTA6! (Exact Location)",
+    "description": "Invetero Coquette D10 Location GTA VI This heatmap shows where the Invetero Coquette D10 spawns in GTA 6: the brighter the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DeRS82aC9Io/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DeRS82aC9Io/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DeRS82aC9Io/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DeRS82aC9Io/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DeRS82aC9Io/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Chill Will Arcade",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-03T01:54:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "jX8kvh8RIvvqKnWToqAeCEDUu4k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lUUCk6IC5Qc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T12:35:14Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 –  Invetero Coquette D10 Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Invetero Coquette D10 Location – Vehicle Location Guide Looking for the Invetero Coquette D10 Location in GTA VI?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lUUCk6IC5Qc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lUUCk6IC5Qc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lUUCk6IC5Qc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lUUCk6IC5Qc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lUUCk6IC5Qc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T12:35:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "DwRJ4fFgYyJwdAzs-vvMRVkkR2A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rH9ut2vpI5w"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T22:37:35Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to Steal the COQUETTE D10 (Location) | from the Venezuelans operating on taxman island",
+    "description": "Gta 6 - Steal a Bravado Banshee (Location) | randy's wishlist steal the coquette d10 STEAL THE COQUETTE D10 Randy wants ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/rH9ut2vpI5w/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T22:37:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VRds_g59XtKrnz8IqDlS8I_OIWo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rwMl7LAaWbk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T23:03:10Z",
+    "channelId": "UCfzYz3lpadADPBHEUWVW0vQ",
+    "title": "Grand Theft Auto 6 - Invetero Coquette D10 Location in GTA 6 | PS5 4K 60FPS",
+    "description": "Where to find the Invetero Coquette D10 in Grand Theft Auto 6 (GTA 6)! In this video, I show you where to find the red Invetero ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rwMl7LAaWbk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rwMl7LAaWbk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rwMl7LAaWbk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rwMl7LAaWbk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rwMl7LAaWbk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SevenGames",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T23:03:10Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ueYiEGWU2FByS2L_XAvnz0oRFow",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KMGye8vC0no"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T14:04:25Z",
+    "channelId": "UCwP83ZwsymRGCdP5B-5ApUQ",
+    "title": "GTA 6 - Coquette D10 - Location",
+    "description": "gta6​​ #gtavi​​ #grandtheftauto​​ #buckinhhamjubilee​​ #location​​ #randy​​ #randyslist​",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KMGye8vC0no/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KMGye8vC0no/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KMGye8vC0no/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KMGye8vC0no/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KMGye8vC0no/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "MarvinGTA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T14:04:25Z"
+   }
+  }
+ ]
+}

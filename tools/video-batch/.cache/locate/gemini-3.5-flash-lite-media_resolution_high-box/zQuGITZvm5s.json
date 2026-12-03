@@ -1,0 +1,82 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   339,
+   490,
+   375,
+   511
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Southside",
+    "box_2d": [
+     479,
+     423,
+     500,
+     485
+    ]
+   },
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     878,
+     316,
+     910,
+     531
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     419,
+     607,
+     440,
+     713
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "box_2d": [
+     780,
+     46,
+     805,
+     122
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     36,
+     426,
+     51,
+     463
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 349,
+  "totalTokenCount": 2493,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

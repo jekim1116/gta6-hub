@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Dodo Seaplane"
+  ],
+  "shows_map": true,
+  "area": "Capri",
+  "landmarks": [
+   "Flying Whale",
+   "oval track"
+  ],
+  "location_desc": "The Dodo seaplane is located at the Flying Whale hangar, just west of the main road and below the oval track south of Capri.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Board the Dodo by using the side steps to enter the aircraft.",
+  "location_ko": "Dodo 수상비행기는 Capri 남쪽의 메인 도로 바로 서쪽이자 오원 트랙 아래에 위치한 Flying Whale 격납고에 있습니다.",
+  "how_to_get_ko": "측면 계단을 이용해 항공기에 탑승하여 Dodo를 획득하세요.",
+  "evidence": "On-screen text and map at 00:03-00:10 show the location south of Capri near an oval track, and 00:11-00:26 show the Flying Whale hangar and the seaplane.",
+  "confidence": 0.95,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 3019,
+  "candidatesTokenCount": 307,
+  "totalTokenCount": 3326,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2903
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

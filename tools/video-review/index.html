@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>영상 검토 · LEONIDA</title>
+<link rel="stylesheet" href="/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="/review.css">
+</head>
+<body>
+<aside id="queue">
+  <header>
+    <h1>영상 검토</h1>
+    <div id="counts"></div>
+    <div class="tabs" role="tablist">
+      <button data-filter="new" class="on">대기</button><button data-filter="approved">승인</button><button data-filter="rejected">거절</button><button data-filter="all">전체</button>
+    </div>
+    <input id="q" type="search" placeholder="제목·차종·채널 검색">
+  </header>
+  <ol id="list"></ol>
+</aside>
+<main id="map"></main>
+<section id="panel" aria-live="polite">
+  <p class="empty">왼쪽에서 영상을 고르세요.<br><kbd>J</kbd>/<kbd>K</kbd> 다음·이전 · <kbd>A</kbd> 승인 · <kbd>R</kbd> 거절</p>
+</section>
+<div id="toast" role="status"></div>
+<script src="/vendor/maplibre-gl.js"></script>
+<script type="module" src="/review.js"></script>
+</body>
+</html>

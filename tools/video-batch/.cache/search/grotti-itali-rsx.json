@@ -1,0 +1,472 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "JeBoyj8pfYsDFUEhYsV1AIXO5S8",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 47042,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TZhbwxPwIAwon7F5qIqB-u6q_Zw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "m5_wh1sSLiY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T00:37:03Z",
+    "channelId": "UCmKSLD9ybqX294F4S_L04zw",
+    "title": "GTA 6 Grotti Itali RSX Location: Randy&#39;s Wish List - How to Teleport Car and get 10.000 Bonus",
+    "description": "GTA 6 Grotti Itali RSX Location for Randy's Wish List mission. This video shows where to find Grotti Itali RSX in Grand Theft Auto 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/m5_wh1sSLiY/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GosuNoob",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T00:37:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WELpWq1WwAPHJdGevf9hWxh2DQg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7GoFfm5tR8Y"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T04:00:22Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Grotti Itali RSX Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Where to find the Grotti Itali RSX for Randy in GTA 6 - Randy's Wish List / Randy's cars: the Itali RSX has one fixed spot, inside the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/7GoFfm5tR8Y/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T04:00:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "S23w4J2xg1TepSt1NdEYTsyMteY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5SCPjpWB8PU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T12:39:36Z",
+    "channelId": "UCsULh-OLRwZmcW5V94Hmf3Q",
+    "title": "GTA 6 - How to Find the Grotti Itali RSX for Randy (Guaranteed Location) - No Commentary",
+    "description": "GTA 6 - How to Find the Grotti Itali RSX for Randy (Guaranteed Location) - No Commentary If this GTA 6 Grotti Itali RSX guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5SCPjpWB8PU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5SCPjpWB8PU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5SCPjpWB8PU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5SCPjpWB8PU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5SCPjpWB8PU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "RoamWithRebble",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T12:39:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BfzA2cPNe7obBEa2Ap7SZOf_p_o",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "39tZ8cKnrFk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T15:59:17Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Grotti Itali RSX Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Grotti Itali RSX Location – Vehicle Location Guide Looking for the Grotti Itali RSX in GTA VI? In this video, I'll show you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/39tZ8cKnrFk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/39tZ8cKnrFk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/39tZ8cKnrFk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/39tZ8cKnrFk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/39tZ8cKnrFk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T15:59:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zI9oLDj0RCNeZT0pVTMBw2ZFLKI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "l2BpcqYFiu4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T03:53:43Z",
+    "channelId": "UCzhA79D6nSN_7iFcG_Yix2w",
+    "title": "Where to find the Grotti Itali RSX for Randy | GTA 6 (Grand Theft Auto VI)",
+    "description": "Be sure to like and subscribe! It helps me out way more than you know. If you would like to use my videos on external sites like ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/l2BpcqYFiu4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/l2BpcqYFiu4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/l2BpcqYFiu4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/l2BpcqYFiu4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/l2BpcqYFiu4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PerfectParadox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T03:53:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "e3FwXXxtC5l8gC3ri4Yf0H1xBGY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_b3WpGFYh-o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T20:50:16Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Grotti Itali RSX Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Grotti Itali RSX Location Guide (Randy's Wish List) - Where to Find You can find a spawn location for the Grotti Itali RSX ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/_b3WpGFYh-o/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T20:50:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gHWgdt__-ZOKYSgK9p4JGULvbu8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "eUuStr41_Ys"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T22:58:27Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND GROTTI ITALI RSX in GTA 6 (ALL SPAWN LOCATIONS)",
+    "description": "Learn how to find the Grotti Itali RSX in GTA 6 and discover all possible spawn locations of this supercar. This guide covers where ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/eUuStr41_Ys/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T22:58:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "lOswOi4d_5QczK0DVi7Lbpd_tl8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uaYvdu-VGUg"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T18:13:03Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Dolce Vita RSX (Grotti Itali RSX) Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Dolce Vita RSX (Grotti Itali RSX) – Vehicle Location Guide Looking for the Dolce Vita RSX (Grotti Itali RSX) in GTA VI?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uaYvdu-VGUg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uaYvdu-VGUg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uaYvdu-VGUg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uaYvdu-VGUg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uaYvdu-VGUg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T18:13:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "jt-CzEGo6k_CKMHH_WLv4rCbZbY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "F5qPeWhVlS8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T19:00:05Z",
+    "channelId": "UCCpktTEJEBqWFuEfvrDPBVA",
+    "title": "Grotti Itali RSX localização no GTA 6",
+    "description": "Neste vídeo vou mostrar a localização exata do Grotti Itali RSX no GTA 6 e ensinar como encontrar e roubar esse veículo para ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/F5qPeWhVlS8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/F5qPeWhVlS8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/F5qPeWhVlS8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/F5qPeWhVlS8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/F5qPeWhVlS8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Atual Games",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T19:00:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "valDUQsHf5LG7A2EJe-VvTtFJoE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "peNZnkr1y4I"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T03:00:15Z",
+    "channelId": "UCyaRZ23F6LsQScJY_TF81Sw",
+    "title": "GTA 6: Grotti Itali RSX Location Guide (Randy&#39;s List)",
+    "description": "Membership* For those obsessed with the smallest details in video games, consider supporting the mission by becoming a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/peNZnkr1y4I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/peNZnkr1y4I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/peNZnkr1y4I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/peNZnkr1y4I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/peNZnkr1y4I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kany Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T03:00:15Z"
+   }
+  }
+ ]
+}

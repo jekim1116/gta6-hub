@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Tsunami Zorrusso"
+  ],
+  "shows_map": true,
+  "area": "Vice Dale",
+  "landmarks": [
+   "Peacock Bay",
+   "Peacock Estates"
+  ],
+  "location_desc": "The vehicle is located inside the garage of a house in Peacock Estates near Vice Dale County.",
+  "map_position": "north-east area, near Peacock Bay",
+  "how_to_get": "Head to the house in Peacock Estates, go towards the garage, and break it open to access the vehicle.",
+  "location_ko": "차량은 Vice Dale County 근처 Peacock Estates에 위치한 주택의 차고 안에 있습니다.",
+  "how_to_get_ko": "Peacock Estates의 주택으로 이동하여 차고로 가서 차고 문을 부수고 들어가면 차량을 얻을 수 있습니다.",
+  "evidence": "On-screen map and narration at 00:04-00:06 show Peacock Bay and Peacock Estates near Vice Dale County, and narration from 00:08-00:11 explains how to break open the garage.",
+  "confidence": 0.95,
+  "map_scene_s": 5
+ },
+ "usage": {
+  "promptTokenCount": 2493,
+  "candidatesTokenCount": 307,
+  "totalTokenCount": 2800,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2377
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

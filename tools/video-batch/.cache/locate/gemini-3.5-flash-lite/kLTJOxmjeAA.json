@@ -1,0 +1,61 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8.25,
+  "marker": [
+   372,
+   497
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     807,
+     360
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "point": [
+     379,
+     292
+    ]
+   },
+   {
+    "text": "Manifest Canyon",
+    "point": [
+     228,
+     622
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     471,
+     237
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2136,
+  "candidatesTokenCount": 182,
+  "totalTokenCount": 2318,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

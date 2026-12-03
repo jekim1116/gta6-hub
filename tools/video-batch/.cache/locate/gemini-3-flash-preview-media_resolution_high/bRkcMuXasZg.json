@@ -1,0 +1,55 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "marker": [
+   515,
+   575
+  ],
+  "marker_kind": "blip icon",
+  "labels": [
+   {
+    "text": "Draper Island",
+    "point": [
+     445,
+     615
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     665,
+     645
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     745,
+     725
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 6598,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 69597,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6486
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 62915,
+  "serviceTier": "standard"
+ }
+}

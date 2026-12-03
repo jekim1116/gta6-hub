@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Fighter Jet"
+  ],
+  "shows_map": true,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Southwind",
+   "Goose Key",
+   "Sunbelt Hwy"
+  ],
+  "location_desc": "The Fighter Jet is located at Mile Zero Air Station at the northeast section of the base.",
+  "map_position": "north-west keys area",
+  "how_to_get": "Steal a boat at Southwind by the docks, park in front of the bridge, steal an armored car, drive up the sand dune ramp over the fence, follow the perimeter of the base, and crash through the inner gate to reach the jets.",
+  "location_ko": "Fighter Jet은 Mile Zero Air Station 기지 북동쪽 구역에 위치해 있습니다.",
+  "how_to_get_ko": "부두 근처 Southwind에서 보트를 훔쳐 다리 앞에 주차한 뒤, 장갑차를 훔쳐 모래 언덕 램프를 타고 울타리를 넘어 기지 경계를 따라 이동한 안쪽 문을 뚫고 들어가면 제트를 얻을 수 있습니다.",
+  "evidence": "Map shown at 00:02-00:04 and 00:34-00:37 showing Mile Zero Air Station and the jet location, narration detailing steps from 00:01 to 00:43.",
+  "confidence": 1,
+  "map_scene_s": 35
+ },
+ "usage": {
+  "promptTokenCount": 4946,
+  "candidatesTokenCount": 375,
+  "totalTokenCount": 5321,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4830
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

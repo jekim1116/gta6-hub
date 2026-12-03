@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Carbon RS",
+   "Bison 3000",
+   "Stanier G2"
+  ],
+  "shows_map": true,
+  "area": "Key Lento",
+  "landmarks": [
+   "Peach Palm Dr"
+  ],
+  "location_desc": "The video shows vehicles parked near Peach Palm Dr in Key Lento.",
+  "map_position": "south, Key Lento",
+  "how_to_get": "",
+  "location_ko": "비디오는 Key Lento의 Peach Palm Dr 근처에 주차된 차량들을 보여줍니다.",
+  "how_to_get_ko": "",
+  "evidence": "In-game map shown with a custom marker on Peach Palm Dr in Key Lento at 0:42.",
+  "confidence": 1,
+  "map_scene_s": 42
+ },
+ "usage": {
+  "promptTokenCount": 5673,
+  "candidatesTokenCount": 230,
+  "totalTokenCount": 5903,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5557
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

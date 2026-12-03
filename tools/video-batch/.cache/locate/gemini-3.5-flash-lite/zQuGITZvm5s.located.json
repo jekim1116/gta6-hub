@@ -1,0 +1,26 @@
+{
+ "id": "zQuGITZvm5s",
+ "topic": "Pfister Growler",
+ "area": "Vice-Dale County",
+ "labels": [
+  "South Vice-Dale County",
+  "Southside",
+  "Bluegrass",
+  "Peacock Bay"
+ ],
+ "anchors": [
+  "SOUTHSIDE",
+  "BLUEGRASS",
+  "PEACOCK BAY"
+ ],
+ "rms": 2.8,
+ "scale": [
+  0.098,
+  -0.044
+ ],
+ "point": [
+  470.6,
+  596.2
+ ],
+ "marker_kind": "waypoint pin"
+}

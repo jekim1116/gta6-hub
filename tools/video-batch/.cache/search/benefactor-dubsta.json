@@ -1,0 +1,477 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "PkB6cczwwwbr01AEdoHmMCMu8fA",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 33131,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WfxD8aq0GwHAIKuRC6cUcDPUQ0Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1JdNaPpL-HE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T00:31:28Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Benefactor Dubsta Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Benefactor Dubsta Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location for the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/1JdNaPpL-HE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T00:31:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "XUPLZlJ8y-CbLWLZAx6hyJQm1T0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7V4EfLeG1IA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T18:00:29Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Benefactor Dubsta Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Where to find the Benefactor Dubsta for Randy in GTA 6 - Randy's Wish List / Randy's cars: the list only says 'Unknown location' ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/7V4EfLeG1IA/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T18:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "w84mm-bFUi9_ya5dse2OsaesKOo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MHEmgC4k-G0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T08:00:15Z",
+    "channelId": "UCsrn4vnLXaLmReKMG4YsNHQ",
+    "title": "GTA 6: Benefactor Dubsta Location – Where to Find It (Randy’s Wish List)",
+    "description": "Where to find the Benefactor Dubsta in GTA 6! In this Grand Theft Auto VI guide, I show the Benefactor Dubsta spawn location, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MHEmgC4k-G0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MHEmgC4k-G0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MHEmgC4k-G0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MHEmgC4k-G0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MHEmgC4k-G0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SpookyFairy",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T08:00:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HuUFEnfn75chEmlrY433Ohbsm6Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "2zDr11ZH7tc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T03:00:11Z",
+    "channelId": "UCCpktTEJEBqWFuEfvrDPBVA",
+    "title": "Benefactor Dubsta localização no GTA 6",
+    "description": "Neste vídeo vou mostrar a localização exata do Benefactor Dubsta no GTA 6 e ensinar como encontrar e roubar esse veículo ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/2zDr11ZH7tc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/2zDr11ZH7tc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/2zDr11ZH7tc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/2zDr11ZH7tc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/2zDr11ZH7tc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Atual Games",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T03:00:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cVFk41uO4jXbEAcej0beVHo7RFI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rXJTQKQnZPo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T16:52:34Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a  Benefactor dubsta  (Location) | randy&#39;s wishlist",
+    "description": "where to find Benefactor dubsta Gta 6 location steal a Benefactor dubsta and sell it to randy Benefactor dubsta drop location ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/rXJTQKQnZPo/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T16:52:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "P7ZAiNs-BaefhZjwHG4PWXW4qlc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ar_1sbWxyA0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T08:42:51Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Benefactor Dubsta Location Guide, How to Steal Benefactor Dubsta For Randy&#39;s Wishlist",
+    "description": "In this GTA 6 Benefactor Dubsta Location Guide, I'll show you where you can easily find a Benefactor Dubsta and how to get it to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ar_1sbWxyA0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ar_1sbWxyA0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ar_1sbWxyA0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ar_1sbWxyA0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ar_1sbWxyA0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T08:42:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "jW0dw4SAA8-a-w0bS1PB5_lNUKI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "46-cCmpVSO4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T15:48:22Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Benefactor Dubsta - Randy&#39;s Wish List",
+    "description": "GTA 6 - Benefactor Dubsta - Randy's Wish List 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/46-cCmpVSO4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/46-cCmpVSO4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/46-cCmpVSO4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/46-cCmpVSO4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/46-cCmpVSO4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T15:48:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "1Ocn2hCcHwVE7V8o3-UEBv3wvSI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ydrZ51hghIA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T09:12:59Z",
+    "channelId": "UCsKO79n00ZWjffNoLaGK1lQ",
+    "title": "GTA 6 Benefactor Dubsta Location Guide (Mercedez G-Wagon Location in GTA 6)",
+    "description": "This video will show you where to find Benefactor Dubsta Location in GTA 6. You will need to find this car for one of Randy's ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/ydrZ51hghIA/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Joe Iz Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T09:12:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "h5oLzJ7hBjLBGTy-MeWRrG3R1pM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1Nsepb9Iq6c"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T18:27:42Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND BENEFACTOR DUBSTA in GTA 6 (RANDY CAR LOCATIONS)",
+    "description": "Learn how to find the Benefactor Dubsta in GTA 6 and discover its location for Randy. This guide covers where to search for the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/1Nsepb9Iq6c/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T18:27:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Rq2QCIMBx6Zzg3TqranNE4-9h_I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uP2CDehONfI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T12:59:14Z",
+    "channelId": "UCM4cg8hf_jwGPez7Gj6ZJqg",
+    "title": "HOW TO GET BENEFACTOR DUBSTA LOCATION GTA 6!",
+    "description": "Find out how to get the Benefactor Dubsta in GTA 6! In this video, I'll show you where to find this secret luxury SUV and how to get ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uP2CDehONfI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uP2CDehONfI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uP2CDehONfI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uP2CDehONfI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uP2CDehONfI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Imack Studios",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T12:59:14Z"
+   }
+  }
+ ]
+}

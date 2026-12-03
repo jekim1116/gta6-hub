@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Mammatus"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Wild Hog Point",
+   "Wild Hog Airfield"
+  ],
+  "location_desc": "The Mammatus plane is parked at Wild Hog Airfield in Port Gellhorn.",
+  "map_position": "west coast, middle",
+  "how_to_get": "",
+  "location_ko": "Mammatus 비행기는 Port Gellhorn의 Wild Hog Airfield에 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "Map shown at 00:08 to 00:27 with Wild Hog Point and Port Gellhorn, and plane name displayed at 00:38.",
+  "confidence": 1,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 4129,
+  "candidatesTokenCount": 230,
+  "totalTokenCount": 4359,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4013
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

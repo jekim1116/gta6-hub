@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "BF Bandito"
+  ],
+  "shows_map": true,
+  "area": "Vice-Dale County",
+  "landmarks": [
+   "Buckskin Swamp"
+  ],
+  "location_desc": "The BF Bandito is driving around a race track in Buckskin Swamp, Vice-Dale County.",
+  "map_position": "north-west",
+  "how_to_get": "Steal the BF Bandito from the guys hanging out and racing at Buckskin Swamp and deliver it to Moses.",
+  "location_ko": "BF Bandito는 Vice-Dale County의 Buckskin Swamp 레이스 트랙 주변을 주행하고 있습니다.",
+  "how_to_get_ko": "Buckskin Swamp에서 레이스를 하던 무리로부터 BF Bandito를 훔쳐 모세에게 전달하세요.",
+  "evidence": "On-screen title at 00:01 says 'BF Bandito - Steal Vehicle for Moses', and map at 00:03 shows the mission marker in Buckskin Swamp, Vice-Dale County.",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 9040,
+  "candidatesTokenCount": 287,
+  "totalTokenCount": 9327,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8924
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,54 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "marker": [
+   495,
+   446
+  ],
+  "marker_kind": "circle",
+  "labels": [
+   {
+    "text": "South Vice Dale County",
+    "point": [
+     629,
+     229
+    ]
+   },
+   {
+    "text": "Southside",
+    "point": [
+     576,
+     259
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "point": [
+     576,
+     762
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2136,
+  "candidatesTokenCount": 169,
+  "totalTokenCount": 2305,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Benefactor Dubsta"
+  ],
+  "shows_map": true,
+  "area": "Tequesta Retreat",
+  "landmarks": [],
+  "location_desc": "The Benefactor Dubsta is located on the 4th floor of a parking garage in Tequesta Retreat, Vice-Dale County.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Go inside the parking building in Tequesta Retreat, walk up to the 4th floor, and find the vehicle.",
+  "location_ko": "Benefactor Dubsta는 Vice-Dale County의 Tequesta Retreat에 위치한 주차 건물 4층에 있습니다.",
+  "how_to_get_ko": "Tequesta Retreat의 주차 건물 안으로 들어가 4층으로 올라가 차량을 찾으세요.",
+  "evidence": "On-screen map shows the location in Tequesta Retreat at 00:11-00:26, and gameplay shows walking up to the 4th floor of the parking garage at 00:35-00:41.",
+  "confidence": 0.95,
+  "map_scene_s": 12
+ },
+ "usage": {
+  "promptTokenCount": 9228,
+  "candidatesTokenCount": 298,
+  "totalTokenCount": 9526,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 9112
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

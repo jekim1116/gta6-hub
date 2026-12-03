@@ -1,0 +1,487 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "y5s9PDflpPywChowDQPus3V3dMQ",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 64919,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GbJzLyA3jrQj7XRg-l0XYPQi_xg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "R4mmjSkN6zQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T22:00:29Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Pegassi Tempesta Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Where to find the Pegassi Tempesta for Randy in GTA 6 (Randy's Wish List): the yellow Tempesta is parked in the driveway of the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T22:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "__zf8jvnO86L_o7D8nEiHfPTuUY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ATfzL23LiTE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T22:58:56Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND PEGASSI TEMPESTA in GTA 6 (ALL SPAWN LOCATIONS)",
+    "description": "Learn how to find the Pegassi Tempesta in GTA 6 and discover all possible spawn locations of this supercar. This guide covers ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T22:58:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "g7OslpV5pf4aiHkl4y5qtlpcYxg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "k4yQd93gv90"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T02:45:33Z",
+    "channelId": "UC_kykkLUulOsiyzPmpuxafA",
+    "title": "GTA 6 – NEW HIDDEN LAMBORGHINI SUPERCAR | Pegassi Tempesta Location",
+    "description": "Found a NEW hidden Lamborghini-style supercar in GTA 6! Check out the Pegassi Tempesta and discover its location. #GTA6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "UviGamer",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T02:45:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YBME5YACnsnZAecSo8d1Q91wtJU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4mlA8Dn3WJA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T15:53:42Z",
+    "channelId": "UCAvG7pX0vkRfAqF5mSyoG_w",
+    "title": "Gta 6 How To Get Pegassi Tempesta Randys Wish List - Best Location Fast",
+    "description": "How to get the pegassi tempesta fast and easy in Gta 6. Pegassi Tempesta location GTA 6 how to find it fast.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Sofa Supastar Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T15:53:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "m4dgW8_LVTpmO4ScP3GHsHQseHo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "njmEuJKHRgU"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T10:00:20Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – PEGASSI GOLD RUSH TEMPESTA LOCATION! 🏎️ How to Get This Secret Luxury Gold Supercar!",
+    "description": "Discover how to get the SECRET PEGASSI GOLD RUSH TEMPESTA in GTA 6 and find another stunning golden luxury supercar ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T10:00:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-vgqbmH0XTr8Jd_vfyz9yZfQY3U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zHNqguqKFgk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T19:08:12Z",
+    "channelId": "UC_zLc4F5Wdtos7iFuQyGWkg",
+    "title": "How to Get The Pegassi Raul&#39;s Tempesta Standout Vehicle in GTA 6",
+    "description": "Helping you to beat any game, find any item, or discover any collectible. That is what I am here to achieve in the shortest time ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "MonkeyKingHero",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T19:08:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9U8Ts4ExUEl7KFKPCVRcVTt2S0M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wPiGVbT5eg8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T01:27:21Z",
+    "channelId": "UC4mW2bRHWfVUS9zT5FokISg",
+    "title": "GTA 6: All 15 Randy Car Locations in Chapter 3",
+    "description": "All 15 cars from my Chapter 3 Randy wanted board in GTA 6, with each vehicle name, location and map shown. Save this guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Misleading",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T01:27:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "NXq0fMI5runVbYn6JtqidSu7CWw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uxZTi9pJLgM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T01:44:57Z",
+    "channelId": "UCRvx1nQZ-YXvxc6IOB8mKPg",
+    "title": "GTA 6 Police Lambo Location (Pegassi Valiant Tempesta)",
+    "description": "This guide will show you where to find the Police Lambo in GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "100% Guides",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T01:44:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HLkTCxns5940XjmVHNE2Nl2TxhE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ip-R_lanfX0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T21:04:49Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pegassi Tempesta Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List) - Where to Find You can find a spawn location for the Pegassi ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T21:04:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "LhistUt-ekqYAzva0nL1-Y5_ihg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yPbuQ7c7Z3o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T13:45:13Z",
+    "channelId": "UCUIOsY7cpsUY_B4CKEf2vcQ",
+    "title": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars",
+    "description": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Shynx Gamer",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T13:45:13Z"
+   }
+  }
+ ]
+}

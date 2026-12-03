@@ -1,0 +1,784 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "drB_ILb_yJA55IdRhTtNBwVqUFo",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "Qh9WYpVCL7X7N3VbamPHN6kTP0E",
+   "id": "Hfk1AyUAls8",
+   "snippet": {
+    "publishedAt": "2026-11-20T21:40:13Z",
+    "channelId": "UCWc7JMO5_BiA7L33Y6CjV4w",
+    "title": "How To Steal A Fighter Jet From Military Base in GTA 6",
+    "description": "How To Steal A Fighter Jet From Military Base in GTA 6\nHow to steal a fighter jet from the military base (Mile Zero Air Station) in GTA 6, the fast and easy way.\nGet a fast car (not your personal vehicle), drive down the street and take a left, pass the military cops, then take a right onto the ramp for the stunt jump into the base. Steal the jet and get out before the police catch you.\nThe base is on Goose Key in Mariana County, at the southwest end of the Leonida Keys, southeast of Key Lento.\nAfter the jump, the fighter jets are parked around the airfield in the northern half of the base.\n#GTA6 #FighterJet #GTA6Tips",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "HelloItsVG",
+    "tags": [
+     "gta 6 military base fighter jet",
+     "gta 6 how to steal a fighter jet",
+     "how to steal a fighter jet gta 6",
+     "how to steal a military jet in gta 6",
+     "gta 6 military base jet",
+     "stealing a jet from the military base in gta 6",
+     "how to steal a jet in gta 6",
+     "gta 6 military base",
+     "how to steal a jet gta 6",
+     "gta 6 how to steal a jet",
+     "gta 6 how to steal jet",
+     "gta 6 fighter jet",
+     "gta 6 fighter jets",
+     "gta 6 military jets",
+     "gta 6 base militare",
+     "gta 6 base militar",
+     "jet militare gta 6",
+     "jet militar gta 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How To Steal A Fighter Jet From Military Base in GTA 6",
+     "description": "How To Steal A Fighter Jet From Military Base in GTA 6\nHow to steal a fighter jet from the military base (Mile Zero Air Station) in GTA 6, the fast and easy way.\nGet a fast car (not your personal vehicle), drive down the street and take a left, pass the military cops, then take a right onto the ramp for the stunt jump into the base. Steal the jet and get out before the police catch you.\nThe base is on Goose Key in Mariana County, at the southwest end of the Leonida Keys, southeast of Key Lento.\nAfter the jump, the fighter jets are parked around the airfield in the northern half of the base.\n#GTA6 #FighterJet #GTA6Tips"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "true",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "CkVuXFpEPbFa_gJYJvtBai3KA8c",
+   "id": "NSlE-UXAyOg",
+   "snippet": {
+    "publishedAt": "2026-11-21T00:40:19Z",
+    "channelId": "UCDLFpv90aPsfewFYoHzgXug",
+    "title": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta",
+    "description": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Explainer X",
+    "tags": [
+     "gta",
+     "gta 5",
+     "gta 3",
+     "gta gameplay",
+     "gta stories",
+     "gta sa",
+     "gta vc",
+     "gta 6 trailer",
+     "gta 6 trailer 2",
+     "gta v game",
+     "gta san andreas",
+     "gta vice city",
+     "gta 6 gameplay",
+     "gta assassin",
+     "gta all games",
+     "gta all missions",
+     "gta advance"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-US",
+    "localized": {
+     "title": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta",
+     "description": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT31S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "j3p3BsAypjM__pGqoF6nqwqFgrs",
+   "id": "idpGnMXQVW8",
+   "snippet": {
+    "publishedAt": "2026-11-21T03:12:29Z",
+    "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
+    "title": "Early fighter jet location in GTA 6",
+    "description": "Subscribe to IGN for more!\nhttp://www.youtube.com/user/IGNentertainment?sub_confirmation=1\n\n#IGN",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "IGN",
+    "tags": [
+     "ign"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-US",
+    "localized": {
+     "title": "Early fighter jet location in GTA 6",
+     "description": "Subscribe to IGN for more!\nhttp://www.youtube.com/user/IGNentertainment?sub_confirmation=1\n\n#IGN"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "hREEVzqn3CzaepRLNxmgKfT8oU0",
+   "id": "Qtn86Q7Fuyo",
+   "snippet": {
+    "publishedAt": "2026-11-19T00:13:03Z",
+    "channelId": "UCZojkqUeuaZyAQc8KaBNrJw",
+    "title": "GTA 6 - Fighter Jet Location Guide",
+    "description": "GTA 6 (Grand Theft Auto 6) - Fighter Jet Location Guide (Mile Zero Air Station Military Base)\n\nPlay as either Jason or Lucia, go to Mariana county located in the bottom left corner of the map and find Mile Zero Air Station. Drive through the gate on the south entrance, turn to the right and hit the stunt jump to enter the base. Land it to log the jump on your map. After landing, you will be on a runway, continue forward and there will be plenty of fighter jets lined up in front of you. Jump into one of the fighter jets and take off. You can use the plane to clear up your map quickly, and you can also open the weapon menu and use the built in Machine Gun or Missile Turret Jet. You will be chased by enemy fighter jets that won’t leave you alone, so have fun for as long as you can.\n\nMore GTA 6 Videos:\nhttps://www.youtube.com/playlist?list=PLaTFnMvk9q3Q\nSubscribe:\nhttp://www.youtube.com/subscription_center?add_user=Maka91Productions\nfollow me on x:\nhttps://x.com/PMaka1991\n\nSupport Maka91Productions on Patreon -- https://www.patreon.com/maka91productions\nAdditional thanks to: NoblestSteed, Inferno21, ElDylto1612, BulletMastery, Hixooonnn, kautzman11, AH Howesy, ThatNlCKster, and Joshtopher.\n\nVice Got a Price!\nCongratulations! You're a Leonida Legend.\n\nJust Like Paradise\nComplete Gone Fishing.\n\nParadise Lost\nComplete Chapter 1.\n\nT**s Ass Drug Money\nComplete Chapter 2.\n\nVice City, Baby!\nComplete Chapter 3.\n\nTop Of The World, Ma\nComplete Chapter 4.\n\nYou Gotta Know When to Get Off\nComplete the final mission.\n\nTrust\nComplete Breakfast Run.\n\nBreak the Bank\nComplete The Cartel Heist.\n\nFamily Matters\nComplete Child's Play.\n\nDWNFALL\nComplete Headliners.\n\nHi-Jacked\nComplete VCIA Takedown.\n\nSnow Storm\nComplete Operation Savage Glory.\n\nA Long Road\nAttain 100% Completion.\n\nCunning Stunts\nComplete 250 Stunts.\n\nMaster of None\nTry each type of activity once.\n\nThe Shootist\nEarn a gold medal in all Shooting Range challenges.\n\nTop Fun\nWin a Top Fun Drone Race at every location.\n\nEarn Cash, Not Kudos\nWin 20 different races.\n\nBaited My Tackle\nBeat Cal in a fishing challenge.\n\nStick Fiddler\nComplete an arcade game.\n\nRoad to Rehabilitation\nComplete the final mission for Andy.\n\nThis Was No Boat Accident\nComplete the final mission for Kenton.\n\nThe Lone Rider\nComplete the final mission for Billy.\n\nStrangers & Freaks\nComplete 8 mission strands for strangers across the state of Leonida.\n\nSupply & Demand\nComplete the final mission for Randy.\n\nSpin On This!\nComplete the final mission for Tyrone.\n\nPositive Mental Attitude\nMeditate at every spot across Leonida.\n\nFair Game\nHunt a unique animal for Bret.\n\nDon't Touch My Deck\nComplete 3 Collectible Card sets.\n\nYou WAiNKer!\nWAiNK It at 100 locations.\n\nOne Last Thing\nComplete 50 Challenges.\n\nHot Together\nLose a 4 star Wanted Level with your partner and escape the heat.\n\nRetail Therapy\nRob 3 shops back-to-back with your partner without losing your Wanted Level.\n\nWhip It Good\nDiscover 100 vehicles.\n\nGunslinger\nTake down 5 enemies in a single use of Combat Focus.\n\nCatch Me If You Can\nMake an unscheduled departure at VCIA.\n\nChallenging Tank\nKinda hot in these Rhinos.\n\nSneakthief\nRob a jewelry store without being detected.\n\nMaximum Withdrawal\nRob 5 Bank Vaults and escape.\n\nA Classic Blitz Play\nRob an Armored Truck and escape.\n\nThe Goodtime State\nExplore all of Leonida.\n\nPest Control\nRob an Illegal Operation belonging to each gang.\n\nIn The Beginning…\nEnjoy a cocktail with a view on Ocean Beach.\n\nCapital Offense\nSmash your way out of a vehicle showroom in classic style.\n\nLet’s Go Bowling\nFollow-through at the Kolt & Associates' bowling alley.\n\nPersonal Best\nA partnership with mass appeal.\n\nActions Speak Louder\nChoices made (for better or worse).\n\nBad Luck, I Guess\nSecond time's the charm.\n\nThe Truth Is Out There\nWhat the hell just happened?\n\nTen Pin\nBowl 'em over with a melee drive-by.\n\nDime on the Dollar\nEarn $250,000 laundering Marked Bills through your contacts.\n\nTreat Yo Self\nSpend $100,000 across all shops.\n\nLittle Boxes\nPurchase all garage properties.\n\nOn the Spot\nRegister 10 vehicles to the Scooter Bros app.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Maka91Productions",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Fighter Jet Location Guide",
+     "description": "GTA 6 (Grand Theft Auto 6) - Fighter Jet Location Guide (Mile Zero Air Station Military Base)\n\nPlay as either Jason or Lucia, go to Mariana county located in the bottom left corner of the map and find Mile Zero Air Station. Drive through the gate on the south entrance, turn to the right and hit the stunt jump to enter the base. Land it to log the jump on your map. After landing, you will be on a runway, continue forward and there will be plenty of fighter jets lined up in front of you. Jump into one of the fighter jets and take off. You can use the plane to clear up your map quickly, and you can also open the weapon menu and use the built in Machine Gun or Missile Turret Jet. You will be chased by enemy fighter jets that won’t leave you alone, so have fun for as long as you can.\n\nMore GTA 6 Videos:\nhttps://www.youtube.com/playlist?list=PLaTFnMvk9q3Q\nSubscribe:\nhttp://www.youtube.com/subscription_center?add_user=Maka91Productions\nfollow me on x:\nhttps://x.com/PMaka1991\n\nSupport Maka91Productions on Patreon -- https://www.patreon.com/maka91productions\nAdditional thanks to: NoblestSteed, Inferno21, ElDylto1612, BulletMastery, Hixooonnn, kautzman11, AH Howesy, ThatNlCKster, and Joshtopher.\n\nVice Got a Price!\nCongratulations! You're a Leonida Legend.\n\nJust Like Paradise\nComplete Gone Fishing.\n\nParadise Lost\nComplete Chapter 1.\n\nT**s Ass Drug Money\nComplete Chapter 2.\n\nVice City, Baby!\nComplete Chapter 3.\n\nTop Of The World, Ma\nComplete Chapter 4.\n\nYou Gotta Know When to Get Off\nComplete the final mission.\n\nTrust\nComplete Breakfast Run.\n\nBreak the Bank\nComplete The Cartel Heist.\n\nFamily Matters\nComplete Child's Play.\n\nDWNFALL\nComplete Headliners.\n\nHi-Jacked\nComplete VCIA Takedown.\n\nSnow Storm\nComplete Operation Savage Glory.\n\nA Long Road\nAttain 100% Completion.\n\nCunning Stunts\nComplete 250 Stunts.\n\nMaster of None\nTry each type of activity once.\n\nThe Shootist\nEarn a gold medal in all Shooting Range challenges.\n\nTop Fun\nWin a Top Fun Drone Race at every location.\n\nEarn Cash, Not Kudos\nWin 20 different races.\n\nBaited My Tackle\nBeat Cal in a fishing challenge.\n\nStick Fiddler\nComplete an arcade game.\n\nRoad to Rehabilitation\nComplete the final mission for Andy.\n\nThis Was No Boat Accident\nComplete the final mission for Kenton.\n\nThe Lone Rider\nComplete the final mission for Billy.\n\nStrangers & Freaks\nComplete 8 mission strands for strangers across the state of Leonida.\n\nSupply & Demand\nComplete the final mission for Randy.\n\nSpin On This!\nComplete the final mission for Tyrone.\n\nPositive Mental Attitude\nMeditate at every spot across Leonida.\n\nFair Game\nHunt a unique animal for Bret.\n\nDon't Touch My Deck\nComplete 3 Collectible Card sets.\n\nYou WAiNKer!\nWAiNK It at 100 locations.\n\nOne Last Thing\nComplete 50 Challenges.\n\nHot Together\nLose a 4 star Wanted Level with your partner and escape the heat.\n\nRetail Therapy\nRob 3 shops back-to-back with your partner without losing your Wanted Level.\n\nWhip It Good\nDiscover 100 vehicles.\n\nGunslinger\nTake down 5 enemies in a single use of Combat Focus.\n\nCatch Me If You Can\nMake an unscheduled departure at VCIA.\n\nChallenging Tank\nKinda hot in these Rhinos.\n\nSneakthief\nRob a jewelry store without being detected.\n\nMaximum Withdrawal\nRob 5 Bank Vaults and escape.\n\nA Classic Blitz Play\nRob an Armored Truck and escape.\n\nThe Goodtime State\nExplore all of Leonida.\n\nPest Control\nRob an Illegal Operation belonging to each gang.\n\nIn The Beginning…\nEnjoy a cocktail with a view on Ocean Beach.\n\nCapital Offense\nSmash your way out of a vehicle showroom in classic style.\n\nLet’s Go Bowling\nFollow-through at the Kolt & Associates' bowling alley.\n\nPersonal Best\nA partnership with mass appeal.\n\nActions Speak Louder\nChoices made (for better or worse).\n\nBad Luck, I Guess\nSecond time's the charm.\n\nThe Truth Is Out There\nWhat the hell just happened?\n\nTen Pin\nBowl 'em over with a melee drive-by.\n\nDime on the Dollar\nEarn $250,000 laundering Marked Bills through your contacts.\n\nTreat Yo Self\nSpend $100,000 across all shops.\n\nLittle Boxes\nPurchase all garage properties.\n\nOn the Spot\nRegister 10 vehicles to the Scooter Bros app."
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT3M3S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "HpKbvdEcmmgoL-f0uSuNvBHNyv8",
+   "id": "RkusFNrD_IU",
+   "snippet": {
+    "publishedAt": "2026-11-19T12:41:17Z",
+    "channelId": "UCy7OsypJpDUw0Bx3G_ggm0g",
+    "title": "Steal a Military Jet in 30 Seconds in GTA 6!",
+    "description": "This is the easiest way to steal a fighter jet p996 Lazer in gta 6 from the military base.\n\n------------------------------------------------\n\n\nFollow FastTest and See you in Vice City.\n\n#GTA6 #GTAOnline #ViceCity #GTA6heist #gta6military #gta6plane",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "FastTest ",
+    "tags": [
+     "fasttest",
+     "gta6",
+     "fasttest gta6",
+     "gtaonline",
+     "gta6heist",
+     "free plane",
+     "jason",
+     "lucia",
+     "leonida",
+     "gta 6 military base",
+     "p996 lazer",
+     "military base",
+     "how to steal a jet in gta 6",
+     "steal tank gta 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Steal a Military Jet in 30 Seconds in GTA 6!",
+     "description": "This is the easiest way to steal a fighter jet p996 Lazer in gta 6 from the military base.\n\n------------------------------------------------\n\n\nFollow FastTest and See you in Vice City.\n\n#GTA6 #GTAOnline #ViceCity #GTA6heist #gta6military #gta6plane"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "TyDD-HugxX3xLBh7TV7I-C_MvLs",
+   "id": "SD6nbMt-ORE",
+   "snippet": {
+    "publishedAt": "2026-11-19T17:15:11Z",
+    "channelId": "UC0x6S18IiuQnyRPDdYSfRjg",
+    "title": "Fastest Way To Steal A Military Jet In GTA 6!",
+    "description": "credits for @Tmartn2’s\n\nStop wasting millions trying to buy a fighter jet in GTA 6—you can steal one from Mile Zero Air Station in under 45 seconds using this exact route:\n\n• Location: Mile Zero Air Station (Boca Chica Key — bottom of the Leonida Keys)\n• Entry Route: Drive through the middle main gate, cut left over the flower beds to bypass the blocking truck, and take your first right onto the runway\n• Escape Tip: Pull straight up on takeoff to dodge 5-star military jets—or test the mid-air ejection seat\n\nAre you stealing a fighter jet first on Day 1, or hunting down the fastest supercar? Drop your pick below! 👇\n\nSubscribe to @VicePulse for daily GTA 6 map shortcuts, secrets, and gameplay tests.\n\n#GTA6 #GTAVI #GTA6Gameplay #GTA6Tips #GTA6Map #RockstarGames #ViceCity #GamingShorts #VicePulse #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "VicePulse",
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Fastest Way To Steal A Military Jet In GTA 6!",
+     "description": "credits for @Tmartn2’s\n\nStop wasting millions trying to buy a fighter jet in GTA 6—you can steal one from Mile Zero Air Station in under 45 seconds using this exact route:\n\n• Location: Mile Zero Air Station (Boca Chica Key — bottom of the Leonida Keys)\n• Entry Route: Drive through the middle main gate, cut left over the flower beds to bypass the blocking truck, and take your first right onto the runway\n• Escape Tip: Pull straight up on takeoff to dodge 5-star military jets—or test the mid-air ejection seat\n\nAre you stealing a fighter jet first on Day 1, or hunting down the fastest supercar? Drop your pick below! 👇\n\nSubscribe to @VicePulse for daily GTA 6 map shortcuts, secrets, and gameplay tests.\n\n#GTA6 #GTAVI #GTA6Gameplay #GTA6Tips #GTA6Map #RockstarGames #ViceCity #GamingShorts #VicePulse #Shorts"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT24S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Y9rx4C6eOGKbl-N1AmJUWbvO2AM",
+   "id": "-QaIHkr70TI",
+   "snippet": {
+    "publishedAt": "2026-11-19T10:26:37Z",
+    "channelId": "UC-RGCsd8lh7wJzYpGLwckaw",
+    "title": "How to Get a FIGHTER JET in GTA 6! ✈️🔥 #GTA6 #Shorts",
+    "description": "Want to know how to get a FIGHTER JET in GTA 6? ✈️🔥\n\nIn this quick GTA 6 tutorial, I show you how to get your hands on a fighter jet, so you can take to the skies!\n\nIf you're looking for GTA 6 fighter jet locations, hidden vehicles, military aircraft and GTA 6 tips and tricks, this Short is for you.\n\n🔥 Subscribe for more GTA 6 guides, secrets, hidden locations and gameplay!\n\n💬 What's the next GTA 6 vehicle I should find?\n\n#GTA6 #GTAVI #GTA6Tips #GTA6Guide #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Skiliyo",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "GTA 6 fighter jet",
+     "GTA 6 jet location",
+     "how to get fighter jet GTA 6",
+     "GTA 6 fighter jet tutorial",
+     "GTA 6 military jet",
+     "GTA 6 aircraft",
+     "GTA 6 secrets",
+     "GTA 6 tips and tricks",
+     "GTA 6 hidden vehicles",
+     "GTA 6 guide",
+     "GTA 6 gameplay",
+     "GTA 6 shorts",
+     "Grand Theft Auto 6",
+     "GTA VI fighter jet"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Get a FIGHTER JET in GTA 6! ✈️🔥 #GTA6 #Shorts",
+     "description": "Want to know how to get a FIGHTER JET in GTA 6? ✈️🔥\n\nIn this quick GTA 6 tutorial, I show you how to get your hands on a fighter jet, so you can take to the skies!\n\nIf you're looking for GTA 6 fighter jet locations, hidden vehicles, military aircraft and GTA 6 tips and tricks, this Short is for you.\n\n🔥 Subscribe for more GTA 6 guides, secrets, hidden locations and gameplay!\n\n💬 What's the next GTA 6 vehicle I should find?\n\n#GTA6 #GTAVI #GTA6Tips #GTA6Guide #Shorts"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT21S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "_KU_EIxH2tOckS1UCeTlE6L7PwY",
+   "id": "V1-nurgBPpc",
+   "snippet": {
+    "publishedAt": "2026-11-24T18:30:53Z",
+    "channelId": "UCpIRl_phSE-mugINTjl4PcQ",
+    "title": "GTA 6 Fighter Jet Location: Don't Steal a Jet Until You Know This | Tips & Tricks #5",
+    "description": "GTA 6 fighter jet location: don't steal a jet until you know this, Mile Zero military base (Tips & Tricks #5) ✈️\n📍 Mile Zero Air Station, the military island in the far southwest, west of Key Lento. Open from Chapter 1.\n1. Save before you go in.\n2. Don't walk through the gate: race past the guards on a motorbike, or take the stunt jump over the dirt hill in the southeast corner.\n3. Jets park on the airfield in the north half. They're not locked. Empty hangar? Run to the next one.\n4. You get 4–5 stars instantly. Take off fast.\n5. The jet has a military tracker: two fighter jets come after you. Be ready for a dogfight.\nBonus: tanks are in the south part. Fun to drive, but too big for any garage.\nSave this before your next heist 📌 Jet or tank, which one first? 👇\n🕵️ Full GTA 6 mystery documentaries on this channel 👉 youtube.com/@rumpiiwhynot · TikTok @rumpii.whynot · IG @rumpiiwhynot\n🎬 Watch next: The GTA 6 mysteries nobody can explain 👉 https://www.youtube.com/watch?v=MPDuzj_2Zvk\n#gta6 #gta6tips #gta6jet #gta6military\nClips by AGames \"GTA 6 - Stealing a Jet From the Military Base\" (youtu.be/QNb3M2JwJT0) and LunarGaming \"Trying To Steal A Tank & Jet From The Military Base Gameplay In GTA 6\" (youtu.be/PwhDKUx5lLY), YouTube, CC BY. Map: GTABase.com.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Rumpiiwhynot",
+    "tags": [
+     "gta 6 fighter jet",
+     "gta 6 fighter jet location",
+     "gta 6 jet",
+     "gta 6 mile zero air station",
+     "gta 6 military base",
+     "gta 6 steal a jet",
+     "gta 6 tank location",
+     "gta 6 tips",
+     "gta 6 tips and tricks"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Fighter Jet Location: Don't Steal a Jet Until You Know This | Tips & Tricks #5",
+     "description": "GTA 6 fighter jet location: don't steal a jet until you know this, Mile Zero military base (Tips & Tricks #5) ✈️\n📍 Mile Zero Air Station, the military island in the far southwest, west of Key Lento. Open from Chapter 1.\n1. Save before you go in.\n2. Don't walk through the gate: race past the guards on a motorbike, or take the stunt jump over the dirt hill in the southeast corner.\n3. Jets park on the airfield in the north half. They're not locked. Empty hangar? Run to the next one.\n4. You get 4–5 stars instantly. Take off fast.\n5. The jet has a military tracker: two fighter jets come after you. Be ready for a dogfight.\nBonus: tanks are in the south part. Fun to drive, but too big for any garage.\nSave this before your next heist 📌 Jet or tank, which one first? 👇\n🕵️ Full GTA 6 mystery documentaries on this channel 👉 youtube.com/@rumpiiwhynot · TikTok @rumpii.whynot · IG @rumpiiwhynot\n🎬 Watch next: The GTA 6 mysteries nobody can explain 👉 https://www.youtube.com/watch?v=MPDuzj_2Zvk\n#gta6 #gta6tips #gta6jet #gta6military\nClips by AGames \"GTA 6 - Stealing a Jet From the Military Base\" (youtu.be/QNb3M2JwJT0) and LunarGaming \"Trying To Steal A Tank & Jet From The Military Base Gameplay In GTA 6\" (youtu.be/PwhDKUx5lLY), YouTube, CC BY. Map: GTABase.com."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M2S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "UH-0oyQ6iQBCgXtLuGF0v2XBlcw",
+   "id": "70sx8EdmIEU",
+   "snippet": {
+    "publishedAt": "2026-11-20T19:53:02Z",
+    "channelId": "UCefFctdsGB53ebTgzgxZjTQ",
+    "title": "How to Get a Fighter Jet Early in GTA 6",
+    "description": "There’s a helipad near Mile Zero Air Station. I’ll show you where I picked up the helicopter, where I landed inside the base and how I took off in a fighter jet.\n\nFull guide with all three routes: https://youtu.be/9uusyoSQg5I\n\n#GTA6 #GTAVI #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "SiNKiLLeR",
+    "tags": [
+     "GTA 6",
+     "Grand Theft Auto VI",
+     "Mile Zero Air Station",
+     "GTA 6 military base",
+     "GTA 6 fighter jet",
+     "helicopter route"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Get a Fighter Jet Early in GTA 6",
+     "description": "There’s a helipad near Mile Zero Air Station. I’ll show you where I picked up the helicopter, where I landed inside the base and how I took off in a fighter jet.\n\nFull guide with all three routes: https://youtu.be/9uusyoSQg5I\n\n#GTA6 #GTAVI #Shorts"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT53S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "GZhvdN0fzYetNYYkan2i91OGRog",
+   "id": "JdMbTv3NRx8",
+   "snippet": {
+    "publishedAt": "2026-11-25T21:12:22Z",
+    "channelId": "UCA9R0e8YkImOCumSA-XFbbA",
+    "title": "FLYING A FIGHTER JET THROUGH THE CITY IN GTA 6 #gta6 #shorts #gaming",
+    "description": "Hope you all enjoy! Make sure to go drop a follow on all the socials & Subscribe if you are new!\n\n\nBE SURE TO GO FOLLOW THE TWITCH FOR GOOD VIBES EVERYDAY!\n\n\nTwitch: https://www.twitch.tv/HydraCam\nTikTok: https://www.TikTok.com/@HydraCam\nTwitter:  https://www.twitter.com/Hydracam\n#gta6 #gta #gaming #grandtheftauto",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "HydraCam",
+    "tags": [
+     "gta6",
+     "grandtheftauto",
+     "gtavi",
+     "gta 6 gameplay",
+     "gta6 fighterjet",
+     "gaming",
+     "gta 6 memes",
+     "memes",
+     "hydracam"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "FLYING A FIGHTER JET THROUGH THE CITY IN GTA 6 #gta6 #shorts #gaming",
+     "description": "Hope you all enjoy! Make sure to go drop a follow on all the socials & Subscribe if you are new!\n\n\nBE SURE TO GO FOLLOW THE TWITCH FOR GOOD VIBES EVERYDAY!\n\n\nTwitch: https://www.twitch.tv/HydraCam\nTikTok: https://www.TikTok.com/@HydraCam\nTwitter:  https://www.twitter.com/Hydracam\n#gta6 #gta #gaming #grandtheftauto"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M46S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

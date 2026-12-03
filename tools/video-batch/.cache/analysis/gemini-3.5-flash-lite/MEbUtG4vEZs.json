@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Mammoth Dodo seaplane"
+  ],
+  "shows_map": false,
+  "area": "Southwind",
+  "landmarks": [
+   "Route 1",
+   "Abismo Key",
+   "Sherwin Boatworks",
+   "Chicki's Tiki Bar"
+  ],
+  "location_desc": "The Mammoth Dodo seaplane is located in a small hangar by the water and dock at Sherwin Boatworks and Chicki's Tiki Bar in Southwind.",
+  "map_position": "",
+  "how_to_get": "From Jason's house in Key Lento, drive southwest on Route 1 through Abismo Key across two long bridges to Southwind, then turn right at the lot signed Sherwin Boatworks and Chicki's Tiki Bar to find it available from Chapter 1 right after Gone Fishing.",
+  "location_ko": "Mammoth Dodo 수상비행기는 Southwind의 Sherwin Boatworks 및 Chicki's Tiki Bar 옆 물가와 선창가에 있는 작은 격납고에 있습니다.",
+  "how_to_get_ko": "Key Lento에 있는 Jason의 집에서 출발하여 Route 1을 따라 Abismo Key를 지나 Southwind로 이어지는 두 개의 긴 다리를 건너 남서쪽으로 운전한 후, Sherwin Boatworks와 Chicki's Tiki Bar 표지판이 있는 부지에서 우회전하면 챕터 1의 'Gone Fishing' 직후부터 이용할 수 있습니다.",
+  "evidence": "On-screen text and narration from 00:00 to 00:29 specify the vehicle name, starting point (Jason's house in Key Lento), route (Route 1 through Abismo Key to Southwind), and exact destination (Sherwin Boatworks and Chicki's Tiki Bar hangar).",
+  "confidence": 0.95,
+  "map_scene_s": null
+ },
+ "usage": {
+  "promptTokenCount": 2850,
+  "candidatesTokenCount": 456,
+  "totalTokenCount": 3306,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2734
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

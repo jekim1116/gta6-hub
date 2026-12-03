@@ -1,0 +1,467 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "1MwdfiiTKAAEuzPf0yPjshUfp4U",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 860,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kciirRKx-uTcWF9WQepxVeoAxzU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3BIggvXOMPY"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-03T03:00:57Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Lapwing Pussycat Mammatus Location ✈️ | Vehicle Location Guide",
+    "description": "GTA 6 – Lapwing Pussycat Mammatus Location ✈️ | Vehicle Location Guide Want to know where to find the Lapwing Pussycat ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3BIggvXOMPY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3BIggvXOMPY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3BIggvXOMPY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/3BIggvXOMPY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/3BIggvXOMPY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-03T03:00:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MZepuXigRQT__xqyBsyIDIbEe5w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_hGIC4duwLw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T16:17:56Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Lapwing Mammatus Location ✈️ | Vehicle Location Guide",
+    "description": "GTA 6 – Lapwing Mammatus Location ✈️ | Vehicle Location Guide Want to know where to find the Lapwing Mammatus in GTA 6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_hGIC4duwLw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_hGIC4duwLw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_hGIC4duwLw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_hGIC4duwLw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_hGIC4duwLw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T16:17:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "OBHcXHLevAeOvdSYBgiP8y7OKwI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "6SKi7klbHQw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T19:30:57Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Find Lapwing Mammatus Location Guide - Grand Theft Auto VI",
+    "description": "GTA 6 How to Find Lapwing Mammatus Location Guide - Grand Theft Auto VI If You Find This Guide Helpful, Please Support me ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6SKi7klbHQw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6SKi7klbHQw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6SKi7klbHQw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6SKi7klbHQw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/6SKi7klbHQw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T19:30:57Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "0Ep-qP_jnh2U-016CGj9K4uZaVk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wx6i7ZFNs68"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T00:02:12Z",
+    "channelId": "UCfzYz3lpadADPBHEUWVW0vQ",
+    "title": "Grand Theft Auto 6 - Lapwing Mammatus (Cessna 172 Skyhawk) Location in GTA 6 | PS5 4K60FPS",
+    "description": "Where to find the Lapwing Mammatus (Cessna 172 Skyhawk) in Grand Theft Auto 6 (GTA 6)! In this quick and easy location guide, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wx6i7ZFNs68/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wx6i7ZFNs68/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wx6i7ZFNs68/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wx6i7ZFNs68/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wx6i7ZFNs68/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SevenGames",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T00:02:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "G1g9DHbKNVzAJLNqxpKgBqyRxo8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fv3f50FZNBw"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-03T01:01:28Z",
+    "channelId": "UCaNvkGWceqQNw1HZ21UldkA",
+    "title": "Where to Find the Pink Mammatus Plane in GTA 6",
+    "description": "Where to Find the Pink Mammatus Plane in GTA 6 The Lapwing Pussycat Mammatus is a standout plane. Find its hangar beside ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/fv3f50FZNBw/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Checked Hacks",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-03T01:01:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PjZtrqI8J1yQhxv-mF8x7Gc0ZNs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_TZIrgX3Gnw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T13:23:48Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Lapwing Mammatus Location ✈️ | Vehicle Location Guide #GTA6",
+    "description": "GTA VI | Lapwing Mammatus – Vehicle Location Guide Looking for the Lapwing Mammatus in GTA VI? In this video, I'll show ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_TZIrgX3Gnw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_TZIrgX3Gnw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_TZIrgX3Gnw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_TZIrgX3Gnw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_TZIrgX3Gnw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T13:23:48Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WzPfCdZIhURAMSoTKlYPezCTFj8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fwBdcFDjS2A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T12:17:32Z",
+    "channelId": "UC7Cjuj8hdfdGPY7r0lhFnZQ",
+    "title": "GTA 6: Mammatus Airplane Location (How to Find)",
+    "description": "Looking for the Mammatus airplane in GTA 6? In this quick guide, I will show you the exact map location where to find and get the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/fwBdcFDjS2A/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Ton Oficial",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T12:17:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "e4zlN6eIX-j4yugyJy2G_DdfRq8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "nMyIfW8nIFc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T21:15:55Z",
+    "channelId": "UCK8UXrDkBDZ4i-NXOGqUZhA",
+    "title": "GTA 6 Mammatus location: a plane near Bellville #Shorts",
+    "description": "The source marks a plane location near Bellville, then boards a Lapwing Mammatus beside a low building. Gameplay recorded ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nMyIfW8nIFc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nMyIfW8nIFc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nMyIfW8nIFc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nMyIfW8nIFc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nMyIfW8nIFc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Nightly Zen",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T21:15:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HW94lB95hEj8l_sAPaW17xENRIw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "VfztLThyp3Y"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T13:45:13Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Lapwing Pussycat Mammatus Unique Girlypop Airplane Location",
+    "description": "GTA 6 - Lapwing Pussycat Mammatus Unique Girlypop Airplane Location. This guide shows exactly how to find Lapwing Pussycat ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/VfztLThyp3Y/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T13:45:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "0wJARs1wUN9EwSawBG8esqGH9cY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lTTiqf1gZDE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T11:47:57Z",
+    "channelId": "UC7Cjuj8hdfdGPY7r0lhFnZQ",
+    "title": "GTA 6: Mammatus Location [ Vehicles / Aircraft ]",
+    "description": "Looking for the Mammatus airplane in GTA 6? In this quick guide, I will show you the exact map location where to find and get the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lTTiqf1gZDE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lTTiqf1gZDE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lTTiqf1gZDE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lTTiqf1gZDE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/lTTiqf1gZDE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ton Oficial",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T11:47:57Z"
+   }
+  }
+ ]
+}

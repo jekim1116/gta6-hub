@@ -1,0 +1,62 @@
+{
+ "clip": [
+  2,
+  9
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "marker": [
+   492,
+   492
+  ],
+  "marker_kind": "circle",
+  "labels": [
+   {
+    "text": "Draper Bay",
+    "point": [
+     125,
+     385
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     375,
+     500
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     775,
+     125
+    ]
+   },
+   {
+    "text": "Tanglewood Ln",
+    "point": [
+     955,
+     100
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 7679,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 9913,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7567
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 2134,
+  "serviceTier": "standard"
+ }
+}

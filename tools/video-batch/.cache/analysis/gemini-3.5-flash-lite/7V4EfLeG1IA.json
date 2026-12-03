@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Benefactor Dubsta"
+  ],
+  "shows_map": true,
+  "area": "Starfish Island",
+  "landmarks": [
+   "Vice City",
+   "Vice Beach",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The Benefactor Dubsta is parked inside the garage of the mansion where the bridge comes in on Starfish Island.",
+  "map_position": "middle, between Vice City and Vice Beach",
+  "how_to_get": "Hop the mansion gate on Starfish Island, break into the garage, scan with key cloner, clone the key at the driver's door, and deliver it to Randy at Leonida Auto World.",
+  "location_ko": "Benefactor Dubsta는 Starfish Island의 다리가 연결되는 맨션의 차고 안에 주차되어 있습니다.",
+  "how_to_get_ko": "Starfish Island의 맨션 담을 넘고 차고 문을 딴 뒤, 키 클로너로 스캔하고 운전석 문에서 키를 복제하여 Leonida Auto World의 Randy에게 가져다줍니다.",
+  "evidence": "On-screen text and map at 00:03-00:15 show the garage and Starfish Island location.",
+  "confidence": 1,
+  "map_scene_s": 13
+ },
+ "usage": {
+  "promptTokenCount": 4675,
+  "candidatesTokenCount": 333,
+  "totalTokenCount": 5008,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4559
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

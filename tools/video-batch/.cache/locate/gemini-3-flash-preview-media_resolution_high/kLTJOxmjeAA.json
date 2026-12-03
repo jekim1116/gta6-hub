@@ -1,0 +1,90 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8.5,
+  "marker": [
+   490,
+   500
+  ],
+  "marker_kind": "circle",
+  "labels": [
+   {
+    "text": "Draper Island",
+    "point": [
+     375,
+     315
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     465,
+     315
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     775,
+     435
+    ]
+   },
+   {
+    "text": "Manifest Canyon",
+    "point": [
+     145,
+     745
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "point": [
+     235,
+     915
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "point": [
+     485,
+     915
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     965,
+     315
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "point": [
+     875,
+     315
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 7679,
+  "candidatesTokenCount": 350,
+  "totalTokenCount": 70943,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7567
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 62914,
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Emperor Sultan"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Leonida Straits"
+  ],
+  "location_desc": "An Emperor Sultan is parked on a trailer in Port Gellhorn near the Leonida Straits.",
+  "map_position": "north-west, near Port Gellhorn",
+  "how_to_get": "If its not there, Save and Load until it shows up",
+  "location_ko": "Port Gellhorn의 Leonida Straits 인근 트레일러 위에 Emperor Sultan이 주차되어 있습니다.",
+  "how_to_get_ko": "거기에 없다면, 나타날 때까지 게임을 저장하고 불러오기를 반복하세요.",
+  "evidence": "Map shown at 00:09 with a marker near Port Gellhorn; on-screen text says 'IMPORTANT - If Its Not There, Save and Load until it shows up' from 00:00 onwards.",
+  "confidence": 0.95,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 6223,
+  "candidatesTokenCount": 275,
+  "totalTokenCount": 6498,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6107
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

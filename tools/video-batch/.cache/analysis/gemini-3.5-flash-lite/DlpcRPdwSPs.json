@@ -1,0 +1,45 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "jets",
+   "tanks",
+   "Buckingham Valkyrie",
+   "helicopters"
+  ],
+  "shows_map": true,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Sunbelt Hwy",
+   "Leonida Straits",
+   "Key Lento"
+  ],
+  "location_desc": "Mile Zero Air Station is located on Goose Key, accessible by following Sunbelt Hwy south from Key Lento and jumping the fence.",
+  "map_position": "south-west keys",
+  "how_to_get": "Follow Sunbelt Hwy south from Key Lento to Mile Zero Air Station, turn left at the blockade, drive past the military guards, and jump your car straight over the fence onto the runway.",
+  "location_ko": "Mile Zero Air Station은 Key Lento에서 Sunbelt Hwy를 따라 남쪽으로 이동한 뒤 울타리를 넘으면 갈 수 있는 Goose Key에 위치해 있습니다.",
+  "how_to_get_ko": "Key Lento에서 Sunbelt Hwy를 타고 남쪽으로 이동하여 Mile Zero Air Station으로 간 후, 바리케이드에서 좌회전하고 군경비원들을 지나 자동차로 활주로 울타리를 곧바로 넘어가면 얻을 수 있습니다.",
+  "evidence": "On-screen map shows Mile Zero Air Station on Goose Key at 0:06 and 1:50, and narration explains how to drive and jump into the military base.",
+  "confidence": 1,
+  "map_scene_s": 150
+ },
+ "usage": {
+  "promptTokenCount": 12120,
+  "candidatesTokenCount": 380,
+  "totalTokenCount": 12500,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 12004
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

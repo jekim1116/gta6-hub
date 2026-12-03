@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Itali RSX"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Status Auto Imports"
+  ],
+  "location_desc": "Status Auto Imports showroom in Vice City.",
+  "map_position": "east side, middle",
+  "how_to_get": "Enter Status Auto Imports showroom, clone key or smash window, and steal the Itali RSX.",
+  "location_ko": "Vice City의 Status Auto Imports 전시장.",
+  "how_to_get_ko": "Status Auto Imports 전시장에 들어가서 키를 복제하거나 창문을 부수고 Itali RSX를 훔칩니다.",
+  "evidence": "At 00:03 the pause map shows the location in Vice City. At 00:15 the storefront sign says Status Auto Imports. At 00:38 the on-screen text identifies the vehicle as Grotti Itali RSX.",
+  "confidence": 0.95,
+  "map_scene_s": 3
+ },
+ "usage": {
+  "promptTokenCount": 10851,
+  "candidatesTokenCount": 268,
+  "totalTokenCount": 11119,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 10735
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

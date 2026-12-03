@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Tempesta"
+  ],
+  "shows_map": true,
+  "area": "Lummox County",
+  "landmarks": [
+   "Tallaloko Resort",
+   "Angler's Retreat",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The Pegassi Tempesta for Randy is parked in the driveway of a cabin at Angler's Retreat in the Tallaloko Resort area of Lummox County.",
+  "map_position": "north-west, upper left of the map",
+  "how_to_get": "Open your map, set a waypoint at the Tallaloko Resort in Lummox County, sneak through the water under the stone bridge to bypass the front gate, follow the road past the cabins to the Angler's Retreat sign, use a key cloner to bypass the alarm and advanced tracker, clone the key, and drive the vehicle away.",
+  "location_ko": "Randy를 위한 Pegassi Tempesta는 Lummox County의 Tallaloko Resort 내 Angler's Retreat 캐빈 차도에 주차되어 있습니다.",
+  "how_to_get_ko": "지도를 열고 Lummox County의 Tallaloko Resort에 웨이포인트를 설정한 뒤, 정문 대신 돌다리 아래 물속을 통해 잠입하고, Angler's Retreat 표지판을 지나 캐빈을 따라가면 나오는 드라이브웨이에서 키 클로너를 사용해 차량을 훔칠 수 있습니다.",
+  "evidence": "00:01 narration says 'The Tempesta for Randy is parked at the Tallaloko Resort in Lummox County', 00:07 map shows the location in Tallaloko Resort, 00:23 shows the Angler's Retreat sign and driveway where the car is parked.",
+  "confidence": 0.99,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 4754,
+  "candidatesTokenCount": 449,
+  "totalTokenCount": 5203,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4638
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

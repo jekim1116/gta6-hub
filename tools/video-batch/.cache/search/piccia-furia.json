@@ -1,0 +1,487 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "kt1uMEHOdnzYMW4kS3u9JGR9S2E",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 14269,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "y2YVDbt2b9uVHYM5fogM6QeaLUY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bDPegna3oT4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T23:00:35Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate",
+    "description": "How to Steal the piccia furia gta 6 location Randys wishlist (pica Lofuria location) steal from the Mansion in peacock estate.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/bDPegna3oT4/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T23:00:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5yEcAG1jWS1pOR3BssUfcIjo1Q0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Bg_JV5Mp8fM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T20:40:04Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Piccia Furia Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Piccia Furia Location Guide (Randy's Wish List) - Where to Find You can find a spawn location for the Piccia Furia outside ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Bg_JV5Mp8fM/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T20:40:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IPIiHoOOF-SLO4Gyz6Rti4CRhzw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yCpO5J6ZO_4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T04:35:30Z",
+    "channelId": "UCpUEI5s-hL35UU5572sOfmw",
+    "title": "Where to Find the Piccia Furia in GTA 6 📍 #shorts",
+    "description": "Where to find the Piccia Furia in GTA 6: head to Peacock Estates and look for the mansion. Full guide + respawn fix ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yCpO5J6ZO_4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yCpO5J6ZO_4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yCpO5J6ZO_4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yCpO5J6ZO_4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yCpO5J6ZO_4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Terrifixd",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T04:35:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TWGQbHfFY1wAndF6HkhCiolCoKI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "O8o2FekLlWs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T12:18:41Z",
+    "channelId": "UCPnPgDPqs4eBTTbcPI0q_FQ",
+    "title": "Where to Find The Piccia Furia Supercar in GTA 6—Randy’s Wishlist Car Locations",
+    "description": "If you're looking for one of the fastest cars in GTA 6, the Piccia Furia, then you've come to the right place. The chances are, you're ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/O8o2FekLlWs/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Insider Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T12:18:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "d9ozoQo3dFBxGlOrthVWHHohTYA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bqEVa2da2cI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T13:43:28Z",
+    "channelId": "UCNlP7CqnwEu1-kmM9ITWgZw",
+    "title": "2 Locations Where Piccia Furia Always Spawn in GTA 6 | Full Guide",
+    "description": "2 Locations Where Piccia Furia Always Spawn in GTA 6. Support me: https://ko-fi.com/gpsolved.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bqEVa2da2cI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bqEVa2da2cI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bqEVa2da2cI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bqEVa2da2cI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/bqEVa2da2cI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GPSOLVED",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T13:43:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "b6jB5U-g5MG9dXLuF0AR4PLbmNU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "IcjqBH8spGg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T12:00:14Z",
+    "channelId": "UCmF3ZcCBFUD-mcwg-r3SMyA",
+    "title": "GTA 6 – How To Steal The Piccia Furia From Peacock Estates Without Alerting Police (Randy Wish List)",
+    "description": "Here's how to steal the Piccia Furia for Randy in GTA 6 without alerting the police or getting a wanted level. This Grand Theft Auto ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/IcjqBH8spGg/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "LunarGaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T12:00:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pDp2QSNrbC9Xija_FftBapveK5M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Wv5NzIf5l68"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T06:15:39Z",
+    "channelId": "UCsUTDCaPfAAA9aAiTXnKK3Q",
+    "title": "EXACT Piccia Big Cat Furia Location In GTA 6 🐆📍 #GTA6 #BigCatFuria #Shorts",
+    "description": "Enjoying The Videos? Support Prodigy Directly! ➟Leave a Tip/Dono it keeps the grind going: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Wv5NzIf5l68/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "EnragedCinema",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T06:15:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xNXrSZliCWKkDApuw13L38BAomg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "TIm3kGWHSrE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T18:10:36Z",
+    "channelId": "UCmKSLD9ybqX294F4S_L04zw",
+    "title": "GTA 6 Piccia Furia Location: Randy&#39;s Wish List - Teleport Car &amp; Get 10.000 Bonus",
+    "description": "GTA 6 Piccia Furia Location for Randy's Wish List mission. This video shows where to find Piccia Furia in Grand Theft Auto 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/TIm3kGWHSrE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GosuNoob",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T18:10:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EpMSwxjg-kTc2QFcmOS01sq-nxo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rOqh3fG0Wiw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T02:00:32Z",
+    "channelId": "UCCpktTEJEBqWFuEfvrDPBVA",
+    "title": "Piccia Furia localização no GTA 6",
+    "description": "Neste vídeo vou mostrar a localização exata do Piccia Furia no GTA 6 e ensinar como encontrar e roubar esse veículo para ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rOqh3fG0Wiw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rOqh3fG0Wiw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rOqh3fG0Wiw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rOqh3fG0Wiw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rOqh3fG0Wiw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Atual Games",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T02:00:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yfckVW1Wm8U4ibTJtzbQk9Qox5g",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ao14XU5leYc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T19:24:25Z",
+    "channelId": "UCvWeuISeuU61RjatHbzCIYQ",
+    "title": "How to get Piccia Furia Location GTA 6",
+    "description": "How to get Piccia Furia location GTA 6 walkthrough guide video. This car is located at Vice-Dale County - Vice City - Peacock Bay ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/ao14XU5leYc/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "ZaFrostPet",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T19:24:25Z"
+   }
+  }
+ ]
+}

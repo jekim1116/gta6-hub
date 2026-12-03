@@ -1,0 +1,40 @@
+import {palette} from './palette.js';
+// MapLibre style for the base map, and live theme switching (also used by the Canvas fallback).
+const KINDS=['highway','main','street','minor'];
+// Kinds in data/roads.json (poster pipeline): highway, main, street. 'minor' is kept for older data.
+// Road width in px per zoom stop: [zoom, highway, main, street, minor]. Roads widen quickly when zooming in,
+// as on mainstream web maps. CASING is the total outline (both sides) added under each road.
+export const ROAD_WIDTH=[[1,.8,.5,.3,.3],[3,2,1.4,.7,.7],[4,3.2,2.4,1.6,1.6],[5,5,4,3,3],[6,7.5,6,4.5,4.5],[7,11,9,7,7],[8,15,12,10,10],[10,22,18,15,15]];
+export const CASING=[[1,.4],[4,1],[5,1.6],[7,2],[10,3]];
+// Small roads fade in as you zoom, so the overview shows only the main network: [zoom, street, minor].
+export const MINOR_FADE=[[2.2,0,0],[3,1,1]];
+const lerp=(stops,z,col)=>{if(z<=stops[0][0])return stops[0][col];for(let i=1;i<stops.length;i++){const[a,b]=[stops[i-1],stops[i]];if(z<=b[0])return a[col]+(b[col]-a[col])*(z-a[0])/(b[0]-a[0])}return stops.at(-1)[col]};
+// Plain-number versions for the Canvas renderer.
+export const roadWidthAt=(kind,z)=>lerp(ROAD_WIDTH,z,1+Math.max(0,KINDS.indexOf(kind)));
+export const casingWidthAt=(kind,z)=>roadWidthAt(kind,z)+lerp(CASING,z,1);
+export const roadFadeAt=(kind,z)=>kind==='street'?lerp(MINOR_FADE,z,1):kind==='highway'||kind==='main'?1:lerp(MINOR_FADE,z,2);
+const byKind=(hw,main,street,minor)=>['match',['get','kind'],'highway',hw,'main',main,'street',street,minor];
+const surfaceColor=p=>['match',['get','layer'],'park',p.park,'urban',p.urban,'building',p.building,'sand',p.sand,'paved',p.paved,'shallow',p.shallow,p.land];
+const roadColor=p=>byKind(p.highway,p.main,p.road,p.road);
+const casingColor=p=>byKind(p.highwayCasing,p.mainCasing,p.casing,p.casing);
+const roadOpacity=p=>['interpolate',['linear'],['zoom'],...MINOR_FADE.flatMap(([z,s,m])=>[z,byKind(1,1,s*p.minorOpacity,m*p.minorOpacity)])];
+const roadWidth=['interpolate',['exponential',1.3],['zoom'],...ROAD_WIDTH.flatMap(([z,...w])=>[z,byKind(...w)])];
+const casingWidth=['interpolate',['exponential',1.3],['zoom'],...ROAD_WIDTH.flatMap(([z,...w])=>{const c=lerp(CASING,z,1);return[z,byKind(...w.map(v=>v+c))]})];
+const sortKey=byKind(4,3,2,1);
+export function mapStyle(light){const p=palette[light?'light':'dark'];const src=f=>({type:'geojson',data:new URL(`data/${f}.json`,location.href).href});return{version:8,sources:{land:src('land'),surface:src('surface'),roads:src('roads'),rails:src('rails')},layers:[
+ {id:'ocean',type:'background',paint:{'background-color':p.ocean}},
+ // 'shallow' is a sea-depth zone that also runs under the land, so it is drawn below land, not with the other surfaces.
+ {id:'shallow',type:'fill',source:'surface',filter:['==',['get','layer'],'shallow'],paint:{'fill-color':p.shallow}},
+ {id:'land',type:'fill',source:'land',paint:{'fill-color':p.land}},
+ {id:'coast',type:'line',source:'land',paint:{'line-color':p.coast,'line-opacity':p.coastOpacity,'line-width':['interpolate',['linear'],['zoom'],1,.3,8,1]}},
+ {id:'surface',type:'fill',source:'surface',filter:['!=',['get','layer'],'shallow'],paint:{'fill-color':surfaceColor(p),'fill-opacity':light?1:.9}},
+ {id:'buildings-outline',type:'line',source:'surface',minzoom:4.5,filter:['==',['get','layer'],'building'],paint:{'line-color':p.buildingLine,'line-width':['interpolate',['linear'],['zoom'],4.5,.4,8,1]}},
+ {id:'rails-casing',type:'line',source:'rails',paint:{'line-color':p.railCasing,'line-width':['interpolate',['linear'],['zoom'],2,1.2,8,3.2]}},
+ {id:'rails',type:'line',source:'rails',paint:{'line-color':p.rail,'line-width':['interpolate',['linear'],['zoom'],2,.6,8,1.6],'line-dasharray':[3,3],'line-opacity':light?1:.6}},
+ // Streets are fully transparent below MINOR_FADE's first zoom, so their layers start there: the first screen then
+ // skips building line geometry for thousands of streets. Draw order is the same as one casing layer + one road layer.
+ {id:'streets-casing',type:'line',source:'roads',minzoom:MINOR_FADE[0][0],filter:['==',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
+ {id:'roads-casing',type:'line',source:'roads',filter:['!=',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
+ {id:'streets',type:'line',source:'roads',minzoom:MINOR_FADE[0][0],filter:['==',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}},
+ {id:'roads',type:'line',source:'roads',filter:['!=',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}}]}}
+export function applyTheme(map,light){const p=palette[light?'light':'dark'];map.setPaintProperty('ocean','background-color',p.ocean);map.setPaintProperty('shallow','fill-color',p.shallow);map.setPaintProperty('land','fill-color',p.land);map.setPaintProperty('coast','line-color',p.coast);map.setPaintProperty('coast','line-opacity',p.coastOpacity);map.setPaintProperty('surface','fill-color',surfaceColor(p));map.setPaintProperty('surface','fill-opacity',light?1:.9);map.setPaintProperty('buildings-outline','line-color',p.buildingLine);for(const id of ['roads-casing','streets-casing'])map.setPaintProperty(id,'line-color',casingColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));for(const id of ['roads','streets'])map.setPaintProperty(id,'line-color',roadColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));map.setPaintProperty('rails','line-color',p.rail);map.setPaintProperty('rails','line-opacity',light?1:.6);map.setPaintProperty('rails-casing','line-color',p.railCasing);map.setPaintProperty('clusters','circle-color',light?'#ffffff':'#c5e7a2')}

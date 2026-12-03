@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Ascot Paragon"
+  ],
+  "shows_map": true,
+  "area": "Vice Beach",
+  "landmarks": [
+   "Washington Beach"
+  ],
+  "location_desc": "The Ascot Paragon is parked in the driveway of a hotel block with a helipad icon, located at the north end of Vice Beach right below Washington Beach.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Use a key cloner on the Ascot Paragon parked in the driveway, then call a ride to Randy's garage.",
+  "location_ko": "Ascot Paragon은 Washington Beach 바로 아래 Vice Beach 북쪽 끝에 있는 헬리패드 아이콘이 있는 호텔 블록의 진입로에 주차되어 있습니다.",
+  "how_to_get_ko": "진입로에 주차된 Ascot Paragon에 키 클로너를 사용한 다음 Randy의 차고로 탈 것을 부르세요.",
+  "evidence": "The map is shown at 00:07-00:10 with the cursor hovering over a hotel block with a helipad icon in Vice Beach just below Washington Beach.",
+  "confidence": 0.95,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 3027,
+  "candidatesTokenCount": 309,
+  "totalTokenCount": 3336,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2911
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

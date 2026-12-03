@@ -1,0 +1,26 @@
+{
+ "id": "kLTJOxmjeAA",
+ "topic": "Canis Crawler",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Port Gellhorn",
+  "Draper Island",
+  "Manifest Canyon",
+  "Draper Bay"
+ ],
+ "anchors": [
+  "PORT GELLHORN",
+  "DRAPER ISLAND",
+  "MANIFEST CANYON"
+ ],
+ "rms": 6.7,
+ "scale": [
+  0.195,
+  0.076
+ ],
+ "point": [
+  324.8,
+  361.2
+ ],
+ "marker_kind": "waypoint pin"
+}

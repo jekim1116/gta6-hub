@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "'74 Declasse Vamos"
+  ],
+  "shows_map": true,
+  "area": "Hamlet",
+  "landmarks": [
+   "Boone Speedway",
+   "Mariana County"
+  ],
+  "location_desc": "The '74 Declasse Vamos is located in a police impound lot in Hamlet near Boone Speedway.",
+  "map_position": "north-central area, north of Mariana County",
+  "how_to_get": "Recover the car from a police impound lot for Brian during the mission Unwanted Attention.",
+  "location_ko": "'74 Declasse Vamos는 Boone Speedway 근처 Hamlet의 경찰 압류소에 있습니다.",
+  "how_to_get_ko": "미션 Unwanted Attention 중 브라이언을 위해 경찰 압류소에서 차량을 회수하세요.",
+  "evidence": "On-screen map and mission prompt at 00:36 show the impound lot in Hamlet near Boone Speedway, and vehicle encyclopedia at 00:51 identifies the item as '74 Declasse Vamos.",
+  "confidence": 1,
+  "map_scene_s": 38
+ },
+ "usage": {
+  "promptTokenCount": 5575,
+  "candidatesTokenCount": 289,
+  "totalTokenCount": 5864,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5459
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

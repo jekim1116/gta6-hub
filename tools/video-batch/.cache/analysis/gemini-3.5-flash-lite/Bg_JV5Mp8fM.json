@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": false,
+  "category": "vehicle",
+  "items": [
+   "Furia"
+  ],
+  "shows_map": true,
+  "area": "Downtown",
+  "landmarks": [
+   "NINE1NINE"
+  ],
+  "location_desc": "The vehicle is parked in the car park outside NINE1NINE in Downtown.",
+  "map_position": "east coast, middle",
+  "how_to_get": "High chance to spawn in car park outside NINE1NINE. If not there, save, then reload save, until it is.",
+  "location_ko": "차량은 Downtown의 NINE1NINE 외부 주차장에 주차되어 있습니다.",
+  "how_to_get_ko": "NINE1NINE 외부 주차장에 스폰될 확률이 높습니다. 없을 경우 저장 후 저장 파일을 불러오기를 반복하세요.",
+  "evidence": "On-screen text at 00:15 says 'HIGH CHANCE TO SPAWN IN CAR PARK OUTSIDE NINE1NINE IF NOT THERE, SAVE, THEN RELOAD SAVE, UNTIL IT IS', map shown at 00:09.",
+  "confidence": 0.95,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 4860,
+  "candidatesTokenCount": 301,
+  "totalTokenCount": 5161,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4744
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

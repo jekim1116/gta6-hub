@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Tsunami Zorrusso"
+  ],
+  "shows_map": true,
+  "area": "Peacock Estates",
+  "landmarks": [
+   "South Vice-Dale County",
+   "Catalan Key"
+  ],
+  "location_desc": "The Tsunami Zorrusso is found inside the garage of a luxury residence in Peacock Estates.",
+  "map_position": "east coast, upper middle",
+  "how_to_get": "Requires a key cloner, unlocks in Chapter 3 clonin' keys, Makin' Gs mission",
+  "location_ko": "Tsunami Zorrusso는 Peacock Estates의 고급 저택 차고 안에 있습니다.",
+  "how_to_get_ko": "키 클로너가 필요하며, Chapter 3 clonin' keys, Makin' Gs 미션에서 해제됩니다.",
+  "evidence": "Map shown at 00:08, on-screen text says Tsunami Zorrusso requires a key cloner and is found at a luxury residence in Peacock Estates at 00:00 and 00:59.",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 7593,
+  "candidatesTokenCount": 298,
+  "totalTokenCount": 7891,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7477
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

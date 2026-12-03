@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Benefactor Gilded Dubsta"
+  ],
+  "shows_map": true,
+  "area": "Starfish Island",
+  "landmarks": [],
+  "location_desc": "The Benefactor Gilded Dubsta is found parked inside a garage at a mansion on Starfish Island.",
+  "map_position": "east coast, middle, on an island between Vice City and Vice Beach",
+  "how_to_get": "If not there, save game, reload save.",
+  "location_ko": "Benefactor Gilded Dubsta는 Starfish Island에 있는 저택의 차고 안에서 발견됩니다.",
+  "how_to_get_ko": "거기에 없으면 게임을 저장하고 저장을 다시 로드하세요.",
+  "evidence": "On-screen map shows the cursor on Starfish Island at 00:07, and vehicle name Benefactor Gilded Dubsta appears on screen at 00:52.",
+  "confidence": 1,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 6842,
+  "candidatesTokenCount": 261,
+  "totalTokenCount": 7103,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6726
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

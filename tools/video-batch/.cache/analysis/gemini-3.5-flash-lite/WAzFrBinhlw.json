@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Karin Futo"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Draper Island Docks",
+   "Draper Island",
+   "Kelly County"
+  ],
+  "location_desc": "The Karin Futo is stored in a lockup in the Draper Island Docks within Port Gellhorn.",
+  "map_position": "west, middle",
+  "how_to_get": "Steal the red Karin Futo from the lockup in Draper Island Docks and take this vehicle to Moses.",
+  "location_ko": "Karin Futo는 Port Gellhorn 내 Draper Island Docks의 보관소에 있습니다.",
+  "how_to_get_ko": "Draper Island Docks의 보관소에서 빨간색 Karin Futo를 훔쳐 Moses에게 가져가세요.",
+  "evidence": "0:03-0:12 on-screen pause map showing Draper Island Docks and text saying 'There's a Karin Futo stored in a lockup in the Draper Island Docks.'",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 11576,
+  "candidatesTokenCount": 299,
+  "totalTokenCount": 11875,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 11460
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

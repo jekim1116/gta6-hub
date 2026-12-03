@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Infernus"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Crossfront Police Station parking lot"
+  ],
+  "location_desc": "The Pegassi Infernus is located on level 8 of the parking lot at the Crossfront Police Station in Vice City.",
+  "map_position": "Vice City, north-east downtown area",
+  "how_to_get": "Access level 8 of the Crossfront Police Station parking lot, bypass security, and use a key cloner to enter and steal the Pegassi Infernus.",
+  "location_ko": "Pegassi Infernus는 Vice City의 Crossfront Police Station 주차장 8층에 있습니다.",
+  "how_to_get_ko": "Crossfront Police Station 주차장의 8층으로 올라가 보안을 우회한 뒤, 키 클로너를 사용하여 Pegassi Infernus에 탑승해 훔치면 됩니다.",
+  "evidence": "On-screen map shows the marker at 00:01-00:05 with text \"Pegassi Infernus / Kept in police parking / Steal the Pegassi Infernus from the Crossfront Police Station parking lot.\"",
+  "confidence": 1,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 7320,
+  "candidatesTokenCount": 334,
+  "totalTokenCount": 7654,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7204
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

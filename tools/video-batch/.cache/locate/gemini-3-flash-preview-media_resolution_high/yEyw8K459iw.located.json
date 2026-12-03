@@ -1,0 +1,35 @@
+{
+ "id": "yEyw8K459iw",
+ "topic": "Bravado Banshee",
+ "area": "Southside",
+ "labels": [
+  "VCIA",
+  "Tequesta",
+  "Tequesta Retreat",
+  "Catalan Key",
+  "Peacock Bay",
+  "Bluegrass",
+  "Southside",
+  "South Vice-Dale Co",
+  "Peacock Estates"
+ ],
+ "anchors": [
+  "VCIA",
+  "TEQUESTA",
+  "TEQUESTA RETREAT",
+  "CATALAN KEY",
+  "PEACOCK BAY",
+  "BLUEGRASS",
+  "SOUTHSIDE"
+ ],
+ "rms": 11.4,
+ "scale": [
+  0.105,
+  0.056
+ ],
+ "point": [
+  464.4,
+  572.8
+ ],
+ "marker_kind": "blip icon"
+}

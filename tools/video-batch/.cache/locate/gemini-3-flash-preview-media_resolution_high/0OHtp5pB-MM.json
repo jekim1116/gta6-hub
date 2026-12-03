@@ -1,0 +1,69 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 10.75,
+  "marker": [
+   500,
+   475
+  ],
+  "marker_kind": "blip icon",
+  "labels": [
+   {
+    "text": "Manifest Canyon",
+    "point": [
+     25,
+     925
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     375,
+     135
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     465,
+     415
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     925,
+     100
+    ]
+   },
+   {
+    "text": "US-183",
+    "point": [
+     960,
+     75
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 7679,
+  "candidatesTokenCount": 214,
+  "totalTokenCount": 13665,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7567
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "thoughtsTokenCount": 5772,
+  "serviceTier": "standard"
+ }
+}

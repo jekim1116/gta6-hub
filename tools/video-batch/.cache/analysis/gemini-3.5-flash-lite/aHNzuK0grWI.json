@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Ascot Paragon"
+  ],
+  "shows_map": true,
+  "area": "Starfish Island",
+  "landmarks": [
+   "garage on the east tip"
+  ],
+  "location_desc": "The Ascot Paragon is parked inside a garage on the east tip of Starfish Island.",
+  "map_position": "middle",
+  "how_to_get": "You'll need the key cloner for this one.",
+  "location_ko": "Ascot Paragon은 Starfish Island 동쪽 끝에 있는 차고 안에 주차되어 있습니다.",
+  "how_to_get_ko": "이 차량을 얻으려면 키 클로너가 필요합니다.",
+  "evidence": "On-screen text and map at 00:06-00:10 show Starfish Island and a garage on the east tip.",
+  "confidence": 1,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 1578,
+  "candidatesTokenCount": 244,
+  "totalTokenCount": 1822,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1462
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

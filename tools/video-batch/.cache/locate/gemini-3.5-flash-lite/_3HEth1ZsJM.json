@@ -1,0 +1,32 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 10.25,
+  "marker": [
+   297,
+   556
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": []
+ },
+ "usage": {
+  "promptTokenCount": 2135,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 2197,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

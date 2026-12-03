@@ -1,0 +1,27 @@
+{
+ "id": "XwSitf0XB6c",
+ "topic": "Declasse Yosemite 1500",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Port Gellhorn",
+  "Draper Bay",
+  "Draper Island",
+  "Borrachero Sound",
+  "Wild Hog Point"
+ ],
+ "anchors": [
+  "PORT GELLHORN",
+  "DRAPER ISLAND",
+  "WILD HOG POINT"
+ ],
+ "rms": 15.2,
+ "scale": [
+  0.152,
+  0.172
+ ],
+ "point": [
+  268.3,
+  403.2
+ ],
+ "marker_kind": "waypoint pin"
+}

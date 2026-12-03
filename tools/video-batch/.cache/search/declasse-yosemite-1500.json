@@ -1,0 +1,467 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "7mzbF9NA5p82vXTlK9VvxH1qoEE",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 15525,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Xs5IiCXFt9NsniZJFhtbqw-5qNQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "v6pQFWwjh7c"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T23:25:06Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "gta 6 - how to DECLASSE YOSEMITE 1500 | there a Yosemite 1500 on bastion st",
+    "description": "how to steal the Yosemite 1500 for Moses in grand theft auto 6 STEAL VEHICLES FOR MOSES DECLASSE YOSEMITE 1500 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/v6pQFWwjh7c/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T23:25:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9zDISbAymVR4-0sps8XFe_Uq8OI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pbBBuTfavBM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-03T03:01:02Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Declasse Yosemite 1500 Location 🛻 | Vehicle Location Guide",
+    "description": "GTA 6 – Declasse Yosemite 1500 Location | Vehicle Location Guide Want to know where to find the Declasse Yosemite 1500 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pbBBuTfavBM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pbBBuTfavBM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pbBBuTfavBM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/pbBBuTfavBM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/pbBBuTfavBM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-03T03:01:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8khfLbD5aG8ygH3kUaNTQaqUQsA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "XwSitf0XB6c"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T23:00:39Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Declasse Yosemite 1500 Location - Steal Car for Moses",
+    "description": "GTA 6 - Declasse Yosemite 1500 Location - Steal Car for Moses 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XwSitf0XB6c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XwSitf0XB6c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XwSitf0XB6c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XwSitf0XB6c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XwSitf0XB6c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T23:00:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "bK5jrasQ2aL3ZRhAu1FE1ZAK2Pw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0O-GrI9Qj7o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T02:57:29Z",
+    "channelId": "UCuqc5MbyMe4Nu_Xmv86tqaw",
+    "title": "GTA 6 – Yosemite 1500 Location! How to Steal This Pickup 🚙",
+    "description": "Looking for the Yosemite 1500 in GTA 6? Here's where to find and steal the Declasse Yosemite 1500 in GTA 6! Head to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0O-GrI9Qj7o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0O-GrI9Qj7o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0O-GrI9Qj7o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0O-GrI9Qj7o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0O-GrI9Qj7o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Beruzeburu-R",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T02:57:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "W3owJ7Ajd3eHbMNFs7N_aWrnPWM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "DwNQIabuOrY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T08:59:19Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Declasse Yosemite 1500 Location Guide, Steal Yosemite 1500 for Moses, Stolen Car Mission",
+    "description": "In this GTA 6 Declasse Yosemite 1500 Location Guide, I'll show you where the truck is, the catch with getting it, and how to deliver ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DwNQIabuOrY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DwNQIabuOrY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DwNQIabuOrY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DwNQIabuOrY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DwNQIabuOrY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T08:59:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "KVCmh3_mnrlBTvGSXX5bUr3CXqA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HXNco99iVcQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T18:59:45Z",
+    "channelId": "UCxU_Al1QnNuJHXRN0XkDEgQ",
+    "title": "GTA 6: How to Find the DECLASSE YOSEMITE 1500! 🔥 (Exact Location)",
+    "description": "Looking for the Declasse Yosemite 1500 in GTA 6? In this quick GTA VI guide, I'll show you how to find the yellow Declasse ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/HXNco99iVcQ/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "P Plays",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T18:59:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Ck8lpgAwJv8c5EzsPnluccclzNw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ELQC7m7g_K0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T23:00:33Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Declasse Yosemite 1500 Location - Steal Vehicles For Moses",
+    "description": "GTA 6 - Declasse Yosemite 1500 Location - Steal Vehicles For Moses. This guide shows exactly how to find Declasse Yosemite ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/ELQC7m7g_K0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T23:00:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "AHiuuhoOSa6l5x8PFuExi9SkAls",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "41YiyKnwBo0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T09:43:51Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Declasse Yosemite 1500 Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Declasse Yosemite 1500 – Vehicle Location Guide Looking for the Declasse Yosemite 1500 in GTA VI? In this video ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/41YiyKnwBo0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/41YiyKnwBo0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/41YiyKnwBo0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/41YiyKnwBo0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/41YiyKnwBo0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T09:43:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JpcJs2YBPHk635kzVt8bHVE-0_c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QS889ENapTU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T15:56:32Z",
+    "channelId": "UCXwCtIjfzbUSES1Yg0_Tznw",
+    "title": "Declasse Yosemite 1500 in Steal Vehicles For Moses Quest Guide n GTA 6",
+    "description": "A Video About Declasse Yosemite 1500 in Steal Vehicles For Moses Quest Guide n GTA 6 if you enjoyed like and comments.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QS889ENapTU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QS889ENapTU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QS889ENapTU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QS889ENapTU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QS889ENapTU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Quick Tips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T15:56:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_Uqn4ltGmlxUkYcTBgl7R2c8f6s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "a9idKiC-JvI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T12:12:00Z",
+    "channelId": "UCp88BwHV781RJZEBDZ4AMdA",
+    "title": "GTA 6 DELIVER DECLASSE YOSEMITE 1500 TO MOSES LOCATION GUIDE #gta6 #grandtheftauto6",
+    "description": "GTA 6 DELIVER DECLASSE YOSEMITE 1500 TO MOSES LOCATION GUIDE #gta6 #grandtheftauto6 Welcome to my GTA 6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/a9idKiC-JvI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/a9idKiC-JvI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/a9idKiC-JvI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/a9idKiC-JvI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/a9idKiC-JvI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Christian Konopatzki",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T12:12:00Z"
+   }
+  }
+ ]
+}

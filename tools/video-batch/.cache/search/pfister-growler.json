@@ -1,0 +1,472 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "TJHFbfaOKkRECVa0SvNw2lzhxtw",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 74885,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sfw_GgyKK_86R5_pix6EuCSVtpA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zQuGITZvm5s"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T23:44:06Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pfister Growler Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Pfister Growler Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location for the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/zQuGITZvm5s/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T23:44:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZROn2wp38tqrqoVzeQTNrpyKbNg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "YMnOtuAbqZQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T16:34:01Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a Pfister Growler (Location) | randy&#39;s wishlist",
+    "description": "where to find Pfister Growler Gta 6 location steal a Pfister Growler and sell it to randy Pfister Growler drop location UNKNOWN ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/YMnOtuAbqZQ/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T16:34:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "x_7R1F4j_R2os1IS7eyyinJGDog",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "G3YF3QnbwbY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T13:42:18Z",
+    "channelId": "UCM4cg8hf_jwGPez7Gj6ZJqg",
+    "title": "HOW TO GET PFISTER GROWLER LOCATION GTA 6!",
+    "description": "Looking for the Pfister Growler location in GTA 6? In this video, I'll show you how to find and get the Pfister Growler sports car in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/G3YF3QnbwbY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/G3YF3QnbwbY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/G3YF3QnbwbY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/G3YF3QnbwbY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/G3YF3QnbwbY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Imack Studios",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T13:42:18Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MJag_hfF-csgFk0aYlqGDSIkZac",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5Fl4Ih4UfZQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T00:00:25Z",
+    "channelId": "UC8C9OHs086qmKiNOpOA7E2A",
+    "title": "GTA 6 Hidden Pink Growler: Garage Location &amp; Code",
+    "description": "Chapter 3 location spoilers. Vanessa's pink Growler is behind the garage with the pink bow in La Perle. Start at Auntie's Place and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/5Fl4Ih4UfZQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "GTA6 viral Clipz",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T00:00:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wLeKSy3ofhvtcn9SK8A6XxrIS84",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-tdqN3NugkU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T01:07:39Z",
+    "channelId": "UCV1BxhHcSZ8OAXzBoE54jsA",
+    "title": "GTA 6 - Pfister Growler Location (Randy’s List) ",
+    "description": "tutorial #gta6 #daricankid #guide.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-tdqN3NugkU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-tdqN3NugkU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-tdqN3NugkU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-tdqN3NugkU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-tdqN3NugkU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "DaRicanKid",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T01:07:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "NOsshVzo843buGpIghlV56z6XkU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "DrnADwbKxNA"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T17:53:56Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Bubblegum Growler (Pfister Growler) Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | Bubblegum Growler (Pfister Growler) – Vehicle Location Guide Looking for the Bubblegum Growler (Pfister Growler) in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DrnADwbKxNA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DrnADwbKxNA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DrnADwbKxNA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DrnADwbKxNA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DrnADwbKxNA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T17:53:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zYI7pxi3O9A2zbGNkQd-0CgXb7o",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jAr0Py-imGg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T11:24:53Z",
+    "channelId": "UCPq2rljE8k6SM8XkLLNkVKw",
+    "title": "GTA 6 PFISTER GROWLER LOCATION – HOW TO FIND IT FOR RANDY&#39;S WISH LIST!",
+    "description": "GTA 6 PFISTER GROWLER LOCATION – HOW TO FIND IT FOR RANDY'S WISH LIST! Looking for the **Pfister Growler in GTA 6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jAr0Py-imGg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jAr0Py-imGg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jAr0Py-imGg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jAr0Py-imGg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jAr0Py-imGg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Mr ZEUS OK",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T11:24:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MW1Lg_SsiplMWteXixaNEOihGr4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NXcDSBTBUZ4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T22:00:40Z",
+    "channelId": "UC32iMee53TQJEJ4h2pgFd-g",
+    "title": "GTA 6 Secret Car Location: Vanessa&#39;s Free Pink Growler (Laptop Password + Code 92665) 🚗",
+    "description": "how to get vanessa's free pink pfister growler in gta 6. vanessa lived in the bayside apartment before lucia and jason, and her ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/NXcDSBTBUZ4/sardefault.jpg",
+      "width": 1778,
+      "height": 3160
+     }
+    },
+    "channelTitle": "Leonida Files",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T22:00:40Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5GJN83U-MQ38E5ffyyUchp9my1w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "CBNcaWnTjyE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T13:20:03Z",
+    "channelId": "UCKKMcwjn78s5-jGmw5WJb8A",
+    "title": "Here’s Where to Find the Pfister Growler in GTA 6! 🔥 #Shorts",
+    "description": "Want the Pfister Growler in GTA 6? Check out this sports car location and add another vehicle to your collection! Subscribe for ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/CBNcaWnTjyE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/CBNcaWnTjyE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/CBNcaWnTjyE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/CBNcaWnTjyE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/CBNcaWnTjyE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GREED",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T13:20:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pWq25RFBMTGYZl_t2Mo134N2dCI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "VN5X20IvNrc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T17:51:29Z",
+    "channelId": "UCRIvZcUXdVYP4R4JHrtyQCQ",
+    "title": "GTA 6 FREE Pink Porsche Location (SECRET Pfister Growler Easter Egg Guide)",
+    "description": "GTA 6 FREE Pink Porsche Location (SECRET Pfister Growler Easter Egg Guide) How to Get a FREE Pink Porsche in GTA 6!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/VN5X20IvNrc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/VN5X20IvNrc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/VN5X20IvNrc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/VN5X20IvNrc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/VN5X20IvNrc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Swifterrs",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T17:51:29Z"
+   }
+  }
+ ]
+}

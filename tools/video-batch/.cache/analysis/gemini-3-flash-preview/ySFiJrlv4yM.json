@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "ANNIS '85 HELLION",
+   "SEASHARK HYDROBLAST",
+   "DECLASSE '81 WALTON"
+  ],
+  "shows_map": true,
+  "area": "Key Lento",
+  "landmarks": [
+   "Peach Palm Dr",
+   "Mariana County"
+  ],
+  "location_desc": "The Annis '85 Hellion is parked in a driveway next to a house on Peach Palm Dr in Key Lento.",
+  "map_position": "south-west keys",
+  "how_to_get": "",
+  "location_ko": "Key Lento의 Peach Palm Dr에 있는 한 주택의 진입로에 ANNIS '85 HELLION이 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "The vehicle name 'ANNIS '85 HELLION' is shown in the UI at 0:00. The pause map at 0:11 shows the location on Peach Palm Dr in Key Lento.",
+  "confidence": 1,
+  "map_scene_s": 11
+ },
+ "usage": {
+  "promptTokenCount": 4939,
+  "candidatesTokenCount": 286,
+  "totalTokenCount": 6046,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4823
+   }
+  ],
+  "thoughtsTokenCount": 821,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pussycat Mammatus"
+  ],
+  "shows_map": true,
+  "area": "Mariana County",
+  "landmarks": [],
+  "location_desc": "The Pussycat Mammatus airplane is located inside an aircraft hangar at an airstrip in Mariana County.",
+  "map_position": "west-central, Mariana County",
+  "how_to_get": "Walk into the hangar and enter the unlocked Pussycat Mammatus airplane.",
+  "location_ko": "Pussycat Mammatus 비행기는 Mariana County에 있는 비행장의 항공기 격납고 안에 위치해 있습니다.",
+  "how_to_get_ko": "격납고 안으로 걸어가 잠금 해제된 Pussycat Mammatus 비행기에 탑승하세요.",
+  "evidence": "On-screen item name at 00:05, and map shown at 00:57 marking the airstrip location.",
+  "confidence": 1,
+  "map_scene_s": 57
+ },
+ "usage": {
+  "promptTokenCount": 6756,
+  "candidatesTokenCount": 260,
+  "totalTokenCount": 7016,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6640
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

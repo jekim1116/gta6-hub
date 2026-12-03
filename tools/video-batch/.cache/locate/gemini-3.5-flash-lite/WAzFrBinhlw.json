@@ -1,0 +1,47 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "marker": [
+   377,
+   495
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Draper Island",
+    "point": [
+     485,
+     561
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     786,
+     642
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2136,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 2270,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

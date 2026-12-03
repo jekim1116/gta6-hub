@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Annis Hellion"
+  ],
+  "shows_map": true,
+  "area": "Kelly County",
+  "landmarks": [],
+  "location_desc": "The vehicle is parked in front of a residential house with a white porch in Kelly County.",
+  "map_position": "north-west, upper-middle area of the map",
+  "how_to_get": "Steal and deliver the vehicle to Moses to complete the job.",
+  "location_ko": "차량은 Kelly County에 있는 흰색 현관이 있는 주택 앞마당에 주차되어 있습니다.",
+  "how_to_get_ko": "차량을 훔쳐서 Moses에게 전달하여 임무를 완료하세요.",
+  "evidence": "On-screen map and mission prompt at 00:02 showing 'Steal Vehicles for Moses' and 'Annis Hellion', and gameplay showing character stealing the vehicle at 00:29.",
+  "confidence": 0.95,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 5310,
+  "candidatesTokenCount": 264,
+  "totalTokenCount": 5574,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5194
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

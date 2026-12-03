@@ -1,0 +1,45 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Sultan",
+   "Emperor Sultan",
+   "Sultan de Lucia",
+   "Sultan of Moses"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Watkins Auto Parts",
+   "Vice Auto Customs",
+   "Caledonia Boulevard"
+  ],
+  "location_desc": "The free Sultan is gifted by Moses at his garage at Watkins Auto Parts in Port Gellhorn after completing enough vehicle delivery jobs for him.",
+  "map_position": "north-west, upper portion of Port Gellhorn area",
+  "how_to_get": "Work for Moses by delivering requested vehicles without trackers to his garage, and then retrieve the free Sultan gifted at the same garage.",
+  "location_ko": "무료 술탄(Sultan)은 포트 겔호른(Port Gellhorn)의 왓킨스 오토 파츠(Watkins Auto Parts)에 있는 모세스의 차고에서 그를 위해 차량 배달 임무를 완수한 후 보상으로 받을 수 있습니다.",
+  "how_to_get_ko": "추적기가 없는 차량들을 모세스의 차고에 배달하는 업무를 완수한 뒤, 동일한 차고에서 모세스가 선물로 준 술탄을 수령합니다.",
+  "evidence": "On-screen narration and text from 00:00 to 00:45; pause map shown at 00:35 displaying Port Gellhorn and Moses' garage icon.",
+  "confidence": 0.99,
+  "map_scene_s": 35
+ },
+ "usage": {
+  "promptTokenCount": 12589,
+  "candidatesTokenCount": 393,
+  "totalTokenCount": 12982,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 12473
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

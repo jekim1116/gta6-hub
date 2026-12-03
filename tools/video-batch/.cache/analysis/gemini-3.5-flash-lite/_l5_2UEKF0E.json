@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Vitello"
+  ],
+  "shows_map": true,
+  "area": "Waning Sands",
+  "landmarks": [
+   "Flamingo Pkwy"
+  ],
+  "location_desc": "The Pegassi Vitello is located in a villa in Waning Sands, across from the dock.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Steal the Pegassi Vitello from the villa in Waning Sands and take this vehicle to Randy.",
+  "location_ko": "Pegassi Vitello는 Waning Sands의 빌라 내, 부두 맞은편에 위치해 있습니다.",
+  "how_to_get_ko": "Waning Sands 빌라에서 Pegassi Vitello를 훔쳐서 랜디에게 가져가세요.",
+  "evidence": "00:03 mission prompt on-screen 'Steal the Pegassi Vitello from the villa in Waning Sands', 00:14 map view, 02:04 map view",
+  "confidence": 1,
+  "map_scene_s": 15
+ },
+ "usage": {
+  "promptTokenCount": 11771,
+  "candidatesTokenCount": 285,
+  "totalTokenCount": 12056,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 11655
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "WAzFrBinhlw",
+ "topic": "Karin Futo",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Zephyr Islands",
+  "Draper Island",
+  "Draper Bay",
+  "Kelly County",
+  "Port Gellhorn",
+  "Manifest Canyon",
+  "Borrachero Sound"
+ ],
+ "anchors": [
+  "ZEPHYR ISLANDS",
+  "DRAPER ISLAND",
+  "KELLY COUNTY",
+  "PORT GELLHORN",
+  "MANIFEST CANYON"
+ ],
+ "rms": 30,
+ "scale": [
+  0.155,
+  0.101
+ ],
+ "point": [
+  302.1,
+  377
+ ],
+ "marker_kind": "blip icon"
+}

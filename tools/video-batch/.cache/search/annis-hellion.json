@@ -1,0 +1,472 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Jq-kpHDisbJSNAPHpq0-S556SCI",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 8428,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "fnAxy8jKSARTufLT33wd3HAag5o",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ySFiJrlv4yM"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-03T03:01:02Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Annis &#39;95 Hellion Location 🚗 | Vehicle Location Guide",
+    "description": "GTA 6 – Annis '95 Hellion Location | Vehicle Location Guide Want to know where to find the Annis '95 Hellion in GTA 6?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ySFiJrlv4yM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ySFiJrlv4yM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ySFiJrlv4yM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ySFiJrlv4yM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ySFiJrlv4yM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-03T03:01:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TY8nwN-roGpCtiVbLXntowaLDuA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "61kxK4_eWPs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T00:30:38Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Annis Hellion Location (Steal Vehicle for Moses)",
+    "description": "GTA 6 - Annis Hellion Location (Steal Vehicle for Moses) 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/61kxK4_eWPs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/61kxK4_eWPs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/61kxK4_eWPs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/61kxK4_eWPs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/61kxK4_eWPs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T00:30:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "o7lwEiVvgFQxA9GQp6DryT3AcCY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7i7k36IX2Oo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T22:30:38Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Annis Hellion Location - Steal Vehicles For Moses",
+    "description": "GTA 6 - Annis Hellion Location - Steal Vehicles For Moses. This guide shows exactly how to find Annis Hellion Location in Grand ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/7i7k36IX2Oo/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T22:30:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "u1ko6z_6h4yFsWj82GmgZINQgPI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "82hw3_yui0A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T19:13:26Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – ‘95 Annis Hellion Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | 95 Annis Hellion – Vehicle Location Guide Looking for the 95 Annis Hellion in GTA VI? In this video, I'll show you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/82hw3_yui0A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/82hw3_yui0A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/82hw3_yui0A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/82hw3_yui0A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/82hw3_yui0A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T19:13:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZKmCpFQqYrAICm_4vvbPXFiA2i0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5ucWuuYDXAc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T18:58:00Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Steal 95 Annis Hellion Location Guide For Mosses - Grand Theft Auto VI",
+    "description": "GTA 6 How to Steal 95 Annis Hellion Location Guide For Mosses - Grand Theft Auto VI If You Find This Guide Helpful, Please ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5ucWuuYDXAc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5ucWuuYDXAc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5ucWuuYDXAc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5ucWuuYDXAc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5ucWuuYDXAc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T18:58:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EQcuVtL_FgHeWunFOEO2w-MzjQ8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cEZK4u-oehA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T03:30:02Z",
+    "channelId": "UCucPRllSp9gzFIYBchkCF_Q",
+    "title": "GTA 6 Hidden Car Location: Annis &#39;90 Elegy (Nissan Skyline GT-R)",
+    "description": "Drop a LIKE + SUBSCRIBE if you enjoyed! (pls) #GTA6 #GTAVI #GTA6Cars #Shorts Follow us on Facebook: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/cEZK4u-oehA/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "DQXP",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T03:30:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IVwS4ABVZTKcQhR92FKewMpEgDg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9zZwOBOU_Y0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T06:15:49Z",
+    "channelId": "UCvWeuISeuU61RjatHbzCIYQ",
+    "title": "Annis Hellion Vehicle Location GTA 6",
+    "description": "Annis Hellion Vehicle Location GTA 6 game walkthrough guide video. #GTA6 #GTA6Guide #GTA6Tips #gaming #gameplay.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/9zZwOBOU_Y0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "ZaFrostPet",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T06:15:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "F42k-Sw5U9KmXNQ6ckVsdTjgF2Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5j6fDbT3JeI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T16:44:23Z",
+    "channelId": "UCqoTI2lbxX85Ohyo8vvpoXg",
+    "title": "How To Get ANNIS HELLION For Moses in GTA 6 #gta6 #gtavi #grandtheftauto",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5j6fDbT3JeI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5j6fDbT3JeI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5j6fDbT3JeI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5j6fDbT3JeI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5j6fDbT3JeI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "B-DrizzyGaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T16:44:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cPoyXqeQh8Wiv6SphBPIyMnnyIw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "tm1GFZtyRSw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T08:02:32Z",
+    "channelId": "UCMkMWGszIV6-a4CKeFEtmrQ",
+    "title": "GTA 6 - Annis Hellion Location (CLEAN GETAWAY)",
+    "description": "In this video, I'll show you how to find and get the Annis Hellion in GTA 6! Follow this step-by-step guide to discover the Annis ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/tm1GFZtyRSw/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Tech Pixel",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T08:02:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GvHIPPL7DIUQGYCq83T5AoCsdMI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mNlGl85MJyk"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T23:18:59Z",
+    "channelId": "UCkUT4xcojniGiR76ch8iJDA",
+    "title": "GTA 6: Annis Hellion Steal — $1,400 for Moses, Orchard Ave",
+    "description": "GTA 6: Annis Hellion Steal — $1400 for Moses, Orchard Ave LOCATION: Orchard Avenue, in the residential neighborhood at the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mNlGl85MJyk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mNlGl85MJyk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mNlGl85MJyk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mNlGl85MJyk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/mNlGl85MJyk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "The Drop List Gaming Channel",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T23:18:59Z"
+   }
+  }
+ ]
+}

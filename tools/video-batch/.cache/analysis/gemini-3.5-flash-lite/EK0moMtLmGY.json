@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Ocelot Bloodless Jugular"
+  ],
+  "shows_map": true,
+  "area": "Leonora County",
+  "landmarks": [
+   "Bellville",
+   "Chastity Ave"
+  ],
+  "location_desc": "The vehicle is located inside a garage of a house in the Bellville neighborhood north of Vice City in Leonora County.",
+  "map_position": "north-west of Vice Beach, central Leonora County",
+  "how_to_get": "Make your way to the Bellville neighborhood, find the dark blue house with an operable garage, approach the garage door, open it up, and enter to find the Ocelot Bloodless Jugular inside.",
+  "location_ko": "차량은 Leonora County의 Vice City 북쪽에 위치한 Bellville 지역의 한 주택 차고 안에 있습니다.",
+  "how_to_get_ko": "Bellville 지역으로 이동하여 열 수 있는 차고가 있는 진청색 집을 찾은 뒤, 차고 문에 다가가 열고 들어가면 안쪽에 있는 Ocelot Bloodless Jugular를 찾을 수 있습니다.",
+  "evidence": "On-screen map shows the cursor and marker in Bellville in Leonora County at 00:10-00:25, and narration explains how to find and open the garage for the Ocelot Bloodless Jugular.",
+  "confidence": 1,
+  "map_scene_s": 20
+ },
+ "usage": {
+  "promptTokenCount": 7136,
+  "candidatesTokenCount": 359,
+  "totalTokenCount": 7495,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7020
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

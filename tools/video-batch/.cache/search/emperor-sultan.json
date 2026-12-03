@@ -1,0 +1,477 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "dZ6Zcj1xKm6HP8OxAYlveffy1o4",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 25149,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "OgvzOFTsQJnJEVPCafkYnjWMQRI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "SBRrLsJJdbk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T09:24:56Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Emperor Sultan Location 🚗 | Vehicle Location Guide #GTA6",
+    "description": "GTA VI | Emperor Sultan Location – Vehicle Location Guide Looking for the Emperor Sultan in GTA VI? In this video, I'll show ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SBRrLsJJdbk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SBRrLsJJdbk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SBRrLsJJdbk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SBRrLsJJdbk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/SBRrLsJJdbk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T09:24:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "E3C-q9O2OdUDmySuearXd2IuQ5M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "UZx_bD6pL2A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T18:38:11Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Find Emperor Sultan Location Guide - Grand Theft Auto VI",
+    "description": "GTA 6 How to Find Emperor Sultan Location Guide - Grand Theft Auto VI If You Find This Guide Helpful, Please Support me by ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UZx_bD6pL2A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UZx_bD6pL2A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UZx_bD6pL2A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UZx_bD6pL2A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UZx_bD6pL2A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T18:38:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ake-N-APWamhcL5ZP0DVQFus94A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ARWJeTNXfyI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T17:00:34Z",
+    "channelId": "UCD9NLAFXRZvIpoFHJEU8EQQ",
+    "title": "How To Get The FREE Custom Sultan In GTA 6 (Location + Full Build)",
+    "description": "Moses leaves you a free Emperor Sultan in his garage in GTA 6, and it's easy to miss. Where to find it, the trap before you register ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ARWJeTNXfyI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ARWJeTNXfyI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ARWJeTNXfyI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ARWJeTNXfyI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ARWJeTNXfyI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CJZouh",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T17:00:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yRm8nnbR1s9KDP17QDZ-tM-mzWE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KWM_N-A-_9s"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T20:30:24Z",
+    "channelId": "UCW3vOd0XathoV3OsgL4LkLg",
+    "title": "GTA 6 Moses&#39; Secret Reward Car: How to Unlock the Emperor Sultan (Port Gellhorn)",
+    "description": "Moses' Sultan is a one-off Emperor Sultan street racer that Moses gives you as a reward for completing all seven of his vehicle ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/KWM_N-A-_9s/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Vice Clips",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T20:30:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "srELrEo7QBZL_8aSy9ZnllIGU8A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1t0xat3cDDA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T23:45:30Z",
+    "channelId": "UCavF9WOUezB1MIOrHDWgNZQ",
+    "title": "Get a FREE Sultan in GTA VI - Moses’ Secret Reward Car",
+    "description": "Want a free Sultan Car in GTA VI? Complete Moses' secret vehicle drop-offs in Chapter 2 and he'll hand you his personal modded ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/1t0xat3cDDA/sardefault.jpg",
+      "width": 1778,
+      "height": 3160
+     }
+    },
+    "channelTitle": "The Game Hub",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T23:45:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pajJNlN0NZpF_hGF6GPVwZZs-os",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5819C0WCil4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T16:16:15Z",
+    "channelId": "UCAU40DVWdRSGGHN2FQD1LNA",
+    "title": "GTA VI : Story Mode - Emperor Sultan Location",
+    "description": "gta6 #gtavi In this video I'll show you the Emperor Sultan Location in the GTA VI Story Mode. Subscribe and ring the bell to get ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5819C0WCil4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5819C0WCil4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5819C0WCil4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5819C0WCil4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5819C0WCil4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "James M Biondi Quality Assurance",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T16:16:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GILXmD2y-RZfmGOw5K9DAY839VQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mdxTZMiAww8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T15:59:07Z",
+    "channelId": "UCa9bVgbsOQxT3HpCoaHdfeA",
+    "title": "How to Get a FREE Fully Upgraded Sultan in GTA 6!  #gta6 #shorts #gaming #viral",
+    "description": "Here's where to find a FREE upgraded Sultan in GTA 6, complete with a Stage 3 engine, turbo and nitrous! All gameplay ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mdxTZMiAww8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mdxTZMiAww8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mdxTZMiAww8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mdxTZMiAww8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/mdxTZMiAww8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "AstroGTA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T15:59:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "s8f2fJwTbegcSRPWm6HIUWFSSsk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RaJfx8qqyOE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T20:22:47Z",
+    "channelId": "UC6pQ6oM6dbN31qwU9I5a-1A",
+    "title": "How to Get a Free Car in GTA 6 (Lucia&#39;s Sultan)",
+    "description": "How to get your first free car in GTA 6 as Lucia, and yes, it can be a Sultan. 1. Finish the mission Girls' Trip. Lucia then gets the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/RaJfx8qqyOE/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "IComeGold",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T20:22:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_4j6oJgkf_WpYp2Hg5aiwZze30U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "YJo-q5cWJks"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T05:00:15Z",
+    "channelId": "UCVyPGWFNQ9j9dwg4yV34wQQ",
+    "title": "Where to Find the Sultan for Free in GTA 6",
+    "description": "There's a free car in GTA 6 most people drive straight past — and it's not a street steal. Moses gives it to you. Meet Moses in Port ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/YJo-q5cWJks/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Leonida Plays",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T05:00:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CvPNygp0uwPINSkpv98IfUEt1yc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "H81-xonUihs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T23:00:39Z",
+    "channelId": "UC0HeMRQ4D8L6HwFZO56kgaA",
+    "title": "How to Get the SECRET Free All-Pink Emperor Sultan in GTA 6 (Before Chapter 2 Ends!)",
+    "description": "Don't finish Chapter 2 in Grand Theft Auto VI without claiming this secret free Emperor Sultan! Here is the full step-by-step route ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/H81-xonUihs/sardefault.jpg",
+      "width": 1536,
+      "height": 2731
+     }
+    },
+    "channelTitle": "GhostHV",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T23:00:39Z"
+   }
+  }
+ ]
+}

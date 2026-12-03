@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Karim Futo"
+  ],
+  "shows_map": false,
+  "area": "Draper Island",
+  "landmarks": [
+   "Lando-Corp",
+   "Jetsam",
+   "Navitrak",
+   "Leonida Customs"
+  ],
+  "location_desc": "The Karin Futo is located inside a warehouse on Draper Island.",
+  "map_position": "",
+  "how_to_get": "Open the warehouse shutter door at 01:37, enter the building, and steal the red Karin Futo.",
+  "location_ko": "Karin Futo는 Draper Island의 한 창고 안에 위치해 있습니다.",
+  "how_to_get_ko": "01:37에 창고 셔터 문을 열고 건물 안으로 들어가 빨간색 Karin Futo를 훔칩니다.",
+  "evidence": "On-screen text shows 'Moses' Karin Futo Location!' and map shows 'Draper Island' at 02:18, and the vehicle is inside the warehouse from 01:40 onwards.",
+  "confidence": 0.95,
+  "map_scene_s": null
+ },
+ "usage": {
+  "promptTokenCount": 15763,
+  "candidatesTokenCount": 298,
+  "totalTokenCount": 16061,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 15647
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

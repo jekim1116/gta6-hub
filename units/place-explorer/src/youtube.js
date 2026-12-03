@@ -1,0 +1,37 @@
+// YouTube videos linked to places (data/videos.json): thumbnail tiles and one click-to-load player "stage".
+// Rules: aidlc-docs/construction/place-explorer/youtube-embed.md (YouTube API Services Required Minimum Functionality).
+// - No iframe exists until the user picks a tile; only thumbnails (i.ytimg.com, >=120x70) load before that.
+// - The official player (youtube-nocookie.com/embed) is used as is; nothing is drawn on top of it. Its frame is >=200x200.
+// - One player at a time: starting another, closing the stage or closing its panel removes the previous iframe.
+// - Only status approved/auto is shown, never pending. Ids are checked before any URL is built; text goes through esc().
+import {esc} from '../../shared/src/dom.js';
+import {groups} from './catalog.js';
+const ID=/^[A-Za-z0-9_-]{11}$/;
+export const validId=id=>typeof id==='string'&&ID.test(id);
+const SHOWN=new Set(['approved','auto']),CATS=new Set(groups.map(g=>g.id));
+const METHOD_BADGE={auto:'자동 연결 · 검토 전',ai:'AI 추정 · 검토 전'};
+export const TERMS_URL='https://www.youtube.com/t/terms',PRIVACY_URL='https://policies.google.com/privacy';
+const str=v=>typeof v==='string'?v.trim():'';
+const int=v=>Number.isInteger(v)&&v>=0?v:0;
+// Optional AI analysis of the video (filled by the batch job). Unknown or malformed fields become ''/null.
+function analysisOf(a){if(!a||typeof a!=='object')return null;const c=typeof a.confidence==='number'&&a.confidence>=0&&a.confidence<=1?a.confidence:null;const x={item:str(a.item),locationDesc:str(a.location_desc),locationKo:str(a.location_ko),area:str(a.area),howTo:str(a.how_to_get_ko),confidence:c,mapScene:Number.isInteger(a.map_scene_s)&&a.map_scene_s>=0?a.map_scene_s:null,matchReason:str(a.match_reason),model:str(a.model),analyzedAt:str(a.analyzed_at)};return x}
+// Returns the displayable videos; a missing or broken file gives [].
+export async function loadVideos(){try{const r=await fetch('data/videos.json');if(!r.ok)return [];const d=await r.json();return (Array.isArray(d?.videos)?d.videos:[]).filter(v=>v&&validId(v.id)&&SHOWN.has(v.status)).map(v=>({id:v.id,title:str(v.title),channel:str(v.channel),format:v.format==='short'?'short':'video',start:int(v.start_s),category:CATS.has(v.category)?v.category:'',placeIds:Array.isArray(v.place_ids)?v.place_ids.filter(p=>typeof p==='string'):[],method:str(v.link_method),analysis:analysisOf(v.analysis)}))}catch{return []}}
+export const videosFor=(list,placeId)=>list.filter(v=>v.placeIds.includes(placeId));
+const thumbUrl=id=>`https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+const watchUrl=v=>v.format==='short'?`https://www.youtube.com/shorts/${v.id}`:`https://www.youtube.com/watch?v=${v.id}${v.start?`&t=${v.start}s`:''}`;
+export const embedUrl=(v,start=v.start)=>`https://www.youtube-nocookie.com/embed/${v.id}?start=${int(start)}&autoplay=1&playsinline=1&rel=0`;
+const reviewed=v=>v.method!=='ai'&&v.method!=='auto';
+export const noticeHTML=()=>`<p class="video-notice">재생하면 YouTube(Google)가 제공하는 플레이어가 열려요. <a href="${TERMS_URL}" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관</a> · <a href="${PRIVACY_URL}" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></p>`;
+// Grid/row tile. placeHTML (already escaped) is the linked place line; selected marks the playing one.
+export function tileHTML(v,{placeHTML='',selected=false}={}){const t=v.title||'제목 없음';return `<button class="video-tile" data-video-select="${esc(v.id)}" data-format="${v.format}" aria-pressed="${selected}" title="${esc(t)}"><span class="video-thumb"><img src="${thumbUrl(v.id)}" alt="" width="480" height="360" loading="lazy" referrerpolicy="no-referrer"><span class="video-play" aria-hidden="true"></span>${reviewed(v)?'':'<span class="video-ai">AI 분석 · 검토 전</span>'}</span><span class="video-tile-title">${esc(t)}</span>${placeHTML?`<span class="video-tile-place">${placeHTML}</span>`:''}</button>`}
+const CONF=c=>c==null?'':c>=.75?'높음':c>=.5?'중간':'낮음';
+function analysisHTML(a){if(!a)return '';const where=a.locationKo||a.locationDesc,rows=[where&&['AI가 본 위치',where],a.item&&['AI가 본 항목',a.item],a.howTo&&['얻는 방법(AI 요약)',a.howTo],a.confidence!=null&&['신뢰도',CONF(a.confidence)],a.matchReason&&['연결 이유',a.matchReason]].filter(Boolean);if(!rows.length)return '';return `<dl class="video-analysis"><div class="video-analysis-head">AI 분석 · 검토 전${a.analyzedAt?` <span>${esc(a.analyzedAt)}</span>`:''}</div>${rows.map(([k,x])=>`<div><dt>${k}</dt><dd>${esc(x)}</dd></div>`).join('')}</dl>`}
+// The player stage shown above the tiles. placeId: button "지도에서 보기" (omitted inside the place's own detail).
+export function stageHTML(v,{placeHTML='',placeId=''}={}){const b=METHOD_BADGE[v.method],scene=v.analysis?.mapScene;return `<div class="video-stage" data-stage="${esc(v.id)}"><div class="video-frame" data-format="${v.format}"></div><div class="video-stage-info"><div class="video-stage-head"><strong class="video-title">${esc(v.title||'제목 없음')}</strong><button class="icon-button video-stage-close" data-video-close aria-label="영상 닫기" title="영상 닫기">×</button></div><div class="video-meta">${v.channel?`<span class="video-channel">${esc(v.channel)}</span>`:''}${b?`<span class="video-badge">${b}</span>`:''}</div>${placeHTML?`<div class="video-place">${placeHTML}</div>`:''}${analysisHTML(v.analysis)}<div class="video-links">${placeId?`<button class="video-action primary" data-video-place="${esc(placeId)}">지도에서 보기</button>`:''}${scene!=null?`<button class="video-action" data-video-scene="${scene}">지도 장면부터 재생</button>`:''}<a class="video-action" href="${esc(watchUrl(v))}" target="_blank" rel="noopener noreferrer">YouTube에서 보기</a></div>${noticeHTML()}</div></div>`}
+// Puts the stage for v into host and starts the player (the user's click is the consent to load YouTube).
+export function startStage(host,v,opts){stopVideos();host.innerHTML=stageHTML(v,opts);host.hidden=false;setPlayer(host,v,v.start);host.querySelector('.video-frame iframe')?.focus()}
+// (Re)loads the iframe of the stage in host at a start time, e.g. the map scene.
+export function setPlayer(host,v,start){const frame=host.querySelector('.video-frame');if(!frame||!validId(v.id))return;const f=document.createElement('iframe');f.className='yt-player';f.src=embedUrl(v,start);f.title=v.title||'YouTube 영상 플레이어';f.allow='autoplay; encrypted-media; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';frame.replaceChildren(f)}
+// Removes every player stage (optionally only inside root) and clears the selected tile.
+export function stopVideos(root=document){for(const s of root.querySelectorAll('.video-stage')){const host=s.parentElement;s.remove();if(host?.classList.contains('video-stage-host'))host.hidden=true}for(const t of root.querySelectorAll('.video-tile[aria-pressed=true]'))t.setAttribute('aria-pressed','false')}

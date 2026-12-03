@@ -1,0 +1,826 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "U7M6fB2nqG1IYHEAipRartggf4g",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "06JgObJANJJWx6MWknKT5Q7pteE",
+   "id": "R4mmjSkN6zQ",
+   "snippet": {
+    "publishedAt": "2026-11-29T22:00:29Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Pegassi Tempesta Location for Randy GTA 6 (Where to Find + How to Steal)",
+    "description": "Where to find the Pegassi Tempesta for Randy in GTA 6 (Randy's Wish List): the yellow Tempesta is parked in the driveway of the Angler's Retreat cabin at the Tallaloko Resort in East Lummox County.\n\n1. On Randy's Wish List the map card reads 'Pegassi Tempesta - Steal the Pegassi Tempesta from the Tallaloko Resort.' Open your map and set a waypoint on that pin (Lummox County, north of Millport).\n2. Don't walk in through the front gate, it's guarded. Get in through the water instead: wade along the creek and duck through the tunnel under the stone bridge (Lake Tallaloko), or swim around the end of the resort wall.\n3. Follow the road up past the log cabins to the 'Angler's Retreat' sign. The Tempesta is parked in that driveway, next to the stone steps up to the cabin.\n4. Scan it: Access - Key Cloner, Security - Alarmed, Tracker - Advanced, Sell value $16,300, Cost to register $38,750. You need the Key Cloner.\n5. Pick Clone Key at the driver's door, beat the minigame and get in.\n6. Follow your GPS out of the resort and keep your speed up. With the advanced tracker, driving slowly gives your location away.\n7. Take it to Randy's garage at Leonida Auto World (the RK pin).\n8. Drive inside. Randy pays around $16,000 (up to the $16,300 sell value), plus a $10,000 condition bonus if the car is in good shape.\n\nTip: Tempestas can also show up at random in free roam, but the resort driveway is the spot Randy points you to.\n\n#GTA6 #GTA6Tips #GTAVI #GTA6Guide #Shorts",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/R4mmjSkN6zQ/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "tags": [
+     "Angler's Retreat GTA 6",
+     "GTA 6",
+     "GTA 6 Pegassi Tempesta",
+     "GTA 6 Randy cars",
+     "GTA 6 Randy wishlist",
+     "GTA 6 Tallaloko Resort",
+     "GTA 6 Tempesta",
+     "GTA 6 key cloner",
+     "GTA 6 where to find Randy's cars",
+     "GTA VI",
+     "Leonida Auto World",
+     "Lummox County",
+     "Pegassi Tempesta for Randy",
+     "Pegassi Tempesta location",
+     "Randy's wish list",
+     "Randy's wishlist",
+     "Tallaloko Resort",
+     "Tempesta for Randy",
+     "gta 6 randy pegassi tempesta",
+     "gta 6 where to find pegassi tempesta",
+     "where to find pegassi tempesta"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Pegassi Tempesta Location for Randy GTA 6 (Where to Find + How to Steal)",
+     "description": "Where to find the Pegassi Tempesta for Randy in GTA 6 (Randy's Wish List): the yellow Tempesta is parked in the driveway of the Angler's Retreat cabin at the Tallaloko Resort in East Lummox County.\n\n1. On Randy's Wish List the map card reads 'Pegassi Tempesta - Steal the Pegassi Tempesta from the Tallaloko Resort.' Open your map and set a waypoint on that pin (Lummox County, north of Millport).\n2. Don't walk in through the front gate, it's guarded. Get in through the water instead: wade along the creek and duck through the tunnel under the stone bridge (Lake Tallaloko), or swim around the end of the resort wall.\n3. Follow the road up past the log cabins to the 'Angler's Retreat' sign. The Tempesta is parked in that driveway, next to the stone steps up to the cabin.\n4. Scan it: Access - Key Cloner, Security - Alarmed, Tracker - Advanced, Sell value $16,300, Cost to register $38,750. You need the Key Cloner.\n5. Pick Clone Key at the driver's door, beat the minigame and get in.\n6. Follow your GPS out of the resort and keep your speed up. With the advanced tracker, driving slowly gives your location away.\n7. Take it to Randy's garage at Leonida Auto World (the RK pin).\n8. Drive inside. Randy pays around $16,000 (up to the $16,300 sell value), plus a $10,000 condition bonus if the car is in good shape.\n\nTip: Tempestas can also show up at random in free roam, but the resort driveway is the spot Randy points you to.\n\n#GTA6 #GTA6Tips #GTAVI #GTA6Guide #Shorts"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "y_VDnUeHkeElVfNKzRlWCIPGtE0",
+   "id": "ATfzL23LiTE",
+   "snippet": {
+    "publishedAt": "2026-11-22T22:58:56Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND PEGASSI TEMPESTA in GTA 6 (ALL SPAWN LOCATIONS)",
+    "description": "Learn how to find the Pegassi Tempesta in GTA 6 and discover all possible spawn locations of this supercar. This guide covers where to search for the Pegassi Tempesta, how to obtain it and the best ways to locate this vehicle while exploring Grand Theft Auto 6.\n\nRustbrook: https://store.steampowered.com/app/5193290/Rustbrook/?utm_source=youtube&utm_medium=simdex\n\n\nThis channel focuses on clear and practical guides for GTA 6, made for players who want to understand the game without guessing or wasting time. New tutorials cover cars, jobs, mechanics, and systems that are easy to miss or confusing at first. If there is anything in GTA 6 you want explained, leave a comment and suggest a topic. Player feedback directly shapes future guides, so your ideas and questions are always welcome.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/ATfzL23LiTE/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "tags": [
+     "simdex",
+     "gta 6",
+     "gta vi",
+     "gta 6 pegassi tempesta",
+     "gta 6 tempesta",
+     "how to find pegassi tempesta gta 6",
+     "gta 6 pegassi tempesta location",
+     "gta 6 tempesta spawn locations",
+     "gta 6 pegassi tempesta spawn",
+     "gta 6 supercar locations",
+     "gta 6 pegassi location",
+     "gta 6 rare cars",
+     "gta 6 hidden cars",
+     "gta 6 vehicle spawns",
+     "gta 6 car locations",
+     "gta 6 find tempesta",
+     "gta 6 vehicle guide",
+     "gta 6 all spawn locations",
+     "grand theft auto 6 tempesta"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "HOW TO FIND PEGASSI TEMPESTA in GTA 6 (ALL SPAWN LOCATIONS)",
+     "description": "Learn how to find the Pegassi Tempesta in GTA 6 and discover all possible spawn locations of this supercar. This guide covers where to search for the Pegassi Tempesta, how to obtain it and the best ways to locate this vehicle while exploring Grand Theft Auto 6.\n\nRustbrook: https://store.steampowered.com/app/5193290/Rustbrook/?utm_source=youtube&utm_medium=simdex\n\n\nThis channel focuses on clear and practical guides for GTA 6, made for players who want to understand the game without guessing or wasting time. New tutorials cover cars, jobs, mechanics, and systems that are easy to miss or confusing at first. If there is anything in GTA 6 you want explained, leave a comment and suggest a topic. Player feedback directly shapes future guides, so your ideas and questions are always welcome."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M30S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "HQsmLS1DSVfAVEzOA0WvAtwLyDY",
+   "id": "k4yQd93gv90",
+   "snippet": {
+    "publishedAt": "2026-11-29T02:45:33Z",
+    "channelId": "UC_kykkLUulOsiyzPmpuxafA",
+    "title": "GTA 6 – NEW HIDDEN LAMBORGHINI SUPERCAR | Pegassi Tempesta Location",
+    "description": "Found a NEW hidden Lamborghini-style supercar in GTA 6! Check out the Pegassi Tempesta and discover its location. 🔥\n\n#GTA6 #PegassiTempesta #GTA6Cars #GTAVI #HiddenCars #UVIGAMER\n\nFollow Me:\nInstagram: https://www.instagram.com/uvigamer/?hl=en\nFacebook: https://www.facebook.com/UviGamerYT/\nDiscord: https://discord.gg/VbPuPnkHuF",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/k4yQd93gv90/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "UviGamer",
+    "tags": [
+     "GTA 6 Pegassi Tempesta location",
+     "GTA 6 hidden Lamborghini supercar",
+     "GTA 6 new hidden supercar",
+     "where to find Pegassi Tempesta GTA 6",
+     "GTA 6 rare supercar location",
+     "GTA 6 hidden sports cars",
+     "GTA 6 car discovery",
+     "gta 6 hidden car",
+     "uvigamer",
+     "gta 6",
+     "rockstar"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 – NEW HIDDEN LAMBORGHINI SUPERCAR | Pegassi Tempesta Location",
+     "description": "Found a NEW hidden Lamborghini-style supercar in GTA 6! Check out the Pegassi Tempesta and discover its location. 🔥\n\n#GTA6 #PegassiTempesta #GTA6Cars #GTAVI #HiddenCars #UVIGAMER\n\nFollow Me:\nInstagram: https://www.instagram.com/uvigamer/?hl=en\nFacebook: https://www.facebook.com/UviGamerYT/\nDiscord: https://discord.gg/VbPuPnkHuF"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT15S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "7fe-20tQV5eC4HuWyUEd0S8NWno",
+   "id": "4mlA8Dn3WJA",
+   "snippet": {
+    "publishedAt": "2026-11-29T15:53:42Z",
+    "channelId": "UCAvG7pX0vkRfAqF5mSyoG_w",
+    "title": "Gta 6 How To Get Pegassi Tempesta Randys Wish List - Best Location Fast",
+    "description": "How to get the pegassi tempesta fast and easy in Gta 6.\nPegassi Tempesta location GTA 6 how to find it fast.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/4mlA8Dn3WJA/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Sofa Supastar Gaming",
+    "tags": [
+     "gta 6 how to get pegassi tempesta",
+     "how to get pegassi tempesta gta 6",
+     "gta 6 pegassi tempesta location",
+     "pegassi tempesta location gta 6",
+     "gta 6 how to find pegassi tempesta"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-GB",
+    "localized": {
+     "title": "Gta 6 How To Get Pegassi Tempesta Randys Wish List - Best Location Fast",
+     "description": "How to get the pegassi tempesta fast and easy in Gta 6.\nPegassi Tempesta location GTA 6 how to find it fast."
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT1M35S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "WZStlQYXSZBFtJ9FvhIHSMrExHQ",
+   "id": "njmEuJKHRgU",
+   "snippet": {
+    "publishedAt": "2026-12-01T10:00:20Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – PEGASSI GOLD RUSH TEMPESTA LOCATION! 🏎️ How to Get This Secret Luxury Gold Supercar!",
+    "description": "Discover how to get the SECRET PEGASSI GOLD RUSH TEMPESTA in GTA 6 and find another stunning golden luxury supercar in Grand Theft Auto VI! If you're looking for GTA 6 secret car locations, rare supercars, exotic sports vehicles, hidden luxury cars, and exclusive automotive discoveries throughout Leonida, this is one location you definitely don't want to miss.\n\nIn this video, I'll show you exactly where to find the Pegassi Gold Rush Tempesta in GTA 6. I'll take you through the location step by step and show you where to discover this spectacular golden super sports car. Whether you're searching for rare supercars, exploring Vice City, or hunting for exclusive performance vehicles, exotic automobiles, and hidden automotive secrets throughout Leonida, this guide will help you discover another exciting vehicle in GTA 6.\n\nIn this video, I'll show you:\n\nHow to find the PEGASSI GOLD RUSH TEMPESTA in GTA 6.\nThe exact Pegassi Gold Rush Tempesta location.\nWhere to discover this secret golden luxury supercar.\nHow to reach the hidden vehicle location.\nWhere to find the Gold Rush Tempesta in GTA 6.\nHow to discover rare and unique luxury supercars.\nHow to find more secret supercar locations throughout Leonida.\nWhere to discover additional hidden exotic vehicles in GTA 6.\nIf you're searching for GTA 6 Pegassi Tempesta, GTA 6 Gold Supercar, Pegassi Gold Rush Tempesta Location GTA 6, GTA 6 Secret Supercar Location, GTA 6 Golden Sports Car, GTA 6 Rare Supercars, GTA 6 Hidden Cars, GTA 6 Exotic Cars, GTA 6 Luxury Sports Cars, GTA 6 Performance Vehicles, or how to get the Pegassi Gold Rush Tempesta in GTA 6, this guide is for you!\n\nI'm exploring Grand Theft Auto VI to discover secret cars, rare supercars, exotic sports vehicles, hidden car locations, exclusive automobiles, unique vehicle colors, Easter eggs, mysterious locations, WAiNK discoveries, and other interesting secrets throughout Vice City and Leonida. From stunning golden supercars to powerful performance vehicles and hidden automotive discoveries, I'm bringing you detailed GTA 6 guides to help you uncover more of what the game has to offer.\n\n🔥 Enjoyed this GTA 6 Secret Car Guide?\n\n👍 Leave a like if this video helped you find the Pegassi Gold Rush Tempesta!\n\n💬 Comment which GTA 6 secret car, rare supercar, unique vehicle color, or hidden car location I should explore next!\n\n🔔 Subscribe and turn on notifications so you don't miss more GTA 6 secret car guides, rare supercar locations, hidden exotic sports cars, exclusive automobiles, WAiNK secrets, and Grand Theft Auto VI exploration videos!\n\n#GTA6 #GTAVI #PegassiTempesta #GoldRushTempesta #GTA6Cars #GTA6CarLocation #GTA6SecretCar #GTA6Supercars #GTA6GoldCar #GTA6GoldenSupercar #GTA6SportsCars #GTA6ExoticCars #GTA6RareCars #GTA6HiddenCars #GTA6LuxuryCars #GTA6Vehicles #GTA6CarGuide #GTA6Secrets #GrandTheftAuto6 #ViceCity #Leonida",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/njmEuJKHRgU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "tags": [
+     "GTA 6",
+     "GTA 6 Pegassi Gold Rush Tempesta",
+     "Pegassi Gold Rush Tempesta GTA 6",
+     "GTA 6 Pegassi Gold Rush Tempesta location",
+     "Gold Rush Tempesta location",
+     "GTA 6 Gold Rush Tempesta",
+     "GTA 6 Pegassi Tempesta",
+     "GTA 6 Tempesta location",
+     "GTA 6 gold car",
+     "GTA 6 golden car",
+     "GTA 6 gold supercar",
+     "GTA 6 golden supercar",
+     "GTA 6 luxury supercar",
+     "GTA 6 how to get Gold Rush Tempesta",
+     "GTA 6 where to find Pegassi Tempesta",
+     "GTA 6 find Gold Rush Tempesta",
+     "Pegassi Gold Rush Tempesta location GTA 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 – PEGASSI GOLD RUSH TEMPESTA LOCATION! 🏎️ How to Get This Secret Luxury Gold Supercar!",
+     "description": "Discover how to get the SECRET PEGASSI GOLD RUSH TEMPESTA in GTA 6 and find another stunning golden luxury supercar in Grand Theft Auto VI! If you're looking for GTA 6 secret car locations, rare supercars, exotic sports vehicles, hidden luxury cars, and exclusive automotive discoveries throughout Leonida, this is one location you definitely don't want to miss.\n\nIn this video, I'll show you exactly where to find the Pegassi Gold Rush Tempesta in GTA 6. I'll take you through the location step by step and show you where to discover this spectacular golden super sports car. Whether you're searching for rare supercars, exploring Vice City, or hunting for exclusive performance vehicles, exotic automobiles, and hidden automotive secrets throughout Leonida, this guide will help you discover another exciting vehicle in GTA 6.\n\nIn this video, I'll show you:\n\nHow to find the PEGASSI GOLD RUSH TEMPESTA in GTA 6.\nThe exact Pegassi Gold Rush Tempesta location.\nWhere to discover this secret golden luxury supercar.\nHow to reach the hidden vehicle location.\nWhere to find the Gold Rush Tempesta in GTA 6.\nHow to discover rare and unique luxury supercars.\nHow to find more secret supercar locations throughout Leonida.\nWhere to discover additional hidden exotic vehicles in GTA 6.\nIf you're searching for GTA 6 Pegassi Tempesta, GTA 6 Gold Supercar, Pegassi Gold Rush Tempesta Location GTA 6, GTA 6 Secret Supercar Location, GTA 6 Golden Sports Car, GTA 6 Rare Supercars, GTA 6 Hidden Cars, GTA 6 Exotic Cars, GTA 6 Luxury Sports Cars, GTA 6 Performance Vehicles, or how to get the Pegassi Gold Rush Tempesta in GTA 6, this guide is for you!\n\nI'm exploring Grand Theft Auto VI to discover secret cars, rare supercars, exotic sports vehicles, hidden car locations, exclusive automobiles, unique vehicle colors, Easter eggs, mysterious locations, WAiNK discoveries, and other interesting secrets throughout Vice City and Leonida. From stunning golden supercars to powerful performance vehicles and hidden automotive discoveries, I'm bringing you detailed GTA 6 guides to help you uncover more of what the game has to offer.\n\n🔥 Enjoyed this GTA 6 Secret Car Guide?\n\n👍 Leave a like if this video helped you find the Pegassi Gold Rush Tempesta!\n\n💬 Comment which GTA 6 secret car, rare supercar, unique vehicle color, or hidden car location I should explore next!\n\n🔔 Subscribe and turn on notifications so you don't miss more GTA 6 secret car guides, rare supercar locations, hidden exotic sports cars, exclusive automobiles, WAiNK secrets, and Grand Theft Auto VI exploration videos!\n\n#GTA6 #GTAVI #PegassiTempesta #GoldRushTempesta #GTA6Cars #GTA6CarLocation #GTA6SecretCar #GTA6Supercars #GTA6GoldCar #GTA6GoldenSupercar #GTA6SportsCars #GTA6ExoticCars #GTA6RareCars #GTA6HiddenCars #GTA6LuxuryCars #GTA6Vehicles #GTA6CarGuide #GTA6Secrets #GrandTheftAuto6 #ViceCity #Leonida"
+    },
+    "defaultAudioLanguage": "zxx"
+   },
+   "contentDetails": {
+    "duration": "PT1M28S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "wcw_-kLR6NrOLwEaEJhtoi7IrdI",
+   "id": "zHNqguqKFgk",
+   "snippet": {
+    "publishedAt": "2026-11-24T19:08:12Z",
+    "channelId": "UC_zLc4F5Wdtos7iFuQyGWkg",
+    "title": "How to Get The Pegassi Raul's Tempesta Standout Vehicle in GTA 6",
+    "description": "Helping you to beat any game, find any item, or discover any collectible. That is what I am here to achieve in the shortest time possible!\n\nFollow me on Twitter ► https://twitter.com/MonkeyKingHero\nWe also stream on Twitch ► https://www.twitch.tv/monkeykinghero",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zHNqguqKFgk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "MonkeyKingHero",
+    "tags": [
+     "MonkeyKingHero",
+     "nintendo",
+     "pokemon",
+     "switch",
+     "guide",
+     "how to",
+     "location",
+     "sony",
+     "microsoft",
+     "xbox",
+     "playstation",
+     "games",
+     "game",
+     "video game"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Get The Pegassi Raul's Tempesta Standout Vehicle in GTA 6",
+     "description": "Helping you to beat any game, find any item, or discover any collectible. That is what I am here to achieve in the shortest time possible!\n\nFollow me on Twitter ► https://twitter.com/MonkeyKingHero\nWe also stream on Twitch ► https://www.twitch.tv/monkeykinghero"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT1M49S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "hRUtjLlW1hGrD6dM3M-pg2o7enc",
+   "id": "wPiGVbT5eg8",
+   "snippet": {
+    "publishedAt": "2026-11-24T01:27:21Z",
+    "channelId": "UC4mW2bRHWfVUS9zT5FokISg",
+    "title": "GTA 6: All 15 Randy Car Locations in Chapter 3",
+    "description": "All 15 cars from my Chapter 3 Randy wanted board in GTA 6, with each vehicle name, location and map shown. Save this guide while you work through the list!\n\nPayouts vary depending on the condition you return the cars in. This covers the Chapter 3 cars shown on my board, not the later advanced-key-cloner vehicles.\n\nFollow for more GTA 6 locations, rewards and guides.\n\nSupplemental map reference: HarryNinetyFour — https://www.youtube.com/watch?v=5R-JU8o5IWw\nMusic: Dreamy by viosteffa (Pixabay).\n\n#GTA6 #GTAVI #GTA6Guide",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/wPiGVbT5eg8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Misleading",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6: All 15 Randy Car Locations in Chapter 3",
+     "description": "All 15 cars from my Chapter 3 Randy wanted board in GTA 6, with each vehicle name, location and map shown. Save this guide while you work through the list!\n\nPayouts vary depending on the condition you return the cars in. This covers the Chapter 3 cars shown on my board, not the later advanced-key-cloner vehicles.\n\nFollow for more GTA 6 locations, rewards and guides.\n\nSupplemental map reference: HarryNinetyFour — https://www.youtube.com/watch?v=5R-JU8o5IWw\nMusic: Dreamy by viosteffa (Pixabay).\n\n#GTA6 #GTAVI #GTA6Guide"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT2M51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "tz9EaBLRazKHl8Oqvew5nRX_2L4",
+   "id": "uxZTi9pJLgM",
+   "snippet": {
+    "publishedAt": "2026-11-21T01:44:57Z",
+    "channelId": "UCRvx1nQZ-YXvxc6IOB8mKPg",
+    "title": "GTA 6 Police Lambo Location (Pegassi Valiant Tempesta)",
+    "description": "This guide will show you where to find the Police Lambo in GTA 6.\n--------------------------------------------------------------------------------------\nWebsite: https://www.100pguides.com/",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/uxZTi9pJLgM/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "100% Guides",
+    "tags": [
+     "gta 6 police lambo location (pegassi valiant tempesta)",
+     "pegassi tempesta gta 6 location",
+     "gta 6 tempesta location",
+     "pegassi valiant tempesta",
+     "pegassi valiant tempesta location",
+     "pegassi tempesta gta 6",
+     "gta 6 police lambo",
+     "gta 6 police tempesta",
+     "gta 6 standout vehicles",
+     "gta 6 police cars",
+     "gta 6 lamborghini",
+     "grand theft auto 6 pegassi tempesta",
+     "grand theft auto vi",
+     "gta 6",
+     "gta vi"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Police Lambo Location (Pegassi Valiant Tempesta)",
+     "description": "This guide will show you where to find the Police Lambo in GTA 6.\n--------------------------------------------------------------------------------------\nWebsite: https://www.100pguides.com/"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "2a__RRjoUK52iC-x4wkzFMUc0II",
+   "id": "Ip-R_lanfX0",
+   "snippet": {
+    "publishedAt": "2026-11-25T21:04:49Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List)",
+    "description": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a spawn location for the Pegassi Tempesta outside the Nine1Nine Club. The Pegassi Tempesta is one of the rarer cars on Randy's Wish List, but at the cark park here there is a good chance it will spawn either in the spaces, or outside the club itself.\n\nIf it's not there, save your game, and reload the save. You will be loaded in right outside the club with new spawns.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Ip-R_lanfX0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "tags": [
+     "gta 6 pegassi tempesta",
+     "gta 6 pegassi tempesta location",
+     "gta 6 where to find pegassi tempesta",
+     "pegassi tempesta gta 6 location",
+     "pegassi tempesta",
+     "gta 6",
+     "grand theft auto 6",
+     "gta iv",
+     "where to find a pegassi tempesta",
+     "gta 6 randy's wish list",
+     "gta 6 randy",
+     "gta 6 randy's wish list cars",
+     "gta 6 how to get pegassi tempesta",
+     "pegassi tempesta location"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List)",
+     "description": "GTA 6 - Pegassi Tempesta Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a spawn location for the Pegassi Tempesta outside the Nine1Nine Club. The Pegassi Tempesta is one of the rarer cars on Randy's Wish List, but at the cark park here there is a good chance it will spawn either in the spaces, or outside the club itself.\n\nIf it's not there, save your game, and reload the save. You will be loaded in right outside the club with new spawns.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT1M",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "mzFYI8zW7k_z-Oy8GRyhZAJIZQ0",
+   "id": "yPbuQ7c7Z3o",
+   "snippet": {
+    "publishedAt": "2026-11-24T13:45:13Z",
+    "channelId": "UCUIOsY7cpsUY_B4CKEf2vcQ",
+    "title": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars",
+    "description": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/yPbuQ7c7Z3o/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Shynx Gamer",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "GTA 6 SHORTS",
+     "GTA 6 CAR LOCATION",
+     "GTA 6 GOLDEN CAR",
+     "GTA 6 GAMEPLAY",
+     "CAR Location In GTA 6",
+     "Pegassi Gold Rush Tempesta",
+     "Pegassi Gold Rush Tempesta in GTA 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars",
+     "description": "Pegassi Gold Rush Tempesta Location In GTA 6 #GTA6 #GTAVI #ViceCity #gtacars"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT33S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

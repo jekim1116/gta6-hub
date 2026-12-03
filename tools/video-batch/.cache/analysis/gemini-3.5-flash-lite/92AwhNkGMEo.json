@@ -1,0 +1,43 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Western Nightblade"
+  ],
+  "shows_map": true,
+  "area": "Ambrosia",
+  "landmarks": [
+   "Kelly County",
+   "Lake Leonida",
+   "Belville",
+   "Allied Crystal"
+  ],
+  "location_desc": "The Western Nightblade motorcycle is located inside a warehouse in Ambrosia, Kelly County.",
+  "map_position": "north-center, near Lake Leonida",
+  "how_to_get": "Steal the vehicle for Moses by climbing onto the warehouse roof, dropping inside through a skylight, and riding the bike out through the gates.",
+  "location_ko": "Western Nightblade 오토바이는 Kelly County의 Ambrosia에 있는 창고 안에 있습니다.",
+  "how_to_get_ko": "창고 지붕으로 올라가 채광창을 통해 내부로 떨어져 바이크를 타고 문을 빠져나가 모세를 위해 차량을 훔치세요.",
+  "evidence": "Map shown at 00:02-00:06 with destination marker; gameplay footage of obtaining the bike from 00:07 to 01:15.",
+  "confidence": 1,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 7312,
+  "candidatesTokenCount": 314,
+  "totalTokenCount": 7626,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7196
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

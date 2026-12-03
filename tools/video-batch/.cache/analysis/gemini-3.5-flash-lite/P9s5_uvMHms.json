@@ -1,0 +1,47 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "helicopter",
+   "Buzzard",
+   "armored Buzzard"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Leonida Police",
+   "Wetman Bay",
+   "Key Lento",
+   "Abismo Key",
+   "Southwind",
+   "Wild Hog Point"
+  ],
+  "location_desc": "Five hidden helicopter spawn locations across Vice City and surrounding areas including a rooftop in Vice City, Wetman Bay, Key Lento, near the military base, and Wild Hog Point airstrip.",
+  "map_position": "various locations across Vice City and southern islands/keys",
+  "how_to_get": "Go to the specified locations, take the elevator to the roof for the first one, or find them on pads/airstrips, and grab the helicopter.",
+  "location_ko": "Vice City 및 주변 지역의 숨겨진 헬리콥터 스폰 위치 5곳(Vice City 빌딩 옥상, Wetman Bay, Key Lento, 군사 기지 근처, Wild Hog Point 활주로).",
+  "how_to_get_ko": "지정된 장소로 이동하여 첫 번째 장소의 경우 엘리베이터를 타고 옥상으로 올라가거나, 헬리콥터 패드 및 활주로에서 헬리콥터를 탑승하면 됩니다.",
+  "evidence": "On-screen text and narration from 00:00 to 00:55 discussing 5 hidden helicopter spawn locations with map views at 00:07, 00:23, 00:35, 00:43, and 00:49.",
+  "confidence": 0.95,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 5660,
+  "candidatesTokenCount": 442,
+  "totalTokenCount": 6102,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5544
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

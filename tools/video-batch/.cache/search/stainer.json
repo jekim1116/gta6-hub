@@ -1,0 +1,452 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "CYw-68MEM9ZwV5vPNO-nvYTLZz4",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 127473,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9XnkdkL9w9DS8qhf1w524D3TnEw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AhNpe1cRJDY"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T19:41:47Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Find 98 Vapid Stainer Location Guide - Grand Theft Auto VI",
+    "description": "GTA 6 How to Find 98 Vapid Stainer Location Guide - Grand Theft Auto VI If You Find This Guide Helpful, Please Support me by ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AhNpe1cRJDY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AhNpe1cRJDY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AhNpe1cRJDY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/AhNpe1cRJDY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/AhNpe1cRJDY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T19:41:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9MwdoAVfnIFLwNozUXxvd2adEcM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1tsxEaKWOAg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T19:07:31Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – ‘98 Vapid Stainer Location 🚗 | Vehicle Location Guide #GTA6 ",
+    "description": "GTA VI | 98 Vapid Stainer – Vehicle Location Guide Looking for the Vapid Stainer in GTA VI? In this video, I'll show you where ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1tsxEaKWOAg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1tsxEaKWOAg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1tsxEaKWOAg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1tsxEaKWOAg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1tsxEaKWOAg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T19:07:31Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VvorvCYpIuU47FqQPF9Fjy7WmSo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LwMJanezcYo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T09:55:28Z",
+    "channelId": "UCMTlfmcHcWBP0M0vXc24Riw",
+    "title": "GTA 6 – Vapid Stainer G2 Location 🚗 | Vehicle Location Guide #GTA6",
+    "description": "GTA VI | Vapid Stainer 62 – Vehicle Location Guide Looking for the Vapid Stainer 62 in GTA VI? In this video, I'll show you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LwMJanezcYo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LwMJanezcYo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LwMJanezcYo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LwMJanezcYo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LwMJanezcYo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dan The Delight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T09:55:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WXH8vWFbTL344NwTf93Yis5h8A8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5RgHLBuNLrY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T19:53:35Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Collect Your 55 Vapid Stanier Location Guide - Grand Theft Auto VI",
+    "description": "GTA 6 How to Collect Your 55 Vapid Stanier Location Guide - Grand Theft Auto VI If You Find This Guide Helpful, Please Support ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5RgHLBuNLrY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5RgHLBuNLrY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5RgHLBuNLrY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5RgHLBuNLrY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5RgHLBuNLrY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T19:53:35Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CC9k6juloh8RE5iG9ip3UH8XPc4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uyBUBwb9vEA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T19:00:53Z",
+    "channelId": "UC6WX6C58vGwglx0u50DMw7g",
+    "title": "GTA 6 – Vapid Stanier G2 Location 🚗 | Vehicle Location Guide",
+    "description": "GTA 6 – Vapid Stanier G2 Location | Vehicle Location Guide Want to know where to find the Vapid Stanier G2 in GTA 6?",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uyBUBwb9vEA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uyBUBwb9vEA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uyBUBwb9vEA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uyBUBwb9vEA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uyBUBwb9vEA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "How To Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T19:00:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "4S1Co8GVt_NPlYpXw5Hwva5MbOg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zIojVCKH7xY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T09:01:40Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Peppermint Stanier - Standout Vehicle Location (Donks 4/5)",
+    "description": "GTA 6 - Peppermint Stanier - Standout Vehicle Location (Donks 4/5) 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zIojVCKH7xY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zIojVCKH7xY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zIojVCKH7xY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zIojVCKH7xY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/zIojVCKH7xY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T09:01:40Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SM0bwPIIPjgLb1CFEvLbwrsDnN4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jtoltJwxo6U"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T19:29:58Z",
+    "channelId": "UCVo9n-Yun9--4rw3C-ZWoLQ",
+    "title": "GTA 6: How To Find The SECRET Vapid &#39;55 Stainer (Ocean View Location)",
+    "description": "Unlock the rare Vapid '55 Stainer at the Ocean View Hotel in GTA 6! We reveal the best secret locations and hidden NPC details ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jtoltJwxo6U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jtoltJwxo6U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jtoltJwxo6U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jtoltJwxo6U/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jtoltJwxo6U/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GTA6Hub",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T19:29:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Rtkw4RlfKIxKASpi6HDjNHiQ6iA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "S7fWqQrOIDU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T19:17:34Z",
+    "channelId": "UCWOwe0VKhj66R7aTLzsHb4Q",
+    "title": "Grand Theft Auto VI - &#39;55 Vapid Stanier Vehicle Location (ULTIMATE EDITION)",
+    "description": "gta6 #gta #gaming.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/S7fWqQrOIDU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/S7fWqQrOIDU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/S7fWqQrOIDU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/S7fWqQrOIDU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/S7fWqQrOIDU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Gaming Takes All",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T19:17:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "K87tWE_1REu6kGHIPk4pgIEM3wU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "buWh8o0A0tc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T05:03:37Z",
+    "channelId": "UCb7zKQ-W3U2e6XB-3CrkKTg",
+    "title": "GTA 6 Ford Fairlane Club Sedan Location: 1955 Vapid Stainer",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/buWh8o0A0tc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/buWh8o0A0tc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/buWh8o0A0tc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/buWh8o0A0tc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/buWh8o0A0tc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Collector's Vault",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T05:03:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "eK6Hb_dCcmwejOeH5Z80eL0LLeA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "2xsci7acOa8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T21:49:02Z",
+    "channelId": "UCJoB06QywrwbgqyoJtJhXQg",
+    "title": "How to Unlock the Vintage Vice City Pack in GTA 6 🌴 #gta6 #gta",
+    "description": "Can't find your Vintage Vice City Pack items in GTA 6? It's free if you bought the game before Nov 20, 2026 (any edition), ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/2xsci7acOa8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/2xsci7acOa8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/2xsci7acOa8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/2xsci7acOa8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/2xsci7acOa8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CDN Vice",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T21:49:02Z"
+   }
+  }
+ ]
+}

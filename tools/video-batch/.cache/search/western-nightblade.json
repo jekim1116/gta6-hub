@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "rb8lO-oi4aSAd4-B-Xb1mcLoOXg",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 42526,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9OI_A_twbsWrhZp0_xe3t0Gh3H8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vVhbjTGm-bI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T21:48:11Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "gta 6 - How to steal western nightblade (Western night blade location) | STEAL VEHICLES FOR MOSES",
+    "description": "How to steal western nightbladegta 6 western nightbalde location to complete steal vehicles for Moses STEAL VEHICLES FOR ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/vVhbjTGm-bI/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T21:48:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "m4CEAXTgguNfJKXRRXgWEyduHVQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Q8rOixBA_ek"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T04:25:03Z",
+    "channelId": "UCtyZIE8GXXtYEUttLagoq1w",
+    "title": "Getting the Western Nightblade for Moses is as easy as it gets #gta #gta6 #gtavi #gta5 #gtaonline",
+    "description": "Find the Western Nightblade in GTA 6 by heading to the Ambrosia warehouse. This guide shows exactly how to secure the bike ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Q8rOixBA_ek/sardefault.jpg",
+      "width": 720,
+      "height": 1280
+     }
+    },
+    "channelTitle": "chippiesssss",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T04:25:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aWT7Rsi6Vy4FmYFf5OjiKc5917c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "92AwhNkGMEo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T17:17:29Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Western Nightblade (Steal Vehicle for Moses)",
+    "description": "GTA 6 - Western Nightblade (Steal Vehicle for Moses) 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/92AwhNkGMEo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/92AwhNkGMEo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/92AwhNkGMEo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/92AwhNkGMEo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/92AwhNkGMEo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T17:17:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "hlBFVM9nPEh-pzZXkhQXI8i5SB0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qH7-8vGshuA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T15:00:22Z",
+    "channelId": "UC9tQ4xnyIP4jK6wcv9JE1hg",
+    "title": "How To STEAL WESTERN NIGHTBLADE FOR MOSES In GTA 6! (Full Guide)",
+    "description": "How To STEAL WESTERN NIGHTBLADE FOR MOSES In GTA 6! (Full Guide) This video will give you a rundown of how to record ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qH7-8vGshuA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qH7-8vGshuA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qH7-8vGshuA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qH7-8vGshuA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qH7-8vGshuA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NoobBlox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T15:00:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Zpezw_PLH-L_rSY3BxPqQ3GSlfE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kEvlyQ7wD0M"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T21:15:15Z",
+    "channelId": "UC9fKgQeQLrKB9z7knEWpCTA",
+    "title": "Where to Find the Nightblade for Moses in GTA 6 ($6,335)",
+    "description": "Moses' last vehicle request is a Western Nightblade owned by the Final Chapter biker club. 1. Moses texts you: the Final Chapter ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kEvlyQ7wD0M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kEvlyQ7wD0M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kEvlyQ7wD0M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/kEvlyQ7wD0M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/kEvlyQ7wD0M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Leonida Daily",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T21:15:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xgn0BxjEO2nthwsHMEUVDPs7tgo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KtEHtZCTWlc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T14:00:17Z",
+    "channelId": "UC5vARa8lFvy5vXWhG_S0vfw",
+    "title": "The Western Nightblade is a easy 12k in GTA 6",
+    "description": "The complete Western Nightblade guide that gives you 100% completion. This is a really easy mission that you can do completely ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/KtEHtZCTWlc/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Rockstar Status",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T14:00:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xkt9rtdc_vbeLEOuIELD-qq1jGc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Vo-zstEQr_A"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T22:00:30Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Western Nightblade Location - Steal Vehicles For Moses",
+    "description": "GTA 6 - Western Nightblade Location - Steal Vehicles For Moses. This guide shows exactly how to find Western Nightblade ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Vo-zstEQr_A/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T22:00:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zVQ3UuZsOsxsZcouNQWoe-a2wB4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-BHrXOIWH1c"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T01:48:20Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO GET WESTERN NIGHTBLADE MOTORCYCLE in GTA 6 (EASY LOCATION GUIDE)",
+    "description": "Learn how to get the Western Nightblade Motorcycle in GTA 6 and discover where to find this bike. This guide covers the Western ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/-BHrXOIWH1c/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T01:48:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HhcaIruzsUd9KEXluMLwHB7r6z8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "l8R0IPaHd34"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T15:24:41Z",
+    "channelId": "UCqoTI2lbxX85Ohyo8vvpoXg",
+    "title": "WESTERN NIGHTBLADE LOCATION FOR MOSES IN GTA 6 #gta6 #gtavi #grandtheftauto",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/l8R0IPaHd34/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "B-DrizzyGaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T15:24:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BJopQWRJxqV9QMrxEN9-_bCbriA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "SpNLnaha3vE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T18:34:00Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 How to Steal Western Nightblade Bike Quest Guide &amp; All Loots Location - Grand Theft Auto VI",
+    "description": "GTA 6 How to Steal Western Nightblade Bike Quest Full Guide & All Loots Location - Grand Theft Auto VI If You Find This Guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SpNLnaha3vE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SpNLnaha3vE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SpNLnaha3vE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SpNLnaha3vE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/SpNLnaha3vE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T18:34:00Z"
+   }
+  }
+ ]
+}

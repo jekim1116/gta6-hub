@@ -1,0 +1,54 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "marker": [
+   438,
+   493
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Draper Island",
+    "point": [
+     258,
+     140
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     383,
+     183
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     975,
+     123
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2135,
+  "candidatesTokenCount": 171,
+  "totalTokenCount": 2306,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

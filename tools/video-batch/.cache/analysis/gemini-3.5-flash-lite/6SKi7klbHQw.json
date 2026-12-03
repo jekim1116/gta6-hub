@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Lapwing Mammatus"
+  ],
+  "shows_map": true,
+  "area": "Kell County",
+  "landmarks": [
+   "Sycamore Ave"
+  ],
+  "location_desc": "The Lapwing Mammatus is located on a dirt airstrip in Kell County near Sycamore Ave.",
+  "map_position": "north-west, upper middle",
+  "how_to_get": "Important - in case it's not there, save and load until it shows up",
+  "location_ko": "Lapwing Mammatus는 Sycamore Ave 인근 Kell County의 비포장 활주로에 있습니다.",
+  "how_to_get_ko": "중요: 거기에 없다면 나타날 때까지 저장 후 불러오기를 반복하세요.",
+  "evidence": "On-screen map shows the exact location at 00:13-00:15, and the vehicle is shown in-game at 00:16-00:30 with on-screen text 'Lapwing Mammatus'.",
+  "confidence": 1,
+  "map_scene_s": 14
+ },
+ "usage": {
+  "promptTokenCount": 5853,
+  "candidatesTokenCount": 287,
+  "totalTokenCount": 6140,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5737
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

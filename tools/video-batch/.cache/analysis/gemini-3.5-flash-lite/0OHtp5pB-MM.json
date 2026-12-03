@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Canis Crawler"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Avery Pawn"
+  ],
+  "location_desc": "The '82 Canis Crawler for Moses's mission is located in a fenced yard with a water tower in Port Gellhorn.",
+  "map_position": "west coast, upper middle",
+  "how_to_get": "Steal and deliver the '82 Canis Crawler to Moses by sneaking into the yard and using a Slim Jim to open the vehicle.",
+  "location_ko": "모세의 미션을 위한 '82 Canis Crawler는 Port Gellhorn의 급수탑이 있는 울타리가 쳐진 마당에 있습니다.",
+  "how_to_get_ko": "마당에 몰래 들어가 Slim Jim을 사용하여 차량 문을 열고 '82 Canis Crawler를 훔쳐 모세에게 전달하세요.",
+  "evidence": "On-screen map and text at 0:03-0:08 show 'DAILY DRIVER: Steal and deliver the '82 Canis Crawler to Moses', and gameplay shows obtaining the vehicle from 0:38 to 1:55.",
+  "confidence": 0.95,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 10767,
+  "candidatesTokenCount": 328,
+  "totalTokenCount": 11095,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 10651
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

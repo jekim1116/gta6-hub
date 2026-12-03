@@ -1,0 +1,477 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "hKow00dUqiNeeiA250Lb1XVrIeI",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 22522,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "d6mzYC-xla2HdjW7y9P8h1WZJ84",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "S6qmqOP--Yk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T16:10:49Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - BF Bandito Location Guide (Steal Vehicles for Moses)",
+    "description": "GTA 6 - BF Bandito Location Guide (Steal Vehicles for Moses) - Where to Find You can find the BF Bandito in the Buckskin ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/S6qmqOP--Yk/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T16:10:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kY6pyyqbUjGjcVhyLxeDRYI-WsY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ip_ZVouwj_I"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T18:13:08Z",
+    "channelId": "UC11FHL61ZyG7-bPf7ZydLkg",
+    "title": "GTA 6 BF Bandito - EASY STRATEGY to get it! - Steal Vehicle for Moses",
+    "description": "GTA IV BF Bandito - EASY STRATEGY to get it! - Steal Vehicle for Moses - Grand Theft Auto 6 GTA 6 Guides: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Ip_ZVouwj_I/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "360GameTV",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T18:13:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "dqC1g8qDzVOI_B5Abrb8iczMhy0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Om74H2yAq2Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T00:45:21Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - BF Bandito (Steal Vehicle for Moses)",
+    "description": "GTA 6 - BF Bandito (Steal Vehicle for Moses) 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Om74H2yAq2Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Om74H2yAq2Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Om74H2yAq2Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Om74H2yAq2Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Om74H2yAq2Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T00:45:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "D2YEq_Saz7bbvEw1B3CdLtvfQaw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jHw8ENIRvL0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T05:31:32Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to steal bf bandito (bf bandito location) | STEAL VEHICLES FOR MOSES",
+    "description": "how to steal bf bandito gta 6 bf bandito location steal vehicles for Moses mission guide walkthrough STEAL VEHICLES FOR ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/jHw8ENIRvL0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T05:31:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pCNd64wKEwOnJIEJ2Dl0E7llngQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QyomUtI8uxw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T23:39:59Z",
+    "channelId": "UCzhA79D6nSN_7iFcG_Yix2w",
+    "title": "Where To Find The BF Bandito For Moses | GTA 6 (Grand Theft Auto VI)",
+    "description": "Be sure to like and subscribe! It helps me out way more than you know. If you would like to use my videos on external sites like ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QyomUtI8uxw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QyomUtI8uxw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QyomUtI8uxw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QyomUtI8uxw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QyomUtI8uxw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PerfectParadox",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T23:39:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "D_fDPy1YT4HTG8FkJbfqoyVOqac",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "nwVzAyeeNow"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T16:28:25Z",
+    "channelId": "UCG_yK9rgjFDAgaturKu6T7w",
+    "title": "GTA 6: How to Find the BF Bandito (Sandion) Exact Location #gta6 #shorts",
+    "description": "gtavi #gta6cars #gta6locations #gta6guide #gta6walkthrough.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/nwVzAyeeNow/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Zeardarz",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T16:28:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "faqDaH-g4IEDvTYUbGDTgKFF5TY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NBPAlAuztF8"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T13:59:24Z",
+    "channelId": "UC4crvDuoADoPEdQE5ojhQPg",
+    "title": "GTA 6 - SECRET Bandito &quot;Dune Buggy&quot; Location! How To Get The BF MUCKSPREADER BANDITO (Guide)",
+    "description": "Welcome back to Another GTA 6 Video, Today well be showing you How To Get the Secret \"BF Muckspreader\" Dune Buggy! time ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NBPAlAuztF8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NBPAlAuztF8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NBPAlAuztF8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NBPAlAuztF8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NBPAlAuztF8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Karpo Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T13:59:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tPTLIQKfc4gH1nCTfBQpfKJNST8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "kZxQ1O5w-HM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T19:01:21Z",
+    "channelId": "UCaNvkGWceqQNw1HZ21UldkA",
+    "title": "How to Get the BF Bandito for Moses in GTA 6",
+    "description": "How to Get the BF Bandito for Moses in GTA 6 The game labels the silver roll-cage buggy BF '77 Bandito. The return prompt ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/kZxQ1O5w-HM/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Checked Hacks",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T19:01:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TJbBMA85X2xKpBfqZDZg-Pymt7M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "sS71zc5AWKQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T15:48:01Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Blood Moon Bandito - Standout Vehicle Location (All-Terrain 1/17)",
+    "description": "GTA 6 - Blood Moon Bandito - Standout Vehicle Location (All-Terrain 1/17) 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/sS71zc5AWKQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/sS71zc5AWKQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/sS71zc5AWKQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/sS71zc5AWKQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/sS71zc5AWKQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T15:48:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "z8iYPo41uPBAcELfNdy9PEqh_ls",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5Jjm_HiOIxo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T15:27:43Z",
+    "channelId": "UCQkZNyHYkgCYA5qIdYaT7vA",
+    "title": "GTA 6 – BF Bandito Fundort – Moses Fahrzeuge finden",
+    "description": "Moses in …. Will das du für ihn das Fahrzeug BF Bandito (1977) besorgst. Du bekommst dazu auch eine Markeirung auf der Karte ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5Jjm_HiOIxo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5Jjm_HiOIxo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5Jjm_HiOIxo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5Jjm_HiOIxo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5Jjm_HiOIxo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Wooco - Lösungen, Trailer und Tipps",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T15:27:43Z"
+   }
+  }
+ ]
+}

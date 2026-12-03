@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Endurance Mamba GT"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [],
+  "location_desc": "The Declasse Endurance Mamba GT is located near a park area and a stadium in Vice City.",
+  "map_position": "north-west, near stadium",
+  "how_to_get": "",
+  "location_ko": "Declasse Endurance Mamba GT는 Vice City의 공원 구역과 경기장 근처에 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen text shows 'SPORTS CAR LOCATIONS' and 'DECLASSE ENDURANCE MAMBA GT', and the minimap at 00:00 displays a car icon near a stadium and park.",
+  "confidence": 0.9,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 747,
+  "candidatesTokenCount": 230,
+  "totalTokenCount": 977,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 631
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

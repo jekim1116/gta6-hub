@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse"
+  ],
+  "shows_map": true,
+  "area": "Capri",
+  "landmarks": [
+   "Clovis Way",
+   "Ocean Peak"
+  ],
+  "location_desc": "In a residential garage in the Capri area near Clovis Way.",
+  "map_position": "west coast, northern area",
+  "how_to_get": "Open the garage door and steal the car from inside.",
+  "location_ko": "Capri 지역의 Clovis Way 근처 주택 차고 안",
+  "how_to_get_ko": "차고 문을 열고 안에 있는 차량을 훔칩니다.",
+  "evidence": "On-screen map shows the cursor at Capri and the player opening a garage to get a Declasse vehicle from 0:13 to 0:49.",
+  "confidence": 0.95,
+  "map_scene_s": 35
+ },
+ "usage": {
+  "promptTokenCount": 7309,
+  "candidatesTokenCount": 246,
+  "totalTokenCount": 7555,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7193
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

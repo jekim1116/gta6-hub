@@ -1,0 +1,477 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "maw-ZSL1y1zXIVFCfyfRXKfk0EA",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 426810,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "G2lR0T-wLjDqTPU19SW_hIzBzdE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HuoexIwbEMk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T01:00:22Z",
+    "channelId": "UC07rNeWO01xLjyNMY5cLo2A",
+    "title": "GTA 6: Helicopter Locations &amp; How to Steal Them",
+    "description": "Grand Theft Auto VI #gta6 Chopper.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Tech & Design",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T01:00:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gKfETzVx6pKKB0VwO1g05YToZqc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "P9s5_uvMHms"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T16:16:43Z",
+    "channelId": "UCy7OsypJpDUw0Bx3G_ggm0g",
+    "title": "5 FREE Helicopters You Can Steal in GTA 6!",
+    "description": "This video shows 5 locations where to find helicopters to travel across the map fast in GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "FastTest ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T16:16:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "N27vEBAJlbZ4wSERFetFhbhfT7E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ob1mqwosCOM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T09:30:06Z",
+    "channelId": "UC1rXtuX38TseXy6bOXi1WAw",
+    "title": "Most GTA 6 players will miss this hidden helicopter location! 🚁🔥 #GTA6 #GamingSecrets",
+    "description": "Ever wondered where to find the rarest vehicles in GTA 6? I tracked down this hidden helicopter at the Southwind docks, but it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Bhavesh gamer 7",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T09:30:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VV-JPsr2yL45P9_r_aaxSRDcF4U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ixaIFQmvZO4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T17:19:25Z",
+    "channelId": "UC6DF_IZVCxeV9YZNDuX7ZCg",
+    "title": "GTA 6: How to Get Helicopter at Start of the Game",
+    "description": "How to get a free and easy Helicopter right after the start of GTA 6. You can get this at pretty much the start of Chapter 1 and use it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Its Shatter",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T17:19:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CSGgLdq4qI-2dAXLIPWqhQcIXAw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "CyUPuRUAdzo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T00:30:22Z",
+    "channelId": "UCdNGuMzmzablC8JiVvTCLjQ",
+    "title": "How To Find Helicopter in GTA 6 | Easy Helicopter Location Guide",
+    "description": "In this video, you'll learn: How To Find Helicopter in GTA 6 | Easy Helicopter Location Guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/CyUPuRUAdzo/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "SolveBase",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T00:30:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "J84qxb3u5Fee9v2VXVMFwl3RHNk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vdxHxSnO4nU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T13:37:46Z",
+    "channelId": "UC27l2ej8HQZwXrGsvAoIGBg",
+    "title": "GTA 6 – ALL HELICOPTER LOCATIONS",
+    "description": "GTA 6 – ALL HELICOPTER LOCATIONS What's up guys, in this video I'll be showing you all helicopter locations in GTA 6 and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vdxHxSnO4nU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vdxHxSnO4nU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vdxHxSnO4nU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vdxHxSnO4nU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vdxHxSnO4nU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GuideZone",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T13:37:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "m5fU4f6h6rYtIXLhB1O42a6StEI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ihTD_MNc8Sc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T21:39:25Z",
+    "channelId": "UCb7zKQ-W3U2e6XB-3CrkKTg",
+    "title": "GTA 6 Luxury Volatus Helicopter Location",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ihTD_MNc8Sc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ihTD_MNc8Sc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ihTD_MNc8Sc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ihTD_MNc8Sc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ihTD_MNc8Sc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Collector's Vault",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T21:39:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Se2Zikc-D7UdJiHSKIBwpgIedpI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LxmShGlW8B8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T12:00:24Z",
+    "channelId": "UCkbPVo1JMnPk_4_1Dsgf6RQ",
+    "title": "HELICOPTER LOCATION GTA 6 | Easy Guide #shorts #GTA6",
+    "description": "Found a helicopter in GTA 6? Here's the location. Watch until the end to see exactly where to find it. Subscribe to ALPHA ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "ALPHA COLONEL",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T12:00:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HmS9Z2fDJiY0FyXtWLeBzhyJ0HE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "rTAkUOWo4R8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T22:53:16Z",
+    "channelId": "UCN3TOl7-24XmED3myu4Cz8Q",
+    "title": "GTA 6 - Sea Sparrow Helicopter Location",
+    "description": "Contact me on email: contactdavidgta@gmail.com.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/rTAkUOWo4R8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/rTAkUOWo4R8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/rTAkUOWo4R8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/rTAkUOWo4R8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/rTAkUOWo4R8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "DavidGTA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T22:53:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JFho1k7IrXd1nM2cXFqEeSfXOlc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LezE2kP4Jog"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T14:15:31Z",
+    "channelId": "UCAi4mrRg5BS5auer2wnAH2g",
+    "title": "Easy Way to get a Helicopter | GTA VI",
+    "description": "Helicopter location | Easy Way to get a Helicopter in Peacock Bay | Map location and how to get a helicopter tutorial | GTA VI | GTA ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/LezE2kP4Jog/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Gamelisk",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T14:15:31Z"
+   }
+  }
+ ]
+}

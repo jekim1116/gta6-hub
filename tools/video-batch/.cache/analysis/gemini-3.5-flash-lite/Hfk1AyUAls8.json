@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "jet"
+  ],
+  "shows_map": true,
+  "area": "Southwind",
+  "landmarks": [
+   "Zero Air Station"
+  ],
+  "location_desc": "The jet is located at Zero Air Station in Southwind.",
+  "map_position": "north-west area",
+  "how_to_get": "Drive a fast car to Zero Air Station, use the ramp to jump inside the military base, and steal the jet.",
+  "location_ko": "Southwind의 Zero Air Station에 jet이 위치해 있습니다.",
+  "how_to_get_ko": "빠른 차를 타고 Zero Air Station으로 이동한 뒤, 램프를 이용해 군사 기지 안으로 점프하여 jet을 훔치면 됩니다.",
+  "evidence": "Map shown at 00:02 with Zero Air Station in Southwind; narration explains how to enter the military base and steal the jet.",
+  "confidence": 1,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 3030,
+  "candidatesTokenCount": 263,
+  "totalTokenCount": 3293,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2914
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

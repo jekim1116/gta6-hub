@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "SQqvmGtVhOiA5sRSsXnkligBfFw",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 640882,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8S7K2mIHVgwXXfUfZ_rmsqJM3kg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Hfk1AyUAls8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T21:40:13Z",
+    "channelId": "UCWc7JMO5_BiA7L33Y6CjV4w",
+    "title": "How To Steal A Fighter Jet From Military Base in GTA 6",
+    "description": "How To Steal A Fighter Jet From Military Base in GTA 6 How to steal a fighter jet from the military base (Mile Zero Air Station) in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Hfk1AyUAls8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "HelloItsVG",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T21:40:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "trheAG0nkoTRR62c0VTFupCe1gA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NSlE-UXAyOg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T00:40:19Z",
+    "channelId": "UCDLFpv90aPsfewFYoHzgXug",
+    "title": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta",
+    "description": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NSlE-UXAyOg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Explainer X",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T00:40:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yqIdLXh61G2BbzkwdQHQMpa42_c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "idpGnMXQVW8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T03:12:29Z",
+    "channelId": "UCKy1dAqELo0zrOtPkf0eTMw",
+    "title": "Early fighter jet location in GTA 6",
+    "description": "Subscribe to IGN for more! http://www.youtube.com/user/IGNentertainment?sub_confirmation=1 #IGN.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/idpGnMXQVW8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "IGN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T03:12:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "RPaubYnDAOWAkglg_D0kXi567AU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Qtn86Q7Fuyo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T00:13:03Z",
+    "channelId": "UCZojkqUeuaZyAQc8KaBNrJw",
+    "title": "GTA 6 - Fighter Jet Location Guide",
+    "description": "GTA 6 (Grand Theft Auto 6) - Fighter Jet Location Guide (Mile Zero Air Station Military Base) Play as either Jason or Lucia, go to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/Qtn86Q7Fuyo/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Maka91Productions",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T00:13:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Gqc6xdiD0oFoYbzQluh6A8gW1Pc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RkusFNrD_IU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T12:41:17Z",
+    "channelId": "UCy7OsypJpDUw0Bx3G_ggm0g",
+    "title": "Steal a Military Jet in 30 Seconds in GTA 6!",
+    "description": "This is the easiest way to steal a fighter jet p996 Lazer in gta 6 from the military base. ------------------------------------------------ Follow ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/RkusFNrD_IU/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "FastTest ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T12:41:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WDWt4yS7VpIm1gjCUxtSc7MfgmA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "SD6nbMt-ORE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T17:15:11Z",
+    "channelId": "UC0x6S18IiuQnyRPDdYSfRjg",
+    "title": "Fastest Way To Steal A Military Jet In GTA 6!",
+    "description": "credits for @Tmartn2's Stop wasting millions trying to buy a fighter jet in GTA 6—you can steal one from Mile Zero Air Station in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/SD6nbMt-ORE/sardefault.jpg",
+      "width": 1440,
+      "height": 2560
+     }
+    },
+    "channelTitle": "VicePulse",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T17:15:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "T6ycmGgrDwEgWW7zIj9XKlb_zno",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-QaIHkr70TI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T10:26:37Z",
+    "channelId": "UC-RGCsd8lh7wJzYpGLwckaw",
+    "title": "How to Get a FIGHTER JET in GTA 6! ✈️🔥 #GTA6 #Shorts",
+    "description": "Want to know how to get a FIGHTER JET in GTA 6? ✈️   In this quick GTA 6 tutorial, I show you how to get your hands on a ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/-QaIHkr70TI/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Skiliyo",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T10:26:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "l-wjaShgsspXGHNZ0_bMpHdiwJc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "V1-nurgBPpc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T18:30:53Z",
+    "channelId": "UCpIRl_phSE-mugINTjl4PcQ",
+    "title": "GTA 6 Fighter Jet Location: Don&#39;t Steal a Jet Until You Know This | Tips &amp; Tricks #5",
+    "description": "GTA 6 fighter jet location: don't steal a jet until you know this, Mile Zero military base (Tips & Tricks #5) ✈️ Mile Zero Air ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/V1-nurgBPpc/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Rumpiiwhynot",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T18:30:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "a6WgwDo3CvBB8Uv-CKs8jEy5KG8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "70sx8EdmIEU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T19:53:02Z",
+    "channelId": "UCefFctdsGB53ebTgzgxZjTQ",
+    "title": "How to Get a Fighter Jet Early in GTA 6",
+    "description": "There's a helipad near Mile Zero Air Station. I'll show you where I picked up the helicopter, where I landed inside the base and ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/70sx8EdmIEU/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "SiNKiLLeR",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T19:53:02Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Pg6AQF7vJ-HVvNDkPC4fyxnrHug",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "JdMbTv3NRx8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T21:12:22Z",
+    "channelId": "UCA9R0e8YkImOCumSA-XFbbA",
+    "title": "FLYING A FIGHTER JET THROUGH THE CITY IN GTA 6 #gta6 #shorts #gaming",
+    "description": "Hope you all enjoy! Make sure to go drop a follow on all the socials & Subscribe if you are new! BE SURE TO GO FOLLOW THE ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JdMbTv3NRx8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "HydraCam",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T21:12:22Z"
+   }
+  }
+ ]
+}

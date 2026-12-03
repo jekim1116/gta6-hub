@@ -1,0 +1,803 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "T1M3B15xwem0_0ffdfHxqrKpp_c",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "6tlc-z-vvcjl8JbsKHV0Cwghn6E",
+   "id": "pUVLTec-FvE",
+   "snippet": {
+    "publishedAt": "2026-11-24T13:05:42Z",
+    "channelId": "UC7vh5uwVUU9yGYDzy8n39qw",
+    "title": "Ascot Paragon Location Randy's Wish List GTA 6",
+    "description": "Where To Find Ascot Paragon for Randy's Wishlist GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/pUVLTec-FvE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Jumpycode",
+    "tags": [
+     "ascot paragon location gta 6",
+     "ascot paragon randy's wish list",
+     "how to get ascot paragon"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Ascot Paragon Location Randy's Wish List GTA 6",
+     "description": "Where To Find Ascot Paragon for Randy's Wishlist GTA 6."
+    }
+   },
+   "contentDetails": {
+    "duration": "PT51S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "lxTTvoV6YRnhyJ5djsrokjCCRlk",
+   "id": "aHNzuK0grWI",
+   "snippet": {
+    "publishedAt": "2026-11-25T13:45:54Z",
+    "channelId": "UCdiWmb8tjBDY2ZycyUHnXuw",
+    "title": "FREE Ascot Paragon location in GTA 6 💰 (Starfish Island)",
+    "description": "Where to find the Ascot Paragon in GTA 6 🚗\n\n📍 Starfish Island - garage on the east tip\n💰 Sells for $15,050 (costs $31,400 to register)\n🔑 You need the Key Cloner to drive it\n\nMy own PS5 gameplay.\n\n#GTA6 #GTAVI #GTA6Cars #Shorts\n\nCredits:\nFootage: my own gameplay.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/aHNzuK0grWI/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "M K B",
+    "tags": [
+     "Ascot Paragon",
+     "GTA 6",
+     "GTA 6 car location",
+     "GTA 6 cars",
+     "GTA 6 free car",
+     "GTA VI",
+     "Starfish Island"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "FREE Ascot Paragon location in GTA 6 💰 (Starfish Island)",
+     "description": "Where to find the Ascot Paragon in GTA 6 🚗\n\n📍 Starfish Island - garage on the east tip\n💰 Sells for $15,050 (costs $31,400 to register)\n🔑 You need the Key Cloner to drive it\n\nMy own PS5 gameplay.\n\n#GTA6 #GTAVI #GTA6Cars #Shorts\n\nCredits:\nFootage: my own gameplay."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT17S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "5fuvT9iB5a1cyrFsIZXZwUdGca0",
+   "id": "5laDbSkoqdU",
+   "snippet": {
+    "publishedAt": "2026-11-28T01:42:19Z",
+    "channelId": "UCiNPQXWUDC84yVbVEBryjAg",
+    "title": "GTA 6 Ascot Paragon Location (Bentley for Randy) #gta6 #shorts",
+    "description": "GTA 6 Ascot Paragon location: where to find the Ascot Paragon in GTA 6, the white Bentley Continental look-alike coupe from Randy's Wish List. GTA 6 Paragon location, step by step: 1) Open the map: north end of Vice Beach, just south of Washington Beach, by the sand. 2) Find the big hotel block with the helipad icon. 3) Walk to the entrance of The Fitz-Gerald hotel: the white Paragon is parked in the driveway (\"This vehicle is wanted by Randy\"; in the source clip the clock reads 2:03 pm). 4) Vehicle card shown in the clip: access Key Cloner, security Alarmed, tracker Advanced, sell value $15,050, cost to register $31,400. 5) Quick no-police method from the same guide: clone the key, get in with Jason and Lucia, tell your partner to wait in the car and step out, order a RydeMe to Randy's garage and skip the trip, then call your partner and they drive the car to you. The delivery shots in this Short show that method with another car from the same guide. Cars can spawn in other places too; this is the spot shown in the source video. You need Randy's Wish List unlocked.\n\nGameplay: LunarGaming, \"GTA 6 – All Car Locations For RANDY'S WISH LIST (Quick Method No Police)\" https://www.youtube.com/watch?v=FeZgt7pZ7NI , used under Creative Commons Attribution (CC BY). Go watch the full guide there for all 18 cars.\nNarration: synthetic voice (Qwen3-TTS, Apache 2.0). Original music.\n\nFan channel. Not affiliated with Rockstar Games or Take-Two Interactive.\n#gta6 #gtavi #gta6secrets",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5laDbSkoqdU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Off Radar Six",
+    "tags": [
+     "gta 6",
+     "gta 6 ascot paragon",
+     "gta 6 ascot paragon location",
+     "gta 6 bentley",
+     "gta 6 bentley location",
+     "gta 6 car locations",
+     "gta 6 paragon",
+     "gta 6 paragon location",
+     "gta 6 paragon randy",
+     "gta 6 randy car locations",
+     "gta 6 randy wish list",
+     "gta vi"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Ascot Paragon Location (Bentley for Randy) #gta6 #shorts",
+     "description": "GTA 6 Ascot Paragon location: where to find the Ascot Paragon in GTA 6, the white Bentley Continental look-alike coupe from Randy's Wish List. GTA 6 Paragon location, step by step: 1) Open the map: north end of Vice Beach, just south of Washington Beach, by the sand. 2) Find the big hotel block with the helipad icon. 3) Walk to the entrance of The Fitz-Gerald hotel: the white Paragon is parked in the driveway (\"This vehicle is wanted by Randy\"; in the source clip the clock reads 2:03 pm). 4) Vehicle card shown in the clip: access Key Cloner, security Alarmed, tracker Advanced, sell value $15,050, cost to register $31,400. 5) Quick no-police method from the same guide: clone the key, get in with Jason and Lucia, tell your partner to wait in the car and step out, order a RydeMe to Randy's garage and skip the trip, then call your partner and they drive the car to you. The delivery shots in this Short show that method with another car from the same guide. Cars can spawn in other places too; this is the spot shown in the source video. You need Randy's Wish List unlocked.\n\nGameplay: LunarGaming, \"GTA 6 – All Car Locations For RANDY'S WISH LIST (Quick Method No Police)\" https://www.youtube.com/watch?v=FeZgt7pZ7NI , used under Creative Commons Attribution (CC BY). Go watch the full guide there for all 18 cars.\nNarration: synthetic voice (Qwen3-TTS, Apache 2.0). Original music.\n\nFan channel. Not affiliated with Rockstar Games or Take-Two Interactive.\n#gta6 #gtavi #gta6secrets"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT32S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "3fZKUNwJmlVXkVbhXrywRtuJEBM",
+   "id": "ZaMxwfebJ6M",
+   "snippet": {
+    "publishedAt": "2026-11-22T05:59:14Z",
+    "channelId": "UCzhA79D6nSN_7iFcG_Yix2w",
+    "title": "Where to find an Ascot Paragon for Randy | GTA 6 (Grand Theft Auto VI)",
+    "description": "Be sure to like and subscribe! It helps me out way more than you know.\n\nIf you would like to use my videos on external sites like trophy/achievement guides or in a walkthrough then as long as it's an embedded link you are welcome to do so without asking permission.\n\nFor more of my recent content check here:\nhttps://www.youtube.com/@PerfectParadox/videos\n\nNeed more videos from this game? My videos are sorted by the game in the playlist section:\nhttps://www.youtube.com/@PerfectParadox/playlists\n\nIf you own the copyright to this game and would like the content altered or taken down please feel free to contact me. No copyright infringement is intended and all is made with the assumption that free advertisement is appreciated.\n\nPerfectParadox Channel Information:\nThis channel has a main focus on creating quick and easy guides without any filler or bull. These videos can include individual objectives, walkthroughs, general information and in some cases general gameplay and content. \nIf you would like me to play your game on my channel feel free to contact me through the about section. Preferred platform is PS5 EU but all platforms and regions can be accepted.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZaMxwfebJ6M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "PerfectParadox",
+    "tags": [
+     "guide",
+     "how to",
+     "where to",
+     "location",
+     "puzzle"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Where to find an Ascot Paragon for Randy | GTA 6 (Grand Theft Auto VI)",
+     "description": "Be sure to like and subscribe! It helps me out way more than you know.\n\nIf you would like to use my videos on external sites like trophy/achievement guides or in a walkthrough then as long as it's an embedded link you are welcome to do so without asking permission.\n\nFor more of my recent content check here:\nhttps://www.youtube.com/@PerfectParadox/videos\n\nNeed more videos from this game? My videos are sorted by the game in the playlist section:\nhttps://www.youtube.com/@PerfectParadox/playlists\n\nIf you own the copyright to this game and would like the content altered or taken down please feel free to contact me. No copyright infringement is intended and all is made with the assumption that free advertisement is appreciated.\n\nPerfectParadox Channel Information:\nThis channel has a main focus on creating quick and easy guides without any filler or bull. These videos can include individual objectives, walkthroughs, general information and in some cases general gameplay and content. \nIf you would like me to play your game on my channel feel free to contact me through the about section. Preferred platform is PS5 EU but all platforms and regions can be accepted."
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT1M9S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Jc-vKWb5Nut0RYw5RZD095Sh5OE",
+   "id": "FfhY4qK2np4",
+   "snippet": {
+    "publishedAt": "2026-11-28T06:38:09Z",
+    "channelId": "UC_rqLZVSqhD4IKjzahdm6PQ",
+    "title": "GTA 6: Ascot Paragon Location (Randy's Wish List)",
+    "description": "This is the Gameplay Walkthrough of GTA 6 (Grand Theft Auto VI). This Guide will show you the Location of Ascot Paragon, and how to Steal Ascot Paragon for Randy (Stealth Guide).\n\nMission: Randy's Wish List \n\n#GTA6 #GTAVI #grandtheftauto6 \n-----------------------------------------\nGTA6 Walkthrough Playlist:\nhttps://www.youtube.com/playlist?list=PLLeeGtc0gcw8\n-----------------------------------------\nPlayed on PS5 Pro\nRecorded using Elgato 4K X Capture Card\n-----------------------------------------",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/FfhY4qK2np4/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Gamerpillar",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "Grand Theft Auto 6",
+     "Grand Theft Auto VI",
+     "Jason",
+     "Jason Duval",
+     "Mandy GTA 6",
+     "Mandy GTA VI",
+     "GTA 6 gameplay",
+     "GTA 6 missions",
+     "GTA 6 side missions",
+     "GTA 6 interactions",
+     "GTA 6 NPC interactions",
+     "GTA 6 funny moments",
+     "GTA 6 gameplay walkthrough",
+     "GTA 6 full gameplay",
+     "Rockstar Games",
+     "GTA 6 4K",
+     "Stealth",
+     "Randy",
+     "Randy's Wish List",
+     "Steal Ascot Paragon",
+     "Ascot Paragon",
+     "Ascot Paragon Location"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6: Ascot Paragon Location (Randy's Wish List)",
+     "description": "This is the Gameplay Walkthrough of GTA 6 (Grand Theft Auto VI). This Guide will show you the Location of Ascot Paragon, and how to Steal Ascot Paragon for Randy (Stealth Guide).\n\nMission: Randy's Wish List \n\n#GTA6 #GTAVI #grandtheftauto6 \n-----------------------------------------\nGTA6 Walkthrough Playlist:\nhttps://www.youtube.com/playlist?list=PLLeeGtc0gcw8\n-----------------------------------------\nPlayed on PS5 Pro\nRecorded using Elgato 4K X Capture Card\n-----------------------------------------"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT1M18S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "FyN3zaRhDbknKuJHRjIOJ8rGcoo",
+   "id": "8s0QVNgJs6M",
+   "snippet": {
+    "publishedAt": "2026-11-26T22:30:02Z",
+    "channelId": "UC9tQ4xnyIP4jK6wcv9JE1hg",
+    "title": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location & Full Guide)",
+    "description": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location & Full Guide)\n\n\n\nThis video will give you a rundown of how to record your gta 6 gameplay.\nGrand Theft Auto 6 has just been released and on the channel I will be covering all tutorials and guides which you'll need to master GTA 6. Make sure you subscribe so you can stay up to date with the best tutorials to help you through your Vice City journey!\n\n#gta6",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/8s0QVNgJs6M/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "NoobBlox",
+    "tags": [
+     "gta 6",
+     "gta",
+     "grand theft auto",
+     "grand theft auto 6",
+     "gta vi"
+    ],
+    "categoryId": "22",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location & Full Guide)",
+     "description": "How To STEAL THE ASCOT PARAGON In GTA 6! (Ascot Paragon Location & Full Guide)\n\n\n\nThis video will give you a rundown of how to record your gta 6 gameplay.\nGrand Theft Auto 6 has just been released and on the channel I will be covering all tutorials and guides which you'll need to master GTA 6. Make sure you subscribe so you can stay up to date with the best tutorials to help you through your Vice City journey!\n\n#gta6"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT2M4S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "TQUaP_CNbZJczBeDbUphAk364hA",
+   "id": "Vs6ehjgvmT0",
+   "snippet": {
+    "publishedAt": "2026-11-29T05:14:06Z",
+    "channelId": "UCCV9HsqY9pvi2ooIY32UXbQ",
+    "title": "Ascot Paragon Location",
+    "description": "🚨 SPOILER ALERT\n\nSilver Ascot Paragon just sitting in a mansion driveway 😳💰\nRandy wants this one. Advanced tracker on it 👀\n\n#GTA6 #GTAVI #GTA6Gameplay #Gaming #Shorts #Funny #Paragon #CarLocation #SilentReaper611",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Vs6ehjgvmT0/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "SilentReaper611",
+    "tags": [
+     "GTA6",
+     "GTAVI",
+     "GTA6Gameplay",
+     "Gaming",
+     "Shorts",
+     "Funny",
+     "Paragon",
+     "CarLocation",
+     "SilentReaper611"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Ascot Paragon Location",
+     "description": "🚨 SPOILER ALERT\n\nSilver Ascot Paragon just sitting in a mansion driveway 😳💰\nRandy wants this one. Advanced tracker on it 👀\n\n#GTA6 #GTAVI #GTA6Gameplay #Gaming #Shorts #Funny #Paragon #CarLocation #SilentReaper611"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "dbl5Uam0K1I_wmtw3w3jQUVJldA",
+   "id": "HQgE8MaPEWI",
+   "snippet": {
+    "publishedAt": "2026-11-21T04:15:26Z",
+    "channelId": "UCCjMmFTH9CC1lcxTnfkUd3w",
+    "title": "CLONING THE KEY ON THE ASCOT PARAGON IN GTA 6",
+    "description": "Randy wants the Ascot Queen Bee Paragon, and the map shows you where to look before you clone the key and take it for a night drive in GTA 6. #gta6 #gta6gameplay #gtavi #grandtheftautovi #gta #shorts Like and subscribe for daily GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HQgE8MaPEWI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Vice City Harvest",
+    "tags": [
+     "gta 6",
+     "gta vi",
+     "gta 6 gameplay",
+     "gta 6 cars",
+     "gta 6 randy",
+     "ascot paragon",
+     "paragon gta 6",
+     "gta 6 key cloner",
+     "grand theft auto vi",
+     "gta 6 shorts",
+     "rockstar games",
+     "gta 6 vehicles",
+     "gta 6 car guide",
+     "vice city",
+     "leonida"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "CLONING THE KEY ON THE ASCOT PARAGON IN GTA 6",
+     "description": "Randy wants the Ascot Queen Bee Paragon, and the map shows you where to look before you clone the key and take it for a night drive in GTA 6. #gta6 #gta6gameplay #gtavi #grandtheftautovi #gta #shorts Like and subscribe for daily GTA 6."
+    }
+   },
+   "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "7IxAlHi9yVO2z8DgEk5j3JnHikM",
+   "id": "Vb8Qete-H3s",
+   "snippet": {
+    "publishedAt": "2026-11-24T00:53:17Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - How to Steal an ascot paragon (ascot paragon location) | Randys wishlist",
+    "description": "where to steal an ascot paragon gta 6 location randys wishlist guide to find and deliver ascot paragon location \nsteal an ascot paragon\nUNKNOWN LOCATIONS\nASCOT PARAGON\nUnknown location\nSteal an Ascot Paragon and sell it to Randy at Leonida Auto World.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Vb8Qete-H3s/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "tags": [
+     "how to steal a ascot paragon",
+     "where to Steal a ascot paragon",
+     "Steal a gascot paragon",
+     "ascot paragon location",
+     "ascot paragon gta 6",
+     "gta",
+     "gta 6",
+     "gta 6 ascot paragon location",
+     "where to find ascot paragon",
+     "how to find ascot paragon",
+     "ascot paragon spawn location",
+     "ascot paragon",
+     "where does ascot paragon spawn",
+     "randy's wishlist",
+     "sell it to Randy at Leonida Auto World"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Gta 6 - How to Steal an ascot paragon (ascot paragon location) | Randys wishlist",
+     "description": "where to steal an ascot paragon gta 6 location randys wishlist guide to find and deliver ascot paragon location \nsteal an ascot paragon\nUNKNOWN LOCATIONS\nASCOT PARAGON\nUnknown location\nSteal an Ascot Paragon and sell it to Randy at Leonida Auto World."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M1S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "heKpOe9L8pAOacqqJea4l-VxbTE",
+   "id": "09yzIl3a7Rc",
+   "snippet": {
+    "publishedAt": "2026-11-25T15:44:45Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Ascot Paragon Location Guide (Randy's Wish List)",
+    "description": "GTA 6 - Ascot Paragon Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a guaranteed spawn location of the Ascot Paragon at a mansion located in Capri. The Ascot Paragon is one of the rarer cars on Randy's Wish List, but at this house there are two spawn locations for the Ascot Paragon.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/09yzIl3a7Rc/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "tags": [
+     "gta 6 ascot paragon",
+     "ascot paragon gta 6",
+     "gta 6 ascot paragon location",
+     "gta 6",
+     "gta 6 where to find ascot paragon",
+     "gta 6 ascot paragon location guide",
+     "location guide",
+     "gta 6 where to find",
+     "where to find",
+     "ascot paragon",
+     "gta 6 randy",
+     "gta 6 randy's wish list",
+     "guide"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Ascot Paragon Location Guide (Randy's Wish List)",
+     "description": "GTA 6 - Ascot Paragon Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a guaranteed spawn location of the Ascot Paragon at a mansion located in Capri. The Ascot Paragon is one of the rarer cars on Randy's Wish List, but at this house there are two spawn locations for the Ascot Paragon.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT54S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Piccia Furia"
+  ],
+  "shows_map": true,
+  "area": "Peacock Estates",
+  "landmarks": [],
+  "location_desc": "The Piccia Furia is parked in the driveway of a mansion in Peacock Estates.",
+  "map_position": "",
+  "how_to_get": "Head over to the Peacock Estates to a certain mansion where the vehicle is parked.",
+  "location_ko": "Piccia Furia는 Peacock Estates에 있는 저택의 차도에 주차되어 있습니다.",
+  "how_to_get_ko": "Peacock Estates의 특정 저택으로 이동하면 차량이 주차되어 있습니다.",
+  "evidence": "On-screen text and narration mention finding the Piccia Furia at a mansion in Peacock Estates, with the map shown at 00:09.",
+  "confidence": 0.95,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 1492,
+  "candidatesTokenCount": 240,
+  "totalTokenCount": 1732,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1376
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

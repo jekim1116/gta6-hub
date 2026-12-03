@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Granforma Zorusso"
+  ],
+  "shows_map": true,
+  "area": "Ocean Beach",
+  "landmarks": [
+   "Hathaway Apartments",
+   "Vice City",
+   "Vice-Dale County"
+  ],
+  "location_desc": "The Granforma Zorusso is located in the parking garage of Hathaway Apartments in Ocean Beach.",
+  "map_position": "east coast, south-east part of Vice City",
+  "how_to_get": "Complete Brian & Lori's rooftop bar mission, steal a Schafter V12 for Randy, then wait for Randy's call while playing as Lucia in free roam to receive the key cloner and steal the car from the garage.",
+  "location_ko": "Granforma Zorusso는 Ocean Beach의 Hathaway Apartments 주차장에 위치해 있습니다.",
+  "how_to_get_ko": "루프탑 바에서 Brian과 Lori의 미션을 완료하고, Randy를 위해 Schafter V12를 훔친 다음, Lucia로 자유 주행 중 Randy의 전화를 기다려 키 클로너를 받고 차고에서 차를 훔칩니다.",
+  "evidence": "On-screen text and map at 0:02 show the location at Hathaway Apartments in Ocean Beach; gameplay from 0:21 shows the car and the key cloning process.",
+  "confidence": 1,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 12397,
+  "candidatesTokenCount": 350,
+  "totalTokenCount": 13286,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 12281
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 539,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

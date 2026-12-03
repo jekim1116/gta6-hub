@@ -1,0 +1,44 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pfister Growler"
+  ],
+  "shows_map": true,
+  "area": "Vice Beach",
+  "landmarks": [
+   "Ocean Drive",
+   "Dominion Hotel",
+   "Cirque Cuisine",
+   "The Snowbird",
+   "The Alvado"
+  ],
+  "location_desc": "The Pfister Growler is frequently found parked along Ocean Drive in the Vice Beach area.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Steal the vehicle and deliver it to Randy at Leonida Auto World as part of his wishlist.",
+  "location_ko": "Pfister Growler는 Vice Beach 지역의 Ocean Drive를 따라 자주 주차되어 있습니다.",
+  "how_to_get_ko": "차량을 훔쳐 Randy의 위시리스트의 일부로 Leonida Auto World에 있는 Randy에게 전달하세요.",
+  "evidence": "The vehicle name is shown on the wishlist at 0:00, the map location is displayed at 0:04 and 0:58, and the narrator mentions Ocean Drive at 0:11.",
+  "confidence": 1,
+  "map_scene_s": 58
+ },
+ "usage": {
+  "promptTokenCount": 6315,
+  "candidatesTokenCount": 306,
+  "totalTokenCount": 7004,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6199
+   }
+  ],
+  "thoughtsTokenCount": 383,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

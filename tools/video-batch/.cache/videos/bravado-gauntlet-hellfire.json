@@ -1,0 +1,795 @@
+{
+ "kind": "youtube#videoListResponse",
+ "etag": "X2N7unKf3VZWEIHL5_Yw8gTZj2Q",
+ "items": [
+  {
+   "kind": "youtube#video",
+   "etag": "wcNjknIAXudyh4ZaNMLg0Ji7NJ8",
+   "id": "gV4iHdaMbgg",
+   "snippet": {
+    "publishedAt": "2026-12-01T18:38:06Z",
+    "channelId": "UC11FHL61ZyG7-bPf7ZydLkg",
+    "title": "GTA 6 Bravado Gauntlet Hellfire Location - M7 Junkyard + Free Roam Guide - Randy's Wish List",
+    "description": "GTA IV Bravado Gauntlet Hellfire Locations - Villa + Free Roam Guide - Randy's Wish List - Grand Theft Auto 6\n\n00:00 - M7 Junkyard\n02:01 - Free Roam\n\nGTA 6 Guides:\nhttps://www.youtube.com/playlist?list=PLYFQZsA-TVX4\n\nSpecial Thanks to the Patreon / Channel Membership Donors:\nValomek Phata, Vinkerdoodles, cptObbes, Poozlius, Tony Cruickshank, York Harris, Fabio, Andy Yang, Richard Downer, Petr VOLF, Raphael Bacmeister, Adnan Chowdhury, Marcell Juhász, Orodruin, David , Jeff Christoff, John de Largentaye, Justin Winchester, David Harkness, Phil Ross, John Scott, Broken Cans, Daniell Yancey, bigchewy321, JunkAnimeGRX\n---\nm a x , James Fleeting, Adnan Chowdhury, Felix D., Volodymyr Ihovin, Tucko McTuckerpants, SykotikCortana, Undefined Undefined, bigwizzle45, arnig, Will Brackman, Luke Norris, Thomas Chernicky, René Pedersen, Jose Resendiz, Vik Singh, Howsyer, Jamaican4ever, Nicholas Cheong, Marilyn Salyer\n---\nThanks and Credit to the awesome Reddit community who find out all these stuff. I'm only a presenter ;)\n\nSupport / Donate:\n\nPaypal: https://paypal.me/360GameTV\nPatreon: https://www.patreon.com/360gametv\nKofi: https://ko-fi.com/360gametv\nYoutube Channel Membership - https://www.youtube.com/360GameTV/join\nDiscord: https://discord.gg/GbeBESmquY\nAmazon Wishlist: https://www.amazon.de/hz/wishlist/ls/2HGV3D4T0R2E5\nSubreddit: https://www.reddit.com/r/360GameTV/\nTwitch: https://www.twitch.tv/360gametv\n\nSubscribe: http://www.youtube.com/subscription_center?add_user=360GameTV",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/gV4iHdaMbgg/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "360GameTV",
+    "tags": [
+     "Locations Guide",
+     "Collectibles",
+     "Grand Theft Auto 6",
+     "GTA6",
+     "GTA 6"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en-US",
+    "localized": {
+     "title": "GTA 6 Bravado Gauntlet Hellfire Location - M7 Junkyard + Free Roam Guide - Randy's Wish List",
+     "description": "GTA IV Bravado Gauntlet Hellfire Locations - Villa + Free Roam Guide - Randy's Wish List - Grand Theft Auto 6\n\n00:00 - M7 Junkyard\n02:01 - Free Roam\n\nGTA 6 Guides:\nhttps://www.youtube.com/playlist?list=PLYFQZsA-TVX4\n\nSpecial Thanks to the Patreon / Channel Membership Donors:\nValomek Phata, Vinkerdoodles, cptObbes, Poozlius, Tony Cruickshank, York Harris, Fabio, Andy Yang, Richard Downer, Petr VOLF, Raphael Bacmeister, Adnan Chowdhury, Marcell Juhász, Orodruin, David , Jeff Christoff, John de Largentaye, Justin Winchester, David Harkness, Phil Ross, John Scott, Broken Cans, Daniell Yancey, bigchewy321, JunkAnimeGRX\n---\nm a x , James Fleeting, Adnan Chowdhury, Felix D., Volodymyr Ihovin, Tucko McTuckerpants, SykotikCortana, Undefined Undefined, bigwizzle45, arnig, Will Brackman, Luke Norris, Thomas Chernicky, René Pedersen, Jose Resendiz, Vik Singh, Howsyer, Jamaican4ever, Nicholas Cheong, Marilyn Salyer\n---\nThanks and Credit to the awesome Reddit community who find out all these stuff. I'm only a presenter ;)\n\nSupport / Donate:\n\nPaypal: https://paypal.me/360GameTV\nPatreon: https://www.patreon.com/360gametv\nKofi: https://ko-fi.com/360gametv\nYoutube Channel Membership - https://www.youtube.com/360GameTV/join\nDiscord: https://discord.gg/GbeBESmquY\nAmazon Wishlist: https://www.amazon.de/hz/wishlist/ls/2HGV3D4T0R2E5\nSubreddit: https://www.reddit.com/r/360GameTV/\nTwitch: https://www.twitch.tv/360gametv\n\nSubscribe: http://www.youtube.com/subscription_center?add_user=360GameTV"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT2M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "bRWlNT8fOqFS6qrGIW9LuGW9gLs",
+   "id": "MypAKWTBzf8",
+   "snippet": {
+    "publishedAt": "2026-11-29T17:32:09Z",
+    "channelId": "UC4crvDuoADoPEdQE5ojhQPg",
+    "title": "GTA 6 - \"Bravado Gauntlet Hellfire\" Location Guide! 100% Stealth Walkthrough (Randy's Wishlist)",
+    "description": "Welcome back to Another GTA 6 Video, Today well be showing you How To find How To find and get The \"Bravado Gauntlet Hellfire\", 100% Stealth Walkthrough for Randy's Wishlist, time stamps down below, now kick back relax and....enjoy.\n#gta6 #bravado #gauntlet #car #location #guide\n\n🔥Enjoying the content?🔥\n🔔Make sure to Subscribe for More I Upload Daily🔔\n📺 https://linktr.ee/karpogaming\n\n🎬TIMESTAMPS\n0:03 Intro\n0:31 location\n0:37 100% stealth walkthrough\n3:05 outro\n\n✅Social Media Links ✅\n🔥Discord: https://discord.gg/aWDp3P9eHB\n🌎LBRY: https://lbry.tv/@KarpoGaming\n🎬BITCHUTE: https://www.bitchute.com/channel/0OfeHs7A5cyy\n🎮Twitch: https://www.twitch.tv/karpomusick \n🐦Twitter: https://twitter.com/karpotunalmusic\n 🦋Bluesky: @karpogaming.bsky.social‬\n🎥Instagram: https://www.instagram.com/karpogaming\n\n🔥Thanks For Stopping Bye The Channel🔥\n\n🌎Links🌎\n🎮2nd Channel - karptendo: https://www.youtube.com/channel/UCspaBmq5Mwzd9V3hgJ4XMXA\n\n✅Business Inquires: karpomusick@gmail.com\n\n🚩►My Music Links: Song  \"Alright\" Preformed By Money Chips a.k.a Karpo \n✅iTunes: https://music.apple.com/us/album/alright \n✅Sound Cloud: https://soundcloud.com/karpomusick\n\n🚩►Help Our Community reach 100,000k 🔥 Subscribe by showing your support and smashing that ⛑ SUBSCRIBE, Notification Bell 🔔 & Like button! I Do A Ton Of Giveaways! Show your support for the channel & Community by watching and Commenting it really does helps the channel grow as well as the Community....and...and you also get to keep up to date with everything that I upload!🔔 ...good times.\n\n✅Welcome To The Gaming Channel dedicated to bring gamers news, clips, montages, drops and everything related to the world of \"Video Games\"\nHave A Great Day.\n\n✅FTC Legal Disclaimer - Some links found in the description box of my videos may be affiliate links, meaning I will make commission on sales you make through my link. This is at no extra cost to you to use my links/codes, it's just one more way to support me and my channel! :)",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MypAKWTBzf8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MypAKWTBzf8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MypAKWTBzf8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MypAKWTBzf8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MypAKWTBzf8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Karpo Gaming",
+    "tags": [
+     "gta 6 randys wishlist",
+     "gta 6 bravado gauntlet hellfire",
+     "bravado gauntlet hellfire location",
+     "bravado gauntlet hellfire",
+     "gta 6 secret car",
+     "gta 6 car location",
+     "unique weapon",
+     "gta 6 secret",
+     "gta 6 guide",
+     "gta 6 fastest car",
+     "gta 6 unique weapon",
+     "gta 6",
+     "grand theft auto 6",
+     "gta 6 news",
+     "gta 6 day 1",
+     "karpogaming",
+     "gta 6 glitch",
+     "gta 6 money guide",
+     "gta 6 review",
+     "gta 6 cars",
+     "gta 6 missions",
+     "gta 6 walkthrough",
+     "hazard",
+     "khrazegaming",
+     "gaming",
+     "guide",
+     "legacy gaming",
+     "gta 6 online"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - \"Bravado Gauntlet Hellfire\" Location Guide! 100% Stealth Walkthrough (Randy's Wishlist)",
+     "description": "Welcome back to Another GTA 6 Video, Today well be showing you How To find How To find and get The \"Bravado Gauntlet Hellfire\", 100% Stealth Walkthrough for Randy's Wishlist, time stamps down below, now kick back relax and....enjoy.\n#gta6 #bravado #gauntlet #car #location #guide\n\n🔥Enjoying the content?🔥\n🔔Make sure to Subscribe for More I Upload Daily🔔\n📺 https://linktr.ee/karpogaming\n\n🎬TIMESTAMPS\n0:03 Intro\n0:31 location\n0:37 100% stealth walkthrough\n3:05 outro\n\n✅Social Media Links ✅\n🔥Discord: https://discord.gg/aWDp3P9eHB\n🌎LBRY: https://lbry.tv/@KarpoGaming\n🎬BITCHUTE: https://www.bitchute.com/channel/0OfeHs7A5cyy\n🎮Twitch: https://www.twitch.tv/karpomusick \n🐦Twitter: https://twitter.com/karpotunalmusic\n 🦋Bluesky: @karpogaming.bsky.social‬\n🎥Instagram: https://www.instagram.com/karpogaming\n\n🔥Thanks For Stopping Bye The Channel🔥\n\n🌎Links🌎\n🎮2nd Channel - karptendo: https://www.youtube.com/channel/UCspaBmq5Mwzd9V3hgJ4XMXA\n\n✅Business Inquires: karpomusick@gmail.com\n\n🚩►My Music Links: Song  \"Alright\" Preformed By Money Chips a.k.a Karpo \n✅iTunes: https://music.apple.com/us/album/alright \n✅Sound Cloud: https://soundcloud.com/karpomusick\n\n🚩►Help Our Community reach 100,000k 🔥 Subscribe by showing your support and smashing that ⛑ SUBSCRIBE, Notification Bell 🔔 & Like button! I Do A Ton Of Giveaways! Show your support for the channel & Community by watching and Commenting it really does helps the channel grow as well as the Community....and...and you also get to keep up to date with everything that I upload!🔔 ...good times.\n\n✅Welcome To The Gaming Channel dedicated to bring gamers news, clips, montages, drops and everything related to the world of \"Video Games\"\nHave A Great Day.\n\n✅FTC Legal Disclaimer - Some links found in the description box of my videos may be affiliate links, meaning I will make commission on sales you make through my link. This is at no extra cost to you to use my links/codes, it's just one more way to support me and my channel! :)"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT3M37S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Ps2CiFCWA_KyVvkVYRMMiQWFswA",
+   "id": "XOGPo3XX7sQ",
+   "snippet": {
+    "publishedAt": "2026-11-29T18:06:36Z",
+    "channelId": "UCQ9PLXfoztPxsXM3dHLPUXw",
+    "title": "GTA 6 Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Auto VI",
+    "description": "GTA 6 Where to Steal Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Auto VI\n\nIf You Find This Guide Helpful, Please Support me by\nSubscribing to the Channel. Thank you for your help.\n\nHorizon Gaming is a Gaming Channel that provides unique game guides, gameplays and walkthroughs of all new games from PC, PS5, Xbox, Consoles and Mobile. All the videos/content that I Post are played, recorded, edited and uploaded by me.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/XOGPo3XX7sQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/XOGPo3XX7sQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/XOGPo3XX7sQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/XOGPo3XX7sQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/XOGPo3XX7sQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Horizon Gaming",
+    "tags": [
+     "Horizon Gaming",
+     "HG"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Auto VI",
+     "description": "GTA 6 Where to Steal Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Auto VI\n\nIf You Find This Guide Helpful, Please Support me by\nSubscribing to the Channel. Thank you for your help.\n\nHorizon Gaming is a Gaming Channel that provides unique game guides, gameplays and walkthroughs of all new games from PC, PS5, Xbox, Consoles and Mobile. All the videos/content that I Post are played, recorded, edited and uploaded by me."
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT2M57S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "KTmNDV31Cr2KnLmUvADB_HWMz4A",
+   "id": "QOlp_o2cyyw",
+   "snippet": {
+    "publishedAt": "2026-11-26T11:10:23Z",
+    "channelId": "UCPq2rljE8k6SM8XkLLNkVKw",
+    "title": "GTA 6 BRAVADO GAUNTLET HELLFIRE LOCATION – HOW TO FIND IT FOR RANDY'S WISH LIST!",
+    "description": "GTA 6 BRAVADO GAUNTLET HELLFIRE LOCATION – HOW TO FIND IT FOR RANDY'S WISH LIST!\n\n\nLooking for the Bravado Gauntlet Hellfire in GTA 6? In this video, I'll show you where to find this powerful American muscle car for Randy's Wish List!\n\nIf you're trying to complete Randy's Wish List and collect every required vehicle, you'll want to add this one to your list!\n\n🏎️ IN THIS GTA 6 GUIDE:\n\nBravado Gauntlet Hellfire location in GTA 6\n\nWhere to find the Gauntlet Hellfire\n\nHow to identify the correct muscle car\n\nVehicle access, security and tracker details\n\nRandy's Wish List vehicle location guide\n\n💬 Have you found the Bravado Gauntlet Hellfire yet? Let me know in the comments!\n\n👍 LIKE if this guide helped!\n🔔 SUBSCRIBE to MrZEUSOK for more GTA 6 car locations, rare vehicles, hidden cars, secrets, collectibles and easy guides!\n\n#GTA6 #BravadoGauntletHellfire #RandysWishList #GTA6CarLocations #GTAVI #MrZEUSOK",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QOlp_o2cyyw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QOlp_o2cyyw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QOlp_o2cyyw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QOlp_o2cyyw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QOlp_o2cyyw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Mr ZEUS OK",
+    "tags": [
+     "GTA 6",
+     "GTA VI",
+     "Bravado Gauntlet Hellfire",
+     "Bravado Gauntlet Hellfire GTA 6",
+     "GTA 6 Gauntlet Hellfire location",
+     "Gauntlet Hellfire location GTA 6",
+     "where to find Gauntlet Hellfire GTA 6",
+     "Randy's Wish List",
+     "GTA 6 Randy's Wish List",
+     "Randy's Wish List car locations",
+     "GTA 6 muscle car locations",
+     "GTA 6 muscle cars",
+     "GTA 6 vehicle locations",
+     "GTA 6 rare cars",
+     "GTA 6 hidden cars",
+     "GTA 6 car locations",
+     "GTA 6 vehicle guide",
+     "GTA 6 car guide",
+     "GTA 6 car collection",
+     "GTA 6 Vice City",
+     "GTA 6 secrets"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 BRAVADO GAUNTLET HELLFIRE LOCATION – HOW TO FIND IT FOR RANDY'S WISH LIST!",
+     "description": "GTA 6 BRAVADO GAUNTLET HELLFIRE LOCATION – HOW TO FIND IT FOR RANDY'S WISH LIST!\n\n\nLooking for the Bravado Gauntlet Hellfire in GTA 6? In this video, I'll show you where to find this powerful American muscle car for Randy's Wish List!\n\nIf you're trying to complete Randy's Wish List and collect every required vehicle, you'll want to add this one to your list!\n\n🏎️ IN THIS GTA 6 GUIDE:\n\nBravado Gauntlet Hellfire location in GTA 6\n\nWhere to find the Gauntlet Hellfire\n\nHow to identify the correct muscle car\n\nVehicle access, security and tracker details\n\nRandy's Wish List vehicle location guide\n\n💬 Have you found the Bravado Gauntlet Hellfire yet? Let me know in the comments!\n\n👍 LIKE if this guide helped!\n🔔 SUBSCRIBE to MrZEUSOK for more GTA 6 car locations, rare vehicles, hidden cars, secrets, collectibles and easy guides!\n\n#GTA6 #BravadoGauntletHellfire #RandysWishList #GTA6CarLocations #GTAVI #MrZEUSOK"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M27S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "SK2XAnPH7wj6S1CZO7JTpvgX4MU",
+   "id": "1h_-MtbLE2o",
+   "snippet": {
+    "publishedAt": "2026-11-25T14:18:42Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Bravado Gauntlet Hellfire Location Guide (Randy's Wish List)",
+    "description": "GTA 6 - Bravado Gauntlet Hellfire Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a guaranteed spawn location of the Bravado Gauntlet Hellfire within the Hog Stars Garage in Ambrosia. The Bravado Gauntlet Hellfire is one of the rarer cars on Randy's Wish List, but you can easily find this unique variant and give it to him.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/1h_-MtbLE2o/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "tags": [
+     "gta 6 bravado gauntlet hellfire location",
+     "gta 6 bravado gauntlet hellfire",
+     "gta 6",
+     "bravado gauntlet hellfire",
+     "bravado gauntlet hellfire gta 6",
+     "gta 6 randy's wish list",
+     "bravado",
+     "gauntlet",
+     "hellfire",
+     "guide",
+     "location",
+     "where to find bravado gauntlet hellfire",
+     "location guide",
+     "how to get",
+     "randy",
+     "gta 6 randy's wishlist"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 - Bravado Gauntlet Hellfire Location Guide (Randy's Wish List)",
+     "description": "GTA 6 - Bravado Gauntlet Hellfire Location Guide (Randy's Wish List) - Where to Find\n\nYou can find a guaranteed spawn location of the Bravado Gauntlet Hellfire within the Hog Stars Garage in Ambrosia. The Bravado Gauntlet Hellfire is one of the rarer cars on Randy's Wish List, but you can easily find this unique variant and give it to him.\n\n===============\n\nSubscribe Here: https://goo.gl/N4tdAa\nHow I Record my Gameplay: https://goo.gl/48YTtm\n\nFollow Me:\n▶ https://www.instagram.com/harryninetyfour\n▶ PSN: Harry-NinetyFour\n▶ Xbox Live: HarryNinetyFour"
+    },
+    "defaultAudioLanguage": "en-GB"
+   },
+   "contentDetails": {
+    "duration": "PT59S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "FwMs_HBzmjPs8vlPSi6W9987xP4",
+   "id": "C0hOw9Ye-OY",
+   "snippet": {
+    "publishedAt": "2026-12-02T20:30:40Z",
+    "channelId": "UClSFvWr69ql_JYMy9QJp9DA",
+    "title": "GTA 6 secret: where to find the Bravado Gauntlet Hellfire",
+    "description": "GTA 6 secret: where to find the Bravado Gauntlet Hellfire\n\nWhere to find the Bravado Gauntlet Hellfire (GTA 6's Dodge Demon) in GTA 6: it waits at the Kelly County drag strip near Port Gellhorn, and it is on Randy's wish list.\n\nSeries: GTA 6 secret of the day. Subscribe for a new GTA 6 secret every day.\n\nFootage: H4Community (CC BY) - \"GTA 6 – Dodge Challenger Demon Location & Drag Race\" https://www.youtube.com/watch?v=8MxhI1IfJ5g. Licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Changes: cut, reframed to vertical, our own script, text and AI voice narration added.\n\n#GTA6 #GTAVI #GTA6Secrets #GTA6Cars #RandyWishList",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/C0hOw9Ye-OY/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "GTA 6 Secret Map",
+    "tags": [
+     "gta 6",
+     "gta 6 dodge demon",
+     "gta 6 drag strip",
+     "gta 6 gauntlet hellfire",
+     "gta 6 gauntlet hellfire location",
+     "gta 6 randy wish list",
+     "gta 6 rare car location",
+     "gta 6 secret car",
+     "gta vi"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 secret: where to find the Bravado Gauntlet Hellfire",
+     "description": "GTA 6 secret: where to find the Bravado Gauntlet Hellfire\n\nWhere to find the Bravado Gauntlet Hellfire (GTA 6's Dodge Demon) in GTA 6: it waits at the Kelly County drag strip near Port Gellhorn, and it is on Randy's wish list.\n\nSeries: GTA 6 secret of the day. Subscribe for a new GTA 6 secret every day.\n\nFootage: H4Community (CC BY) - \"GTA 6 – Dodge Challenger Demon Location & Drag Race\" https://www.youtube.com/watch?v=8MxhI1IfJ5g. Licensed under CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Changes: cut, reframed to vertical, our own script, text and AI voice narration added.\n\n#GTA6 #GTAVI #GTA6Secrets #GTA6Cars #RandyWishList"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT26S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "FUw9YUYJOn8DMnwe8gP2xdHvqGk",
+   "id": "EWqplMWu6b4",
+   "snippet": {
+    "publishedAt": "2026-11-23T13:30:17Z",
+    "channelId": "UCmui2dTyfVDS4-feGi6chAw",
+    "title": "How to Find the Bravado Gauntlet Hellfire for Randy in GTA 6! #gta6 #shorts",
+    "description": "Subscribe for more!",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EWqplMWu6b4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EWqplMWu6b4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EWqplMWu6b4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EWqplMWu6b4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/EWqplMWu6b4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Six Stars Deep",
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "How to Find the Bravado Gauntlet Hellfire for Randy in GTA 6! #gta6 #shorts",
+     "description": "Subscribe for more!"
+    },
+    "defaultAudioLanguage": "en-US"
+   },
+   "contentDetails": {
+    "duration": "PT18S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "YL3hdDf-ooBeZVPvlVI5FX9t3ho",
+   "id": "mOcQQ2T_1dc",
+   "snippet": {
+    "publishedAt": "2026-11-24T02:14:31Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a bravado gauntlet hellfire (bravado gauntlet hellfire Location) | randys wishlist",
+    "description": "where to find bravado gauntlet hellfire Gta 6 location steal a bravado gauntlet hellfire and sell it to randy\nbravado gauntlet hellfire location \n\nUNKNOWN LOCATIONS\nbravado gauntlet hellfire\nUnknown location\nSteal a bravado gauntlet hellfirer sell it to Randy at Leonida Auto World.\n\nSteal a bravado gauntlet hellfire Randys wishlist",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/mOcQQ2T_1dc/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "tags": [
+     "how to steal a bravado gauntlet hellfire",
+     "where to Steal a bravado gauntlet hellfire",
+     "Steal a bravado gauntlet hellfire",
+     "bravado gauntlet hellfirer location",
+     "bravado gauntlet hellfire gta 6",
+     "gta",
+     "gta 6",
+     "gta 6 bravado gauntlet hellfire location",
+     "where to find bravado gauntlet hellfire",
+     "how to find bravado gauntlet hellfire",
+     "bravado gauntlet hellfire spawn location",
+     "bravado gauntlet hellfire",
+     "where doesbravado gauntlet hellfire spawn",
+     "randy's wishlist"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "Gta 6 - Steal a bravado gauntlet hellfire (bravado gauntlet hellfire Location) | randys wishlist",
+     "description": "where to find bravado gauntlet hellfire Gta 6 location steal a bravado gauntlet hellfire and sell it to randy\nbravado gauntlet hellfire location \n\nUNKNOWN LOCATIONS\nbravado gauntlet hellfire\nUnknown location\nSteal a bravado gauntlet hellfirer sell it to Randy at Leonida Auto World.\n\nSteal a bravado gauntlet hellfire Randys wishlist"
+    },
+    "defaultAudioLanguage": "en"
+   },
+   "contentDetails": {
+    "duration": "PT1M23S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": false,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "bbBvlpvyWrbUx8AEYrq40LLLHqQ",
+   "id": "gNmPIyvkKZw",
+   "snippet": {
+    "publishedAt": "2026-11-22T08:05:59Z",
+    "channelId": "UCsKO79n00ZWjffNoLaGK1lQ",
+    "title": "GTA 6 Bravado Gauntlet Hellfire Location Guide (Muscle Car Location in GTA 6)",
+    "description": "This video will show you where to find Bravado Gauntlet Hellfire Location in GTA 6. You will need to find this car for one of Randy's Wishlist in Chapter 3.\n\n#GTA6 #Bravado #Gauntlet #Hellfire #Location #Guide",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/gNmPIyvkKZw/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Joe Iz Gaming",
+    "tags": [
+     "gta 6 rare car locations",
+     "gta 6 rare vehicle locations",
+     "how to get BRAVADO GAUNTLET HELLFIRE car in gta 6",
+     "BRAVADO GAUNTLET HELLFIRE car location in gta 6",
+     "where to get rare car locations in gta 6",
+     "BRAVADO GAUNTLET HELLFIRE location GTA 6",
+     "GTA 6 BRAVADO GAUNTLET HELLFIRE location"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "en",
+    "localized": {
+     "title": "GTA 6 Bravado Gauntlet Hellfire Location Guide (Muscle Car Location in GTA 6)",
+     "description": "This video will show you where to find Bravado Gauntlet Hellfire Location in GTA 6. You will need to find this car for one of Randy's Wishlist in Chapter 3.\n\n#GTA6 #Bravado #Gauntlet #Hellfire #Location #Guide"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT1M25S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": true,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  },
+  {
+   "kind": "youtube#video",
+   "etag": "Tu2O5lDsbdRWpDTilgkD-ENd-00",
+   "id": "hdSfrYfvwXs",
+   "snippet": {
+    "publishedAt": "2026-11-22T01:44:43Z",
+    "channelId": "UCwP83ZwsymRGCdP5B-5ApUQ",
+    "title": "GTA 6 - Bravado Gauntlet Hellfire - Location",
+    "description": "#gta6​​ #gtavi​​ #grandtheftauto​​ #buckinhhamjubilee​​ #location​​ #randy​​ #randyslist​",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/hdSfrYfvwXs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/hdSfrYfvwXs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/hdSfrYfvwXs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/hdSfrYfvwXs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/hdSfrYfvwXs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "MarvinGTA",
+    "tags": [
+     "Grand Theft Auto VI",
+     "PS5Share"
+    ],
+    "categoryId": "20",
+    "liveBroadcastContent": "none",
+    "defaultLanguage": "nl",
+    "localized": {
+     "title": "GTA 6 - Bravado Gauntlet Hellfire - Location",
+     "description": "#gta6​​ #gtavi​​ #grandtheftauto​​ #buckinhhamjubilee​​ #location​​ #randy​​ #randyslist​"
+    }
+   },
+   "contentDetails": {
+    "duration": "PT16S",
+    "dimension": "2d",
+    "definition": "hd",
+    "caption": "false",
+    "licensedContent": false,
+    "contentRating": {},
+    "projection": "rectangular"
+   },
+   "status": {
+    "uploadStatus": "processed",
+    "privacyStatus": "public",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "madeForKids": false
+   }
+  }
+ ],
+ "pageInfo": {
+  "totalResults": 10,
+  "resultsPerPage": 10
+ }
+}

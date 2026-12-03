@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Bravado Banshee"
+  ],
+  "shows_map": true,
+  "area": "Southside",
+  "landmarks": [
+   "Sunrise Premium Autos",
+   "South Vice Dale County"
+  ],
+  "location_desc": "The Bravado Banshee is located inside the Sunrise Premium Autos showroom in Southside.",
+  "map_position": "middle, east coast area",
+  "how_to_get": "Steal the Bravado Banshee from Sunrise Premium Autos in Southside and deliver it to Randy.",
+  "location_ko": "Bravado Banshee는 Southside에 있는 Sunrise Premium Autos 전시장 안에 있습니다.",
+  "how_to_get_ko": "Southside의 Sunrise Premium Autos에서 Bravado Banshee를 훔쳐 Randy에게 전달하세요.",
+  "evidence": "On-screen text and map at 00:00 show the location in Southside, and the narrator states to steal the Bravado Banshee from Sunrise Premium Autos.",
+  "confidence": 1,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 5769,
+  "candidatesTokenCount": 272,
+  "totalTokenCount": 6041,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5653
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

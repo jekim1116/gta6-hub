@@ -1,0 +1,24 @@
+{
+ "id": "bRkcMuXasZg",
+ "topic": "Karin Futo",
+ "area": "Draper Island",
+ "labels": [
+  "Draper Island",
+  "Draper Bay",
+  "Port Gellhorn"
+ ],
+ "anchors": [
+  "DRAPER ISLAND",
+  "PORT GELLHORN"
+ ],
+ "rms": 0,
+ "scale": [
+  0.245,
+  0.128
+ ],
+ "point": [
+  269,
+  366
+ ],
+ "marker_kind": "blip icon"
+}

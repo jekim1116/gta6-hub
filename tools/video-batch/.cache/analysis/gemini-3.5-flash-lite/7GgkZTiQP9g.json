@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Mammoth Dodo"
+  ],
+  "shows_map": true,
+  "area": "Lake Leonida",
+  "landmarks": [
+   "East Lake Leonida Dock",
+   "wooden pier on East Lake Leonida"
+  ],
+  "location_desc": "The Mammoth Dodo seaplane is located at a wooden pier on the eastern shore of Lake Leonida.",
+  "map_position": "eastern side, near the middle of Lake Leonida",
+  "how_to_get": "Head to the wooden pier on the eastern shore of Lake Leonida at coordinates X: 2391, Y: 2629 to find the Dodo seaplane spawned at the dock ready for water takeoff.",
+  "location_ko": "Mammoth Dodo 수상비행기는 Lake Leonida의 동쪽 해안에 있는 나무 부두에 위치해 있습니다.",
+  "how_to_get_ko": "좌표 X: 2391, Y: 2629의 Lake Leonida 동쪽 해안에 있는 나무 부두로 가면 물 위로 이륙할 준비가 된 Dodo 수상비행기를 찾을 수 있습니다.",
+  "evidence": "On-screen text and map shown throughout the video (00:00 - 00:14) indicate the Mammoth Dodo seaplane location on the eastern shore of Lake Leonida at coordinates X: 2391, Y: 2629.",
+  "confidence": 1,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 1487,
+  "candidatesTokenCount": 377,
+  "totalTokenCount": 1864,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1371
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

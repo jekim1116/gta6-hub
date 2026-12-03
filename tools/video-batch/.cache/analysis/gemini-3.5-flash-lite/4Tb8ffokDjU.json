@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Vamos"
+  ],
+  "shows_map": true,
+  "area": "Grayson",
+  "landmarks": [
+   "Rockledge Rd",
+   "San Malo Bay"
+  ],
+  "location_desc": "The vehicle is located inside a locked garage in Grayson, near San Malo Bay, accessible by entering code 2727.",
+  "map_position": "north-west area",
+  "how_to_get": "Input code 2727 into the keypad outside the wooden garage door to open it and access the Declasse Vamos inside.",
+  "location_ko": "차량은 Grayson 지역 San Malo Bay 근처의 잠겨 있는 차고 안에 있으며, 2727 코드를 입력하여 들어갈 수 있습니다.",
+  "how_to_get_ko": "목재 차고 문 바깥쪽에 있는 키패드에 2727 코드를 입력하여 문을 열고 안에 있는 Declasse Vamos를 획득할 수 있습니다.",
+  "evidence": "Map shown from 00:04 to 00:09 with a marker in Grayson near San Malo Bay and Rockledge Rd; keypad code 2727 shown at 01:48.",
+  "confidence": 0.99,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 15052,
+  "candidatesTokenCount": 332,
+  "totalTokenCount": 15384,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 14936
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

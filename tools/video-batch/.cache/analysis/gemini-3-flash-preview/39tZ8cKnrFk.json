@@ -1,0 +1,45 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Grotti Itali RSX"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Gellhorn Raceway",
+   "Gellhorn Dragway",
+   "Southern Hot Rod",
+   "Vapid",
+   "Atomic",
+   "Stanley"
+  ],
+  "location_desc": "The Grotti Itali RSX is located at the starting line of the Gellhorn Raceway drag strip.",
+  "map_position": "west coast, middle",
+  "how_to_get": "The vehicle can be found parked at the starting line of the Gellhorn Raceway.",
+  "location_ko": "Grotti Itali RSX는 Port Gellhorn 북쪽에 위치한 Gellhorn Raceway 드래그 스트립의 출발선에 있습니다.",
+  "how_to_get_ko": "Gellhorn Raceway 드래그 스트립의 출발선에 주차된 차량을 찾을 수 있습니다.",
+  "evidence": "The car name 'Grotti Itali RSX' is shown on the UI at 0:36 and in the vehicle menu at 0:56. The location 'Gellhorn Raceway' is shown on the map at 0:42 and on signs at 0:24.",
+  "confidence": 1,
+  "map_scene_s": 42
+ },
+ "usage": {
+  "promptTokenCount": 5571,
+  "candidatesTokenCount": 334,
+  "totalTokenCount": 6355,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5455
+   }
+  ],
+  "thoughtsTokenCount": 450,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

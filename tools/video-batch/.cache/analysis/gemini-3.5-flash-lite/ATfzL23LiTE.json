@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Tempesta"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Rialto Islands",
+   "Stockyard"
+  ],
+  "location_desc": "The Pegassi Tempesta can be found parked in driveways outside luxury properties on the Rialto Islands or at the Status Auto Imports car dealership in Stockyard.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Search the driveways of luxury homes on the Rialto Islands or check the Status Auto Imports dealership in Stockyard.",
+  "location_ko": "Pegassi Tempesta는 Rialto Islands의 고급 주택가 차고나 Stockyard의 Status Auto Imports 자동차 대리점 외부에서 찾을 수 있습니다.",
+  "how_to_get_ko": "Rialto Islands의 고급 주택가 차고를 뒤지거나 Stockyard의 Status Auto Imports 대리점을 확인하세요.",
+  "evidence": "Map shown at 0:27 and narration from 0:23 to 0:47 about Rialto Islands and Stockyard.",
+  "confidence": 0.95,
+  "map_scene_s": 27
+ },
+ "usage": {
+  "promptTokenCount": 8227,
+  "candidatesTokenCount": 305,
+  "totalTokenCount": 8532,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8111
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

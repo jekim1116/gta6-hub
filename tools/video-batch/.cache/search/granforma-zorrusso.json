@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Jj4dn_qaC0Iqi1STMWuPbJQWgqo",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 13505,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "vd12m0YS_Vkp_BPWYc2pTRRjUuc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ajTwtnZQNOk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T12:44:06Z",
+    "channelId": "UC5DYQVrgAgbCshxMeGqeuDA",
+    "title": "How to Get the Custom Blue Zorrusso in GTA 6 😮",
+    "description": "Looking for the custom Granforma Zorrusso in GTA 6? This Short shows how to find and get it. #gta6 #gta6cars #gta6guide.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/ajTwtnZQNOk/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "HELLOO",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T12:44:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "K_WgBHaqUmtfV2Q-95uNGmOGDTY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0W6zWVpx0mc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T09:52:24Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+    "description": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0W6zWVpx0mc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T09:52:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ntwQZGJky9aKDwkFxN_gc9AfnNo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "UaCZI_kTdT0"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T20:02:01Z",
+    "channelId": "UCVl2xNAPHlrlUtmstHMY_pw",
+    "title": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location",
+    "description": "GTA 6 - Granforma Tsunami Zorrusso Unique Street Racer Car Location. This guide shows exactly how to find Granforma ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/UaCZI_kTdT0/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "WoW Quests",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T20:02:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cqRWSEoEXumRsZc59Q1Pb_MYAKo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cQOekL3fTX4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T17:02:10Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "gta 6 - how to search the area for the zorrusso (zurrusso location) | steal the zorrusso for randy",
+    "description": "how to search the area for the zorrusso gta 6 zurrusso location STEAL THE ZORRUSSO FOR RANDY Randy wants a Granforma ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/cQOekL3fTX4/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T17:02:10Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Eu4rwrWI_d-YRMQ2t0BqTznEiJ4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "s1p2VRrR0ek"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T04:32:33Z",
+    "channelId": "UCOfZgO0qtibRDAWAw-7z_Jg",
+    "title": "GTA 6 - Granforma Tsunami Zorrusso Location (Standout Car)",
+    "description": "Where to find the Granforma Tsunami Zorrusso Standout Car in GTA 6 (Grand Theft Auto 6) on the Playstation 5. To steal this car ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/s1p2VRrR0ek/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Gamer Guru",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T04:32:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MLMYdTFX8gMaoKJituzJ-L0wRno",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "P80lmleaFac"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T21:00:15Z",
+    "channelId": "UCk8TIq210K5nX8hd4JrkuGA",
+    "title": "GTA 6 – GRANFORMA ZORRUSSO LOCATION! 🚗 How to Find This Supercar!",
+    "description": "Looking for the GRANFORMA ZORRUSSO in GTA 6? In this video, we'll show you where to find this incredible supercar in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P80lmleaFac/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dragonsubmann",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T21:00:15Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-hmXKZQovxKocdNFziENJP-YMiE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "JcrnMRhuoOw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T12:16:12Z",
+    "channelId": "UCoXOZjdjFDi4_6KHQFUJ08Q",
+    "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+    "description": "Want to steal the Pegassi Zorrusso for Randy in GTA 6? In this video, I'll show you the complete step-by-step walkthrough to find ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/JcrnMRhuoOw/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "OP GAME GUIDES",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T12:16:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "jz7p92qb69LBowLr9aZ9N1dD4N8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZpJex9yK-4o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T18:45:25Z",
+    "channelId": "UCXoglpo-gSKjqoU4YI6nkPw",
+    "title": "Grand Theft Auto VI: How To Find The Zorrusso",
+    "description": "It is pretty easy to find but some may drive out of the garage to look for it when it's parking lot at the back #grandtheftautovi.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZpJex9yK-4o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Golden Touch Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T18:45:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pEY_Qyvhpvtfz6Tt2DFkEWmIe0M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5hwaaydoQtI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T20:59:36Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND ZORRUSSO FOR RANDY in GTA 6 (HATHAWAY APARTMENTS LOCATION)",
+    "description": "Learn how to find the Zorrusso for Randy in GTA 6 at the Hathaway Apartments. This guide covers the Zorrusso location, where to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/5hwaaydoQtI/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T20:59:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "h00hWuuAxbwFyJRA17gcaatVo4g",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fyAhtznytqw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T00:30:21Z",
+    "channelId": "UCOZGp6iLblq-lgydrASCUfQ",
+    "title": "Where to Find the Tsunami Zorrusso in GTA 6",
+    "description": "Head to the mansion on the south side of Peacock Estates. Once you're past the front gate, follow the driveway and check the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fyAhtznytqw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ragy44",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T00:30:21Z"
+   }
+  }
+ ]
+}

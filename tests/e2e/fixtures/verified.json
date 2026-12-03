@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "pilot": "vehicles",
+ "updated": "2026-12-03",
+ "records": {
+  "vehicle-002": {
+   "status": "sourced",
+   "location_match": "landmark",
+   "location_basis_ko": "출처의 지도 장면과 같은 주차장이에요.",
+   "how_to_get_ko": "주차장 북쪽 끝에 세워져 있어요.",
+   "conditions_ko": "낮에만 나타나요.",
+   "notes_ko": "",
+   "sources": [
+    {
+     "url": "https://example.com/guide/vehicle-2",
+     "title": "테스트 공략",
+     "publisher": "예시 출판사",
+     "type": "article",
+     "accessed": "2026-12-02",
+     "supports": [
+      "how_to_get_ko"
+     ]
+    },
+    {
+     "url": "https://example.com/guide/vehicle-2b",
+     "title": "두 번째 공략",
+     "publisher": "예시",
+     "type": "wiki",
+     "accessed": "2026-12-02",
+     "supports": [
+      "conditions_ko"
+     ]
+    }
+   ],
+   "checked_at": "2026-12-02",
+   "human_reviewed": false
+  },
+  "vehicle-003": {
+   "status": "conflicting",
+   "location_match": "area",
+   "location_basis_ko": "",
+   "how_to_get_ko": "",
+   "conditions_ko": "",
+   "notes_ko": "한 출처는 밤, 다른 출처는 낮에 나온다고 해요.",
+   "sources": [
+    {
+     "url": "https://example.com/a",
+     "title": "A",
+     "publisher": "A",
+     "type": "article",
+     "accessed": "2026-12-02",
+     "supports": [
+      "notes_ko"
+     ]
+    },
+    {
+     "url": "https://example.com/b",
+     "title": "B",
+     "publisher": "B",
+     "type": "video",
+     "accessed": "2026-12-02",
+     "supports": [
+      "notes_ko"
+     ],
+     "timestamp": "1:02"
+    }
+   ],
+   "checked_at": "2026-12-02",
+   "human_reviewed": false
+  },
+  "vehicle-004": {
+   "status": "unconfirmed",
+   "location_match": "unknown",
+   "location_basis_ko": "",
+   "how_to_get_ko": "",
+   "conditions_ko": "",
+   "notes_ko": "",
+   "sources": [],
+   "checked_at": "2026-12-02",
+   "human_reviewed": false
+  }
+ }
+}

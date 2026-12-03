@@ -1,0 +1,477 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "8Hkcpkpu8Kc-TfVaJwvId1yuRDk",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 37947,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "cOxErx-JnXPTkOJ_mhZUtsujkdg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EK0moMtLmGY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T14:57:10Z",
+    "channelId": "UCoKA0v_A6fxw-8PaD1SYp6A",
+    "title": "How to find a Ocelot Jugular Car for Randy ► GTA 6",
+    "description": "This is a video guide on how to find a Ocelot Jugular Car for Randy's wish list in the Grand Theft Auto 6 game. Useful Links: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/EK0moMtLmGY/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "ConCon",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T14:57:10Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "0dekNJJJILIYiXmh8Als4OZm4ro",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vvwMxJOQfjU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T14:32:09Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Ocelot Jugular Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Ocelot Jugular Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location of the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/vvwMxJOQfjU/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T14:32:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "SjfZDxn_oIr8ibg2AZzBVCcWW2s",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uaIY5pjhpsg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T18:00:29Z",
+    "channelId": "UCmF3ZcCBFUD-mcwg-r3SMyA",
+    "title": "GTA 6 - How To Get The Ocelot Jugular For Randy&#39;s Wish List (Spawn Location)",
+    "description": "Find the Ocelot Jugular spawn location in GTA 6 and learn how to steal and deliver it for Randy's Wish List. This guide shows ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/uaIY5pjhpsg/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "LunarGaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T18:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "lGb9rKGu1FwvIkf5ZzuZ3lQG-eI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Zsi8xk55nhw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T12:09:08Z",
+    "channelId": "UCj5L5z-8Ozyoz7eCteoq3AA",
+    "title": "Where to Find the THRAX &amp; OCELOT JUGULAR In GTA 6 #gta6 #gtavi",
+    "description": "Join the Discord! - https://discord.gg/Cn5s6w78vz Where to find the THRAX for Free and the Ocelot Jugular as well as Other cars ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Zsi8xk55nhw/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "O'Zephyr",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T12:09:08Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JlbT6iiKj35HJSVcleFJdbOSiR8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "O-1VWWy663o"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-28T02:18:07Z",
+    "channelId": "UCF1a2IZwMsC40LRkCqwWp8w",
+    "title": "This Car Is INSANE! 🔥 Ocelot Jugular Location | GTA 6",
+    "description": "This Ocelot Jugular looks insane with the color-shifting paint and gold wheels. Here's where I found it in Little Cuba, with the map ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/O-1VWWy663o/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Hubba GTA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-28T02:18:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nQOSNLgoG66a5zuCa1eXey6znH0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "H_HZGZQl6bA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T14:30:14Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Ocelot Jugular Locations Guide, How to Steal Ocelot Jugular For Randy&#39;s Wish List Undamaged",
+    "description": "In this GTA 6 Ocelot Jugular Locations Guide, I'll show you where to find the Ocelot Jugular for Randy and how to get it back to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/H_HZGZQl6bA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/H_HZGZQl6bA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/H_HZGZQl6bA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/H_HZGZQl6bA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/H_HZGZQl6bA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T14:30:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Bxyuoorxp1qMt_4U7FURiVLfuAs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0tMt7WnU6Ko"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T16:16:28Z",
+    "channelId": "UCtsLN5Vpl-20WGG1e9e9Uhw",
+    "title": "How to Get the Ocelot Jugular in GTA 6 (Easy Method)",
+    "description": "gta6 #OcelotJugular #gtavi Quick facts: - Manufacturer: Ocelot - Class: Sports sedan - Seats: 4 - Based on: Jaguar XE SV ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0tMt7WnU6Ko/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0tMt7WnU6Ko/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0tMt7WnU6Ko/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0tMt7WnU6Ko/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0tMt7WnU6Ko/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Ewiee",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T16:16:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "3ElYixtbwmLA--1QDpuh48172qM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ggvgUN7F_W4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T20:00:37Z",
+    "channelId": "UC_WcR9LDFoO2p0w5a1JXC8A",
+    "title": "GTA VI: SECRET OCELOT JUGULAR LOCATION!",
+    "description": "GTA VI: SECRET OCELOT JUGULAR LOCATION! Find this rare collector car for Randy's car resale missions! Earn $10000 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ggvgUN7F_W4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ggvgUN7F_W4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ggvgUN7F_W4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ggvgUN7F_W4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ggvgUN7F_W4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ViceTrack VI",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T20:00:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WHwyNJWHDGUgjYjJ-xFQqOn9VDM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qzBKwKMFubI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T03:00:11Z",
+    "channelId": "UCyaRZ23F6LsQScJY_TF81Sw",
+    "title": "GTA 6: Ocelot Jugular Location Guide (Randy&#39;s List)",
+    "description": "Video Description* Here's where to find and how to steal one of the vehicles on Randy's Wish List in GTA 6. This guide covers the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qzBKwKMFubI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qzBKwKMFubI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qzBKwKMFubI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qzBKwKMFubI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qzBKwKMFubI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kany Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T03:00:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "HlyLAoKNNFRRjVdLQz3jve-bluY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4iT-jlSH9sQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T14:54:07Z",
+    "channelId": "UCsrn4vnLXaLmReKMG4YsNHQ",
+    "title": "GTA 6: Where to Find the Ocelot Jugular (Randy&#39;s Wish List)",
+    "description": "ooking for the Ocelot Jugular in Grand Theft Auto VI (GTA 6)? This guide shows you the exact Ocelot Jugular location, where to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4iT-jlSH9sQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4iT-jlSH9sQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4iT-jlSH9sQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4iT-jlSH9sQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4iT-jlSH9sQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SpookyFairy",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T14:54:07Z"
+   }
+  }
+ ]
+}

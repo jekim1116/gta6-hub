@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "BF Bandito"
+  ],
+  "shows_map": true,
+  "area": "Buckskin Swamp",
+  "landmarks": [
+   "South Leonard County",
+   "South Kelly County"
+  ],
+  "location_desc": "The BF Bandito is located at a bridge and dirt paths in Buckskin Swamp within South Leonard County.",
+  "map_position": "north-central, inside Buckskin Swamp",
+  "how_to_get": "Steal the BF Bandito from a group of guys hanging out and racing at Buckskin Swamp.",
+  "location_ko": "BF Bandito는 South Leonard County 내의 Buckskin Swamp에 있는 다리와 비포장도로에 위치해 있습니다.",
+  "how_to_get_ko": "Buckskin Swamp에서 어울려 놀며 경주하는 무리로부터 BF Bandito를 훔치세요.",
+  "evidence": "Map and gameplay footage at 00:00-00:03 show the BF Bandito mission marker in Buckskin Swamp; 00:15-00:35 shows the player stealing the vehicle on a wooden bridge.",
+  "confidence": 1,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 7955,
+  "candidatesTokenCount": 304,
+  "totalTokenCount": 8259,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 7839
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

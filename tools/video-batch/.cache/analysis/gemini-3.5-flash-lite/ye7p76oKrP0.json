@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Coquette D10"
+  ],
+  "shows_map": true,
+  "area": "Leonard County",
+  "landmarks": [
+   "Fairview Dr",
+   "Evergreen Hill"
+  ],
+  "location_desc": "The Coquette D10 is parked and driven on the streets near Fairview Dr and Evergreen Hill in Leonard County.",
+  "map_position": "north-central Leonida, Leonard County",
+  "how_to_get": "Carjack the Coquette D10 from an NPC on the street.",
+  "location_ko": "Coquette D10은 Leonard County의 Fairview Dr 및 Evergreen Hill 근처 도로에서 주행 및 발견됩니다.",
+  "how_to_get_ko": "거리의 NPC로부터 Coquette D10을 탈취합니다.",
+  "evidence": "Map shown at 00:00 with marker near Fairview Dr, and vehicle UI showing Invetero Coquette D10 at 00:17.",
+  "confidence": 0.95,
+  "map_scene_s": 0
+ },
+ "usage": {
+  "promptTokenCount": 5028,
+  "candidatesTokenCount": 275,
+  "totalTokenCount": 5303,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4912
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

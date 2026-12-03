@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi '96 Infernus"
+  ],
+  "shows_map": true,
+  "area": "Capri",
+  "landmarks": [
+   "Capri Sound",
+   "Schlott Construction"
+  ],
+  "location_desc": "The vehicle is parked in the driveway of a modern luxury house in the Capri district.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Use a clone key to unlock it; if it's not there, save and reload the game.",
+  "location_ko": "Capri 지구에 있는 현대적인 고급 주택의 진입로에 주차되어 있습니다.",
+  "how_to_get_ko": "복제 키를 사용하여 잠금을 해제하세요. 차량이 보이지 않으면 게임을 저장하고 다시 불러오세요.",
+  "evidence": "Map shown at 00:00-00:12, vehicle name 'PEGASSI '96 INFERNUS' appears on screen at 00:58.",
+  "confidence": 1,
+  "map_scene_s": 9
+ },
+ "usage": {
+  "promptTokenCount": 6395,
+  "candidatesTokenCount": 283,
+  "totalTokenCount": 7379,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6279
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 701,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

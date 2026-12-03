@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "frtZo3172c81E8JeAtnccuF7ZiU",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 7710,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "qkbcnVxurMVKjNpYYdZDfNqDaY0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "iZvDQBOi4Gc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T23:34:53Z",
+    "channelId": "UCV9lwW_bi-TfGwofp_sBruA",
+    "title": "GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed)",
+    "description": "GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed) In today's GTA 6 video, we're ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/iZvDQBOi4Gc/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "QuestTrackers",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T23:34:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "A8TeS69ox0Vx0qotQBnJQx68yYU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "WIlZ7fSp5Uw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T04:15:12Z",
+    "channelId": "UCVvm0wrqQ1ytksk9_Ax0JMA",
+    "title": "HOW TO FIND PEGASSI TOROS in GTA 6 (ALL SPAWN LOCATIONS)",
+    "description": "Learn how to find the Pegassi Toros in GTA 6 and discover all possible spawn locations. This guide covers where to search for the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/WIlZ7fSp5Uw/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "SimDEX",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T04:15:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "6lUfP90RzxLdAfEBwiZc20ymKP8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ig5F58UiNxQ"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T21:21:09Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pegassi Toros Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Pegassi Toros Location Guide (Randy's Wish List) - Where to Find You can find a spawn location for the Pegassi Toros ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/Ig5F58UiNxQ/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T21:21:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Wi8MSgIdHJUS5iikkLlE6Onf8t0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "5JhTlwzc0tE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T04:24:25Z",
+    "channelId": "UCOfZgO0qtibRDAWAw-7z_Jg",
+    "title": "GTA 6 - Pegassi Lustrous Toros Car Location (Standout Car)",
+    "description": "Where to find the Pegassi Lustrous Toros Standout Car in GTA 6 (Grand Theft Auto VI) on the Playstation 5. To steal this car you ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/5JhTlwzc0tE/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "Gamer Guru",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T04:24:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "H_G_A0PwbRa_cWxAMp2D5MF7QPk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "xVL4W_1jlSE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T08:00:29Z",
+    "channelId": "UCZpxnTQtCSwcQ3D5WrjFqYg",
+    "title": "FREE Gold Lamborghini Urus location in GTA 6! (Pegassi Lustrous Toros) 🟡🚗📍#gta6 #gta6cars #gta6tips",
+    "description": "Want to grab the secret solid-gold Lamborghini Urus (Pegassi Lustrous Toros) for free in Grand Theft Auto VI? Head over to the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xVL4W_1jlSE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xVL4W_1jlSE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xVL4W_1jlSE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/xVL4W_1jlSE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/xVL4W_1jlSE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Journey Gz",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T08:00:29Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "UGUbd72xQlOGUjqMHYXxBLjhOyw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KPFmWJeigIo"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T23:34:58Z",
+    "channelId": "UCV9lwW_bi-TfGwofp_sBruA",
+    "title": "GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed)",
+    "description": "GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed) In today's GTA 6 video, we're ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KPFmWJeigIo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KPFmWJeigIo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KPFmWJeigIo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KPFmWJeigIo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KPFmWJeigIo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "QuestTrackers",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T23:34:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "K0Utr_g70QR0sx16FMG7FV8ANF8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "FxI38-cjTHk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T00:30:17Z",
+    "channelId": "UCP2u_mI5lguYLQ0pZtsNpiA",
+    "title": "How To Find The Secret Gold Pegassi Lustrous Toros In GTA 6 #gta6",
+    "description": "Found the SECRET GOLD Pegassi Toros in GTA 6! This hidden gold Pegassi Toros is a rare find you don't want to miss! Watch ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/FxI38-cjTHk/sardefault.jpg",
+      "width": 939,
+      "height": 1670
+     }
+    },
+    "channelTitle": "CrackedTofu",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T00:30:17Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nXBvbZpxHmBB92Oyds2_LYOGV4I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ijqWJCXiW8w"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T08:30:11Z",
+    "channelId": "UCTo0WZS1rQV4jNmQqgRZ77w",
+    "title": "GET THE RARE PEGASSI CHARRED TOROS in GTA 6 – SECRET SUV LOCATION",
+    "description": "Find and steal the Pegassi Charred Toros in GTA 6. This unique custom SUV features a striking yellow front and black rear design ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ijqWJCXiW8w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ijqWJCXiW8w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ijqWJCXiW8w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ijqWJCXiW8w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ijqWJCXiW8w/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anubis_RD",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T08:30:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "frdHWRiQgtbhbRUoEJFLWt-XaAQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_7UFvG1V4vk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T05:13:03Z",
+    "channelId": "UClJvEIGV7AXk-ap-wU7phaQ",
+    "title": "GTA 6 Gold Urus Location! Casanova Island Lustrous Toros + Loot",
+    "description": "Here is how to find the gold Urus-style SUV in GTA 6: the Pegassi Lustrous Toros hidden inside a residential garage on Casanova ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/_7UFvG1V4vk/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "undergroundcentral",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T05:13:03Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Y4oNTiRSpH5xqqkEZOyj9E4RSqA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "vn1gTzRwufY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T08:39:29Z",
+    "channelId": "UC83AFm_0z7e91dNgj782Gvg",
+    "title": "Pegassi Lustrous Toros Location – GTA 6 Randy&#39;s Car List",
+    "description": "GTA 6 Lustrous Toros location. Lustrous Toros car Randy's list guide GTA 6. You can see where to find Lustrous Toros in GTA 6 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/vn1gTzRwufY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/vn1gTzRwufY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/vn1gTzRwufY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/vn1gTzRwufY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/vn1gTzRwufY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Game Guides Channel",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T08:39:29Z"
+   }
+  }
+ ]
+}

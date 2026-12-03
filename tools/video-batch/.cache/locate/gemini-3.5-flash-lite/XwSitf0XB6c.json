@@ -1,0 +1,68 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "marker": [
+   493,
+   384
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "point": [
+     344,
+     606
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "point": [
+     381,
+     452
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "point": [
+     320,
+     508
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "point": [
+     479,
+     346
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "point": [
+     576,
+     424
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1847,
+  "candidatesTokenCount": 243,
+  "totalTokenCount": 2090,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

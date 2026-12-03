@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [],
+  "location_desc": "A gold Pegassi vehicle is found inside a garage in Vice City.",
+  "map_position": "Vice City, north-east island",
+  "how_to_get": "Open the garage door, enter the garage, and clone key or smash window to get inside the vehicle.",
+  "location_ko": "Vice City의 한 차고 안에서 금색 Pegassi 차량을 찾을 수 있습니다.",
+  "how_to_get_ko": "차고 문을 열고 차고 안으로 들어가서 키를 복제하거나 창문을 부수고 차량에 탑승하세요.",
+  "evidence": "In-game footage shows opening a garage door at 0:10 to reveal a gold Pegassi, and the pause map at 1:08 marks the location in Vice City.",
+  "confidence": 0.95,
+  "map_scene_s": 108
+ },
+ "usage": {
+  "promptTokenCount": 6484,
+  "candidatesTokenCount": 266,
+  "totalTokenCount": 6750,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6368
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

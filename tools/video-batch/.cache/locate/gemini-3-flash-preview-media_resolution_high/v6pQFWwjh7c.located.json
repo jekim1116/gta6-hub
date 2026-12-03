@@ -1,0 +1,25 @@
+{
+ "id": "v6pQFWwjh7c",
+ "topic": "Declasse Yosemite 1500",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Draper Bay",
+  "Port Gellhorn",
+  "Wild Hog Point",
+  "Tanglewood Ln"
+ ],
+ "anchors": [
+  "PORT GELLHORN",
+  "WILD HOG POINT"
+ ],
+ "rms": 0,
+ "scale": [
+  0.072,
+  0.051
+ ],
+ "point": [
+  305.2,
+  401.4
+ ],
+ "marker_kind": "circle"
+}

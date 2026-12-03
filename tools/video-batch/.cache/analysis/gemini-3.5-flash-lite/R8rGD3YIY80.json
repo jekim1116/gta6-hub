@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Bravado Banshee"
+  ],
+  "shows_map": true,
+  "area": "Southside",
+  "landmarks": [
+   "Sunrise Autos"
+  ],
+  "location_desc": "The Bravado Banshee is located inside Sunrise Autos in Southside.",
+  "map_position": "west-central, middle",
+  "how_to_get": "Go to Sunrise Autos in Southside, walk in through the front doors, scan the Banshee, clone the key using the key cloner from Chapter 3, smash through the showroom glass to escape, and lose the cops before delivering it to Leonida Auto World.",
+  "location_ko": "Bravado Banshee는 Southside의 Sunrise Autos 내부에 있습니다.",
+  "how_to_get_ko": "Southside의 Sunrise Autos로 가서 정문으로 걸어 들어가 Banshee를 스캔하고 Chapter 3의 키 클로너를 사용해 키를 복제한 뒤 전시장 유리를 깨고 탈출하여 경찰을 따돌린 후 Leonida Auto World에 배달하면 됩니다.",
+  "evidence": "On-screen text and narration from 00:00 to 00:40. Map shown at 00:06-00:10.",
+  "confidence": 1,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 4206,
+  "candidatesTokenCount": 333,
+  "totalTokenCount": 4539,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4090
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Eurus"
+  ],
+  "shows_map": true,
+  "area": "Casanova Island",
+  "landmarks": [],
+  "location_desc": "The gold Eurus is located inside a garage on Casanova Island.",
+  "map_position": "middle-west islands",
+  "how_to_get": "Break into the garage on Casanova Island.",
+  "location_ko": "금색 Eurus는 Casanova Island의 차고 안에 있습니다.",
+  "how_to_get_ko": "Casanova Island의 차고에 침입하세요.",
+  "evidence": "Map and narration shown at 00:03-00:04, garage and vehicle shown at 00:06-00:10.",
+  "confidence": 0.95,
+  "map_scene_s": 4
+ },
+ "usage": {
+  "promptTokenCount": 1767,
+  "candidatesTokenCount": 227,
+  "totalTokenCount": 1994,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1651
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

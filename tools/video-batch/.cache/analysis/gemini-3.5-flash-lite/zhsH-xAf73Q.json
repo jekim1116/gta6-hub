@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "APC",
+   "Horners APC"
+  ],
+  "shows_map": true,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Mile Zero Air Station",
+   "Leonida Bay"
+  ],
+  "location_desc": "The APC can be found at Mile Zero Air Station in the southwest of the map.",
+  "map_position": "southwest, south-west of the map",
+  "how_to_get": "Grab an average car, follow the route at the south side of the military base starting at the junction, head through the slalom, keep to the right of both blockades, and jump the big ramp over the fences into the base, then pull up behind the classic GTA tanks where several APCs are parked.",
+  "location_ko": "APC는 지도 남서쪽에 있는 Mile Zero Air Station에서 찾을 수 있습니다.",
+  "how_to_get_ko": "평범한 자동차를 타고 군사 기지 남쪽 길을 따라 교차로에서 시작해 슬라롬을 통과하고, 두 개의 바리케이드를 모두 우측에 두고 지나간 뒤 큰 램프를 이용해 울타리를 넘어 기지 안으로 진입하여, 클래식 GTA 탱크 뒤편에 주차된 여러 APC들 중 찾으면 됩니다.",
+  "evidence": "On-screen narration and pause map shown at 00:06-00:08, and route driving shown from 00:09 onwards.",
+  "confidence": 0.99,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 5668,
+  "candidatesTokenCount": 382,
+  "totalTokenCount": 6050,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5552
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

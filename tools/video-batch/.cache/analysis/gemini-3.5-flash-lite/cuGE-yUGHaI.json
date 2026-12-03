@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Cold War 556 Assault Rifle",
+   "Russo's 1922 Pistol"
+  ],
+  "shows_map": true,
+  "area": "Mariana County",
+  "landmarks": [
+   "Tola Bay",
+   "Shark Tooth Island"
+  ],
+  "location_desc": "The bunker is located in Mariana County near Tola Bay, with the entrance hidden by a keypad on a tree.",
+  "map_position": "north-west, Mariana County",
+  "how_to_get": "Meet Jose in Vice City's Little Cuba, visit the apartment with the Cuban flag, then go to Shark Tooth Island and enter bunker code 010317, power on, get the code 2975 to open the safe for Russo's 1922 pistol, then go to Mariana County and use the keypad code 085355 on the tree to open the final bunker and press the red button.",
+  "location_ko": "벙커는 Tola Bay 근처 Mariana County에 위치하며, 나무에 있는 키패드로 입구가 숨겨져 있습니다.",
+  "how_to_get_ko": "Vice City의 Little Cuba에서 Jose를 만나고 쿠바 국기가 걸린 아파트를 방문한 뒤 Shark Tooth Island로 가서 벙커 코드 010317을 입력하고 전원을 켠 후, 금고를 열기 위한 코드 2975로 Russo's 1922 pistol을 획득합니다. 그 후 Mariana County로 이동해 나무에 있는 키패드 코드 085355를 입력하여 최종 벙커를 열고 빨간 버튼을 누릅니다.",
+  "evidence": "On-screen text and map shown at 01:00 showing Mariana County, and narration explaining the steps to find the bunker.",
+  "confidence": 0.95,
+  "map_scene_s": 60
+ },
+ "usage": {
+  "promptTokenCount": 9133,
+  "candidatesTokenCount": 466,
+  "totalTokenCount": 9599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 9017
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

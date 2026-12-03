@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Canis Crawler"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Trader's Union building",
+   "Watkins Auto Parts"
+  ],
+  "location_desc": "The '82 Canis Crawler is parked by the old Trader's Union building in Port Gellhorn.",
+  "map_position": "north-west, Port Gellhorn",
+  "how_to_get": "Steal the '82 Canis Crawler from clients who didn't pay and deliver it to Moses at Watkins Auto Parts.",
+  "location_ko": "'82 Canis Crawler는 Port Gellhorn의 오래된 Trader's Union 건물 근처에 주차되어 있습니다.",
+  "how_to_get_ko": "돈을 지불하지 않은 클라이언트로부터 '82 Canis Crawler를 훔쳐 Watkins Auto Parts에 있는 Moses에게 전달하세요.",
+  "evidence": "In-game map and narration at 00:02 showing the location and mission 'STEAL THE CRAWLER FOR MOSES'.",
+  "confidence": 0.95,
+  "map_scene_s": 8
+ },
+ "usage": {
+  "promptTokenCount": 14958,
+  "candidatesTokenCount": 297,
+  "totalTokenCount": 15255,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 14842
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

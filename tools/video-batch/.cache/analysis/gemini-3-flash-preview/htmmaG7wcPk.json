@@ -1,0 +1,44 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Dodo Seaplane"
+  ],
+  "shows_map": true,
+  "area": "Capri",
+  "landmarks": [
+   "Flying Whale",
+   "Tortoise Lake",
+   "Rolling Seat",
+   "Tide Bay",
+   "oval track"
+  ],
+  "location_desc": "The Dodo seaplane is found at the Flying Whale hangar on the waterfront south of Capri.",
+  "map_position": "west coast, middle",
+  "how_to_get": "Find the Dodo at the Flying Whale hangar and board it using the side steps.",
+  "location_ko": "Dodo seaplane은 Capri 남쪽 해안가에 있는 Flying Whale 격납고에서 찾을 수 있습니다.",
+  "how_to_get_ko": "Flying Whale 격납고에서 Dodo를 찾아 측면 계단을 이용해 탑승하세요.",
+  "evidence": "On-screen text 'Find the Dodo at Flying Whale' at 0:00, map showing location south of Capri at 0:03, and 'Flying Whale' sign on the hangar at 0:11.",
+  "confidence": 1,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 3016,
+  "candidatesTokenCount": 306,
+  "totalTokenCount": 4078,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2900
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "thoughtsTokenCount": 756,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

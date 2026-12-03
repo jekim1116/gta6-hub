@@ -1,0 +1,55 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 4.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   339,
+   625,
+   375,
+   644
+  ],
+  "marker_kind": "destination_waypoint",
+  "labels": [
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     468,
+     599,
+     502,
+     725
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     759,
+     617,
+     786,
+     706
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 189,
+  "totalTokenCount": 2045,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

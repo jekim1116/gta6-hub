@@ -1,0 +1,27 @@
+{
+ "id": "0OHtp5pB-MM",
+ "topic": "Canis Crawler",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Manifest Canyon",
+  "Draper Bay",
+  "Port Gellhorn",
+  "Wild Hog Point",
+  "US-183"
+ ],
+ "anchors": [
+  "MANIFEST CANYON",
+  "PORT GELLHORN",
+  "WILD HOG POINT"
+ ],
+ "rms": 5.3,
+ "scale": [
+  0.083,
+  0.069
+ ],
+ "point": [
+  310.3,
+  390.3
+ ],
+ "marker_kind": "blip icon"
+}

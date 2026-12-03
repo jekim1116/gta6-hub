@@ -1,0 +1,487 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "2-fyRBWy06q9trLTjYFTUz7YX9U",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 80968,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GUzVR6n9Hzr2txKlVMwsFOyeTGw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "2bjZ_2WLWhw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T15:54:20Z",
+    "channelId": "UCRL1kBjkg-F5KY7vZUZgTeA",
+    "title": "GTA 6 - Pegassi Infernus Location Guide (Randy&#39;s Wish List)",
+    "description": "GTA 6 - Pegassi Infernus Location Guide (Randy's Wish List) - Where to Find You can find a guaranteed spawn location of the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/2bjZ_2WLWhw/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "HarryNinetyFour",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T15:54:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Klvy_LmavynqgT2IDC07ML6zz3k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "THRicyjwypU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-27T21:30:11Z",
+    "channelId": "UCaw0tS0jWEadkKu9nERaFGA",
+    "title": "Pegassi Infernus GTA 6 Location",
+    "description": "Where to find the Pegassi Infernus in GTA 6! Here's the location of the Pegassi Infernus supercar in Grand Theft Auto 6. If you're ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/THRicyjwypU/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "Gaming with Griff Griffin",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-27T21:30:11Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YYmYHVut0-Xfi_G8HFgn2LHkHsk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4nT4phngbkU"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-21T02:00:24Z",
+    "channelId": "UCmF3ZcCBFUD-mcwg-r3SMyA",
+    "title": "GTA 6 - How To Steal The Pegassi Infernus For Randy Without Alerting The Police",
+    "description": "Here's how to steal the Pegassi Infernus for Randy in GTA 6 without alerting the police or getting a wanted level. This Grand Theft ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/4nT4phngbkU/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "LunarGaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-21T02:00:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YplejeUDpKzUu24hWlMFM3543DY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "JYAMPxhViPM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T20:00:30Z",
+    "channelId": "UCb0y3x5PhqCTmG1yEGDSN8g",
+    "title": "Pegassi Infernus Location for Randy GTA 6 (Police Garage Code 5270 + How to Steal)",
+    "description": "Where to find the Pegassi Infernus for Randy in GTA 6 (Randy's Wish List): once Randy gives you its location, the purple '96 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/JYAMPxhViPM/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "VCNN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T20:00:30Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BiYBBtlxHnE6H1pCxrRVckKWZeE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "NXLJmViglqA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-26T14:13:19Z",
+    "channelId": "UCM4cg8hf_jwGPez7Gj6ZJqg",
+    "title": "HOW TO GET PEGASSI INFERNUS LOCATION GTA 6!",
+    "description": "Looking for the Pegassi Infernus location in GTA 6? In this video, I'll show you exactly how to find and get the Pegassi Infernus in ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/NXLJmViglqA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/NXLJmViglqA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/NXLJmViglqA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/NXLJmViglqA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/NXLJmViglqA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Imack Studios",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-26T14:13:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "p1ioN0i6vJmvS1NdT5AFIRNMt3U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jmScbVXvFmg"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T03:14:33Z",
+    "channelId": "UC41SYQgfGbcN-3WBOQ6e24Q",
+    "title": "Gta 6 - Steal a pegassi infernus (pegassi infernus Location) | randys wishlist",
+    "description": "where to find pegassi infernus Gta 6 location steal a pegassi infernu sand sell it to randy pegassi infernus location UNKNOWN ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/jmScbVXvFmg/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "GuidingLight",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T03:14:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EpvMh7JE7QYAPwnJ7JpPhCxbcCo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-3dtPhBEuTA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-30T19:21:26Z",
+    "channelId": "UCvWeuISeuU61RjatHbzCIYQ",
+    "title": "How to get Pegassi Infernus Location GTA 6",
+    "description": "How to get Pegassi Infernus location GTA 6 walkthrough guide video. This car is located at Vice-Dale County - Vice City ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/-3dtPhBEuTA/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "ZaFrostPet",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-30T19:21:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "vVtOP3WwrXcSAZp9dgHBQyZ5K0A",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "CFKKzDZjb6g"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T15:55:36Z",
+    "channelId": "UCFXmIUDNofRpYSG7lku0i_Q",
+    "title": "GTA 6 - Gold Rope Infernus - Standout Vehicle Location (Blinged Up 8/15)",
+    "description": "GTA 6 - Gold Rope Infernus - Standout Vehicle Location 🖥️ GTA 6 // ALL GUIDES PLAYLIST: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/CFKKzDZjb6g/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/CFKKzDZjb6g/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/CFKKzDZjb6g/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/CFKKzDZjb6g/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/CFKKzDZjb6g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Trophy Tom",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T15:55:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ueTpKfE-hH5tgr2Nh8rbJC_ThJA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QUp7MEXdpCk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-29T05:50:00Z",
+    "channelId": "UCaNmoqlzLZ2Pg8NJuMGXrjg",
+    "title": "How to Steal PEGASSI INFERNUS for RANDY in GTA 6",
+    "description": "A quick guide on how to steal the Pegassi Infernus for Randy in GTA 6! I'll show you where to find the Pegassi Infernus, how to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QUp7MEXdpCk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QUp7MEXdpCk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QUp7MEXdpCk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QUp7MEXdpCk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QUp7MEXdpCk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Jay Dunna ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-29T05:50:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wp03t8EYrR06N6aMxRO8zLv9UNo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "p0DEMkiM-Us"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-02T19:30:20Z",
+    "channelId": "UC8cfQ2gFwbFr3xpV3yqYhhQ",
+    "title": "GTA 6 Randy&#39;s Pegassi Infernus Location (Police Parking)",
+    "description": "In GTA 6, Randy's wish list says the Pegassi Infernus is \"Kept in police parking\" at the Crosstown Police Station. In this capture the ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/p0DEMkiM-Us/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "GTA 6 Reality ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-02T19:30:20Z"
+   }
+  }
+ ]
+}

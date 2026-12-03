@@ -1,0 +1,492 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "xqEH2s0RYquqrbaVqmxeeY0rVLQ",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 791240,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "2S7rWJzGaN5iQndOONhQPbew_zo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zhsH-xAf73Q"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T14:50:56Z",
+    "channelId": "UCx9qyFGhUi9PIhOBIRYFPeQ",
+    "title": "How to get the Most *POWERFUL* Vehicle in GTA6 - the Hauners APC Tank",
+    "description": "Want to cause absolute CHAOS in GTA 6? In this video, I'll show you how to get your hands on the Hauners APC, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/zhsH-xAf73Q/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "CookAgain",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T14:50:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "hqiqmr-Ci8alH2YwcrJFl7Kl92o",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Xl0cSscFAkE"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T01:49:44Z",
+    "channelId": "UCOI2OYf4ae5UwixZdXRu5EQ",
+    "title": "GTA 6: How to Find the Secret President’s Pistol &amp; Tank 🔍 #gta6 #gaming",
+    "description": "Get a free tank in GTA 6 by following these steps. Locate hidden bunkers and powerful weapons to dominate Leonida. This guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/Xl0cSscFAkE/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Schlayer",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T01:49:44Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JgAky_gB5s8ylYovTsp8Gftj4uQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cuGE-yUGHaI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T19:57:04Z",
+    "channelId": "UCbQRODduSxLXn2i2orr_QJA",
+    "title": "How to Get a TANK in GTA 6 🔥",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cuGE-yUGHaI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cuGE-yUGHaI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cuGE-yUGHaI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cuGE-yUGHaI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cuGE-yUGHaI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "GunsenBurner",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T19:57:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gnUNPudBDURnDo251tvQDIbciRc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "66mtnzs4mgo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T14:56:47Z",
+    "channelId": "UCe0E-zT7NJo4TQ7tqVqUZMw",
+    "title": "This is how to get the tank in gta6 #gta6 #gta",
+    "description": "This is how to get the tank in gta6 #gta6 #gta.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/66mtnzs4mgo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/66mtnzs4mgo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/66mtnzs4mgo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/66mtnzs4mgo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/66mtnzs4mgo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "FLuXx🍌",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T14:56:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Nd_Bik7BqJxkXNl_KGHyhUv0-68",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jxewlXnCwxA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-25T12:54:44Z",
+    "channelId": "UCZeqm31b4yLDUKawSZof7iA",
+    "title": "Get a FREE TANK From the President’s Secret Bunker in GTA 6!",
+    "description": "Here's how to get a FREE tank and 2 legendary weapons from the President's secret bunker in GTA 6! I'll show you where to find ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/jxewlXnCwxA/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "FlayHQ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-25T12:54:44Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "g9PlEgAJXQlxba-Q2Abb0zjfbcE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0OXiRDoLwYA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-23T21:30:25Z",
+    "channelId": "UCsiapWdXovGZNPoQH4wvjBQ",
+    "title": "GTA 6 - FREE TANK + LEGENDARY LOOT (How to Get TANK Legendary Loot Spot SECRET President Bunker)",
+    "description": "GTA 6 FREE TANK, EASY LEGENDARY LOOT How to Get, Secret Hidden Loot Location Presidential Military Underground Base ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/0OXiRDoLwYA/sardefault.jpg",
+      "width": 941,
+      "height": 1672
+     }
+    },
+    "channelTitle": "iDeaLPlay",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-23T21:30:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "LwYeJR9LjiTJZaj0JQLbATUMuJY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7Di2cMn4aBw"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T01:30:09Z",
+    "channelId": "UC4mW2bRHWfVUS9zT5FokISg",
+    "title": "Get Your Own SECRET Tank in GTA 6!",
+    "description": "Get your own SECRET tank in GTA 6! Follow this hidden bunker mission to unlock your personal tank, plus the Presidential ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/7Di2cMn4aBw/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Misleading",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T01:30:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gJ2-AAbfiXSHNPqlYEnXwbzm3TU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KoQeThQmoGs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T18:00:37Z",
+    "channelId": "UCtzyOLXMnjKBEI4LG-IejWA",
+    "title": "GTA 6: How to Get a Tank (Military Base Location) 🪖",
+    "description": "FREE GTA 6 guides (PDF): https://linktr.ee/manateegta (or tap Manatee GTA, then the link at the top of our channel page) How to ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/KoQeThQmoGs/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "Manatee GTA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T18:00:37Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "fHOd_SSqzwsj7ipscYZh9l9regw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "0CwT3gZkREo"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T15:31:00Z",
+    "channelId": "UCMUP9j-QidC_S0KLlO06uCg",
+    "title": "GTA 6&#39;s BIGGEST MYSTERY SOLVED... GET A FREE TANK FOREVER! 🤯💥",
+    "description": "GTA 6's BIGGET MYSTERY SOLVED... GET A FREE TANK FOREVER! #gta6 #gta #gtavi #gaming #rockstargames.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/0CwT3gZkREo/sardefault.jpg",
+      "width": 663,
+      "height": 1179
+     }
+    },
+    "channelTitle": "MrDalekJD",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T15:31:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_IfulntWWEJqvn2ISKsu5s3kq3Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9SPJgrbpPsA"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-22T21:09:47Z",
+    "channelId": "UCss_BuzAEiI3xXFJFLoNJgQ",
+    "title": "HIDDEN Bunker &amp; FREE TANK Location! 💥#GTA6",
+    "description": "This side quest rewards a WEAPONISED ARMORED VEHICLE & 2 LEGENDARY WEAPONS in GTA 6 - be sure to check this out ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/9SPJgrbpPsA/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "OiAvogadro",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-22T21:09:47Z"
+   }
+  }
+ ]
+}

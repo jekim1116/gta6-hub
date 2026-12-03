@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Coquette D10"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Velo Fino Dr",
+   "Vice Beach",
+   "Catalan Island"
+  ],
+  "location_desc": "Invetero Coquette D10 is parked in a covered parking lot located near Velo Fino Dr in Vice City.",
+  "map_position": "east coast, middle, Vice-Dale County",
+  "how_to_get": "Break in to steal the vehicle from the parking lot.",
+  "location_ko": "Invetero Coquette D10은 Vice City의 Velo Fino Dr 근처에 있는 지붕이 있는 주차장에 주차되어 있습니다.",
+  "how_to_get_ko": "주차장에서 차량을 훔치기 위해 침입하세요.",
+  "evidence": "In-game footage from 00:00 to 01:00 shows the character walking to the Coquette D10 and displaying vehicle details, and the full map is shown at 01:10 with the destination marker placed near Vice Beach.",
+  "confidence": 0.95,
+  "map_scene_s": 110
+ },
+ "usage": {
+  "promptTokenCount": 8662,
+  "candidatesTokenCount": 315,
+  "totalTokenCount": 8977,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8546
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

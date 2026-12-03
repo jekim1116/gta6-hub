@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "helicopter"
+  ],
+  "shows_map": true,
+  "area": "Southwind",
+  "landmarks": [],
+  "location_desc": "A helicopter is parked on a helipad at a dock area in Southwind.",
+  "map_position": "west side",
+  "how_to_get": "",
+  "location_ko": "Southwind의 선착장 헬기장에 헬리콥터가 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen map at 00:05 shows the Southwind area and a marked location at a dock, and the video shows a helicopter parked on a helipad.",
+  "confidence": 0.95,
+  "map_scene_s": 5
+ },
+ "usage": {
+  "promptTokenCount": 1473,
+  "candidatesTokenCount": 210,
+  "totalTokenCount": 1683,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1357
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

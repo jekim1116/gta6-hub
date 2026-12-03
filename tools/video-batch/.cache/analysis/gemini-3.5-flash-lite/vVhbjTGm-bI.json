@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Western Nightblade"
+  ],
+  "shows_map": true,
+  "area": "Ambrosia",
+  "landmarks": [
+   "Irons Building Supply"
+  ],
+  "location_desc": "The Western Nightblade motorcycle is located inside the Irons Building Supply warehouse in Ambrosia.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Enter Irons Building Supply warehouse in Ambrosia, clear out enemies, and steal the Western Nightblade motorcycle.",
+  "location_ko": "Western Nightblade 오토바이는 Ambrosia에 있는 Irons Building Supply 창고 안에 있습니다.",
+  "how_to_get_ko": "Ambrosia의 Irons Building Supply 창고로 들어가 적들을 소탕한 뒤 Western Nightblade 오토바이를 훔치세요.",
+  "evidence": "On-screen map text and narration at 00:07 show 'WESTERN NIGHTBLADE' and 'The Final Chapter motorcycle club has a Western Nightblade in Ambrosia'.",
+  "confidence": 1,
+  "map_scene_s": 7
+ },
+ "usage": {
+  "promptTokenCount": 14767,
+  "candidatesTokenCount": 277,
+  "totalTokenCount": 15044,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 14651
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

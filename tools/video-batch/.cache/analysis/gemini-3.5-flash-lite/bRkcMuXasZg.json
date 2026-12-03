@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Karin Futo"
+  ],
+  "shows_map": true,
+  "area": "Draper Island",
+  "landmarks": [
+   "Draper Island Docks"
+  ],
+  "location_desc": "The Karin Futo is stored in a lockup inside the Draper Island Docks at Draper Island.",
+  "map_position": "west, middle",
+  "how_to_get": "Sneak into the security area at Draper Island Docks, climb over the wall, enter the building, take out the guard inside, and steal the car.",
+  "location_ko": "Karin Futo는 Draper Island의 Draper Island Docks 내 보관소에 있습니다.",
+  "how_to_get_ko": "Draper Island Docks의 보안 구역에 잠입하여 담을 넘고 건물로 들어가 안의 경비를 제압한 뒤 차량을 훔칩니다.",
+  "evidence": "In-game map and text at 00:08 showing 'Karin Futo' stored in a lockup in the Draper Island Docks, and gameplay showing how to reach and steal it.",
+  "confidence": 0.99,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 11768,
+  "candidatesTokenCount": 302,
+  "totalTokenCount": 12070,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 11652
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

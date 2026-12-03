@@ -1,0 +1,54 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3.25,
+  "marker": [
+   632,
+   334
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Vice City",
+    "point": [
+     616,
+     456
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "point": [
+     292,
+     839
+    ]
+   },
+   {
+    "text": "Leonard County",
+    "point": [
+     229,
+     521
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1847,
+  "candidatesTokenCount": 170,
+  "totalTokenCount": 2017,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

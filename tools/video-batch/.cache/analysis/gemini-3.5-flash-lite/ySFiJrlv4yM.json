@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Annis '95 Hellion"
+  ],
+  "shows_map": true,
+  "area": "Key Lento",
+  "landmarks": [
+   "Peach Palm Dr"
+  ],
+  "location_desc": "The Annis '95 Hellion is parked in a residential driveway along Peach Palm Dr in Key Lento.",
+  "map_position": "south, Key Lento",
+  "how_to_get": "",
+  "location_ko": "Annis '95 Hellion은 Key Lento의 Peach Palm Dr를 따라 주거용 주차장에 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen text shows Annis '95 Hellion at 00:00, and the pause map displays the location on Peach Palm Dr in Key Lento at 00:10.",
+  "confidence": 1,
+  "map_scene_s": 10
+ },
+ "usage": {
+  "promptTokenCount": 4943,
+  "candidatesTokenCount": 249,
+  "totalTokenCount": 5192,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4827
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

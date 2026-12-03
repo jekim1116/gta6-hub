@@ -1,0 +1,36 @@
+{
+ "id": "XwSitf0XB6c",
+ "topic": "Declasse Yosemite 1500",
+ "area": "Port Gellhorn",
+ "labels": [
+  "North Kelly County",
+  "Frogswater",
+  "Port Gellhorn",
+  "Draper Island",
+  "Draper Bay",
+  "Wild Hog Point",
+  "Borrachero Sound",
+  "Sandbars",
+  "Crude Islands",
+  "Gulf of Leonida",
+  "LEONIDA"
+ ],
+ "anchors": [
+  "FROGSWATER",
+  "PORT GELLHORN",
+  "DRAPER ISLAND",
+  "WILD HOG POINT",
+  "SANDBARS",
+  "CRUDE ISLANDS"
+ ],
+ "rms": 16.9,
+ "scale": [
+  0.173,
+  0.119
+ ],
+ "point": [
+  288.2,
+  388.6
+ ],
+ "marker_kind": "blip icon"
+}

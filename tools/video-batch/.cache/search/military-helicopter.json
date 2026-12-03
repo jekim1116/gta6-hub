@@ -1,0 +1,482 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "96L8aN28sz6qwpUqVDQ3ICxPsyQ",
+ "nextPageToken": "CAoQAA",
+ "regionCode": "KR",
+ "pageInfo": {
+  "totalResults": 160610,
+  "resultsPerPage": 10
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "gKfETzVx6pKKB0VwO1g05YToZqc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "P9s5_uvMHms"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T16:16:43Z",
+    "channelId": "UCy7OsypJpDUw0Bx3G_ggm0g",
+    "title": "5 FREE Helicopters You Can Steal in GTA 6!",
+    "description": "This video shows 5 locations where to find helicopters to travel across the map fast in GTA 6.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/P9s5_uvMHms/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "FastTest ",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T16:16:43Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "So6pRavFuAbC9U4adu6Jgm6YmMA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "DlpcRPdwSPs"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T00:44:21Z",
+    "channelId": "UCuFfs3Aq_vQwpWIEkHGn4UQ",
+    "title": "GTA 6 Military Base Location Early Game, How to Get Helicopter, Jet, Tank, etc",
+    "description": "If you've been eyeing the GTA 6 military base vehicles like the GTA 6 military helicopter, this GTA 6 military base early game guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/DlpcRPdwSPs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Kibbles Gaming",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T00:44:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "G2lR0T-wLjDqTPU19SW_hIzBzdE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "HuoexIwbEMk"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-24T01:00:22Z",
+    "channelId": "UC07rNeWO01xLjyNMY5cLo2A",
+    "title": "GTA 6: Helicopter Locations &amp; How to Steal Them",
+    "description": "Grand Theft Auto VI #gta6 Chopper.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "qhd": {
+      "url": "https://i.ytimg.com/vi/HuoexIwbEMk/qhddefault.jpg",
+      "width": 2560,
+      "height": 1440
+     }
+    },
+    "channelTitle": "Tech & Design",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-24T01:00:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PCFMfbiPR5PK8yy8-DgjRqLDct8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "qSyVsUjsmVc"
+   },
+   "snippet": {
+    "publishedAt": "2026-12-01T20:35:47Z",
+    "channelId": "UCsoTqA-WkP1zCSskbzXhwgw",
+    "title": "How to Steal an Attack Helicopter in GTA 6! #shorts",
+    "description": "Stealing an Attack Helicopter in GTA 6 (Grand Theft Auto 6) free roam! Tap the Related Video link on this Short for the full guide ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/qSyVsUjsmVc/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "WildChild99",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-12-01T20:35:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VV-JPsr2yL45P9_r_aaxSRDcF4U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ixaIFQmvZO4"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T17:19:25Z",
+    "channelId": "UC6DF_IZVCxeV9YZNDuX7ZCg",
+    "title": "GTA 6: How to Get Helicopter at Start of the Game",
+    "description": "How to get a free and easy Helicopter right after the start of GTA 6. You can get this at pretty much the start of Chapter 1 and use it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "uhd": {
+      "url": "https://i.ytimg.com/vi/ixaIFQmvZO4/uhddefault.jpg",
+      "width": 3840,
+      "height": 2160
+     }
+    },
+    "channelTitle": "Its Shatter",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T17:19:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "N27vEBAJlbZ4wSERFetFhbhfT7E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ob1mqwosCOM"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T09:30:06Z",
+    "channelId": "UC1rXtuX38TseXy6bOXi1WAw",
+    "title": "Most GTA 6 players will miss this hidden helicopter location! 🚁🔥 #GTA6 #GamingSecrets",
+    "description": "Ever wondered where to find the rarest vehicles in GTA 6? I tracked down this hidden helicopter at the Southwind docks, but it ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ob1mqwosCOM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Bhavesh gamer 7",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T09:30:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rn11m8yoynjgorlvczESstiUbJU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZsbTplT2nTc"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T13:28:58Z",
+    "channelId": "UCsQnERFeOIko-57RSjpljRA",
+    "title": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6",
+    "description": "Helicóptero Militar (Hauners Cargobob) Ubicación | GTA 6 En esta guía de GTA VI te enseño la ubicación del helicóptero militar ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZsbTplT2nTc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Guslok - Guías 100%",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T13:28:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "PqPYOWNyNt5frh9pM4oJ1cs4-fo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "uFEIWA_bXTI"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T14:45:45Z",
+    "channelId": "UC11FHL61ZyG7-bPf7ZydLkg",
+    "title": "GTA 6 Helicopter + Seaplane Location Early Guide",
+    "description": "GTA IV Helicopter + Seaplane Location Early Guide - Grand Theft Auto 6 GTA 6: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "fhd": {
+      "url": "https://i.ytimg.com/vi/uFEIWA_bXTI/fhddefault.jpg",
+      "width": 1920,
+      "height": 1080
+     }
+    },
+    "channelTitle": "360GameTV",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T14:45:45Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Se2Zikc-D7UdJiHSKIBwpgIedpI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "LxmShGlW8B8"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-20T12:00:24Z",
+    "channelId": "UCkbPVo1JMnPk_4_1Dsgf6RQ",
+    "title": "HELICOPTER LOCATION GTA 6 | Easy Guide #shorts #GTA6",
+    "description": "Found a helicopter in GTA 6? Here's the location. Watch until the end to see exactly where to find it. Subscribe to ALPHA ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/LxmShGlW8B8/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "ALPHA COLONEL",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-20T12:00:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "F0P3YRI_3dxY6cLfFLKrpjoio3k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "MbcnTh_plhY"
+   },
+   "snippet": {
+    "publishedAt": "2026-11-19T13:16:12Z",
+    "channelId": "UCSySWBSPjfiWxNxJOqtG7wg",
+    "title": "How to get a HELICOPTER Early in GTA 6!",
+    "description": "Want to get a HELICOPTER early in GTA 6? In this quick guide, I'll show you how to find and get your hands on a helicopter early ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     },
+     "shortsAspectRatio": {
+      "url": "https://i.ytimg.com/vi/MbcnTh_plhY/sardefault.jpg",
+      "width": 1080,
+      "height": 1920
+     }
+    },
+    "channelTitle": "The Meg and Mo Show",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-11-19T13:16:12Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Vitello"
+  ],
+  "shows_map": true,
+  "area": "Downtown, Vice City",
+  "landmarks": [
+   "NINE1NINE",
+   "Downtown",
+   "Vice City"
+  ],
+  "location_desc": "The Pegassi Vitello is parked outside the NINE1NINE building in Downtown Vice City.",
+  "map_position": "central-east, Downtown Vice City",
+  "how_to_get": "Spawns outside NINE1NINE; if not there, save and reload the game. Use a clone key to steal it.",
+  "location_ko": "Pegassi Vitello는 Downtown Vice City의 NINE1NINE 건물 밖에 주차되어 있습니다.",
+  "how_to_get_ko": "NINE1NINE 밖에 생성됩니다. 만약 없다면 게임을 저장하고 다시 불러오세요. 복제 키(clone key)를 사용하여 훔칠 수 있습니다.",
+  "evidence": "Map shown from 0:00 to 0:14. Vehicle name \"PEGASSI VITELLO\" appears on screen at 0:25. Instructions for spawning and stealing shown at 0:15 and 0:33.",
+  "confidence": 1,
+  "map_scene_s": 11
+ },
+ "usage": {
+  "promptTokenCount": 4944,
+  "candidatesTokenCount": 327,
+  "totalTokenCount": 5957,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4828
+   }
+  ],
+  "thoughtsTokenCount": 686,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

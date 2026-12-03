@@ -1,0 +1,514 @@
+
+## Pfister Growler zQuGITZvm5s 58s pending  
+ title: GTA 6 - Pfister Growler Location Guide (Randy's Wish List)
+ items: Pfister Growler | map: true 9 | conf 0.95
+ area: Vice-Dale County | lm: Sunrise
+ desc: A Pfister Growler is parked outside the Sunrise building in Vice-Dale County.
+ evid: Map shown at 00:09, vehicle interaction and name shown on screen at 00:31.
+ reason: 영상 속 차량 이름 일치
+ VER standout-vehicle-112 : 출처: La Perle 남쪽 Del Rio Boulevard Garage. 핀은 데이터셋 'Del Rio Boulevard Garage (Vanessa's)'와 같은 자리다. | common pfister,growler
+
+## Pfister Growler YMnOtuAbqZQ 69s pending  
+ title: Gta 6 - Steal a Pfister Growler (Location) | randy's wishlist
+ items: Pfister Growler | map: true 5 | conf 0.98
+ area: Vice Beach | lm: Ocean Drive; Dominion Hotel; The Snowbird
+ desc: The Pfister Growler can be found parked or driving on Ocean Drive in Vice Beach.
+ evid: The map at 00:03-00:06 and 00:58-01:03 shows the location on Ocean Drive in Vice Beach; narration states to come over to Ocean Drive.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice Beach)이 핀 지역(Vice City)과 다름
+ VER standout-vehicle-112 : 출처: La Perle 남쪽 Del Rio Boulevard Garage. 핀은 데이터셋 'Del Rio Boulevard Garage (Vanessa's)'와 같은 자리다. | common pfister,growler
+
+## Pegassi Lustrous Toros iZvDQBOi4Gc 70s pending  
+ title: GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed)
+ items: Pegassi | map: true 108 | conf 0.95
+ area: Vice City | lm: 
+ desc: A gold Pegassi vehicle is found inside a garage in Vice City.
+ evid: In-game footage shows opening a garage door at 0:10 to reveal a gold Pegassi, and the pause map at 1:08 marks the location in Vice City.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지역(Vice City)이 핀 지역(Vice Beach)과 다름
+ VER standout-vehicle-140 : 출처: Rialto Islands 중 한 곳. 핀은 데이터셋 'Rialto Cswy' 버스 정류장들 사이 섬에 있어 지역 수준에서 일치. | common pegassi
+
+## Pegassi Lustrous Toros 5JhTlwzc0tE 80s pending  
+ title: GTA 6 - Pegassi Lustrous Toros Car Location (Standout Car)
+ items: Pegassi Lustrous Toros | map: true 11 | conf 1
+ area: Vespucci Island | lm: 
+ desc: The Pegassi Lustrous Toros is located inside a residential garage on Vespucci Island.
+ evid: Map shown at 0:11 with destination marker on Vespucci Island, vehicle and title card shown at 0:19 with text 'Pegassi Lustrous Toros Requires the Key Cloner Time: 1:00 PM'.
+ reason: 영상 속 차량 이름 일치
+ VER standout-vehicle-140 : 출처: Rialto Islands 중 한 곳. 핀은 데이터셋 'Rialto Cswy' 버스 정류장들 사이 섬에 있어 지역 수준에서 일치. | common pegassi,toros
+
+## Emperor Sultan SBRrLsJJdbk 60s auto standout-vehicle-200 Port Gellhorn(추정)
+ title: GTA 6 – Emperor Sultan Location 🚗 | Vehicle Location Guide #GTA6
+ items: Emperor Sultan | map: true 44 | conf 1
+ area: Port Gellhorn | lm: Bastion St
+ desc: An Emperor Sultan is parked in a driveway on Bastion St in Port Gellhorn.
+ evid: In-game map showing the location marked with a waypoint and Bastion St visible at 00:43.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Port Gellhorn 추정)
+ VER standout-vehicle-200 : 출처: Port Gellhorn의 Moses 정비소 본 작업장 옆 작은 차고. 핀은 데이터셋 'Moses'(정비소) 바로 옆이다. | common port,gellhorn,sultan
+
+## Emperor Sultan UZx_bD6pL2A 68s auto standout-vehicle-200 Port Gellhorn(추정)
+ title: GTA 6 How to Find Emperor Sultan Location Guide - Grand Theft Auto VI
+ items: Emperor Sultan | map: true 9 | conf 0.95
+ area: Port Gellhorn | lm: Leonida Straits
+ desc: An Emperor Sultan is parked on a trailer in Port Gellhorn near the Leonida Straits.
+ evid: Map shown at 00:09 with a marker near Port Gellhorn; on-screen text says 'IMPORTANT - If Its Not There, Save and Load until it shows up' from 00:00 onwards.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Port Gellhorn 추정)
+ VER standout-vehicle-200 : 출처: Port Gellhorn의 Moses 정비소 본 작업장 옆 작은 차고. 핀은 데이터셋 'Moses'(정비소) 바로 옆이다. | common port,gellhorn,sultan
+
+## Pegassi Vitello X35luUWomA8 71s pending  
+ title: Gta 6 - Steal a  Pegassi vitello (Location) | randy's wishlist
+ items: Pegassi Vitello | map: true 22 | conf 1
+ area: Vice Beach | lm: Pay 'N' Spray - Ocean Beach
+ desc: The Pegassi Vitello spawns parked outside in the parking lot/lobby area of a hotel located in Vice Beach.
+ evid: On-screen map shows the destination marked near Vice Beach at 0:22 and 0:36, and narration explains finding the car for Randy's wishlist.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice Beach)이 핀 지역(Vice City)과 다름; 핀 근처 장소 일치: Lombank - Ocean Beach
+ VER standout-vehicle-248 : 출처: Starfish Island. 핀은 데이터셋 'Star Island Bridge' 북쪽에 있다. 출처가 저택·차고 위치를 지도 이미지로만 보여 줘 건물 단위 일치는 확인 못 함. | common pegassi,vitello
+
+## Pegassi Vitello _l5_2UEKF0E 129s auto vehicle-request-006 Waning Sands
+ title: Gta 6 - How to steal the PEGASSI VITELLO (PEGASSI VITELLO Location) | Randy's wishlist
+ items: Pegassi Vitello | map: true 15 | conf 1
+ area: Waning Sands | lm: Flamingo Pkwy
+ desc: The Pegassi Vitello is located in a villa in Waning Sands, across from the dock.
+ evid: 00:03 mission prompt on-screen 'Steal the Pegassi Vitello from the villa in Waning Sands', 00:14 map view, 02:04 map view
+ reason: 영상 속 차량 이름 일치; 지역 일치(Waning Sands)
+ VER vehicle-request-006 : 출처: Waning Sands(Leonard County) Flamingo Parkway의 빌라. 핀 area가 Waning Sands이고 데이터셋 Flamingo Parkway 다리 근처다. | common waning,sands,flamingo
+
+## Declasse Endurance Mamba GT MuvwrTAZ3GE 7s pending  
+ title: How to FIND the Endurance Mamba GT in GTA6! (Exact Location)
+ items: Declasse Endurance Mamba GT | map: true 0 | conf 0.9
+ area: Vice City | lm: 
+ desc: The Declasse Endurance Mamba GT is located near a park area and a stadium in Vice City.
+ evid: On-screen text shows 'SPORTS CAR LOCATIONS' and 'DECLASSE ENDURANCE MAMBA GT', and the minimap at 00:00 displays a car icon near a stadium and park.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(Capri)과 다름
+
+## Declasse Vamos 4Tb8ffokDjU 165s auto vehicle-request-001 (추정)
+ title: How To STEAL DECLASSE VAMOS FOR MOSES In GTA 6! (Full Guide)
+ items: Declasse Vamos | map: true 7 | conf 0.99
+ area: Grayson | lm: Rockledge Rd; San Malo Bay
+ desc: The vehicle is located inside a locked garage in Grayson, near San Malo Bay, accessible by entering code 2727.
+ evid: Map shown from 00:04 to 00:09 with a marker in Grayson near San Malo Bay and Rockledge Rd; keypad code 2727 shown at 01:48.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: The Ghost of Rockledge Rd
+ VER vehicle-request-001 : 출처: Grayson 북동쪽 Rockledge Road의 집 동쪽 창고. 핀은 데이터셋의 Grayson 역·Grayson Rail Tunnel 근처(북동쪽)에 있어 지역 수준에서 일치. | common grayson,rockledge,2727
+
+## Declasse Vamos rjAl9QALLYM 80s pending vehicle-spawn-050 Capri(추정)
+ title: GTA 6 – DECLASSE 74 VAMOS LOCATION! 🚗 How to Find This Supercar!
+ items: Declasse | map: true 35 | conf 0.95
+ area: Capri | lm: Clovis Way; Ocean Peak
+ desc: In a residential garage in the Capri area near Clovis Way.
+ evid: On-screen map shows the cursor at Capri and the player opening a garage to get a Declasse vehicle from 0:13 to 0:49.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 지역 일치(Capri 추정)
+ VER vehicle-request-001 : 출처: Grayson 북동쪽 Rockledge Road의 집 동쪽 창고. 핀은 데이터셋의 Grayson 역·Grayson Rail Tunnel 근처(북동쪽)에 있어 지역 수준에서 일치. | common 
+
+## Pegassi Tempesta R4mmjSkN6zQ 51s auto vehicle-request-002 (추정)
+ title: Pegassi Tempesta Location for Randy GTA 6 (Where to Find + How to Steal)
+ items: Pegassi Tempesta | map: true 8 | conf 0.99
+ area: Lummox County | lm: Tallaloko Resort; Angler's Retreat; Leonida Auto World
+ desc: The Pegassi Tempesta for Randy is parked in the driveway of a cabin at Angler's Retreat in the Tallaloko Resort area of Lummox County.
+ evid: 00:01 narration says 'The Tempesta for Randy is parked at the Tallaloko Resort in Lummox County', 00:07 map shows the location in Tallaloko Resort, 00:23 shows the Angler's Retreat sign and driveway where the car is park
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Safe - Angler's Retreat
+
+## Pegassi Tempesta ATfzL23LiTE 90s auto vehicle-spawn-007 Vice City
+ title: HOW TO FIND PEGASSI TEMPESTA in GTA 6 (ALL SPAWN LOCATIONS)
+ items: Pegassi Tempesta | map: true 27 | conf 0.95
+ area: Vice City | lm: Rialto Islands; Stockyard
+ desc: The Pegassi Tempesta can be found parked in driveways outside luxury properties on the Rialto Islands or at the Status Auto Imports car dealership in Stockyard.
+ evid: Map shown at 0:27 and narration from 0:23 to 0:47 about Rialto Islands and Stockyard.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City); 핀 근처 장소 일치: Stockyard Walls
+
+## Karin Futo bRkcMuXasZg 129s auto vehicle-request-003 Port Gellhorn
+ title: GTA 6 - Karin Futo Location - Steal Car for Moses
+ items: Karin Futo | map: true 2 | conf 0.99
+ area: Draper Island | lm: Draper Island Docks
+ desc: The Karin Futo is stored in a lockup inside the Draper Island Docks at Draper Island.
+ evid: In-game map and text at 00:08 showing 'Karin Futo' stored in a lockup in the Draper Island Docks, and gameplay showing how to reach and steal it.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Draper Island Train Station
+ VER vehicle-request-003 : 출처: Draper Island 남쪽 끝 부두의 창고. 핀은 Port Gellhorn 서쪽, 데이터셋의 Draper Island 역·NOOSE Draper Island 근처라 지역 수준에서 일치. | common draper,island
+
+## Karin Futo XEtNXlv0TAs 172s pending  
+ title: GTA 6 Karin Futo Location | Where to Find & Steal the Futo for Moses | PS5 Pro 4K
+ items: Karim Futo | map: false null | conf 0.95
+ area: Draper Island | lm: Lando-Corp; Jetsam; Navitrak; Leonida Customs
+ desc: The Karin Futo is located inside a warehouse on Draper Island.
+ evid: On-screen text shows 'Moses' Karin Futo Location!' and map shows 'Draper Island' at 02:18, and the vehicle is inside the warehouse from 01:40 onwards.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-003 : 출처: Draper Island 남쪽 끝 부두의 창고. 핀은 Port Gellhorn 서쪽, 데이터셋의 Draper Island 역·NOOSE Draper Island 근처라 지역 수준에서 일치. | common draper,island
+
+## Canis Crawler kLTJOxmjeAA 164s auto vehicle-request-004 Port Gellhorn
+ title: GTA 6 Steal the Crawler for Moses Guide / Walkthrough, How to Get 82' Canis Crawler
+ items: Canis Crawler | map: true 8 | conf 0.95
+ area: Port Gellhorn | lm: Trader's Union building; Watkins Auto Parts
+ desc: The '82 Canis Crawler is parked by the old Trader's Union building in Port Gellhorn.
+ evid: In-game map and narration at 00:02 showing the location and mission 'STEAL THE CRAWLER FOR MOSES'.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Port Gellhorn)
+ VER vehicle-request-004 : 출처: Port Gellhorn Gellhorn Avenue의 옛 Trader's Union 부지. 핀 area가 Port Gellhorn이고 Moses 정비소 북쪽이다. 건물 단위 일치는 확인 못 함. | common port,gellhorn,trader,union,canis,crawler
+
+## Canis Crawler 0OHtp5pB-MM 117s auto vehicle-request-004 Port Gellhorn
+ title: Canis '82 Crawler Location - GTA 6 (no spoilers) | 4k 60fps
+ items: Canis Crawler | map: true 7 | conf 0.95
+ area: Port Gellhorn | lm: Avery Pawn
+ desc: The '82 Canis Crawler for Moses's mission is located in a fenced yard with a water tower in Port Gellhorn.
+ evid: On-screen map and text at 0:03-0:08 show 'DAILY DRIVER: Steal and deliver the '82 Canis Crawler to Moses', and gameplay shows obtaining the vehicle from 0:38 to 1:55.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Port Gellhorn); 핀 근처 장소 일치: Avery Pawn
+ VER vehicle-request-004 : 출처: Port Gellhorn Gellhorn Avenue의 옛 Trader's Union 부지. 핀 area가 Port Gellhorn이고 Moses 정비소 북쪽이다. 건물 단위 일치는 확인 못 함. | common port,gellhorn,moses,canis,crawler
+
+## Western Nightblade vVhbjTGm-bI 161s auto vehicle-request-005 Ambrosia
+ title: gta 6 - How to steal western nightblade (Western night blade location) | STEAL VEHICLES FO
+ items: Western Nightblade | map: true 7 | conf 1
+ area: Ambrosia | lm: Irons Building Supply
+ desc: The Western Nightblade motorcycle is located inside the Irons Building Supply warehouse in Ambrosia.
+ evid: On-screen map text and narration at 00:07 show 'WESTERN NIGHTBLADE' and 'The Final Chapter motorcycle club has a Western Nightblade in Ambrosia'.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Ambrosia); 핀 근처 장소 일치: Irons Building Supply
+ VER vehicle-request-005 : 출처: Ambrosia의 Final Chapter 바이크 클럽 단지 중앙 차고. 핀 area가 Ambrosia이고 근처에 Final Chapter 관련 데이터셋 항목이 있다. 같은 건물인지는 확인 못 함. | common ambrosia,western,nightblade
+
+## Western Nightblade Q8rOixBA_ek 63s auto vehicle-request-005 Ambrosia
+ title: Getting the Western Nightblade for Moses is as easy as it gets #gta #gta6 #gtavi #gta5 #gt
+ items: Western Nightblade | map: true 6 | conf 0.95
+ area: Ambrosia | lm: 
+ desc: The Western Nightblade is located inside a warehouse in Ambrosia.
+ evid: On-screen map and text at 00:06 showing Ambrosia and Western Nightblade, and narration describing how to enter the warehouse.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Ambrosia)
+ VER vehicle-request-005 : 출처: Ambrosia의 Final Chapter 바이크 클럽 단지 중앙 차고. 핀 area가 Ambrosia이고 근처에 Final Chapter 관련 데이터셋 항목이 있다. 같은 건물인지는 확인 못 함. | common ambrosia,western,nightblade
+
+## Declasse Yosemite 1500 v6pQFWwjh7c 113s auto vehicle-request-007 Port Gellhorn
+ title: gta 6 - how to DECLASSE YOSEMITE 1500 | there a Yosemite 1500 on bastion st
+ items: Declasse Yosemite 1500 | map: true 5 | conf 1
+ area: Port Gellhorn | lm: Bastion St; Watkins Auto Parts
+ desc: The Declasse Yosemite 1500 is located on Bastion St in Port Gellhorn.
+ evid: On-screen map and text 'DECLASSE YOSEMITE 1500 There's a Yosemite 1500 on Bastion St.' shown at 00:05 and narration explaining how to steal vehicles for Moses.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Port Gellhorn)
+ VER vehicle-request-007 : 출처: Port Gellhorn 남서부 Bastion Street. 핀은 데이터셋 Port Gellhorn 라벨의 남서쪽에 있어 지역 수준에서 일치. | common port,gellhorn,bastion
+
+## Declasse Yosemite 1500 pbBBuTfavBM 63s pending  
+ title: GTA 6 – Declasse Yosemite 1500 Location 🛻 | Vehicle Location Guide
+ items: Declasse Yosemite 1500 / Vapid Caracara 4X4 / Bravado Sojourn / Übermacht Apoc / Greta | map: true 27 | conf 0.95
+ area: Key Lento | lm: Dolphin Dr; The Keys Marina
+ desc: Vehicles are parked near Dolphin Dr and The Keys Marina in Key Lento.
+ evid: On-screen text shows vehicle details like Declasse Yosemite 1500 at 00:00, and the in-game map at 00:16 shows the location marked as destination near Dolphin Dr.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Key Lento)이 핀 지역(Port Gellhorn)과 다름
+ VER vehicle-request-007 : 출처: Port Gellhorn 남서부 Bastion Street. 핀은 데이터셋 Port Gellhorn 라벨의 남서쪽에 있어 지역 수준에서 일치. | common 
+
+## Ascot Paragon pUVLTec-FvE 51s pending  
+ title: Ascot Paragon Location Randy's Wish List GTA 6
+ items: Ascot Queen Bee Paragon | map: true 7 | conf 1
+ area: Vice City | lm: Flamingo Pkwy
+ desc: The vehicle is located in the driveway of a residential mansion near Flamingo Pkwy.
+ evid: On-screen text 'ASCOT PARAGON ALWAYS SPAWNS AT THIS LOCATION' and map shown at 00:00 to 00:08.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(Ambrosia)과 다름
+
+## Ascot Paragon aHNzuK0grWI 17s auto vehicle-spawn-137 Waning Sands(추정)
+ title: FREE Ascot Paragon location in GTA 6 💰 (Starfish Island)
+ items: Ascot Paragon | map: true 7 | conf 1
+ area: Starfish Island | lm: garage on the east tip
+ desc: The Ascot Paragon is parked inside a garage on the east tip of Starfish Island.
+ evid: On-screen text and map at 00:06-00:10 show Starfish Island and a garage on the east tip.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Lake Bonner Construction East Stunt Jump
+
+## Annis Hellion ySFiJrlv4yM 53s pending  
+ title: GTA 6 – Annis '95 Hellion Location 🚗 | Vehicle Location Guide
+ items: Annis '95 Hellion | map: true 10 | conf 1
+ area: Key Lento | lm: Peach Palm Dr
+ desc: The Annis '95 Hellion is parked in a residential driveway along Peach Palm Dr in Key Lento.
+ evid: On-screen text shows Annis '95 Hellion at 00:00, and the pause map displays the location on Peach Palm Dr in Key Lento at 00:10.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Key Lento)이 핀 지역(없음)과 다름
+ VER vehicle-request-009 : 출처: Moses 정비소 남쪽 Orchard Avenue의 방갈로. 핀은 데이터셋 'Moses'(정비소) 남쪽 Port Gellhorn에 있어 지역 수준에서 일치. | common annis,hellion
+
+## Annis Hellion 61kxK4_eWPs 58s pending  
+ title: GTA 6 - Annis Hellion Location (Steal Vehicle for Moses)
+ items: Annis Hellion | map: true 2 | conf 0.95
+ area: Kelly County | lm: 
+ desc: The vehicle is parked in front of a residential house with a white porch in Kelly County.
+ evid: On-screen map and mission prompt at 00:02 showing 'Steal Vehicles for Moses' and 'Annis Hellion', and gameplay showing character stealing the vehicle at 00:29.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-009 : 출처: Moses 정비소 남쪽 Orchard Avenue의 방갈로. 핀은 데이터셋 'Moses'(정비소) 남쪽 Port Gellhorn에 있어 지역 수준에서 일치. | common 
+
+## BF Bandito S6qmqOP--Yk 87s auto vehicle-request-010 (추정)
+ title: GTA 6 - BF Bandito Location Guide (Steal Vehicles for Moses)
+ items: BF Bandito | map: true 0 | conf 1
+ area: Buckskin Swamp | lm: South Leonard County; South Kelly County
+ desc: The BF Bandito is located at a bridge and dirt paths in Buckskin Swamp within South Leonard County.
+ evid: Map and gameplay footage at 00:00-00:03 show the BF Bandito mission marker in Buckskin Swamp; 00:15-00:35 shows the player stealing the vehicle on a wooden bridge.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Yellow Loot Box: Kelly County #55
+ VER vehicle-request-010 : 출처: Buckskin Swamp(KeenGamer는 북동부, PowerPyx·GamesFuze는 Kelly County 남동부). 핀은 데이터셋 Buckskin Swamp 주유소 북쪽 늪지대에 있어 지역 수준에서 일치. 차량이 움직이므로 정확한 지점은 고정되지 않을 수 있다. | common buckskin,swamp,kelly,county,bandito
+
+## BF Bandito Ip_ZVouwj_I 99s pending  
+ title: GTA 6 BF Bandito - EASY STRATEGY to get it! - Steal Vehicle for Moses
+ items: BF Bandito | map: true 8 | conf 1
+ area: Vice-Dale County | lm: Buckskin Swamp
+ desc: The BF Bandito is driving around a race track in Buckskin Swamp, Vice-Dale County.
+ evid: On-screen title at 00:01 says 'BF Bandito - Steal Vehicle for Moses', and map at 00:03 shows the mission marker in Buckskin Swamp, Vice-Dale County.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-010 : 출처: Buckskin Swamp(KeenGamer는 북동부, PowerPyx·GamesFuze는 Kelly County 남동부). 핀은 데이터셋 Buckskin Swamp 주유소 북쪽 늪지대에 있어 지역 수준에서 일치. 차량이 움직이므로 정확한 지점은 고정되지 않을 수 있다. | common buckskin,swamp,county,bandito
+
+## Pegassi Infernus 2bjZ_2WLWhw 69s pending  
+ title: GTA 6 - Pegassi Infernus Location Guide (Randy's Wish List)
+ items: 96 Infernus | map: true 6 | conf 0.95
+ area: Capri | lm: 
+ desc: The vehicle is parked in the driveway of a modern house in Capri.
+ evid: Map shown at 00:06 with a marker in Capri; gameplay shows the car in a driveway at 00:50.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Capri)이 핀 지역(Vice City)과 다름
+ VER vehicle-request-011 : 출처: Crosstown 경찰서(NW 9th Street) 주차 빌딩 7층. 핀은 데이터셋 'Vice-Dale Police Parking Stunt Jump'·Crosstown 헬기장 바로 옆이다. | common 
+
+## Pegassi Infernus THRicyjwypU 80s auto vehicle-request-011 Vice City
+ title: Pegassi Infernus GTA 6 Location
+ items: Pegassi Infernus | map: true 2 | conf 1
+ area: Vice City | lm: Crossfront Police Station parking lot
+ desc: The Pegassi Infernus is located on level 8 of the parking lot at the Crossfront Police Station in Vice City.
+ evid: On-screen map shows the marker at 00:01-00:05 with text "Pegassi Infernus / Kept in police parking / Steal the Pegassi Infernus from the Crossfront Police Station parking lot."
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City)
+ VER vehicle-request-011 : 출처: Crosstown 경찰서(NW 9th Street) 주차 빌딩 7층. 핀은 데이터셋 'Vice-Dale Police Parking Stunt Jump'·Crosstown 헬기장 바로 옆이다. | common vice,police
+
+## Invetero Coquette D10 rEymMfnZbLQ 99s auto vehicle-request-012 Vice City
+ title: How To Locate & Steal The Coquette D10 In GTA 6 - Tutorial
+ items: Coquette D10 / Invetero Coquette D10 | map: true 20 | conf 1
+ area: Waxman Island | lm: Panos Plaza; Bowsprit St; Admiral Dr; Chatfield
+ desc: The Invetero Coquette D10 is located on Waxman Island in Vice City.
+ evid: On-screen map text and narration at 00:23 states "STEAL THE COQUETTE D10: Randy wants the Invetero Coquette D10 stolen from the Venezuelans operating on Waxman Island.", and map shown clearly around 00:20.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City); 핀 근처 장소 일치: Admiral Dr - A, Chatfield Storage & Logistics
+ VER vehicle-request-012 : 출처: Vice Beach 근처 Waxman Island(Vice-Dale County). 핀은 데이터셋 'Pay 'n' Spray - Waxman Island' 근처다. | common vice,waxman,island
+
+## Invetero Coquette D10 YNJ63aLXXcQ 94s auto vehicle-request-012 Vice City
+ title: GTA 6 – INVETERO COQUETTE D10 LOCATION! 🚗 How to Find the SECRET Graffiti Car!
+ items: Coquette D10 | map: true 110 | conf 0.95
+ area: Vice City | lm: Velo Fino Dr; Vice Beach; Catalan Island
+ desc: Invetero Coquette D10 is parked in a covered parking lot located near Velo Fino Dr in Vice City.
+ evid: In-game footage from 00:00 to 01:00 shows the character walking to the Coquette D10 and displaying vehicle details, and the full map is shown at 01:10 with the destination marker placed near Vice Beach.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City); 핀 근처 장소 일치: Catalan Blvd - K
+ VER vehicle-request-012 : 출처: Vice Beach 근처 Waxman Island(Vice-Dale County). 핀은 데이터셋 'Pay 'n' Spray - Waxman Island' 근처다. | common vice,beach,island
+
+## Granforma Zorrusso ajTwtnZQNOk 27s pending  
+ title: How to Get the Custom Blue Zorrusso in GTA 6 😮
+ items: Tsunami Zorrusso | map: true 5 | conf 0.95
+ area: Vice Dale | lm: Peacock Bay; Peacock Estates
+ desc: The vehicle is located inside the garage of a house in Peacock Estates near Vice Dale County.
+ evid: On-screen map and narration at 00:04-00:06 show Peacock Bay and Peacock Estates near Vice Dale County, and narration from 00:08-00:11 explains how to break open the garage.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-013 : 출처: Ocean Beach Hathaway Apartments 담장 주차장(FinalBoss), Ocean Beach 남쪽(Beebom). 핀은 Vice Beach의 데이터셋 Shore Dr·Ocean Beach 상점 근처다. | common vice
+
+## Granforma Zorrusso 0W6zWVpx0mc 135s pending vehicle-request-013 Vice Beach
+ title: GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough
+ items: Granfarma Zorusso | map: true 2 | conf 1
+ area: Vice-Dale County | lm: Hathaway Apartments in Ocean Beach; Seaview Blvd; Catalina Blvd
+ desc: The Granfarma Zorusso can be found at Hathaway Apartments in Ocean Beach, Vice-Dale County.
+ evid: On-screen text and map at 00:02 show the location near Hathaway Apartments in Ocean Beach, Vice-Dale County.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 핀 근처 장소 일치: Fleeca - Ocean Beach, Seaview Blvd
+ VER vehicle-request-013 : 출처: Ocean Beach Hathaway Apartments 담장 주차장(FinalBoss), Ocean Beach 남쪽(Beebom). 핀은 Vice Beach의 데이터셋 Shore Dr·Ocean Beach 상점 근처다. | common ocean,beach,hathaway,apartments,vice
+
+## Bravado Banshee yEyw8K459iw 63s auto vehicle-request-014 Vice City
+ title: How To STEAL BRAVADO BANSHEE In GTA 6! (Location & Full Guide)
+ items: Bravado Banshee | map: true 0 | conf 1
+ area: Southside | lm: Sunrise Premium Autos; South Vice Dale County
+ desc: The Bravado Banshee is located inside the Sunrise Premium Autos showroom in Southside.
+ evid: On-screen text and map at 00:00 show the location in Southside, and the narrator states to steal the Bravado Banshee from Sunrise Premium Autos.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Hoop 25 - Vice-Dale County
+ VER vehicle-request-014 : 출처: Vice City Southside 북동부의 대형 쇼룸(Sunrise 딜러). 핀은 데이터셋 Southside 주유소(북)와 Peacock Bay 은행 사이에 있어 지역 수준에서 일치. | common vice,southside,sunrise,banshee
+
+## Bravado Banshee R8rGD3YIY80 45s pending  
+ title: Bravado Banshee Location for Randy GTA 6 (Where to Find + How to Steal)
+ items: Bravado Banshee | map: true 8 | conf 1
+ area: Southside | lm: Sunrise Autos
+ desc: The Bravado Banshee is located inside Sunrise Autos in Southside.
+ evid: On-screen text and narration from 00:00 to 00:40. Map shown at 00:06-00:10.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-014 : 출처: Vice City Southside 북동부의 대형 쇼룸(Sunrise 딜러). 핀은 데이터셋 Southside 주유소(북)와 Peacock Bay 은행 사이에 있어 지역 수준에서 일치. | common southside,sunrise,banshee
+
+## Piccia Furia bDPegna3oT4 117s pending  
+ title: Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacoc
+ items: Piccia Furia | map: true 0 | conf 1
+ area: Vice Dale County | lm: Peacock Estates
+ desc: The Piccia Furia vehicle is located inside a garage of a mansion in Peacock Estates, Vice Dale County.
+ evid: On-screen map and text at 00:00 showing 'Piccia Furia' and 'Steal the Piccia Furia from a mansion in Peacock Estates', narration from 00:02, and garage scene at 01:08.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-request-015 : 출처: Peacock Island/Peacock Estates의 Palladia Lane 저택, 'South Vice-Dale County' 라벨 옆. 핀은 데이터셋 Peacock Bay Marina 남쪽 Vice-Dale County에 있어 지역 수준에서 일치. | common peacock,estates,vice,dale,county
+
+## Piccia Furia Bg_JV5Mp8fM 53s pending vehicle-request-015 Vice City
+ title: GTA 6 - Piccia Furia Location Guide (Randy's Wish List)
+ items: Furia | map: true 9 | conf 0.95
+ area: Downtown | lm: NINE1NINE
+ desc: The vehicle is parked in the car park outside NINE1NINE in Downtown.
+ evid: On-screen text at 00:15 says 'HIGH CHANCE TO SPAWN IN CAR PARK OUTSIDE NINE1NINE IF NOT THERE, SAVE, THEN RELOAD SAVE, UNTIL IT IS', map shown at 00:09.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Nine1Nine card: Serena (Gold)
+ VER vehicle-request-015 : 출처: Peacock Island/Peacock Estates의 Palladia Lane 저택, 'South Vice-Dale County' 라벨 옆. 핀은 데이터셋 Peacock Bay Marina 남쪽 Vice-Dale County에 있어 지역 수준에서 일치. | common 
+
+## Bravado Gauntlet Hellfire gV4iHdaMbgg 157s auto vehicle-request-016 Hamlet
+ title: GTA 6 Bravado Gauntlet Hellfire Location - M7 Junkyard + Free Roam Guide - Randy's Wish Li
+ items: Bravado Gauntlet Hellfire | map: true 3 | conf 1
+ area: Hamlet | lm: junkyard
+ desc: The Bravado Gauntlet Hellfire can be found at the junkyard in Hamlet.
+ evid: On-screen text and pause map at 00:03 show Randy's wish list indicating the Bravado Gauntlet Hellfire at the junkyard in Hamlet.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Hamlet); 핀 근처 장소 일치: M7: Nova Auto Junkyard
+ VER vehicle-request-016 : 출처: Hamlet의 M7 고물상(Boone Speedway 동쪽, Galerina Street). 핀은 데이터셋 'M7: Nova Auto Junkyard' 바로 옆이다. | common hamlet,junkyard
+
+## Bravado Gauntlet Hellfire XOGPo3XX7sQ 177s pending  
+ title: GTA 6 Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Au
+ items: Gauntlet Hellfire | map: true 58 | conf 1
+ area: Vice City | lm: Balsero; Leonida Auto World
+ desc: The Gauntlet Hellfire is parked outside the Leonida Auto World building in Balsero.
+ evid: Map shown at 00:58, gameplay showing the car and Leonida Auto World exterior at 02:07-02:16, garage delivery at 02:30-02:43.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(Hamlet)과 다름
+ VER vehicle-request-016 : 출처: Hamlet의 M7 고물상(Boone Speedway 동쪽, Galerina Street). 핀은 데이터셋 'M7: Nova Auto Junkyard' 바로 옆이다. | common auto
+
+## Mammatus 3BIggvXOMPY 73s pending  
+ title: GTA 6 – Lapwing Pussycat Mammatus Location ✈️ | Vehicle Location Guide
+ items: Pussycat Mammatus | map: true 57 | conf 1
+ area: Mariana County | lm: 
+ desc: The Pussycat Mammatus airplane is located inside an aircraft hangar at an airstrip in Mariana County.
+ evid: On-screen item name at 00:05, and map shown at 00:57 marking the airstrip location.
+ reason: 영상 속 차량 이름 일치
+
+## Mammatus _hGIC4duwLw 45s pending  
+ title: GTA 6 – Lapwing Mammatus Location ✈️ | Vehicle Location Guide
+ items: Mammatus | map: true 9 | conf 1
+ area: Port Gellhorn | lm: Wild Hog Point; Wild Hog Airfield
+ desc: The Mammatus plane is parked at Wild Hog Airfield in Port Gellhorn.
+ evid: Map shown at 00:08 to 00:27 with Wild Hog Point and Port Gellhorn, and plane name displayed at 00:38.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Port Gellhorn)이 핀 지역(없음)과 다름; 핀 근처 장소 일치: LTF Airfield
+
+## Fighter Jets Hfk1AyUAls8 32s pending vehicle-spawn-002 (추정)
+ title: How To Steal A Fighter Jet From Military Base in GTA 6
+ items: jet | map: true 2 | conf 1
+ area: Southwind | lm: Zero Air Station
+ desc: The jet is located at Zero Air Station in Southwind.
+ evid: Map shown at 00:02 with Zero Air Station in Southwind; narration explains how to enter the military base and steal the jet.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 핀 근처 장소 일치: Mile Zero Air Station Southeast Stunt Jump
+ VER vehicle-spawn-002 : 출처: Mariana County 남서부 Mile Zero Air Station(Naval Air Station Key West를 본뜸, SlashGear). 핀은 데이터셋 'Naval Air Station' 라벨과 'Mile Zero Air Station' 스턴트 점프 근처다. | common zero,station
+
+## Fighter Jets NSlE-UXAyOg 31s auto vehicle-spawn-002 (추정)
+ title: How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta
+ items: fighter jet | map: false null | conf 0.95
+ area: Leonida Keys | lm: Mile Zero Air Station
+ desc: The fighter jet is parked on the runway at the Mile Zero Air Station in Leonida Keys.
+ evid: Narration and on-screen text state to head over to the Mile Zero Air Station to find and steal the fighter jet parked on the runway, shown from 00:05 to 00:18.
+ reason: 영상 속 차량 이름 일치; 핀 근처 장소 일치: Mile Zero Air Station Southeast Stunt Jump
+ VER vehicle-spawn-002 : 출처: Mariana County 남서부 Mile Zero Air Station(Naval Air Station Key West를 본뜸, SlashGear). 핀은 데이터셋 'Naval Air Station' 라벨과 'Mile Zero Air Station' 스턴트 점프 근처다. | common mile,zero,station
+
+## Stainer AhNpe1cRJDY 68s pending  
+ title: GTA 6 How to Find 98 Vapid Stainer Location Guide - Grand Theft Auto VI
+ items: 98 Vapid Stanier | map: true 15 | conf 0.95
+ area: Port Gellhorn | lm: Draper Bay
+ desc: A '98 Vapid Stanier is parked in a parking lot near Draper Bay in Port Gellhorn.
+ evid: Map shown at 00:11-00:16 marking Port Gellhorn; vehicle inspection shown at 00:17-00:30 with on-screen text '98 VAPID STANIER'; instruction 'Save and Load until it shows up' at 00:00-00:16.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지역(Port Gellhorn)이 핀 지역(Vice Beach)과 다름
+ VER vehicle-spawn-004 : 출처: Vice Beach(Ocean Beach) Ocean View Hotel 앞. 핀은 데이터셋 'Ocean View Hotel' 바로 옆이다. | common vapid,stanier
+
+## Stainer 1tsxEaKWOAg 60s pending  
+ title: GTA 6 – ‘98 Vapid Stainer Location 🚗 | Vehicle Location Guide #GTA6 
+ items: '98 Vapid Stanier | map: true 27 | conf 0.95
+ area: Key Lento | lm: Mariana County; Leonida Straits
+ desc: The '98 Vapid Stanier is parked outside a trailer home in Key Lento, Mariana County.
+ evid: Map is shown at 00:27 with the location marked, and the vehicle is scanned at 00:20 revealing its name as '98 Vapid Stanier.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지역(Key Lento)이 핀 지역(Vice Beach)과 다름
+ VER vehicle-spawn-004 : 출처: Vice Beach(Ocean Beach) Ocean View Hotel 앞. 핀은 데이터셋 'Ocean View Hotel' 바로 옆이다. | common vapid,stanier
+
+## Helicopter HuoexIwbEMk 177s pending  
+ title: GTA 6: Helicopter Locations & How to Steal Them
+ items: Buckingham Volatus | map: true 17 | conf 0.95
+ area: Vice-Dale County | lm: SE 2nd Ave; Bayside Dr; SW 3rd St
+ desc: Helicopters can be found on rooftops in Vice-Dale County, specifically accessible by taking the elevator up buildings marked with an 'H' on the map.
+ evid: At 00:16-00:50 and 02:01-02:10 the in-game map shows the location in Vice-Dale County near SE 2nd Ave, Bayside Dr, and SW 3rd St; at 01:22 the name Buckingham Volatus appears on screen.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름)
+ VER vehicle-spawn-006 : 출처: Southwind Sherwin Boatworks 물가 헬기장(Chicki's Tiki Bar 근처). 핀은 데이터셋 'Southwind Helipad'·Chicky's Tiki Bar 근처다. 같은 헬기장인지는 좌표로 확인하지 못했다. | common 
+
+## Helicopter P9s5_uvMHms 61s pending  
+ title: 5 FREE Helicopters You Can Steal in GTA 6!
+ items: helicopter / Buzzard / armored Buzzard | map: true 7 | conf 0.95
+ area: Vice City | lm: Leonida Police; Wetman Bay; Key Lento; Abismo Key; Southwind; Wild Hog Point
+ desc: Five hidden helicopter spawn locations across Vice City and surrounding areas including a rooftop in Vice City, Wetman Bay, Key Lento, near the military base, and Wild Hog Point airstrip.
+ evid: On-screen text and narration from 00:00 to 00:55 discussing 5 hidden helicopter spawn locations with map views at 00:07, 00:23, 00:35, 00:43, and 00:49.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(없음)과 다름; 핀 근처 장소 일치: Pay 'n' Spray - Southwind
+ VER vehicle-spawn-006 : 출처: Southwind Sherwin Boatworks 물가 헬기장(Chicki's Tiki Bar 근처). 핀은 데이터셋 'Southwind Helipad'·Chicky's Tiki Bar 근처다. 같은 헬기장인지는 좌표로 확인하지 못했다. | common southwind
+
+## Military Helicopter DlpcRPdwSPs 132s pending  
+ title: GTA 6 Military Base Location Early Game, How to Get Helicopter, Jet, Tank, etc
+ items: jets / tanks / Buckingham Valkyrie / helicopters | map: true 150 | conf 1
+ area: Mile Zero Air Station | lm: Sunbelt Hwy; Leonida Straits; Key Lento
+ desc: Mile Zero Air Station is located on Goose Key, accessible by following Sunbelt Hwy south from Key Lento and jumping the fence.
+ evid: On-screen map shows Mile Zero Air Station on Goose Key at 0:06 and 1:50, and narration explains how to drive and jump into the military base.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지역(Key Lento)이 핀 지역(없음)과 다름; 핀 근처 장소 일치: Key Lento Bridge West Stunt Jump
+
+## Tanks zhsH-xAf73Q 61s pending vehicle-spawn-044 (추정)
+ title: How to get the Most *POWERFUL* Vehicle in GTA6 - the Hauners APC Tank
+ items: APC / Horners APC | map: true 7 | conf 0.99
+ area: Mile Zero Air Station | lm: Mile Zero Air Station; Leonida Bay
+ desc: The APC can be found at Mile Zero Air Station in the southwest of the map.
+ evid: On-screen narration and pause map shown at 00:06-00:08, and route driving shown from 00:09 onwards.
+ reason: 제목의 차량 이름 일치(영상 분석은 다른 이름); 핀 근처 장소 일치: Mile Zero Fire Station
+ VER vehicle-spawn-044 : 출처: Mile Zero Air Station 남쪽 구역. 핀은 데이터셋 'Naval Air Station' 근처지만, 기지 안 남쪽 구역에 있는지는 좌표로 확인하지 못했다. | common mile,zero,station
+
+## Tanks Xl0cSscFAkE 89s pending  
+ title: GTA 6: How to Find the Secret President’s Pistol & Tank 🔍 #gta6 #gaming
+ items: Cold War 556 AR / President's 1922 Pistol / tank | map: true 37 | conf 0.95
+ area: Vice City, Leonard County, Mariana County | lm: Downtown; Millport Basin; Leonard County; Mariana County; Tola Bay; Bobcat Rex
+ desc: The video shows multiple locations including a monument in Vice City, an apartment nearby, a bunker in Leonard County on an island in Millport Basin, and another bunker in Mariana County near Tola Bay and Bobcat Rex.
+ evid: On-screen map and narration throughout the video, specifically at 0:19, 0:26, 0:37, and 1:01 showing map locations and in-game interactions.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(없음)과 다름
+ VER vehicle-spawn-044 : 출처: Mile Zero Air Station 남쪽 구역. 핀은 데이터셋 'Naval Air Station' 근처지만, 기지 안 남쪽 구역에 있는지는 좌표로 확인하지 못했다. | common 
+
+## Dodo Seaplanes htmmaG7wcPk 32s pending  
+ title: How to Get a Dodo Seaplane in GTA 6 | Capri Location
+ items: Dodo Seaplane | map: true 7 | conf 0.95
+ area: Capri | lm: Flying Whale; oval track
+ desc: The Dodo seaplane is located at the Flying Whale hangar, just west of the main road and below the oval track south of Capri.
+ evid: On-screen text and map at 00:03-00:10 show the location south of Capri near an oval track, and 00:11-00:26 show the Flying Whale hangar and the seaplane.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Capri)이 핀 지역(없음)과 다름
+ VER vehicle-spawn-079 : 출처: Southwind Sherwin Boatworks 남쪽(Chicki's Tiki Bar 근처). 핀은 데이터셋 Chicky's Tiki Bar 근처다. | common dodo
+
+## Dodo Seaplanes MEbUtG4vEZs 31s pending  
+ title: How to Get a FREE Seaplane in GTA 6 — Mammoth Dodo Location!
+ items: Mammoth Dodo seaplane | map: false null | conf 0.95
+ area: Southwind | lm: Route 1; Abismo Key; Sherwin Boatworks; Chicki's Tiki Bar
+ desc: The Mammoth Dodo seaplane is located in a small hangar by the water and dock at Sherwin Boatworks and Chicki's Tiki Bar in Southwind.
+ evid: On-screen text and narration from 00:00 to 00:29 specify the vehicle name, starting point (Jason's house in Key Lento), route (Route 1 through Abismo Key to Southwind), and exact destination (Sherwin Boatworks and Chicki
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-spawn-079 : 출처: Southwind Sherwin Boatworks 남쪽(Chicki's Tiki Bar 근처). 핀은 데이터셋 Chicky's Tiki Bar 근처다. | common southwind,sherwin,boatworks,chicki,tiki,mammoth,dodo
+
+## Ocelot Jugular EK0moMtLmGY 78s pending  
+ title: How to find a Ocelot Jugular Car for Randy ► GTA 6
+ items: Ocelot Bloodless Jugular | map: true 20 | conf 1
+ area: Leonora County | lm: Bellville; Chastity Ave
+ desc: The vehicle is located inside a garage of a house in the Bellville neighborhood north of Vice City in Leonora County.
+ evid: On-screen map shows the cursor and marker in Bellville in Leonora County at 00:10-00:25, and narration explains how to find and open the garage for the Ocelot Bloodless Jugular.
+ reason: 영상 속 차량 이름 일치; 영상 지역(Vice City)이 핀 지역(Ambrosia)과 다름
+ VER vehicle-spawn-082 : 출처: Belville. 핀은 데이터셋 Belville 상점들(Peewees·Taco Bomb - Belville) 근처다. 저택 단위 일치는 확인 못 함. | common 
+
+## Ocelot Jugular vvwMxJOQfjU 62s pending  
+ title: GTA 6 - Ocelot Jugular Location Guide (Randy's Wish List)
+ items: Ocelot Bloodless Jugular | map: true 8 | conf 1
+ area: Belville | lm: 
+ desc: The vehicle is located inside a residential garage in the Belville area of South Leonard County.
+ evid: Map shown at 00:08, gameplay showing the house and garage at 00:30, vehicle name Ocelot Bloodless Jugular shown at 00:51.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-spawn-082 : 출처: Belville. 핀은 데이터셋 Belville 상점들(Peewees·Taco Bomb - Belville) 근처다. 저택 단위 일치는 확인 못 함. | common belville
+
+## Grotti Itali RSX 7GoFfm5tR8Y 46s auto vehicle-spawn-111 Vice City(추정)
+ title: Grotti Itali RSX Location for Randy GTA 6 (Where to Find + How to Steal)
+ items: Itali RSX | map: true 9 | conf 1
+ area: Vespucci Island | lm: Vice City; Vice Beach
+ desc: The Itali RSX is parked in a garage on the north end of Vespucci Island between Vice City and Vice Beach.
+ evid: 0:07-0:12 map view with destination marker and narration stating 'north end of Vespucci Island, between Vice City and Vice Beach'
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City 추정); 핀 근처 장소 일치: Vice City Narcos card: Nicky McVee, Vice Beach Police Department
+ VER vehicle-spawn-103 : 출처: Vice City와 Vice Beach 사이 섬(Insider는 Vepussi Island, Beebom·PowerUp은 Rialto Island). 핀은 데이터셋 Rialto Cswy와 Vespucci Mansion 근처다. | common vice,city,beach,island,vespucci
+
+## Grotti Itali RSX 5SCPjpWB8PU 118s auto vehicle-spawn-111 Vice City(추정)
+ title: GTA 6 - How to Find the Grotti Itali RSX for Randy (Guaranteed Location) - No Commentary
+ items: Itali RSX | map: true 3 | conf 0.95
+ area: Vice City | lm: Status Auto Imports
+ desc: Status Auto Imports showroom in Vice City.
+ evid: At 00:03 the pause map shows the location in Vice City. At 00:15 the storefront sign says Status Auto Imports. At 00:38 the on-screen text identifies the vehicle as Grotti Itali RSX.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City 추정)
+ VER vehicle-spawn-103 : 출처: Vice City와 Vice Beach 사이 섬(Insider는 Vepussi Island, Beebom·PowerUp은 Rialto Island). 핀은 데이터셋 Rialto Cswy와 Vespucci Mansion 근처다. | common vice,city
+
+## Benefactor Dubsta 1JdNaPpL-HE 74s pending  
+ title: GTA 6 - Benefactor Dubsta Location Guide (Randy's Wish List)
+ items: Benefactor Gilded Dubsta | map: true 7 | conf 1
+ area: Starfish Island | lm: 
+ desc: The Benefactor Gilded Dubsta is found parked inside a garage at a mansion on Starfish Island.
+ evid: On-screen map shows the cursor on Starfish Island at 00:07, and vehicle name Benefactor Gilded Dubsta appears on screen at 00:52.
+ reason: 영상 속 차량 이름 일치
+ VER vehicle-spawn-112 : 출처: Waxman Island에서 들어가는 Starfish Island 북동쪽 끝 해변 저택. 핀은 데이터셋 'Star Island Bridge' 북동쪽에 있다. 같은 자리에 출처가 말한 Vitello·Itali RSX·Dubsta 핀이 함께 모여 있다. | common island,starfish,dubsta,benefactor
+
+## Benefactor Dubsta 7V4EfLeG1IA 51s auto vehicle-spawn-112 Vice City(추정)
+ title: Benefactor Dubsta Location for Randy GTA 6 (Where to Find + How to Steal)
+ items: Benefactor Dubsta | map: true 13 | conf 1
+ area: Starfish Island | lm: Vice City; Vice Beach; Leonida Auto World
+ desc: The Benefactor Dubsta is parked inside the garage of the mansion where the bridge comes in on Starfish Island.
+ evid: On-screen text and map at 00:03-00:15 show the garage and Starfish Island location.
+ reason: 영상 속 차량 이름 일치; 지역 일치(Vice City 추정); 핀 근처 장소 일치: Vice City Narcos card: Nicky McVee, Vice Beach Police Department
+ VER vehicle-spawn-112 : 출처: Waxman Island에서 들어가는 Starfish Island 북동쪽 끝 해변 저택. 핀은 데이터셋 'Star Island Bridge' 북동쪽에 있다. 같은 자리에 출처가 말한 Vitello·Itali RSX·Dubsta 핀이 함께 모여 있다. | common island,starfish,bridge,dubsta,benefactor

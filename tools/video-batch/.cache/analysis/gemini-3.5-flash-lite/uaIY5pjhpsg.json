@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Bloodless Jugular"
+  ],
+  "shows_map": true,
+  "area": "Belville",
+  "landmarks": [
+   "South Leonard County"
+  ],
+  "location_desc": "The vehicle is obtained by breaking into a garage in Belville, Leonard County.",
+  "map_position": "Leonard County, north of Vice-Dale County",
+  "how_to_get": "Break into the residential garage and steal the Bloodless Jugular.",
+  "location_ko": "차량은 Belville, Leonard County의 주택 차고에 침입하여 획득할 수 있습니다.",
+  "how_to_get_ko": "주거용 차고 문을 강제로 열고 Bloodless Jugular를 훔칩니다.",
+  "evidence": "Map shown at 00:00-00:06 with a marker in Belville, on-screen text 'Ocelot Bloodless Jugular' at 00:43.",
+  "confidence": 0.95,
+  "map_scene_s": 2
+ },
+ "usage": {
+  "promptTokenCount": 8575,
+  "candidatesTokenCount": 274,
+  "totalTokenCount": 8849,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 8459
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

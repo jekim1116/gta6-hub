@@ -1,0 +1,54 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "marker": [
+   419,
+   493
+  ],
+  "marker_kind": "waypoint pin",
+  "labels": [
+   {
+    "text": "Bluegrass",
+    "point": [
+     807,
+     107
+    ]
+   },
+   {
+    "text": "South Side",
+    "point": [
+     739,
+     388
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "point": [
+     620,
+     741
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1270,
+  "candidatesTokenCount": 167,
+  "totalTokenCount": 1437,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1158
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 112
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

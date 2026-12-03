@@ -1,0 +1,38 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "'82 Canis Crawler"
+  ],
+  "shows_map": true,
+  "area": "Kelly County",
+  "landmarks": [],
+  "location_desc": "The '82 Canis Crawler is parked outside a hangar at an airfield in Kelly County.",
+  "map_position": "north-west area of Kelly County",
+  "how_to_get": "",
+  "location_ko": "'82 Canis Crawler 차량은 Kelly County의 비행장 격납고 바깥에 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen text shows '82 Canis Crawler at 0:33, and the pause map at 0:45-0:47 displays the exact location in Kelly County.",
+  "confidence": 0.95,
+  "map_scene_s": 46
+ },
+ "usage": {
+  "promptTokenCount": 5574,
+  "candidatesTokenCount": 231,
+  "totalTokenCount": 5805,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5458
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

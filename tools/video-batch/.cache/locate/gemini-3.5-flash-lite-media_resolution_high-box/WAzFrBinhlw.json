@@ -1,0 +1,145 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   395,
+   556,
+   438,
+   589
+  ],
+  "marker_kind": "mission",
+  "labels": [
+   {
+    "text": "KELLY COUNTY",
+    "box_2d": [
+     617,
+     695,
+     645,
+     872
+    ]
+   },
+   {
+    "text": "Draper Island Docks",
+    "box_2d": [
+     377,
+     645,
+     388,
+     753
+    ]
+   },
+   {
+    "text": "KARIN FUTO",
+    "box_2d": [
+     354,
+     610,
+     367,
+     681
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     328,
+     553,
+     339,
+     692
+    ]
+   },
+   {
+    "text": "There's a Karin Futo stored in a lockup\nin the Draper Island Docks.",
+    "box_2d": [
+     368,
+     561,
+     389,
+     741
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     780,
+     786,
+     805,
+     891
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     438,
+     591,
+     450,
+     654
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     230,
+     322,
+     244,
+     392
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     202,
+     790,
+     217,
+     889
+    ]
+   },
+   {
+    "text": "North Kelly",
+    "box_2d": [
+     242,
+     892,
+     253,
+     963
+    ]
+   },
+   {
+    "text": "South West Lummox County",
+    "box_2d": [
+     172,
+     786,
+     185,
+     965
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     867,
+     316,
+     882,
+     425
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 737,
+  "totalTokenCount": 2882,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

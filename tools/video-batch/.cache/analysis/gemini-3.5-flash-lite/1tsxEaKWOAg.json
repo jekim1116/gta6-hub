@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "'98 Vapid Stanier"
+  ],
+  "shows_map": true,
+  "area": "Key Lento",
+  "landmarks": [
+   "Mariana County",
+   "Leonida Straits"
+  ],
+  "location_desc": "The '98 Vapid Stanier is parked outside a trailer home in Key Lento, Mariana County.",
+  "map_position": "south keys",
+  "how_to_get": "",
+  "location_ko": "'98 Vapid Stanier는 Mariana County의 Key Lento에 있는 트레일러 홈 외부에 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "Map is shown at 00:27 with the location marked, and the vehicle is scanned at 00:20 revealing its name as '98 Vapid Stanier.",
+  "confidence": 0.95,
+  "map_scene_s": 27
+ },
+ "usage": {
+  "promptTokenCount": 5579,
+  "candidatesTokenCount": 253,
+  "totalTokenCount": 5832,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5463
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

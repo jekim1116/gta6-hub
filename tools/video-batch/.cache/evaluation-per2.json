@@ -1,0 +1,4909 @@
+[
+ {
+  "model": "Pfister Growler",
+  "video": {
+   "id": "zQuGITZvm5s",
+   "title": "GTA 6 - Pfister Growler Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-25",
+   "duration_s": 58,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pfister Growler"
+    ],
+    "shows_map": true,
+    "area": "Vice-Dale County",
+    "landmarks": [
+     "Sunrise"
+    ],
+    "location_desc": "A Pfister Growler is parked outside the Sunrise building in Vice-Dale County.",
+    "map_position": "Vice-Dale County, south-east area",
+    "how_to_get": "Interact with the vehicle to unlock and enter it.",
+    "location_ko": "Pfister Growler는 Vice-Dale County의 Sunrise 건물 바깥에 주차되어 있습니다.",
+    "how_to_get_ko": "차량과 상호작용하여 잠금을 해제하고 탑승하세요.",
+    "evidence": "Map shown at 00:09, vehicle interaction and name shown on screen at 00:31.",
+    "confidence": 0.95,
+    "map_scene_s": 9
+   },
+   "usage": {
+    "promptTokenCount": 5312,
+    "candidatesTokenCount": 246,
+    "totalTokenCount": 5558,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5196
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: Sunrise",
+   "pins": [
+    {
+     "id": "standout-vehicle-112",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Sunrise"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pfister Growler",
+  "video": {
+   "id": "YMnOtuAbqZQ",
+   "title": "Gta 6 - Steal a Pfister Growler (Location) | randy's wishlist",
+   "channel": "GuidingLight",
+   "published": "2026-11-23",
+   "duration_s": 69,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pfister Growler"
+    ],
+    "shows_map": true,
+    "area": "Vice Beach",
+    "landmarks": [
+     "Ocean Drive",
+     "Dominion Hotel",
+     "The Snowbird"
+    ],
+    "location_desc": "The Pfister Growler can be found parked or driving on Ocean Drive in Vice Beach.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Steal the Pfister Growler and sell it to Randy at Leonida Auto World.",
+    "location_ko": "Pfister Growler는 Vice Beach의 Ocean Drive에 주행 중이거나 주차되어 있습니다.",
+    "how_to_get_ko": "Pfister Growler를 훔쳐서 Leonida Auto World의 Randy에게 판매하세요.",
+    "evidence": "The map at 00:03-00:06 and 00:58-01:03 shows the location on Ocean Drive in Vice Beach; narration states to come over to Ocean Drive.",
+    "confidence": 0.98,
+    "map_scene_s": 5
+   },
+   "usage": {
+    "promptTokenCount": 6318,
+    "candidatesTokenCount": 288,
+    "totalTokenCount": 6606,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6202
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: ocean",
+   "pins": [
+    {
+     "id": "standout-vehicle-112",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: ocean"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Lustrous Toros",
+  "video": {
+   "id": "iZvDQBOi4Gc",
+   "title": "GTA 6: Where to Find the SECRET GOLD Pegassi Lustrous Toros? (Secret Location Revealed)",
+   "channel": "QuestTrackers",
+   "published": "2026-12-02",
+   "duration_s": 70,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [],
+    "location_desc": "A gold Pegassi vehicle is found inside a garage in Vice City.",
+    "map_position": "Vice City, north-east island",
+    "how_to_get": "Open the garage door, enter the garage, and clone key or smash window to get inside the vehicle.",
+    "location_ko": "Vice City의 한 차고 안에서 금색 Pegassi 차량을 찾을 수 있습니다.",
+    "how_to_get_ko": "차고 문을 열고 차고 안으로 들어가서 키를 복제하거나 창문을 부수고 차량에 탑승하세요.",
+    "evidence": "In-game footage shows opening a garage door at 0:10 to reveal a gold Pegassi, and the pause map at 1:08 marks the location in Vice City.",
+    "confidence": 0.95,
+    "map_scene_s": 108
+   },
+   "usage": {
+    "promptTokenCount": 6484,
+    "candidatesTokenCount": 266,
+    "totalTokenCount": 6750,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6368
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름)",
+   "pins": [
+    {
+     "id": "standout-vehicle-140",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Pegassi Lustrous Toros",
+  "video": {
+   "id": "5JhTlwzc0tE",
+   "title": "GTA 6 - Pegassi Lustrous Toros Car Location (Standout Car)",
+   "channel": "Gamer Guru",
+   "published": "2026-11-23",
+   "duration_s": 80,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Lustrous Toros"
+    ],
+    "shows_map": true,
+    "area": "Vespucci Island",
+    "landmarks": [],
+    "location_desc": "The Pegassi Lustrous Toros is located inside a residential garage on Vespucci Island.",
+    "map_position": "east coast, middle, Vice Beach area",
+    "how_to_get": "Requires the Key Cloner at 1:00 PM",
+    "location_ko": "Pegassi Lustrous Toros는 Vespucci Island의 주거용 차고 안에 있습니다.",
+    "how_to_get_ko": "오후 1시(1:00 PM)에 Key Cloner가 필요합니다.",
+    "evidence": "Map shown at 0:11 with destination marker on Vespucci Island, vehicle and title card shown at 0:19 with text 'Pegassi Lustrous Toros Requires the Key Cloner Time: 1:00 PM'.",
+    "confidence": 1,
+    "map_scene_s": 11
+   },
+   "usage": {
+    "promptTokenCount": 7398,
+    "candidatesTokenCount": 275,
+    "totalTokenCount": 7673,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7282
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "standout-vehicle-140"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: vespucci→Criminals: Vespucci Mansion 12",
+   "pins": [
+    {
+     "id": "standout-vehicle-140",
+     "score": 3,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: vespucci→Criminals: Vespucci Mansion 12"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Emperor Sultan",
+  "video": {
+   "id": "SBRrLsJJdbk",
+   "title": "GTA 6 – Emperor Sultan Location 🚗 | Vehicle Location Guide #GTA6",
+   "channel": "Dan The Delight",
+   "published": "2026-11-24",
+   "duration_s": 60,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Emperor Sultan"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Bastion St"
+    ],
+    "location_desc": "An Emperor Sultan is parked in a driveway on Bastion St in Port Gellhorn.",
+    "map_position": "west coast, middle",
+    "how_to_get": "",
+    "location_ko": "Port Gellhorn의 Bastion St에 있는 주차장에 Emperor Sultan이 주차되어 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "In-game map showing the location marked with a waypoint and Bastion St visible at 00:43.",
+    "confidence": 1,
+    "map_scene_s": 44
+   },
+   "usage": {
+    "promptTokenCount": 5578,
+    "candidatesTokenCount": 213,
+    "totalTokenCount": 5791,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5462
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "standout-vehicle-200"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Port Gellhorn 추정); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "standout-vehicle-200",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Port Gellhorn 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-074",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Emperor Sultan",
+  "video": {
+   "id": "UZx_bD6pL2A",
+   "title": "GTA 6 How to Find Emperor Sultan Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "published": "2026-11-30",
+   "duration_s": 68,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Emperor Sultan"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Leonida Straits"
+    ],
+    "location_desc": "An Emperor Sultan is parked on a trailer in Port Gellhorn near the Leonida Straits.",
+    "map_position": "north-west, near Port Gellhorn",
+    "how_to_get": "If its not there, Save and Load until it shows up",
+    "location_ko": "Port Gellhorn의 Leonida Straits 인근 트레일러 위에 Emperor Sultan이 주차되어 있습니다.",
+    "how_to_get_ko": "거기에 없다면, 나타날 때까지 게임을 저장하고 불러오기를 반복하세요.",
+    "evidence": "Map shown at 00:09 with a marker near Port Gellhorn; on-screen text says 'IMPORTANT - If Its Not There, Save and Load until it shows up' from 00:00 onwards.",
+    "confidence": 0.95,
+    "map_scene_s": 9
+   },
+   "usage": {
+    "promptTokenCount": 6223,
+    "candidatesTokenCount": 275,
+    "totalTokenCount": 6498,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6107
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "standout-vehicle-200"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Port Gellhorn 추정); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "standout-vehicle-200",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Port Gellhorn 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-074",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Vitello",
+  "video": {
+   "id": "X35luUWomA8",
+   "title": "Gta 6 - Steal a  Pegassi vitello (Location) | randy's wishlist",
+   "channel": "GuidingLight",
+   "published": "2026-11-23",
+   "duration_s": 71,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Vitello"
+    ],
+    "shows_map": true,
+    "area": "Vice Beach",
+    "landmarks": [
+     "Pay 'N' Spray - Ocean Beach"
+    ],
+    "location_desc": "The Pegassi Vitello spawns parked outside in the parking lot/lobby area of a hotel located in Vice Beach.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Unlock the clone key option, go to the hotel parking lot in Vice Beach, clone the key of the Pegassi Vitello, and drive it to Randy's garage.",
+    "location_ko": "Pegassi Vitello는 Vice Beach에 위치한 호텔의 주차장/로비 외부 공간에 주차되어 있습니다.",
+    "how_to_get_ko": "클론 키 옵션을 해제한 뒤 Vice Beach의 호텔 주차장으로 가서 Pegassi Vitello의 키를 복제하고 랜디의 차고로 운전해 가져갑니다.",
+    "evidence": "On-screen map shows the destination marked near Vice Beach at 0:22 and 0:36, and narration explains finding the car for Randy's wishlist.",
+    "confidence": 1,
+    "map_scene_s": 22
+   },
+   "usage": {
+    "promptTokenCount": 6574,
+    "candidatesTokenCount": 319,
+    "totalTokenCount": 6893,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6458
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "standout-vehicle-248",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-spawn-110",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "standout-vehicle-137",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Pay 'N' Spray - Ocean Beach, spray ocean, ocean beach"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-038",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Pay 'N' Spray - Ocean Beach, spray ocean, ocean beach"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-104",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Pay 'N' Spray - Ocean Beach, spray ocean, ocean beach"
+     ]
+    },
+    {
+     "id": "vehicle-request-006",
+     "score": -4,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Pay 'N' Spray - Ocean Beach, spray ocean, ocean beach",
+      "영상 지역(vice beach)이 핀 지역(Waning Sands)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Vitello",
+  "video": {
+   "id": "_l5_2UEKF0E",
+   "title": "Gta 6 - How to steal the PEGASSI VITELLO (PEGASSI VITELLO Location) | Randy's wishlist",
+   "channel": "GuidingLight",
+   "published": "2026-11-22",
+   "duration_s": 129,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Vitello"
+    ],
+    "shows_map": true,
+    "area": "Waning Sands",
+    "landmarks": [
+     "Flamingo Pkwy"
+    ],
+    "location_desc": "The Pegassi Vitello is located in a villa in Waning Sands, across from the dock.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Steal the Pegassi Vitello from the villa in Waning Sands and take this vehicle to Randy.",
+    "location_ko": "Pegassi Vitello는 Waning Sands의 빌라 내, 부두 맞은편에 위치해 있습니다.",
+    "how_to_get_ko": "Waning Sands 빌라에서 Pegassi Vitello를 훔쳐서 랜디에게 가져가세요.",
+    "evidence": "00:03 mission prompt on-screen 'Steal the Pegassi Vitello from the villa in Waning Sands', 00:14 map view, 02:04 map view",
+    "confidence": 1,
+    "map_scene_s": 15
+   },
+   "usage": {
+    "promptTokenCount": 11771,
+    "candidatesTokenCount": 285,
+    "totalTokenCount": 12056,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 11655
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-006"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Flamingo Pkwy→Under the Bridge: Flamingo Parkway North 18; 지역 일치(Waning Sands)",
+   "pins": [
+    {
+     "id": "vehicle-request-006",
+     "score": 4,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Flamingo Pkwy→Under the Bridge: Flamingo Parkway North 18",
+      "지역 일치(Waning Sands)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-137",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-038",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy"
+     ]
+    },
+    {
+     "id": "standout-vehicle-248",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-104",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-110",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Declasse Endurance Mamba GT",
+  "video": {
+   "id": "MuvwrTAZ3GE",
+   "title": "How to FIND the Endurance Mamba GT in GTA6! (Exact Location)",
+   "channel": "Chill Will Arcade",
+   "published": "2026-12-02",
+   "duration_s": 7,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Declasse Endurance Mamba GT"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [],
+    "location_desc": "The Declasse Endurance Mamba GT is located near a park area and a stadium in Vice City.",
+    "map_position": "north-west, near stadium",
+    "how_to_get": "",
+    "location_ko": "Declasse Endurance Mamba GT는 Vice City의 공원 구역과 경기장 근처에 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "On-screen text shows 'SPORTS CAR LOCATIONS' and 'DECLASSE ENDURANCE MAMBA GT', and the minimap at 00:00 displays a car icon near a stadium and park.",
+    "confidence": 0.9,
+    "map_scene_s": 0
+   },
+   "usage": {
+    "promptTokenCount": 747,
+    "candidatesTokenCount": 230,
+    "totalTokenCount": 977,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 631
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "standout-vehicle-261",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Declasse Vamos",
+  "video": {
+   "id": "4Tb8ffokDjU",
+   "title": "How To STEAL DECLASSE VAMOS FOR MOSES In GTA 6! (Full Guide)",
+   "channel": "NoobBlox",
+   "published": "2026-11-20",
+   "duration_s": 165,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Declasse Vamos"
+    ],
+    "shows_map": true,
+    "area": "Grayson",
+    "landmarks": [
+     "Rockledge Rd",
+     "San Malo Bay"
+    ],
+    "location_desc": "The vehicle is located inside a locked garage in Grayson, near San Malo Bay, accessible by entering code 2727.",
+    "map_position": "north-west area",
+    "how_to_get": "Input code 2727 into the keypad outside the wooden garage door to open it and access the Declasse Vamos inside.",
+    "location_ko": "차량은 Grayson 지역 San Malo Bay 근처의 잠겨 있는 차고 안에 있으며, 2727 코드를 입력하여 들어갈 수 있습니다.",
+    "how_to_get_ko": "목재 차고 문 바깥쪽에 있는 키패드에 2727 코드를 입력하여 문을 열고 안에 있는 Declasse Vamos를 획득할 수 있습니다.",
+    "evidence": "Map shown from 00:04 to 00:09 with a marker in Grayson near San Malo Bay and Rockledge Rd; keypad code 2727 shown at 01:48.",
+    "confidence": 0.99,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 15052,
+    "candidatesTokenCount": 332,
+    "totalTokenCount": 15384,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14936
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-001"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Grayson→Grayson Rail Tunnel Stunt Jump 2, Rockledge Rd→The Ghost of Rockledge Rd 11",
+   "pins": [
+    {
+     "id": "vehicle-request-001",
+     "score": 7,
+     "specific": 2,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Grayson→Grayson Rail Tunnel Stunt Jump 2, Rockledge Rd→The Ghost of Rockledge Rd 11"
+     ]
+    },
+    {
+     "id": "standout-vehicle-001",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-spawn-050",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Grayson, Rockledge Rd, rockledge"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-052",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Grayson, Rockledge Rd, rockledge"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Declasse Vamos",
+  "video": {
+   "id": "rjAl9QALLYM",
+   "title": "GTA 6 – DECLASSE 74 VAMOS LOCATION! 🚗 How to Find This Supercar!",
+   "channel": "Dragonsubmann",
+   "published": "2026-11-25",
+   "duration_s": 80,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Declasse"
+    ],
+    "shows_map": true,
+    "area": "Capri",
+    "landmarks": [
+     "Clovis Way",
+     "Ocean Peak"
+    ],
+    "location_desc": "In a residential garage in the Capri area near Clovis Way.",
+    "map_position": "west coast, northern area",
+    "how_to_get": "Open the garage door and steal the car from inside.",
+    "location_ko": "Capri 지역의 Clovis Way 근처 주택 차고 안",
+    "how_to_get_ko": "차고 문을 열고 안에 있는 차량을 훔칩니다.",
+    "evidence": "On-screen map shows the cursor at Capri and the player opening a garage to get a Declasse vehicle from 0:13 to 0:49.",
+    "confidence": 0.95,
+    "map_scene_s": 35
+   },
+   "usage": {
+    "promptTokenCount": 7309,
+    "candidatesTokenCount": 246,
+    "totalTokenCount": 7555,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7193
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름); 지역 일치(Capri 추정)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-050",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Capri 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-052",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Capri 추정)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-001",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-request-001",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Pegassi Tempesta",
+  "video": {
+   "id": "R4mmjSkN6zQ",
+   "title": "Pegassi Tempesta Location for Randy GTA 6 (Where to Find + How to Steal)",
+   "channel": "VCNN",
+   "published": "2026-11-29",
+   "duration_s": 51,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Tempesta"
+    ],
+    "shows_map": true,
+    "area": "Lummox County",
+    "landmarks": [
+     "Tallaloko Resort",
+     "Angler's Retreat",
+     "Leonida Auto World"
+    ],
+    "location_desc": "The Pegassi Tempesta for Randy is parked in the driveway of a cabin at Angler's Retreat in the Tallaloko Resort area of Lummox County.",
+    "map_position": "north-west, upper left of the map",
+    "how_to_get": "Open your map, set a waypoint at the Tallaloko Resort in Lummox County, sneak through the water under the stone bridge to bypass the front gate, follow the road past the cabins to the Angler's Retreat sign, use a key cloner to bypass the alarm and advanced tracker, clone the key, and drive the vehicle away.",
+    "location_ko": "Randy를 위한 Pegassi Tempesta는 Lummox County의 Tallaloko Resort 내 Angler's Retreat 캐빈 차도에 주차되어 있습니다.",
+    "how_to_get_ko": "지도를 열고 Lummox County의 Tallaloko Resort에 웨이포인트를 설정한 뒤, 정문 대신 돌다리 아래 물속을 통해 잠입하고, Angler's Retreat 표지판을 지나 캐빈을 따라가면 나오는 드라이브웨이에서 키 클로너를 사용해 차량을 훔칠 수 있습니다.",
+    "evidence": "00:01 narration says 'The Tempesta for Randy is parked at the Tallaloko Resort in Lummox County', 00:07 map shows the location in Tallaloko Resort, 00:23 shows the Angler's Retreat sign and driveway where the car is parked.",
+    "confidence": 0.99,
+    "map_scene_s": 8
+   },
+   "usage": {
+    "promptTokenCount": 4754,
+    "candidatesTokenCount": 449,
+    "totalTokenCount": 5203,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4638
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-002"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Angler's Retreat→Safe - Angler's Retreat 0",
+   "pins": [
+    {
+     "id": "vehicle-request-002",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Angler's Retreat→Safe - Angler's Retreat 0"
+     ]
+    },
+    {
+     "id": "standout-vehicle-089",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-007",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-018",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-024",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-039",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    },
+    {
+     "id": "standout-vehicle-245",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Angler's Retreat, angler s, s retreat"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Tempesta",
+  "video": {
+   "id": "ATfzL23LiTE",
+   "title": "HOW TO FIND PEGASSI TEMPESTA in GTA 6 (ALL SPAWN LOCATIONS)",
+   "channel": "SimDEX",
+   "published": "2026-11-22",
+   "duration_s": 90,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Tempesta"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Rialto Islands",
+     "Stockyard"
+    ],
+    "location_desc": "The Pegassi Tempesta can be found parked in driveways outside luxury properties on the Rialto Islands or at the Status Auto Imports car dealership in Stockyard.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Search the driveways of luxury homes on the Rialto Islands or check the Status Auto Imports dealership in Stockyard.",
+    "location_ko": "Pegassi Tempesta는 Rialto Islands의 고급 주택가 차고나 Stockyard의 Status Auto Imports 자동차 대리점 외부에서 찾을 수 있습니다.",
+    "how_to_get_ko": "Rialto Islands의 고급 주택가 차고를 뒤지거나 Stockyard의 Status Auto Imports 대리점을 확인하세요.",
+    "evidence": "Map shown at 0:27 and narration from 0:23 to 0:47 about Rialto Islands and Stockyard.",
+    "confidence": 0.95,
+    "map_scene_s": 27
+   },
+   "usage": {
+    "promptTokenCount": 8227,
+    "candidatesTokenCount": 305,
+    "totalTokenCount": 8532,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 8111
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-018"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Stockyard→Stockyard Walls 1; 지역 일치(Vice City 추정)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-018",
+     "score": 5,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Stockyard→Stockyard Walls 1",
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-024",
+     "score": 5,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Stockyard→Stockyard Speedshop 10",
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-007",
+     "score": 4,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Stockyard→Yellow Loot Box: Stockyard #5 14",
+      "지역 일치(Vice City)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-245",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-request-002",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Stockyard"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-039",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Stockyard"
+     ]
+    },
+    {
+     "id": "standout-vehicle-089",
+     "score": -4,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Stockyard",
+      "영상 지역(vice city)이 핀 지역(Vice Beach)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Karin Futo",
+  "video": {
+   "id": "bRkcMuXasZg",
+   "title": "GTA 6 - Karin Futo Location - Steal Car for Moses",
+   "channel": "Trophy Tom",
+   "published": "2026-11-19",
+   "duration_s": 129,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Karin Futo"
+    ],
+    "shows_map": true,
+    "area": "Draper Island",
+    "landmarks": [
+     "Draper Island Docks"
+    ],
+    "location_desc": "The Karin Futo is stored in a lockup inside the Draper Island Docks at Draper Island.",
+    "map_position": "west, middle",
+    "how_to_get": "Sneak into the security area at Draper Island Docks, climb over the wall, enter the building, take out the guard inside, and steal the car.",
+    "location_ko": "Karin Futo는 Draper Island의 Draper Island Docks 내 보관소에 있습니다.",
+    "how_to_get_ko": "Draper Island Docks의 보안 구역에 잠입하여 담을 넘고 건물로 들어가 안의 경비를 제압한 뒤 차량을 훔칩니다.",
+    "evidence": "In-game map and text at 00:08 showing 'Karin Futo' stored in a lockup in the Draper Island Docks, and gameplay showing how to reach and steal it.",
+    "confidence": 0.99,
+    "map_scene_s": 2
+   },
+   "usage": {
+    "promptTokenCount": 11768,
+    "candidatesTokenCount": 302,
+    "totalTokenCount": 12070,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 11652
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-003"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: draper→NOOSE Draper Island 4",
+   "pins": [
+    {
+     "id": "vehicle-request-003",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: draper→NOOSE Draper Island 4"
+     ]
+    },
+    {
+     "id": "standout-vehicle-092",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Draper Island, draper, draper island"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Karin Futo",
+  "video": {
+   "id": "XEtNXlv0TAs",
+   "title": "GTA 6 Karin Futo Location | Where to Find & Steal the Futo for Moses | PS5 Pro 4K",
+   "channel": "ZeeRAJ Gaming ",
+   "published": "2026-11-29",
+   "duration_s": 172,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Karim Futo"
+    ],
+    "shows_map": false,
+    "area": "Draper Island",
+    "landmarks": [
+     "Lando-Corp",
+     "Jetsam",
+     "Navitrak",
+     "Leonida Customs"
+    ],
+    "location_desc": "The Karin Futo is located inside a warehouse on Draper Island.",
+    "map_position": "",
+    "how_to_get": "Open the warehouse shutter door at 01:37, enter the building, and steal the red Karin Futo.",
+    "location_ko": "Karin Futo는 Draper Island의 한 창고 안에 위치해 있습니다.",
+    "how_to_get_ko": "01:37에 창고 셔터 문을 열고 건물 안으로 들어가 빨간색 Karin Futo를 훔칩니다.",
+    "evidence": "On-screen text shows 'Moses' Karin Futo Location!' and map shows 'Draper Island' at 02:18, and the vehicle is inside the warehouse from 01:40 onwards.",
+    "confidence": 0.95,
+    "map_scene_s": null
+   },
+   "usage": {
+    "promptTokenCount": 15763,
+    "candidatesTokenCount": 298,
+    "totalTokenCount": 16061,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 15647
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-003"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: draper→NOOSE Draper Island 4",
+   "pins": [
+    {
+     "id": "vehicle-request-003",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: draper→NOOSE Draper Island 4"
+     ]
+    },
+    {
+     "id": "standout-vehicle-092",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Draper Island, draper, Navitrak"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Canis Crawler",
+  "video": {
+   "id": "kLTJOxmjeAA",
+   "title": "GTA 6 Steal the Crawler for Moses Guide / Walkthrough, How to Get 82' Canis Crawler",
+   "channel": "Kibbles Gaming",
+   "published": "2026-11-23",
+   "duration_s": 164,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Canis Crawler"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Trader's Union building",
+     "Watkins Auto Parts"
+    ],
+    "location_desc": "The '82 Canis Crawler is parked by the old Trader's Union building in Port Gellhorn.",
+    "map_position": "north-west, Port Gellhorn",
+    "how_to_get": "Steal the '82 Canis Crawler from clients who didn't pay and deliver it to Moses at Watkins Auto Parts.",
+    "location_ko": "'82 Canis Crawler는 Port Gellhorn의 오래된 Trader's Union 건물 근처에 주차되어 있습니다.",
+    "how_to_get_ko": "돈을 지불하지 않은 클라이언트로부터 '82 Canis Crawler를 훔쳐 Watkins Auto Parts에 있는 Moses에게 전달하세요.",
+    "evidence": "In-game map and narration at 00:02 showing the location and mission 'STEAL THE CRAWLER FOR MOSES'.",
+    "confidence": 0.95,
+    "map_scene_s": 8
+   },
+   "usage": {
+    "promptTokenCount": 14958,
+    "candidatesTokenCount": 297,
+    "totalTokenCount": 15255,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14842
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-004"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Port Gellhorn); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "vehicle-request-004",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Port Gellhorn)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-006",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Canis Crawler",
+  "video": {
+   "id": "0OHtp5pB-MM",
+   "title": "Canis '82 Crawler Location - GTA 6 (no spoilers) | 4k 60fps",
+   "channel": "PikaStu",
+   "published": "2026-11-21",
+   "duration_s": 117,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Canis Crawler"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Avery Pawn"
+    ],
+    "location_desc": "The '82 Canis Crawler for Moses's mission is located in a fenced yard with a water tower in Port Gellhorn.",
+    "map_position": "west coast, upper middle",
+    "how_to_get": "Steal and deliver the '82 Canis Crawler to Moses by sneaking into the yard and using a Slim Jim to open the vehicle.",
+    "location_ko": "모세의 미션을 위한 '82 Canis Crawler는 Port Gellhorn의 급수탑이 있는 울타리가 쳐진 마당에 있습니다.",
+    "how_to_get_ko": "마당에 몰래 들어가 Slim Jim을 사용하여 차량 문을 열고 '82 Canis Crawler를 훔쳐 모세에게 전달하세요.",
+    "evidence": "On-screen map and text at 0:03-0:08 show 'DAILY DRIVER: Steal and deliver the '82 Canis Crawler to Moses', and gameplay shows obtaining the vehicle from 0:38 to 1:55.",
+    "confidence": 0.95,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 10767,
+    "candidatesTokenCount": 328,
+    "totalTokenCount": 11095,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 10651
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-004"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Avery Pawn→Safe (Avery Pawn) 20; 지역 일치(Port Gellhorn)",
+   "pins": [
+    {
+     "id": "vehicle-request-004",
+     "score": 4,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Avery Pawn→Safe (Avery Pawn) 20",
+      "지역 일치(Port Gellhorn)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-006",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Avery Pawn"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Western Nightblade",
+  "video": {
+   "id": "vVhbjTGm-bI",
+   "title": "gta 6 - How to steal western nightblade (Western night blade location) | STEAL VEHICLES FOR MOSES",
+   "channel": "GuidingLight",
+   "published": "2026-11-22",
+   "duration_s": 161,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Western Nightblade"
+    ],
+    "shows_map": true,
+    "area": "Ambrosia",
+    "landmarks": [
+     "Irons Building Supply"
+    ],
+    "location_desc": "The Western Nightblade motorcycle is located inside the Irons Building Supply warehouse in Ambrosia.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Enter Irons Building Supply warehouse in Ambrosia, clear out enemies, and steal the Western Nightblade motorcycle.",
+    "location_ko": "Western Nightblade 오토바이는 Ambrosia에 있는 Irons Building Supply 창고 안에 있습니다.",
+    "how_to_get_ko": "Ambrosia의 Irons Building Supply 창고로 들어가 적들을 소탕한 뒤 Western Nightblade 오토바이를 훔치세요.",
+    "evidence": "On-screen map text and narration at 00:07 show 'WESTERN NIGHTBLADE' and 'The Final Chapter motorcycle club has a Western Nightblade in Ambrosia'.",
+    "confidence": 1,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 14767,
+    "candidatesTokenCount": 277,
+    "totalTokenCount": 15044,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14651
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-005"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Irons Building Supply→Safe - Irons Building Supply 0; 지역 일치(Ambrosia)",
+   "pins": [
+    {
+     "id": "vehicle-request-005",
+     "score": 5,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Irons Building Supply→Safe - Irons Building Supply 0",
+      "지역 일치(Ambrosia)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Western Nightblade",
+  "video": {
+   "id": "Q8rOixBA_ek",
+   "title": "Getting the Western Nightblade for Moses is as easy as it gets #gta #gta6 #gtavi #gta5 #gtaonline",
+   "channel": "chippiesssss",
+   "published": "2026-11-25",
+   "duration_s": 63,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Western Nightblade"
+    ],
+    "shows_map": true,
+    "area": "Ambrosia",
+    "landmarks": [],
+    "location_desc": "The Western Nightblade is located inside a warehouse in Ambrosia.",
+    "map_position": "",
+    "how_to_get": "Go to the warehouse in Ambrosia, climb onto the green container to jump over the fence, wait for the guard to move, open the gate, enter the warehouse, deal with the guards, and find the Western Nightblade in the far corner.",
+    "location_ko": "Western Nightblade는 Ambrosia에 있는 창고 내부에 있습니다.",
+    "how_to_get_ko": "Ambrosia의 창고로 가서 초록색 컨테이너를 타고 울타리를 넘어간 뒤 경비원이 이동하기를 기다리고 문을 열고 창고 안으로 들어가 경비원들을 처리한 후 구석에서 Western Nightblade를 찾으세요.",
+    "evidence": "On-screen map and text at 00:06 showing Ambrosia and Western Nightblade, and narration describing how to enter the warehouse.",
+    "confidence": 0.95,
+    "map_scene_s": 6
+   },
+   "usage": {
+    "promptTokenCount": 5849,
+    "candidatesTokenCount": 301,
+    "totalTokenCount": 6150,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5733
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-005"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Ambrosia); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "vehicle-request-005",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Ambrosia)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Declasse Yosemite 1500",
+  "video": {
+   "id": "v6pQFWwjh7c",
+   "title": "gta 6 - how to DECLASSE YOSEMITE 1500 | there a Yosemite 1500 on bastion st",
+   "channel": "GuidingLight",
+   "published": "2026-11-19",
+   "duration_s": 113,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Declasse Yosemite 1500"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Bastion St",
+     "Watkins Auto Parts"
+    ],
+    "location_desc": "The Declasse Yosemite 1500 is located on Bastion St in Port Gellhorn.",
+    "map_position": "north-west area of Port Gellhorn, near Draper Bay",
+    "how_to_get": "Open phone to check the message from Moses with the vehicle picture, search the area on Bastion St, hook up the truck with a tow truck and deliver it to Moses at Watkins Auto Parts.",
+    "location_ko": "Declasse Yosemite 1500은 Port Gellhorn의 Bastion St에 있습니다.",
+    "how_to_get_ko": "휴대폰을 열어 차량 사진이 있는 Moses의 메시지를 확인하고 Bastion St 주변을 수색한 뒤, 견인차로 트럭을 연결해 Watkins Auto Parts의 Moses에게 전달합니다.",
+    "evidence": "On-screen map and text 'DECLASSE YOSEMITE 1500 There's a Yosemite 1500 on Bastion St.' shown at 00:05 and narration explaining how to steal vehicles for Moses.",
+    "confidence": 1,
+    "map_scene_s": 5
+   },
+   "usage": {
+    "promptTokenCount": 10323,
+    "candidatesTokenCount": 346,
+    "totalTokenCount": 10669,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 10207
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-007"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Port Gellhorn); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "vehicle-request-007",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Port Gellhorn)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Declasse Yosemite 1500",
+  "video": {
+   "id": "pbBBuTfavBM",
+   "title": "GTA 6 – Declasse Yosemite 1500 Location 🛻 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "published": "2026-12-03",
+   "duration_s": 63,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Declasse Yosemite 1500",
+     "Vapid Caracara 4X4",
+     "Bravado Sojourn",
+     "Übermacht Apoc",
+     "Greta"
+    ],
+    "shows_map": true,
+    "area": "Key Lento",
+    "landmarks": [
+     "Dolphin Dr",
+     "The Keys Marina"
+    ],
+    "location_desc": "Vehicles are parked near Dolphin Dr and The Keys Marina in Key Lento.",
+    "map_position": "south-west keys",
+    "how_to_get": "",
+    "location_ko": "차량들은 Key Lento의 Dolphin Dr와 The Keys Marina 근처에 주차되어 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "On-screen text shows vehicle details like Declasse Yosemite 1500 at 00:00, and the in-game map at 00:16 shows the location marked as destination near Dolphin Dr.",
+    "confidence": 0.95,
+    "map_scene_s": 27
+   },
+   "usage": {
+    "promptTokenCount": 5845,
+    "candidatesTokenCount": 285,
+    "totalTokenCount": 6130,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5729
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지역(key lento)이 핀 지역(Port Gellhorn)과 다름",
+   "pins": [
+    {
+     "id": "vehicle-request-007",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "영상 지역(key lento)이 핀 지역(Port Gellhorn)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Ascot Paragon",
+  "video": {
+   "id": "pUVLTec-FvE",
+   "title": "Ascot Paragon Location Randy's Wish List GTA 6",
+   "channel": "Jumpycode",
+   "published": "2026-11-24",
+   "duration_s": 51,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Ascot Queen Bee Paragon"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Flamingo Pkwy"
+    ],
+    "location_desc": "The vehicle is located in the driveway of a residential mansion near Flamingo Pkwy.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Go to the mansion location and steal the car from the driveway.",
+    "location_ko": "차량은 Flamingo Pkwy 근처 주택가 저택의 차도에 위치해 있습니다.",
+    "how_to_get_ko": "해당 저택 위치로 가서 차도에 있는 차량을 훔치면 됩니다.",
+    "evidence": "On-screen text 'ASCOT PARAGON ALWAYS SPAWNS AT THIS LOCATION' and map shown at 00:00 to 00:08.",
+    "confidence": 1,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 4674,
+    "candidatesTokenCount": 260,
+    "totalTokenCount": 4934,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4558
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-137"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Flamingo Pkwy→Under the Bridge: Flamingo Parkway North 9",
+   "pins": [
+    {
+     "id": "vehicle-spawn-137",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Flamingo Pkwy→Under the Bridge: Flamingo Parkway North 9"
+     ]
+    },
+    {
+     "id": "vehicle-request-008",
+     "score": -4,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Flamingo Pkwy",
+      "영상 지역(vice city)이 핀 지역(Ambrosia)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Ascot Paragon",
+  "video": {
+   "id": "aHNzuK0grWI",
+   "title": "FREE Ascot Paragon location in GTA 6 💰 (Starfish Island)",
+   "channel": "M K B",
+   "published": "2026-11-25",
+   "duration_s": 17,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Ascot Paragon"
+    ],
+    "shows_map": true,
+    "area": "Starfish Island",
+    "landmarks": [
+     "garage on the east tip"
+    ],
+    "location_desc": "The Ascot Paragon is parked inside a garage on the east tip of Starfish Island.",
+    "map_position": "middle",
+    "how_to_get": "You'll need the key cloner for this one.",
+    "location_ko": "Ascot Paragon은 Starfish Island 동쪽 끝에 있는 차고 안에 주차되어 있습니다.",
+    "how_to_get_ko": "이 차량을 얻으려면 키 클로너가 필요합니다.",
+    "evidence": "On-screen text and map at 00:06-00:10 show Starfish Island and a garage on the east tip.",
+    "confidence": 1,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 1578,
+    "candidatesTokenCount": 244,
+    "totalTokenCount": 1822,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 1462
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: Starfish Island, starfish",
+   "pins": [
+    {
+     "id": "vehicle-request-008",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Starfish Island, starfish"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-137",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Starfish Island, starfish"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Annis Hellion",
+  "video": {
+   "id": "ySFiJrlv4yM",
+   "title": "GTA 6 – Annis '95 Hellion Location 🚗 | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "published": "2026-12-03",
+   "duration_s": 53,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Annis '95 Hellion"
+    ],
+    "shows_map": true,
+    "area": "Key Lento",
+    "landmarks": [
+     "Peach Palm Dr"
+    ],
+    "location_desc": "The Annis '95 Hellion is parked in a residential driveway along Peach Palm Dr in Key Lento.",
+    "map_position": "south, Key Lento",
+    "how_to_get": "",
+    "location_ko": "Annis '95 Hellion은 Key Lento의 Peach Palm Dr를 따라 주거용 주차장에 주차되어 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "On-screen text shows Annis '95 Hellion at 00:00, and the pause map displays the location on Peach Palm Dr in Key Lento at 00:10.",
+    "confidence": 1,
+    "map_scene_s": 10
+   },
+   "usage": {
+    "promptTokenCount": 4943,
+    "candidatesTokenCount": 249,
+    "totalTokenCount": 5192,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4827
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "standout-vehicle-008",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-request-009",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "영상 지역(key lento)이 핀 지역(Port Gellhorn)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Annis Hellion",
+  "video": {
+   "id": "61kxK4_eWPs",
+   "title": "GTA 6 - Annis Hellion Location (Steal Vehicle for Moses)",
+   "channel": "Trophy Tom",
+   "published": "2026-11-20",
+   "duration_s": 58,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Annis Hellion"
+    ],
+    "shows_map": true,
+    "area": "Kelly County",
+    "landmarks": [],
+    "location_desc": "The vehicle is parked in front of a residential house with a white porch in Kelly County.",
+    "map_position": "north-west, upper-middle area of the map",
+    "how_to_get": "Steal and deliver the vehicle to Moses to complete the job.",
+    "location_ko": "차량은 Kelly County에 있는 흰색 현관이 있는 주택 앞마당에 주차되어 있습니다.",
+    "how_to_get_ko": "차량을 훔쳐서 Moses에게 전달하여 임무를 완료하세요.",
+    "evidence": "On-screen map and mission prompt at 00:02 showing 'Steal Vehicles for Moses' and 'Annis Hellion', and gameplay showing character stealing the vehicle at 00:29.",
+    "confidence": 0.95,
+    "map_scene_s": 2
+   },
+   "usage": {
+    "promptTokenCount": 5310,
+    "candidatesTokenCount": 264,
+    "totalTokenCount": 5574,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5194
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "standout-vehicle-008",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-request-009",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "BF Bandito",
+  "video": {
+   "id": "S6qmqOP--Yk",
+   "title": "GTA 6 - BF Bandito Location Guide (Steal Vehicles for Moses)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-28",
+   "duration_s": 87,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "BF Bandito"
+    ],
+    "shows_map": true,
+    "area": "Buckskin Swamp",
+    "landmarks": [
+     "South Leonard County",
+     "South Kelly County"
+    ],
+    "location_desc": "The BF Bandito is located at a bridge and dirt paths in Buckskin Swamp within South Leonard County.",
+    "map_position": "north-central, inside Buckskin Swamp",
+    "how_to_get": "Steal the BF Bandito from a group of guys hanging out and racing at Buckskin Swamp.",
+    "location_ko": "BF Bandito는 South Leonard County 내의 Buckskin Swamp에 있는 다리와 비포장도로에 위치해 있습니다.",
+    "how_to_get_ko": "Buckskin Swamp에서 어울려 놀며 경주하는 무리로부터 BF Bandito를 훔치세요.",
+    "evidence": "Map and gameplay footage at 00:00-00:03 show the BF Bandito mission marker in Buckskin Swamp; 00:15-00:35 shows the player stealing the vehicle on a wooden bridge.",
+    "confidence": 1,
+    "map_scene_s": 0
+   },
+   "usage": {
+    "promptTokenCount": 7955,
+    "candidatesTokenCount": 304,
+    "totalTokenCount": 8259,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7839
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-010"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Buckskin Swamp→Buckskin Swamp Totem 28",
+   "pins": [
+    {
+     "id": "vehicle-request-010",
+     "score": 3,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Buckskin Swamp→Buckskin Swamp Totem 28"
+     ]
+    },
+    {
+     "id": "standout-vehicle-126",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Buckskin Swamp, buckskin"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "BF Bandito",
+  "video": {
+   "id": "Ip_ZVouwj_I",
+   "title": "GTA 6 BF Bandito - EASY STRATEGY to get it! - Steal Vehicle for Moses",
+   "channel": "360GameTV",
+   "published": "2026-11-24",
+   "duration_s": 99,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "BF Bandito"
+    ],
+    "shows_map": true,
+    "area": "Vice-Dale County",
+    "landmarks": [
+     "Buckskin Swamp"
+    ],
+    "location_desc": "The BF Bandito is driving around a race track in Buckskin Swamp, Vice-Dale County.",
+    "map_position": "north-west",
+    "how_to_get": "Steal the BF Bandito from the guys hanging out and racing at Buckskin Swamp and deliver it to Moses.",
+    "location_ko": "BF Bandito는 Vice-Dale County의 Buckskin Swamp 레이스 트랙 주변을 주행하고 있습니다.",
+    "how_to_get_ko": "Buckskin Swamp에서 레이스를 하던 무리로부터 BF Bandito를 훔쳐 모세에게 전달하세요.",
+    "evidence": "On-screen title at 00:01 says 'BF Bandito - Steal Vehicle for Moses', and map at 00:03 shows the mission marker in Buckskin Swamp, Vice-Dale County.",
+    "confidence": 1,
+    "map_scene_s": 8
+   },
+   "usage": {
+    "promptTokenCount": 9040,
+    "candidatesTokenCount": 287,
+    "totalTokenCount": 9327,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 8924
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-010"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Buckskin Swamp→Buckskin Swamp Totem 28",
+   "pins": [
+    {
+     "id": "vehicle-request-010",
+     "score": 3,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Buckskin Swamp→Buckskin Swamp Totem 28"
+     ]
+    },
+    {
+     "id": "standout-vehicle-126",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Buckskin Swamp, buckskin"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Infernus",
+  "video": {
+   "id": "2bjZ_2WLWhw",
+   "title": "GTA 6 - Pegassi Infernus Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-25",
+   "duration_s": 69,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "96 Infernus"
+    ],
+    "shows_map": true,
+    "area": "Capri",
+    "landmarks": [],
+    "location_desc": "The vehicle is parked in the driveway of a modern house in Capri.",
+    "map_position": "west coast, island/key area",
+    "how_to_get": "Walk up to the car and enter it.",
+    "location_ko": "차량은 Capri에 위치한 현대식 주택의 차도에 주차되어 있습니다.",
+    "how_to_get_ko": "차량으로 걸어가 탑승합니다.",
+    "evidence": "Map shown at 00:06 with a marker in Capri; gameplay shows the car in a driveway at 00:50.",
+    "confidence": 0.95,
+    "map_scene_s": 6
+   },
+   "usage": {
+    "promptTokenCount": 6398,
+    "candidatesTokenCount": 228,
+    "totalTokenCount": 6626,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6282
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지역(capri)이 핀 지역(Vice City)과 다름",
+   "pins": [
+    {
+     "id": "vehicle-request-011",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "영상 지역(capri)이 핀 지역(Vice City)과 다름"
+     ]
+    },
+    {
+     "id": "standout-vehicle-102",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "영상 지역(capri)이 핀 지역(Vice City)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Pegassi Infernus",
+  "video": {
+   "id": "THRicyjwypU",
+   "title": "Pegassi Infernus GTA 6 Location",
+   "channel": "Gaming with Griff Griffin",
+   "published": "2026-11-27",
+   "duration_s": 80,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pegassi Infernus"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Crossfront Police Station parking lot"
+    ],
+    "location_desc": "The Pegassi Infernus is located on level 8 of the parking lot at the Crossfront Police Station in Vice City.",
+    "map_position": "Vice City, north-east downtown area",
+    "how_to_get": "Access level 8 of the Crossfront Police Station parking lot, bypass security, and use a key cloner to enter and steal the Pegassi Infernus.",
+    "location_ko": "Pegassi Infernus는 Vice City의 Crossfront Police Station 주차장 8층에 있습니다.",
+    "how_to_get_ko": "Crossfront Police Station 주차장의 8층으로 올라가 보안을 우회한 뒤, 키 클로너를 사용하여 Pegassi Infernus에 탑승해 훔치면 됩니다.",
+    "evidence": "On-screen map shows the marker at 00:01-00:05 with text \"Pegassi Infernus / Kept in police parking / Steal the Pegassi Infernus from the Crossfront Police Station parking lot.\"",
+    "confidence": 1,
+    "map_scene_s": 2
+   },
+   "usage": {
+    "promptTokenCount": 7320,
+    "candidatesTokenCount": 334,
+    "totalTokenCount": 7654,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7204
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Vice City)",
+   "pins": [
+    {
+     "id": "vehicle-request-011",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-102",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Invetero Coquette D10",
+  "video": {
+   "id": "rEymMfnZbLQ",
+   "title": "How To Locate & Steal The Coquette D10 In GTA 6 - Tutorial",
+   "channel": "GuideRealm",
+   "published": "2026-12-02",
+   "duration_s": 99,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Coquette D10",
+     "Invetero Coquette D10"
+    ],
+    "shows_map": true,
+    "area": "Waxman Island",
+    "landmarks": [
+     "Panos Plaza",
+     "Bowsprit St",
+     "Admiral Dr",
+     "Chatfield"
+    ],
+    "location_desc": "The Invetero Coquette D10 is located on Waxman Island in Vice City.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Steal the Invetero Coquette D10 for Randy from the Venezuelans operating on Waxman Island.",
+    "location_ko": "Invetero Coquette D10은 Vice City의 Waxman Island에 있습니다.",
+    "how_to_get_ko": "Waxman Island에서 활동하는 베네수엘라 조직원들로부터 랜드리를 위해 Invetero Coquette D10을 훔치세요.",
+    "evidence": "On-screen map text and narration at 00:23 states \"STEAL THE COQUETTE D10: Randy wants the Invetero Coquette D10 stolen from the Venezuelans operating on Waxman Island.\", and map shown clearly around 00:20.",
+    "confidence": 1,
+    "map_scene_s": 20
+   },
+   "usage": {
+    "promptTokenCount": 9123,
+    "candidatesTokenCount": 340,
+    "totalTokenCount": 9463,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 9007
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-012"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Waxman Island→Pay 'n' Spray - Waxman Island 2, Admiral Dr→Admiral Dr - A 5, Chatfield→Chatfield Storage & Logistics 1; 지역 일치(Vice City)",
+   "pins": [
+    {
+     "id": "vehicle-request-012",
+     "score": 13,
+     "specific": 3,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Waxman Island→Pay 'n' Spray - Waxman Island 2, Admiral Dr→Admiral Dr - A 5, Chatfield→Chatfield Storage & Logistics 1",
+      "지역 일치(Vice City)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-125",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City 추정)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Invetero Coquette D10",
+  "video": {
+   "id": "YNJ63aLXXcQ",
+   "title": "GTA 6 – INVETERO COQUETTE D10 LOCATION! 🚗 How to Find the SECRET Graffiti Car!",
+   "channel": "Dragonsubmann",
+   "published": "2026-12-01",
+   "duration_s": 94,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Coquette D10"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Velo Fino Dr",
+     "Vice Beach",
+     "Catalan Island"
+    ],
+    "location_desc": "Invetero Coquette D10 is parked in a covered parking lot located near Velo Fino Dr in Vice City.",
+    "map_position": "east coast, middle, Vice-Dale County",
+    "how_to_get": "Break in to steal the vehicle from the parking lot.",
+    "location_ko": "Invetero Coquette D10은 Vice City의 Velo Fino Dr 근처에 있는 지붕이 있는 주차장에 주차되어 있습니다.",
+    "how_to_get_ko": "주차장에서 차량을 훔치기 위해 침입하세요.",
+    "evidence": "In-game footage from 00:00 to 01:00 shows the character walking to the Coquette D10 and displaying vehicle details, and the full map is shown at 01:10 with the destination marker placed near Vice Beach.",
+    "confidence": 0.95,
+    "map_scene_s": 110
+   },
+   "usage": {
+    "promptTokenCount": 8662,
+    "candidatesTokenCount": 315,
+    "totalTokenCount": 8977,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 8546
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Vice City)",
+   "pins": [
+    {
+     "id": "vehicle-request-012",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-125",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City 추정)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Granforma Zorrusso",
+  "video": {
+   "id": "ajTwtnZQNOk",
+   "title": "How to Get the Custom Blue Zorrusso in GTA 6 😮",
+   "channel": "HELLOO",
+   "published": "2026-11-23",
+   "duration_s": 27,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Tsunami Zorrusso"
+    ],
+    "shows_map": true,
+    "area": "Vice Dale",
+    "landmarks": [
+     "Peacock Bay",
+     "Peacock Estates"
+    ],
+    "location_desc": "The vehicle is located inside the garage of a house in Peacock Estates near Vice Dale County.",
+    "map_position": "north-east area, near Peacock Bay",
+    "how_to_get": "Head to the house in Peacock Estates, go towards the garage, and break it open to access the vehicle.",
+    "location_ko": "차량은 Vice Dale County 근처 Peacock Estates에 위치한 주택의 차고 안에 있습니다.",
+    "how_to_get_ko": "Peacock Estates의 주택으로 이동하여 차고로 가서 차고 문을 부수고 들어가면 차량을 얻을 수 있습니다.",
+    "evidence": "On-screen map and narration at 00:04-00:06 show Peacock Bay and Peacock Estates near Vice Dale County, and narration from 00:08-00:11 explains how to break open the garage.",
+    "confidence": 0.95,
+    "map_scene_s": 5
+   },
+   "usage": {
+    "promptTokenCount": 2493,
+    "candidatesTokenCount": 307,
+    "totalTokenCount": 2800,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2377
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: Peacock Bay, peacock, Peacock Estates",
+   "pins": [
+    {
+     "id": "vehicle-request-013",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Peacock Bay, peacock, Peacock Estates"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-055",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Peacock Bay, peacock, Peacock Estates"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Granforma Zorrusso",
+  "video": {
+   "id": "0W6zWVpx0mc",
+   "title": "GTA 6 - Steal the Zorrusso for Randy - Full Walkthrough",
+   "channel": "Trophy Tom",
+   "published": "2026-11-23",
+   "duration_s": 135,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Granfarma Zorusso"
+    ],
+    "shows_map": true,
+    "area": "Vice-Dale County",
+    "landmarks": [
+     "Hathaway Apartments in Ocean Beach",
+     "Seaview Blvd",
+     "Catalina Blvd"
+    ],
+    "location_desc": "The Granfarma Zorusso can be found at Hathaway Apartments in Ocean Beach, Vice-Dale County.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Get a call from Randy, enter the parking garage, install the key cloner plugin on your phone, then steal the Granfarma Zorusso on the left side of the garage.",
+    "location_ko": "Granfarma Zorusso는 Vice-Dale County의 Ocean Beach에 있는 Hathaway Apartments에서 찾을 수 있습니다.",
+    "how_to_get_ko": "Randy에게 전화를 받고, 주차장에 들어가 휴대폰에 키 클로너 플러그인을 설치한 후, 주차장 왼쪽에 있는 Granfarma Zorusso를 훔치세요.",
+    "evidence": "On-screen text and map at 00:02 show the location near Hathaway Apartments in Ocean Beach, Vice-Dale County.",
+    "confidence": 1,
+    "map_scene_s": 2
+   },
+   "usage": {
+    "promptTokenCount": 12399,
+    "candidatesTokenCount": 329,
+    "totalTokenCount": 12728,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 12283
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-013"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Ocean Beach→Ocean Beach Refreshments 4, Seaview Blvd→Seaview Blvd 12",
+   "pins": [
+    {
+     "id": "vehicle-request-013",
+     "score": 7,
+     "specific": 2,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Ocean Beach→Ocean Beach Refreshments 4, Seaview Blvd→Seaview Blvd 12"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-055",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Ocean Beach, ocean, Seaview Blvd"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Bravado Banshee",
+  "video": {
+   "id": "yEyw8K459iw",
+   "title": "How To STEAL BRAVADO BANSHEE In GTA 6! (Location & Full Guide)",
+   "channel": "NoobBlox",
+   "published": "2026-11-30",
+   "duration_s": 63,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Bravado Banshee"
+    ],
+    "shows_map": true,
+    "area": "Southside",
+    "landmarks": [
+     "Sunrise Premium Autos",
+     "South Vice Dale County"
+    ],
+    "location_desc": "The Bravado Banshee is located inside the Sunrise Premium Autos showroom in Southside.",
+    "map_position": "middle, east coast area",
+    "how_to_get": "Steal the Bravado Banshee from Sunrise Premium Autos in Southside and deliver it to Randy.",
+    "location_ko": "Bravado Banshee는 Southside에 있는 Sunrise Premium Autos 전시장 안에 있습니다.",
+    "how_to_get_ko": "Southside의 Sunrise Premium Autos에서 Bravado Banshee를 훔쳐 Randy에게 전달하세요.",
+    "evidence": "On-screen text and map at 00:00 show the location in Southside, and the narrator states to steal the Bravado Banshee from Sunrise Premium Autos.",
+    "confidence": 1,
+    "map_scene_s": 0
+   },
+   "usage": {
+    "promptTokenCount": 5769,
+    "candidatesTokenCount": 272,
+    "totalTokenCount": 6041,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5653
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-014"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Southside→RON Stop'N'Snack - Southside 2",
+   "pins": [
+    {
+     "id": "vehicle-request-014",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Southside→RON Stop'N'Snack - Southside 2"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-017",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    },
+    {
+     "id": "standout-vehicle-138",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-076",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Bravado Banshee",
+  "video": {
+   "id": "R8rGD3YIY80",
+   "title": "Bravado Banshee Location for Randy GTA 6 (Where to Find + How to Steal)",
+   "channel": "VCNN",
+   "published": "2026-11-28",
+   "duration_s": 45,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Bravado Banshee"
+    ],
+    "shows_map": true,
+    "area": "Southside",
+    "landmarks": [
+     "Sunrise Autos"
+    ],
+    "location_desc": "The Bravado Banshee is located inside Sunrise Autos in Southside.",
+    "map_position": "west-central, middle",
+    "how_to_get": "Go to Sunrise Autos in Southside, walk in through the front doors, scan the Banshee, clone the key using the key cloner from Chapter 3, smash through the showroom glass to escape, and lose the cops before delivering it to Leonida Auto World.",
+    "location_ko": "Bravado Banshee는 Southside의 Sunrise Autos 내부에 있습니다.",
+    "how_to_get_ko": "Southside의 Sunrise Autos로 가서 정문으로 걸어 들어가 Banshee를 스캔하고 Chapter 3의 키 클로너를 사용해 키를 복제한 뒤 전시장 유리를 깨고 탈출하여 경찰을 따돌린 후 Leonida Auto World에 배달하면 됩니다.",
+    "evidence": "On-screen text and narration from 00:00 to 00:40. Map shown at 00:06-00:10.",
+    "confidence": 1,
+    "map_scene_s": 8
+   },
+   "usage": {
+    "promptTokenCount": 4206,
+    "candidatesTokenCount": 333,
+    "totalTokenCount": 4539,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4090
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-014"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Southside→RON Stop'N'Snack - Southside 2",
+   "pins": [
+    {
+     "id": "vehicle-request-014",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Southside→RON Stop'N'Snack - Southside 2"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-017",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    },
+    {
+     "id": "standout-vehicle-138",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-076",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Southside"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Piccia Furia",
+  "video": {
+   "id": "bDPegna3oT4",
+   "title": "Gta 6 - How to Steal the piccia furia (pica Lofuria location) | from the Mansion in peacock estate",
+   "channel": "GuidingLight",
+   "published": "2026-11-23",
+   "duration_s": 117,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Piccia Furia"
+    ],
+    "shows_map": true,
+    "area": "Vice Dale County",
+    "landmarks": [
+     "Peacock Estates"
+    ],
+    "location_desc": "The Piccia Furia vehicle is located inside a garage of a mansion in Peacock Estates, Vice Dale County.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Steal the Piccia Furia from a mansion in Peacock Estates as part of Randy's Wish List.",
+    "location_ko": "Piccia Furia 차량은 Vice Dale County의 Peacock Estates에 있는 저택의 차고 안에 있습니다.",
+    "how_to_get_ko": "Randy's Wish List 미션의 일환으로 Peacock Estates의 저택에서 Piccia Furia를 훔치세요.",
+    "evidence": "On-screen map and text at 00:00 showing 'Piccia Furia' and 'Steal the Piccia Furia from a mansion in Peacock Estates', narration from 00:02, and garage scene at 01:08.",
+    "confidence": 1,
+    "map_scene_s": 0
+   },
+   "usage": {
+    "promptTokenCount": 10763,
+    "candidatesTokenCount": 301,
+    "totalTokenCount": 11064,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 10647
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-015"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Peacock Estates→Peacock Estate Stunt Jump 9",
+   "pins": [
+    {
+     "id": "vehicle-request-015",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Peacock Estates→Peacock Estate Stunt Jump 9"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-092",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Peacock Estates"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Piccia Furia",
+  "video": {
+   "id": "Bg_JV5Mp8fM",
+   "title": "GTA 6 - Piccia Furia Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-25",
+   "duration_s": 53,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": false,
+    "category": "vehicle",
+    "items": [
+     "Furia"
+    ],
+    "shows_map": true,
+    "area": "Downtown",
+    "landmarks": [
+     "NINE1NINE"
+    ],
+    "location_desc": "The vehicle is parked in the car park outside NINE1NINE in Downtown.",
+    "map_position": "east coast, middle",
+    "how_to_get": "High chance to spawn in car park outside NINE1NINE. If not there, save, then reload save, until it is.",
+    "location_ko": "차량은 Downtown의 NINE1NINE 외부 주차장에 주차되어 있습니다.",
+    "how_to_get_ko": "NINE1NINE 외부 주차장에 스폰될 확률이 높습니다. 없을 경우 저장 후 저장 파일을 불러오기를 반복하세요.",
+    "evidence": "On-screen text at 00:15 says 'HIGH CHANCE TO SPAWN IN CAR PARK OUTSIDE NINE1NINE IF NOT THERE, SAVE, THEN RELOAD SAVE, UNTIL IT IS', map shown at 00:09.",
+    "confidence": 0.95,
+    "map_scene_s": 9
+   },
+   "usage": {
+    "promptTokenCount": 4860,
+    "candidatesTokenCount": 301,
+    "totalTokenCount": 5161,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4744
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "vehicle-request-015",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-spawn-092",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Bravado Gauntlet Hellfire",
+  "video": {
+   "id": "gV4iHdaMbgg",
+   "title": "GTA 6 Bravado Gauntlet Hellfire Location - M7 Junkyard + Free Roam Guide - Randy's Wish List",
+   "channel": "360GameTV",
+   "published": "2026-12-01",
+   "duration_s": 157,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Bravado Gauntlet Hellfire"
+    ],
+    "shows_map": true,
+    "area": "Hamlet",
+    "landmarks": [
+     "junkyard"
+    ],
+    "location_desc": "The Bravado Gauntlet Hellfire can be found at the junkyard in Hamlet.",
+    "map_position": "northern inland, near South Vice-Dale County",
+    "how_to_get": "Steal the Bravado Gauntlet Hellfire from the junkyard in Hamlet after receiving the hint from Randy.",
+    "location_ko": "Bravado Gauntlet Hellfire는 Hamlet의 junkyard에서 찾을 수 있습니다.",
+    "how_to_get_ko": "Randy에게 힌트를 받은 후 Hamlet의 junkyard에서 Bravado Gauntlet Hellfire를 훔치세요.",
+    "evidence": "On-screen text and pause map at 00:03 show Randy's wish list indicating the Bravado Gauntlet Hellfire at the junkyard in Hamlet.",
+    "confidence": 1,
+    "map_scene_s": 3
+   },
+   "usage": {
+    "promptTokenCount": 14317,
+    "candidatesTokenCount": 279,
+    "totalTokenCount": 14596,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 14201
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-request-016"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Hamlet); 지역 수준 연결(이 지역의 유일한 핀)",
+   "pins": [
+    {
+     "id": "vehicle-request-016",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Hamlet)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-118",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-spawn-102",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    },
+    {
+     "id": "vehicle-spawn-140",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Bravado Gauntlet Hellfire",
+  "video": {
+   "id": "XOGPo3XX7sQ",
+   "title": "GTA 6 Bravado Gauntlet Hellfire Location Guide - Pristine Condition Bonus - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "published": "2026-11-29",
+   "duration_s": 177,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Gauntlet Hellfire"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Balsero",
+     "Leonida Auto World"
+    ],
+    "location_desc": "The Gauntlet Hellfire is parked outside the Leonida Auto World building in Balsero.",
+    "map_position": "west-central Vice City area, near Balsero",
+    "how_to_get": "Save and load until the car shows up, then deliver it to the garage.",
+    "location_ko": "Gauntlet Hellfire는 Balsero에 위치한 Leonida Auto World 건물 바깥 주차장에 있습니다.",
+    "how_to_get_ko": "차량이 나타날 때까지 저장과 불러오기를 반복한 후 차고로 전달하세요.",
+    "evidence": "Map shown at 00:58, gameplay showing the car and Leonida Auto World exterior at 02:07-02:16, garage delivery at 02:30-02:43.",
+    "confidence": 1,
+    "map_scene_s": 58
+   },
+   "usage": {
+    "promptTokenCount": 16217,
+    "candidatesTokenCount": 292,
+    "totalTokenCount": 16509,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 16101
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: Balsero, Leonida Auto World, leonida auto",
+   "pins": [
+    {
+     "id": "vehicle-spawn-118",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Balsero, Leonida Auto World, leonida auto"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-102",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Balsero, Leonida Auto World, leonida auto"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-140",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Balsero, Leonida Auto World, leonida auto"
+     ]
+    },
+    {
+     "id": "vehicle-request-016",
+     "score": -4,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Balsero, Leonida Auto World, leonida auto",
+      "영상 지역(vice city)이 핀 지역(Hamlet)과 다름"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Mammatus",
+  "video": {
+   "id": "3BIggvXOMPY",
+   "title": "GTA 6 – Lapwing Pussycat Mammatus Location ✈️ | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "published": "2026-12-03",
+   "duration_s": 73,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Pussycat Mammatus"
+    ],
+    "shows_map": true,
+    "area": "Mariana County",
+    "landmarks": [],
+    "location_desc": "The Pussycat Mammatus airplane is located inside an aircraft hangar at an airstrip in Mariana County.",
+    "map_position": "west-central, Mariana County",
+    "how_to_get": "Walk into the hangar and enter the unlocked Pussycat Mammatus airplane.",
+    "location_ko": "Pussycat Mammatus 비행기는 Mariana County에 있는 비행장의 항공기 격납고 안에 위치해 있습니다.",
+    "how_to_get_ko": "격납고 안으로 걸어가 잠금 해제된 Pussycat Mammatus 비행기에 탑승하세요.",
+    "evidence": "On-screen item name at 00:05, and map shown at 00:57 marking the airstrip location.",
+    "confidence": 1,
+    "map_scene_s": 57
+   },
+   "usage": {
+    "promptTokenCount": 6756,
+    "candidatesTokenCount": 260,
+    "totalTokenCount": 7016,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6640
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "vehicle-spawn-001",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Mammatus",
+  "video": {
+   "id": "_hGIC4duwLw",
+   "title": "GTA 6 – Lapwing Mammatus Location ✈️ | Vehicle Location Guide",
+   "channel": "How To Gaming",
+   "published": "2026-12-02",
+   "duration_s": 45,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Mammatus"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Wild Hog Point",
+     "Wild Hog Airfield"
+    ],
+    "location_desc": "The Mammatus plane is parked at Wild Hog Airfield in Port Gellhorn.",
+    "map_position": "west coast, middle",
+    "how_to_get": "",
+    "location_ko": "Mammatus 비행기는 Port Gellhorn의 Wild Hog Airfield에 주차되어 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "Map shown at 00:08 to 00:27 with Wild Hog Point and Port Gellhorn, and plane name displayed at 00:38.",
+    "confidence": 1,
+    "map_scene_s": 9
+   },
+   "usage": {
+    "promptTokenCount": 4129,
+    "candidatesTokenCount": 230,
+    "totalTokenCount": 4359,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4013
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 영상 지명이 이 핀에서 멂: Wild Hog Point, wild hog",
+   "pins": [
+    {
+     "id": "vehicle-spawn-001",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Wild Hog Point, wild hog"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Fighter Jets",
+  "video": {
+   "id": "Hfk1AyUAls8",
+   "title": "How To Steal A Fighter Jet From Military Base in GTA 6",
+   "channel": "HelloItsVG",
+   "published": "2026-11-20",
+   "duration_s": 32,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "jet"
+    ],
+    "shows_map": true,
+    "area": "Southwind",
+    "landmarks": [
+     "Zero Air Station"
+    ],
+    "location_desc": "The jet is located at Zero Air Station in Southwind.",
+    "map_position": "north-west area",
+    "how_to_get": "Drive a fast car to Zero Air Station, use the ramp to jump inside the military base, and steal the jet.",
+    "location_ko": "Southwind의 Zero Air Station에 jet이 위치해 있습니다.",
+    "how_to_get_ko": "빠른 차를 타고 Zero Air Station으로 이동한 뒤, 램프를 이용해 군사 기지 안으로 점프하여 jet을 훔치면 됩니다.",
+    "evidence": "Map shown at 00:02 with Zero Air Station in Southwind; narration explains how to enter the military base and steal the jet.",
+    "confidence": 1,
+    "map_scene_s": 2
+   },
+   "usage": {
+    "promptTokenCount": 3030,
+    "candidatesTokenCount": 263,
+    "totalTokenCount": 3293,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2914
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-002"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Southwind→Xero Gas - Southwind 14, Zero Air Station→Mile Zero Air Station Southeast Stunt Jump 16",
+   "pins": [
+    {
+     "id": "vehicle-spawn-002",
+     "score": 6,
+     "specific": 2,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Southwind→Xero Gas - Southwind 14, Zero Air Station→Mile Zero Air Station Southeast Stunt Jump 16"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Fighter Jets",
+  "video": {
+   "id": "NSlE-UXAyOg",
+   "title": "How to KEEP the Fighter Jet in GTA 6! ✈️ #gta6 #gtaonline #gta",
+   "channel": "Explainer X",
+   "published": "2026-11-21",
+   "duration_s": 31,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "fighter jet"
+    ],
+    "shows_map": false,
+    "area": "Leonida Keys",
+    "landmarks": [
+     "Mile Zero Air Station"
+    ],
+    "location_desc": "The fighter jet is parked on the runway at the Mile Zero Air Station in Leonida Keys.",
+    "map_position": "",
+    "how_to_get": "Head straight over to the Mile Zero Air Station, breach the airbase, floor it down the main runway until you spot the parked jets, hop into the cockpit, and pull up hard to take off before the military can react.",
+    "location_ko": "파이터 제트는 Leonida Keys의 Mile Zero Air Station 활주로에 주차되어 있습니다.",
+    "how_to_get_ko": "Mile Zero Air Station으로 바로 이동하여 기지를 돌파한 후 주차된 제트기가 보일 때까지 메인 활주로를 따라 전력 질주하고, 조종석에 탑승하여 군사들이 대응하기 전에 힘껏 당겨 이륙하세요.",
+    "evidence": "Narration and on-screen text state to head over to the Mile Zero Air Station to find and steal the fighter jet parked on the runway, shown from 00:05 to 00:18.",
+    "confidence": 0.95,
+    "map_scene_s": null
+   },
+   "usage": {
+    "promptTokenCount": 2938,
+    "candidatesTokenCount": 335,
+    "totalTokenCount": 3273,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2822
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-002"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Mile Zero Air Station→Mile Zero Air Station Southeast Stunt Jump 16",
+   "pins": [
+    {
+     "id": "vehicle-spawn-002",
+     "score": 3,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Mile Zero Air Station→Mile Zero Air Station Southeast Stunt Jump 16"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Stainer",
+  "video": {
+   "id": "AhNpe1cRJDY",
+   "title": "GTA 6 How to Find 98 Vapid Stainer Location Guide - Grand Theft Auto VI",
+   "channel": "Horizon Gaming",
+   "published": "2026-12-01",
+   "duration_s": 68,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "98 Vapid Stanier"
+    ],
+    "shows_map": true,
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Draper Bay"
+    ],
+    "location_desc": "A '98 Vapid Stanier is parked in a parking lot near Draper Bay in Port Gellhorn.",
+    "map_position": "north-west coast",
+    "how_to_get": "Save and Load until it shows up if it's not there",
+    "location_ko": "Port Gellhorn의 Draper Bay 근처 주차장에 '98 Vapid Stanier가 주차되어 있습니다.",
+    "how_to_get_ko": "해당 차량이 보이지 않을 경우, 나타날 때까지 저장 후 불러오기를 반복하세요.",
+    "evidence": "Map shown at 00:11-00:16 marking Port Gellhorn; vehicle inspection shown at 00:17-00:30 with on-screen text '98 VAPID STANIER'; instruction 'Save and Load until it shows up' at 00:00-00:16.",
+    "confidence": 0.95,
+    "map_scene_s": 15
+   },
+   "usage": {
+    "promptTokenCount": 6301,
+    "candidatesTokenCount": 315,
+    "totalTokenCount": 6616,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6185
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지명이 이 핀에서 멂: draper; 영상 지역(port gellhorn)이 핀 지역(Vice Beach)과 다름",
+   "pins": [
+    {
+     "id": "vehicle-spawn-004",
+     "score": -4,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: draper",
+      "영상 지역(port gellhorn)이 핀 지역(Vice Beach)과 다름"
+     ]
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Stainer",
+  "video": {
+   "id": "1tsxEaKWOAg",
+   "title": "GTA 6 – ‘98 Vapid Stainer Location 🚗 | Vehicle Location Guide #GTA6 ",
+   "channel": "Dan The Delight",
+   "published": "2026-11-20",
+   "duration_s": 60,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "'98 Vapid Stanier"
+    ],
+    "shows_map": true,
+    "area": "Key Lento",
+    "landmarks": [
+     "Mariana County",
+     "Leonida Straits"
+    ],
+    "location_desc": "The '98 Vapid Stanier is parked outside a trailer home in Key Lento, Mariana County.",
+    "map_position": "south keys",
+    "how_to_get": "",
+    "location_ko": "'98 Vapid Stanier는 Mariana County의 Key Lento에 있는 트레일러 홈 외부에 주차되어 있습니다.",
+    "how_to_get_ko": "",
+    "evidence": "Map is shown at 00:27 with the location marked, and the vehicle is scanned at 00:20 revealing its name as '98 Vapid Stanier.",
+    "confidence": 0.95,
+    "map_scene_s": 27
+   },
+   "usage": {
+    "promptTokenCount": 5579,
+    "candidatesTokenCount": 253,
+    "totalTokenCount": 5832,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5463
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지역(key lento)이 핀 지역(Vice Beach)과 다름",
+   "pins": [
+    {
+     "id": "vehicle-spawn-004",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "영상 지역(key lento)이 핀 지역(Vice Beach)과 다름"
+     ]
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Helicopter",
+  "video": {
+   "id": "HuoexIwbEMk",
+   "title": "GTA 6: Helicopter Locations & How to Steal Them",
+   "channel": "Tech & Design",
+   "published": "2026-11-24",
+   "duration_s": 177,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Buckingham Volatus"
+    ],
+    "shows_map": true,
+    "area": "Vice-Dale County",
+    "landmarks": [
+     "SE 2nd Ave",
+     "Bayside Dr",
+     "SW 3rd St"
+    ],
+    "location_desc": "Helicopters can be found on rooftops in Vice-Dale County, specifically accessible by taking the elevator up buildings marked with an 'H' on the map.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Take the elevator to the top of the building where a helipad and helicopter are located.",
+    "location_ko": "Vice-Dale County의 옥상에서 헬리콥터를 찾을 수 있으며, 특히 지도에 'H'로 표시된 건물의 엘리베이터를 타고 올라갈 수 있습니다.",
+    "how_to_get_ko": "헬리패드와 헬리콥터가 있는 건물의 꼭대기로 엘리베이터를 타고 올라갑니다.",
+    "evidence": "At 00:16-00:50 and 02:01-02:10 the in-game map shows the location in Vice-Dale County near SE 2nd Ave, Bayside Dr, and SW 3rd St; at 01:22 the name Buckingham Volatus appears on screen.",
+    "confidence": 0.95,
+    "map_scene_s": 17
+   },
+   "usage": {
+    "promptTokenCount": 16220,
+    "candidatesTokenCount": 364,
+    "totalTokenCount": 16584,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 16104
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름); 영상 지명이 이 핀에서 멂: Bayside Dr, bayside",
+   "pins": [
+    {
+     "id": "vehicle-spawn-006",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Bayside Dr, bayside"
+     ]
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Helicopter",
+  "video": {
+   "id": "P9s5_uvMHms",
+   "title": "5 FREE Helicopters You Can Steal in GTA 6!",
+   "channel": "FastTest ",
+   "published": "2026-11-20",
+   "duration_s": 61,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "helicopter",
+     "Buzzard",
+     "armored Buzzard"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Leonida Police",
+     "Wetman Bay",
+     "Key Lento",
+     "Abismo Key",
+     "Southwind",
+     "Wild Hog Point"
+    ],
+    "location_desc": "Five hidden helicopter spawn locations across Vice City and surrounding areas including a rooftop in Vice City, Wetman Bay, Key Lento, near the military base, and Wild Hog Point airstrip.",
+    "map_position": "various locations across Vice City and southern islands/keys",
+    "how_to_get": "Go to the specified locations, take the elevator to the roof for the first one, or find them on pads/airstrips, and grab the helicopter.",
+    "location_ko": "Vice City 및 주변 지역의 숨겨진 헬리콥터 스폰 위치 5곳(Vice City 빌딩 옥상, Wetman Bay, Key Lento, 군사 기지 근처, Wild Hog Point 활주로).",
+    "how_to_get_ko": "지정된 장소로 이동하여 첫 번째 장소의 경우 엘리베이터를 타고 옥상으로 올라가거나, 헬리콥터 패드 및 활주로에서 헬리콥터를 탑승하면 됩니다.",
+    "evidence": "On-screen text and narration from 00:00 to 00:55 discussing 5 hidden helicopter spawn locations with map views at 00:07, 00:23, 00:35, 00:43, and 00:49.",
+    "confidence": 0.95,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 5660,
+    "candidatesTokenCount": 442,
+    "totalTokenCount": 6102,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5544
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-006"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Southwind→Southwind Helipad 0",
+   "pins": [
+    {
+     "id": "vehicle-spawn-006",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Southwind→Southwind Helipad 0"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Military Helicopter",
+  "video": {
+   "id": "DlpcRPdwSPs",
+   "title": "GTA 6 Military Base Location Early Game, How to Get Helicopter, Jet, Tank, etc",
+   "channel": "Kibbles Gaming",
+   "published": "2026-11-19",
+   "duration_s": 132,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "jets",
+     "tanks",
+     "Buckingham Valkyrie",
+     "helicopters"
+    ],
+    "shows_map": true,
+    "area": "Mile Zero Air Station",
+    "landmarks": [
+     "Sunbelt Hwy",
+     "Leonida Straits",
+     "Key Lento"
+    ],
+    "location_desc": "Mile Zero Air Station is located on Goose Key, accessible by following Sunbelt Hwy south from Key Lento and jumping the fence.",
+    "map_position": "south-west keys",
+    "how_to_get": "Follow Sunbelt Hwy south from Key Lento to Mile Zero Air Station, turn left at the blockade, drive past the military guards, and jump your car straight over the fence onto the runway.",
+    "location_ko": "Mile Zero Air Station은 Key Lento에서 Sunbelt Hwy를 따라 남쪽으로 이동한 뒤 울타리를 넘으면 갈 수 있는 Goose Key에 위치해 있습니다.",
+    "how_to_get_ko": "Key Lento에서 Sunbelt Hwy를 타고 남쪽으로 이동하여 Mile Zero Air Station으로 간 후, 바리케이드에서 좌회전하고 군경비원들을 지나 자동차로 활주로 울타리를 곧바로 넘어가면 얻을 수 있습니다.",
+    "evidence": "On-screen map shows Mile Zero Air Station on Goose Key at 0:06 and 1:50, and narration explains how to drive and jump into the military base.",
+    "confidence": 1,
+    "map_scene_s": 150
+   },
+   "usage": {
+    "promptTokenCount": 12120,
+    "candidatesTokenCount": 380,
+    "totalTokenCount": 12500,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 12004
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-031"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Mile Zero Air Station→Mile Zero Air Station South Stunt Jump 4",
+   "pins": [
+    {
+     "id": "vehicle-spawn-031",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Mile Zero Air Station→Mile Zero Air Station South Stunt Jump 4"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-058",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Mile Zero Air Station, mile zero, zero air"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Tanks",
+  "video": {
+   "id": "zhsH-xAf73Q",
+   "title": "How to get the Most *POWERFUL* Vehicle in GTA6 - the Hauners APC Tank",
+   "channel": "CookAgain",
+   "published": "2026-11-19",
+   "duration_s": 61,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "APC",
+     "Horners APC"
+    ],
+    "shows_map": true,
+    "area": "Mile Zero Air Station",
+    "landmarks": [
+     "Mile Zero Air Station",
+     "Leonida Bay"
+    ],
+    "location_desc": "The APC can be found at Mile Zero Air Station in the southwest of the map.",
+    "map_position": "southwest, south-west of the map",
+    "how_to_get": "Grab an average car, follow the route at the south side of the military base starting at the junction, head through the slalom, keep to the right of both blockades, and jump the big ramp over the fences into the base, then pull up behind the classic GTA tanks where several APCs are parked.",
+    "location_ko": "APC는 지도 남서쪽에 있는 Mile Zero Air Station에서 찾을 수 있습니다.",
+    "how_to_get_ko": "평범한 자동차를 타고 군사 기지 남쪽 길을 따라 교차로에서 시작해 슬라롬을 통과하고, 두 개의 바리케이드를 모두 우측에 두고 지나간 뒤 큰 램프를 이용해 울타리를 넘어 기지 안으로 진입하여, 클래식 GTA 탱크 뒤편에 주차된 여러 APC들 중 찾으면 됩니다.",
+    "evidence": "On-screen narration and pause map shown at 00:06-00:08, and route driving shown from 00:09 onwards.",
+    "confidence": 0.99,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 5668,
+    "candidatesTokenCount": 382,
+    "totalTokenCount": 6050,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5552
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "제목의 차량 이름 일치(영상 분석은 다른 이름)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-044",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": false
+  }
+ },
+ {
+  "model": "Tanks",
+  "video": {
+   "id": "Xl0cSscFAkE",
+   "title": "GTA 6: How to Find the Secret President’s Pistol & Tank 🔍 #gta6 #gaming",
+   "channel": "Schlayer",
+   "published": "2026-11-22",
+   "duration_s": 89,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "weapon",
+    "items": [
+     "Cold War 556 AR",
+     "President's 1922 Pistol",
+     "tank"
+    ],
+    "shows_map": true,
+    "area": "Vice City, Leonard County, Mariana County",
+    "landmarks": [
+     "Downtown",
+     "Millport Basin",
+     "Leonard County",
+     "Mariana County",
+     "Tola Bay",
+     "Bobcat Rex"
+    ],
+    "location_desc": "The video shows multiple locations including a monument in Vice City, an apartment nearby, a bunker in Leonard County on an island in Millport Basin, and another bunker in Mariana County near Tola Bay and Bobcat Rex.",
+    "map_position": "Vice City (Downtown), Leonard County (top-right island), Mariana County (bottom-left near Tola Bay)",
+    "how_to_get": "Talk to the guy at the monument until he falls asleep, go to his apartment and interact with items in the room, go to the island bunker in Millport Basin and enter code 010317, open the safe with code 2975, and go to the Mariana County bunker and enter code 085355 on the tree keypad.",
+    "location_ko": "비디오는 Vice City의 기념비, 근처 아파트, Millport Basin의 섬에 있는 Leonard County의 벙커, 그리고 Tola Bay와 Bobcat Rex 근처 Mariana County의 또 다른 벙커를 포함한 여러 장소를 보여줍니다.",
+    "how_to_get_ko": "기념비에 있는 남자에게 잠들 때까지 말을 걸고, 그의 아파트로 가서 방 안의 아이템들과 상호작용하고, Millport Basin의 섬 벙커로 가서 코드 010317을 입력하고, 금고를 코드 2975로 열고, Mariana County 벙커로 가서 나무에 있는 키패드에 코드 085355를 입력하세요.",
+    "evidence": "On-screen map and narration throughout the video, specifically at 0:19, 0:26, 0:37, and 1:01 showing map locations and in-game interactions.",
+    "confidence": 0.95,
+    "map_scene_s": 37
+   },
+   "usage": {
+    "promptTokenCount": 8134,
+    "candidatesTokenCount": 545,
+    "totalTokenCount": 8679,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 8018
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "vehicle-spawn-044",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Dodo Seaplanes",
+  "video": {
+   "id": "htmmaG7wcPk",
+   "title": "How to Get a Dodo Seaplane in GTA 6 | Capri Location",
+   "channel": "EclaireGamer",
+   "published": "2026-11-30",
+   "duration_s": 32,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Dodo Seaplane"
+    ],
+    "shows_map": true,
+    "area": "Capri",
+    "landmarks": [
+     "Flying Whale",
+     "oval track"
+    ],
+    "location_desc": "The Dodo seaplane is located at the Flying Whale hangar, just west of the main road and below the oval track south of Capri.",
+    "map_position": "west coast, middle",
+    "how_to_get": "Board the Dodo by using the side steps to enter the aircraft.",
+    "location_ko": "Dodo 수상비행기는 Capri 남쪽의 메인 도로 바로 서쪽이자 오원 트랙 아래에 위치한 Flying Whale 격납고에 있습니다.",
+    "how_to_get_ko": "측면 계단을 이용해 항공기에 탑승하여 Dodo를 획득하세요.",
+    "evidence": "On-screen text and map at 00:03-00:10 show the location south of Capri near an oval track, and 00:11-00:26 show the Flying Whale hangar and the seaplane.",
+    "confidence": 0.95,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 3019,
+    "candidatesTokenCount": 307,
+    "totalTokenCount": 3326,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2903
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치",
+   "pins": [
+    {
+     "id": "vehicle-spawn-079",
+     "score": 0,
+     "specific": 0,
+     "areaHit": false,
+     "against": false,
+     "why": []
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Dodo Seaplanes",
+  "video": {
+   "id": "MEbUtG4vEZs",
+   "title": "How to Get a FREE Seaplane in GTA 6 — Mammoth Dodo Location!",
+   "channel": "TrickyGTA6",
+   "published": "2026-12-02",
+   "duration_s": 31,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Mammoth Dodo seaplane"
+    ],
+    "shows_map": false,
+    "area": "Southwind",
+    "landmarks": [
+     "Route 1",
+     "Abismo Key",
+     "Sherwin Boatworks",
+     "Chicki's Tiki Bar"
+    ],
+    "location_desc": "The Mammoth Dodo seaplane is located in a small hangar by the water and dock at Sherwin Boatworks and Chicki's Tiki Bar in Southwind.",
+    "map_position": "",
+    "how_to_get": "From Jason's house in Key Lento, drive southwest on Route 1 through Abismo Key across two long bridges to Southwind, then turn right at the lot signed Sherwin Boatworks and Chicki's Tiki Bar to find it available from Chapter 1 right after Gone Fishing.",
+    "location_ko": "Mammoth Dodo 수상비행기는 Southwind의 Sherwin Boatworks 및 Chicki's Tiki Bar 옆 물가와 선창가에 있는 작은 격납고에 있습니다.",
+    "how_to_get_ko": "Key Lento에 있는 Jason의 집에서 출발하여 Route 1을 따라 Abismo Key를 지나 Southwind로 이어지는 두 개의 긴 다리를 건너 남서쪽으로 운전한 후, Sherwin Boatworks와 Chicki's Tiki Bar 표지판이 있는 부지에서 우회전하면 챕터 1의 'Gone Fishing' 직후부터 이용할 수 있습니다.",
+    "evidence": "On-screen text and narration from 00:00 to 00:29 specify the vehicle name, starting point (Jason's house in Key Lento), route (Route 1 through Abismo Key to Southwind), and exact destination (Sherwin Boatworks and Chicki's Tiki Bar hangar).",
+    "confidence": 0.95,
+    "map_scene_s": null
+   },
+   "usage": {
+    "promptTokenCount": 2850,
+    "candidatesTokenCount": 456,
+    "totalTokenCount": 3306,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 2734
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-079"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Southwind→Southwind Helipad 3, Chicki's Tiki Bar→Chicky's Tiki Bar 3",
+   "pins": [
+    {
+     "id": "vehicle-spawn-079",
+     "score": 8,
+     "specific": 2,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Southwind→Southwind Helipad 3, Chicki's Tiki Bar→Chicky's Tiki Bar 3"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Ocelot Jugular",
+  "video": {
+   "id": "EK0moMtLmGY",
+   "title": "How to find a Ocelot Jugular Car for Randy ► GTA 6",
+   "channel": "ConCon",
+   "published": "2026-11-28",
+   "duration_s": 78,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Ocelot Bloodless Jugular"
+    ],
+    "shows_map": true,
+    "area": "Leonora County",
+    "landmarks": [
+     "Bellville",
+     "Chastity Ave"
+    ],
+    "location_desc": "The vehicle is located inside a garage of a house in the Bellville neighborhood north of Vice City in Leonora County.",
+    "map_position": "north-west of Vice Beach, central Leonora County",
+    "how_to_get": "Make your way to the Bellville neighborhood, find the dark blue house with an operable garage, approach the garage door, open it up, and enter to find the Ocelot Bloodless Jugular inside.",
+    "location_ko": "차량은 Leonora County의 Vice City 북쪽에 위치한 Bellville 지역의 한 주택 차고 안에 있습니다.",
+    "how_to_get_ko": "Bellville 지역으로 이동하여 열 수 있는 차고가 있는 진청색 집을 찾은 뒤, 차고 문에 다가가 열고 들어가면 안쪽에 있는 Ocelot Bloodless Jugular를 찾을 수 있습니다.",
+    "evidence": "On-screen map shows the cursor and marker in Bellville in Leonora County at 00:10-00:25, and narration explains how to find and open the garage for the Ocelot Bloodless Jugular.",
+    "confidence": 1,
+    "map_scene_s": 20
+   },
+   "usage": {
+    "promptTokenCount": 7136,
+    "candidatesTokenCount": 359,
+    "totalTokenCount": 7495,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 7020
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-082"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Bellville→Belville Hospital 5",
+   "pins": [
+    {
+     "id": "vehicle-spawn-082",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Bellville→Belville Hospital 5"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Ocelot Jugular",
+  "video": {
+   "id": "vvwMxJOQfjU",
+   "title": "GTA 6 - Ocelot Jugular Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-25",
+   "duration_s": 62,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Ocelot Bloodless Jugular"
+    ],
+    "shows_map": true,
+    "area": "Belville",
+    "landmarks": [],
+    "location_desc": "The vehicle is located inside a residential garage in the Belville area of South Leonard County.",
+    "map_position": "middle-west, South Leonard County",
+    "how_to_get": "Open the garage door and clone the key or smash the window to enter the Ocelot Bloodless Jugular.",
+    "location_ko": "차량은 South Leonard County의 Belville 지역에 있는 주택 차고 안에 있습니다.",
+    "how_to_get_ko": "차고 문을 열고 키를 복제하거나 창문을 부수어 Ocelot Bloodless Jugular에 탑승합니다.",
+    "evidence": "Map shown at 00:08, gameplay showing the house and garage at 00:30, vehicle name Ocelot Bloodless Jugular shown at 00:51.",
+    "confidence": 1,
+    "map_scene_s": 8
+   },
+   "usage": {
+    "promptTokenCount": 5760,
+    "candidatesTokenCount": 277,
+    "totalTokenCount": 6037,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 5644
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-082"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Belville→Belville Hospital 5",
+   "pins": [
+    {
+     "id": "vehicle-spawn-082",
+     "score": 4,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Belville→Belville Hospital 5"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Grotti Itali RSX",
+  "video": {
+   "id": "7GoFfm5tR8Y",
+   "title": "Grotti Itali RSX Location for Randy GTA 6 (Where to Find + How to Steal)",
+   "channel": "VCNN",
+   "published": "2026-11-29",
+   "duration_s": 46,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Itali RSX"
+    ],
+    "shows_map": true,
+    "area": "Vespucci Island",
+    "landmarks": [
+     "Vice City",
+     "Vice Beach"
+    ],
+    "location_desc": "The Itali RSX is parked in a garage on the north end of Vespucci Island between Vice City and Vice Beach.",
+    "map_position": "east coast, middle",
+    "how_to_get": "Hop over the wooden gate, run up the driveway, break open the side door next to the garage, hit the wall switch to open the garage door, clone the key at the car, and drive out.",
+    "location_ko": "Itali RSX는 Vice City와 Vice Beach 사이의 Vespucci Island 북쪽 끝에 있는 차고에 주차되어 있습니다.",
+    "how_to_get_ko": "나무 문을 넘고 차고 옆의 측면 문을 부수고 벽 스위치를 눌러 차고 문을 연 뒤, 차량에서 키를 복제하고 차를 몰고 나옵니다.",
+    "evidence": "0:07-0:12 map view with destination marker and narration stating 'north end of Vespucci Island, between Vice City and Vice Beach'",
+    "confidence": 1,
+    "map_scene_s": 9
+   },
+   "usage": {
+    "promptTokenCount": 4217,
+    "candidatesTokenCount": 332,
+    "totalTokenCount": 4549,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4101
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-103"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: vespucci→Armory Safe 2 - Vespucci Mansion 7; 지역 일치(Vice City 추정)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-103",
+     "score": 5,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: vespucci→Armory Safe 2 - Vespucci Mansion 7",
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-111",
+     "score": 4,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: vespucci→Criminals: Vespucci Mansion 23",
+      "지역 일치(Vice City 추정)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Grotti Itali RSX",
+  "video": {
+   "id": "5SCPjpWB8PU",
+   "title": "GTA 6 - How to Find the Grotti Itali RSX for Randy (Guaranteed Location) - No Commentary",
+   "channel": "RoamWithRebble",
+   "published": "2026-12-02",
+   "duration_s": 118,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Itali RSX"
+    ],
+    "shows_map": true,
+    "area": "Vice City",
+    "landmarks": [
+     "Status Auto Imports"
+    ],
+    "location_desc": "Status Auto Imports showroom in Vice City.",
+    "map_position": "east side, middle",
+    "how_to_get": "Enter Status Auto Imports showroom, clone key or smash window, and steal the Itali RSX.",
+    "location_ko": "Vice City의 Status Auto Imports 전시장.",
+    "how_to_get_ko": "Status Auto Imports 전시장에 들어가서 키를 복제하거나 창문을 부수고 Itali RSX를 훔칩니다.",
+    "evidence": "At 00:03 the pause map shows the location in Vice City. At 00:15 the storefront sign says Status Auto Imports. At 00:38 the on-screen text identifies the vehicle as Grotti Itali RSX.",
+    "confidence": 0.95,
+    "map_scene_s": 3
+   },
+   "usage": {
+    "promptTokenCount": 10851,
+    "candidatesTokenCount": 268,
+    "totalTokenCount": 11119,
+    "promptTokensDetails": [
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     },
+     {
+      "modality": "VIDEO",
+      "tokenCount": 10735
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [],
+   "status": "pending",
+   "match_reason": "영상 속 차량 이름 일치; 지역 일치(Vice City 추정)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-111",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "vehicle-spawn-103",
+     "score": 1,
+     "specific": 0,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "지역 일치(Vice City 추정)"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Benefactor Dubsta",
+  "video": {
+   "id": "1JdNaPpL-HE",
+   "title": "GTA 6 - Benefactor Dubsta Location Guide (Randy's Wish List)",
+   "channel": "HarryNinetyFour",
+   "published": "2026-11-26",
+   "duration_s": 74,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Benefactor Gilded Dubsta"
+    ],
+    "shows_map": true,
+    "area": "Starfish Island",
+    "landmarks": [],
+    "location_desc": "The Benefactor Gilded Dubsta is found parked inside a garage at a mansion on Starfish Island.",
+    "map_position": "east coast, middle, on an island between Vice City and Vice Beach",
+    "how_to_get": "If not there, save game, reload save.",
+    "location_ko": "Benefactor Gilded Dubsta는 Starfish Island에 있는 저택의 차고 안에서 발견됩니다.",
+    "how_to_get_ko": "거기에 없으면 게임을 저장하고 저장을 다시 로드하세요.",
+    "evidence": "On-screen map shows the cursor on Starfish Island at 00:07, and vehicle name Benefactor Gilded Dubsta appears on screen at 00:52.",
+    "confidence": 1,
+    "map_scene_s": 7
+   },
+   "usage": {
+    "promptTokenCount": 6842,
+    "candidatesTokenCount": 261,
+    "totalTokenCount": 7103,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 6726
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-112"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Starfish Island→Under the Bridge: Starfish Island 16",
+   "pins": [
+    {
+     "id": "vehicle-spawn-112",
+     "score": 3,
+     "specific": 1,
+     "areaHit": false,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Starfish Island→Under the Bridge: Starfish Island 16"
+     ]
+    },
+    {
+     "id": "standout-vehicle-165",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Starfish Island, starfish"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ },
+ {
+  "model": "Benefactor Dubsta",
+  "video": {
+   "id": "7V4EfLeG1IA",
+   "title": "Benefactor Dubsta Location for Randy GTA 6 (Where to Find + How to Steal)",
+   "channel": "VCNN",
+   "published": "2026-11-29",
+   "duration_s": 51,
+   "embeddable": true,
+   "privacy": "public",
+   "kids": false,
+   "rejected": ""
+  },
+  "analysis": {
+   "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+     "Benefactor Dubsta"
+    ],
+    "shows_map": true,
+    "area": "Starfish Island",
+    "landmarks": [
+     "Vice City",
+     "Vice Beach",
+     "Leonida Auto World"
+    ],
+    "location_desc": "The Benefactor Dubsta is parked inside the garage of the mansion where the bridge comes in on Starfish Island.",
+    "map_position": "middle, between Vice City and Vice Beach",
+    "how_to_get": "Hop the mansion gate on Starfish Island, break into the garage, scan with key cloner, clone the key at the driver's door, and deliver it to Randy at Leonida Auto World.",
+    "location_ko": "Benefactor Dubsta는 Starfish Island의 다리가 연결되는 맨션의 차고 안에 주차되어 있습니다.",
+    "how_to_get_ko": "Starfish Island의 맨션 담을 넘고 차고 문을 딴 뒤, 키 클로너로 스캔하고 운전석 문에서 키를 복제하여 Leonida Auto World의 Randy에게 가져다줍니다.",
+    "evidence": "On-screen text and map at 00:03-00:15 show the garage and Starfish Island location.",
+    "confidence": 1,
+    "map_scene_s": 13
+   },
+   "usage": {
+    "promptTokenCount": 4675,
+    "candidatesTokenCount": 333,
+    "totalTokenCount": 5008,
+    "promptTokensDetails": [
+     {
+      "modality": "VIDEO",
+      "tokenCount": 4559
+     },
+     {
+      "modality": "TEXT",
+      "tokenCount": 116
+     }
+    ],
+    "serviceTier": "standard"
+   },
+   "model": "gemini-3.5-flash-lite",
+   "analyzed_at": "2026-12-03"
+  },
+  "link": {
+   "place_ids": [
+    "vehicle-spawn-112"
+   ],
+   "status": "auto",
+   "match_reason": "영상 속 차량 이름 일치; 근처 지명 일치: Starfish Island→Under the Bridge: Starfish Island 16; 지역 일치(Vice City 추정)",
+   "pins": [
+    {
+     "id": "vehicle-spawn-112",
+     "score": 4,
+     "specific": 1,
+     "areaHit": true,
+     "against": false,
+     "why": [
+      "근처 지명 일치: Starfish Island→Under the Bridge: Starfish Island 16",
+      "지역 일치(Vice City 추정)"
+     ]
+    },
+    {
+     "id": "standout-vehicle-165",
+     "score": -2,
+     "specific": 0,
+     "areaHit": false,
+     "against": true,
+     "why": [
+      "영상 지명이 이 핀에서 멂: Starfish Island, starfish, Leonida Auto World"
+     ]
+    }
+   ],
+   "itemHit": true
+  }
+ }
+]

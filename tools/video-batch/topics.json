@@ -1,0 +1,288 @@
+{
+ "_about": "Search topics for the video batch. name = what the video must be about; tokens = words a title must contain (brand dropped); generic = class name without a brand (Helicopter), so the last token alone may match. Seeded from the 2026-12-03 vehicle pilot; independent of map data.",
+ "topics": [
+  {
+   "query": "GTA 6 Pfister Growler location",
+   "category": "vehicles",
+   "name": "Pfister Growler",
+   "tokens": [
+    "growler"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Pegassi Lustrous Toros location",
+   "category": "vehicles",
+   "name": "Pegassi Lustrous Toros",
+   "tokens": [
+    "lustrou",
+    "toro"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Emperor Sultan location",
+   "category": "vehicles",
+   "name": "Emperor Sultan",
+   "tokens": [
+    "sultan"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Pegassi Vitello location",
+   "category": "vehicles",
+   "name": "Pegassi Vitello",
+   "tokens": [
+    "vitello"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Declasse Endurance Mamba GT location",
+   "category": "vehicles",
+   "name": "Declasse Endurance Mamba GT",
+   "tokens": [
+    "endurance",
+    "mamba",
+    "gt"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Declasse Vamos location",
+   "category": "vehicles",
+   "name": "Declasse Vamos",
+   "tokens": [
+    "vamo"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Pegassi Tempesta location",
+   "category": "vehicles",
+   "name": "Pegassi Tempesta",
+   "tokens": [
+    "tempesta"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Karin Futo location",
+   "category": "vehicles",
+   "name": "Karin Futo",
+   "tokens": [
+    "futo"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Canis Crawler location",
+   "category": "vehicles",
+   "name": "Canis Crawler",
+   "tokens": [
+    "crawler"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Western Nightblade location",
+   "category": "vehicles",
+   "name": "Western Nightblade",
+   "tokens": [
+    "nightblade"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Declasse Yosemite 1500 location",
+   "category": "vehicles",
+   "name": "Declasse Yosemite 1500",
+   "tokens": [
+    "yosemite",
+    "1500"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Ascot Paragon location",
+   "category": "vehicles",
+   "name": "Ascot Paragon",
+   "tokens": [
+    "paragon"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Annis Hellion location",
+   "category": "vehicles",
+   "name": "Annis Hellion",
+   "tokens": [
+    "hellion"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 BF Bandito location",
+   "category": "vehicles",
+   "name": "BF Bandito",
+   "tokens": [
+    "bandito"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Pegassi Infernus location",
+   "category": "vehicles",
+   "name": "Pegassi Infernus",
+   "tokens": [
+    "infernu"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Invetero Coquette D10 location",
+   "category": "vehicles",
+   "name": "Invetero Coquette D10",
+   "tokens": [
+    "coquette",
+    "d10"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Granforma Zorrusso location",
+   "category": "vehicles",
+   "name": "Granforma Zorrusso",
+   "tokens": [
+    "zorrusso"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Bravado Banshee location",
+   "category": "vehicles",
+   "name": "Bravado Banshee",
+   "tokens": [
+    "banshee"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Piccia Furia location",
+   "category": "vehicles",
+   "name": "Piccia Furia",
+   "tokens": [
+    "furia"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Bravado Gauntlet Hellfire location",
+   "category": "vehicles",
+   "name": "Bravado Gauntlet Hellfire",
+   "tokens": [
+    "gauntlet",
+    "hellfire"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Mammatus location",
+   "category": "vehicles",
+   "name": "Mammatus",
+   "tokens": [
+    "mammatu"
+   ],
+   "generic": true
+  },
+  {
+   "query": "GTA 6 Fighter Jets location",
+   "category": "vehicles",
+   "name": "Fighter Jets",
+   "tokens": [
+    "fighter",
+    "jet"
+   ],
+   "generic": true
+  },
+  {
+   "query": "GTA 6 Vapid Stanier location",
+   "category": "vehicles",
+   "name": "Vapid Stanier",
+   "tokens": [
+    "stanier"
+   ],
+   "generic": false,
+   "note": "was \"Stainer\": misspelling inherited from the old community data; in-game name is Stanier",
+   "was": "Stainer"
+  },
+  {
+   "query": "GTA 6 Helicopter location",
+   "category": "vehicles",
+   "name": "Helicopter",
+   "tokens": [
+    "helicopter"
+   ],
+   "generic": true
+  },
+  {
+   "query": "GTA 6 Military Helicopter location",
+   "category": "vehicles",
+   "name": "Military Helicopter",
+   "tokens": [
+    "military",
+    "helicopter"
+   ],
+   "generic": true
+  },
+  {
+   "query": "GTA 6 Tanks location",
+   "category": "vehicles",
+   "name": "Tanks",
+   "tokens": [
+    "tank"
+   ],
+   "generic": true
+  },
+  {
+   "query": "GTA 6 Dodo Seaplane location",
+   "category": "vehicles",
+   "name": "Dodo Seaplane",
+   "tokens": [
+    "dodo"
+   ],
+   "generic": false,
+   "note": "videos say \"Mammoth Dodo\"; seaplane is not part of the name",
+   "was": "Dodo Seaplanes"
+  },
+  {
+   "query": "GTA 6 Ocelot Jugular location",
+   "category": "vehicles",
+   "name": "Ocelot Jugular",
+   "tokens": [
+    "jugular"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Grotti Itali RSX location",
+   "category": "vehicles",
+   "name": "Grotti Itali RSX",
+   "tokens": [
+    "itali",
+    "rsx"
+   ],
+   "generic": false
+  },
+  {
+   "query": "GTA 6 Benefactor Dubsta location",
+   "category": "vehicles",
+   "name": "Benefactor Dubsta",
+   "tokens": [
+    "dubsta"
+   ],
+   "generic": false
+  }
+ ]
+}

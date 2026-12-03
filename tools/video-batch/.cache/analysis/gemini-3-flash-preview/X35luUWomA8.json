@@ -1,0 +1,42 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Vitello"
+  ],
+  "shows_map": true,
+  "area": "Ocean Beach",
+  "landmarks": [
+   "M MAJESTIC",
+   "Vice Beach",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The vehicle is parked in the driveway of a hotel in the Ocean Beach area of Vice Beach.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Unlock the clone key option to steal it as part of Randy's wishlist.",
+  "location_ko": "Vice Beach의 Ocean Beach 지역에 있는 한 호텔 진입로에 주차되어 있습니다.",
+  "how_to_get_ko": "Randy's wishlist의 일부로, clone key 옵션을 해제하여 훔칠 수 있습니다.",
+  "evidence": "The narrator identifies the car as the Pegassi Vitello at 0:01 and shows the map location in Ocean Beach at 0:21 and 0:35.",
+  "confidence": 1,
+  "map_scene_s": 35
+ },
+ "usage": {
+  "promptTokenCount": 6571,
+  "candidatesTokenCount": 278,
+  "totalTokenCount": 7305,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 6455
+   }
+  ],
+  "thoughtsTokenCount": 456,
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3-flash-preview"
+}

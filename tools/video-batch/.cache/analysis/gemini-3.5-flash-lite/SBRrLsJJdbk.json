@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Emperor Sultan"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Bastion St"
+  ],
+  "location_desc": "An Emperor Sultan is parked in a driveway on Bastion St in Port Gellhorn.",
+  "map_position": "west coast, middle",
+  "how_to_get": "",
+  "location_ko": "Port Gellhorn의 Bastion St에 있는 주차장에 Emperor Sultan이 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "In-game map showing the location marked with a waypoint and Bastion St visible at 00:43.",
+  "confidence": 1,
+  "map_scene_s": 44
+ },
+ "usage": {
+  "promptTokenCount": 5578,
+  "candidatesTokenCount": 213,
+  "totalTokenCount": 5791,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5462
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Yosemite 1500"
+  ],
+  "shows_map": true,
+  "area": "Port Gellhorn",
+  "landmarks": [
+   "Bastion St",
+   "Watkins Auto Parts"
+  ],
+  "location_desc": "The Declasse Yosemite 1500 is located on Bastion St in Port Gellhorn.",
+  "map_position": "north-west area of Port Gellhorn, near Draper Bay",
+  "how_to_get": "Open phone to check the message from Moses with the vehicle picture, search the area on Bastion St, hook up the truck with a tow truck and deliver it to Moses at Watkins Auto Parts.",
+  "location_ko": "Declasse Yosemite 1500은 Port Gellhorn의 Bastion St에 있습니다.",
+  "how_to_get_ko": "휴대폰을 열어 차량 사진이 있는 Moses의 메시지를 확인하고 Bastion St 주변을 수색한 뒤, 견인차로 트럭을 연결해 Watkins Auto Parts의 Moses에게 전달합니다.",
+  "evidence": "On-screen map and text 'DECLASSE YOSEMITE 1500 There's a Yosemite 1500 on Bastion St.' shown at 00:05 and narration explaining how to steal vehicles for Moses.",
+  "confidence": 1,
+  "map_scene_s": 5
+ },
+ "usage": {
+  "promptTokenCount": 10323,
+  "candidatesTokenCount": 346,
+  "totalTokenCount": 10669,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 10207
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

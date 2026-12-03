@@ -1,0 +1,21 @@
+{
+ "id": "bRkcMuXasZg",
+ "topic": "Karin Futo",
+ "area": "Draper Island",
+ "labels": [
+  "Draper Island",
+  "Draper Bay"
+ ],
+ "anchors": [
+  "DRAPER ISLAND"
+ ],
+ "rms": null,
+ "frame": [
+  1280,
+  720
+ ],
+ "scale": null,
+ "res": null,
+ "point": null,
+ "marker_kind": "destination_waypoint"
+}

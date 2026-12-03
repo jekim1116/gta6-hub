@@ -1,0 +1,45 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Declasse Yosemite 1500",
+   "Vapid Caracara 4X4",
+   "Bravado Sojourn",
+   "Übermacht Apoc",
+   "Greta"
+  ],
+  "shows_map": true,
+  "area": "Key Lento",
+  "landmarks": [
+   "Dolphin Dr",
+   "The Keys Marina"
+  ],
+  "location_desc": "Vehicles are parked near Dolphin Dr and The Keys Marina in Key Lento.",
+  "map_position": "south-west keys",
+  "how_to_get": "",
+  "location_ko": "차량들은 Key Lento의 Dolphin Dr와 The Keys Marina 근처에 주차되어 있습니다.",
+  "how_to_get_ko": "",
+  "evidence": "On-screen text shows vehicle details like Declasse Yosemite 1500 at 00:00, and the in-game map at 00:16 shows the location marked as destination near Dolphin Dr.",
+  "confidence": 0.95,
+  "map_scene_s": 27
+ },
+ "usage": {
+  "promptTokenCount": 5845,
+  "candidatesTokenCount": 285,
+  "totalTokenCount": 6130,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5729
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

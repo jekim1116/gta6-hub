@@ -1,0 +1,40 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pfister Growler"
+  ],
+  "shows_map": true,
+  "area": "South Vice-Dale County",
+  "landmarks": [
+   "Sunrise Premium Autos"
+  ],
+  "location_desc": "The Pfister Growler is parked outside the Sunrise Premium Autos car dealership in South Vice-Dale County.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Go to the car dealership in South Vice-Dale County and find the Pfister Growler parked in the front.",
+  "location_ko": "Pfister Growler는 South Vice-Dale County에 위치한 Sunrise Premium Autos 자동차 대리점 앞에 주차되어 있습니다.",
+  "how_to_get_ko": "South Vice-Dale County의 자동차 대리점으로 이동하여 앞에 주차된 Pfister Growler를 찾으세요.",
+  "evidence": "In-game map shown from 0:18 to 0:31, narration mentioning 'Sunrise Premium Autos' and 'South Vice-Dale County'.",
+  "confidence": 1,
+  "map_scene_s": 20
+ },
+ "usage": {
+  "promptTokenCount": 5305,
+  "candidatesTokenCount": 282,
+  "totalTokenCount": 5587,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 5189
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

@@ -1,0 +1,91 @@
+{
+ "clip": [
+  2,
+  9
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 4.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   395,
+   632,
+   419,
+   648
+  ],
+  "marker_kind": "destination_waypoint",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     279,
+     448,
+     303,
+     563
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     390,
+     241,
+     404,
+     305
+    ]
+   },
+   {
+    "text": "Wildflower Trail",
+    "box_2d": [
+     636,
+     172,
+     656,
+     250
+    ]
+   },
+   {
+    "text": "DECLASSE YOSEMITE 1500",
+    "box_2d": [
+     538,
+     412,
+     555,
+     606
+    ]
+   },
+   {
+    "text": "There's a Yosemite 1500 on Bastion St.",
+    "box_2d": [
+     566,
+     451,
+     579,
+     613
+    ]
+   },
+   {
+    "text": "Tanglewood Ln",
+    "box_2d": [
+     949,
+     10,
+     966,
+     91
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 383,
+  "totalTokenCount": 2527,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pegassi Infernus"
+  ],
+  "shows_map": true,
+  "area": "Vice City",
+  "landmarks": [
+   "Crosstown Police Station",
+   "Leonida Auto World"
+  ],
+  "location_desc": "The Pegassi Infernus is kept on level 7 of the Crosstown Police Garage.",
+  "map_position": "east coast, middle",
+  "how_to_get": "Go to the Crosstown Police Station, enter code 5270 on the side door, go to level 7, scan and clone the key for the Infernus, and drive off.",
+  "location_ko": "Pegassi Infernus는 Crosstown Police Garage의 7층에 있습니다.",
+  "how_to_get_ko": "Crosstown Police Station으로 가서 측면문에 5270 코드를 입력하고, 7층으로 올라간 뒤 인퍼너스의 키를 스캔 및 복제하여 타고 나가면 됩니다.",
+  "evidence": "Map and narration shown throughout the video, with the map clearly visible at 00:06.",
+  "confidence": 1,
+  "map_scene_s": 6
+ },
+ "usage": {
+  "promptTokenCount": 4578,
+  "candidatesTokenCount": 304,
+  "totalTokenCount": 4882,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 116
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 4462
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "analyzed_at": "2026-12-03"
+}

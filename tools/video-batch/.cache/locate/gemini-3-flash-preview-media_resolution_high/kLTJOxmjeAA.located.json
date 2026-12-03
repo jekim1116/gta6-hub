@@ -1,0 +1,32 @@
+{
+ "id": "kLTJOxmjeAA",
+ "topic": "Canis Crawler",
+ "area": "Port Gellhorn",
+ "labels": [
+  "Draper Island",
+  "Draper Bay",
+  "Port Gellhorn",
+  "Manifest Canyon",
+  "North Kelly County",
+  "Frogswater",
+  "Wild Hog Point",
+  "Borrachero Sound"
+ ],
+ "anchors": [
+  "DRAPER ISLAND",
+  "PORT GELLHORN",
+  "MANIFEST CANYON",
+  "FROGSWATER",
+  "WILD HOG POINT"
+ ],
+ "rms": 7.5,
+ "scale": [
+  0.155,
+  0.077
+ ],
+ "point": [
+  309.9,
+  377
+ ],
+ "marker_kind": "circle"
+}
