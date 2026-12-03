@@ -1,0 +1,102 @@
+{
+ "clip": [
+  0,
+  7
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   395,
+   339,
+   447,
+   367
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     267,
+     185,
+     301,
+     351
+    ]
+   },
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     785,
+     0,
+     818,
+     86
+    ]
+   },
+   {
+    "text": "VICE CITY",
+    "box_2d": [
+     892,
+     381,
+     930,
+     483
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     386,
+     755,
+     411,
+     874
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     538,
+     915,
+     560,
+     999
+    ]
+   },
+   {
+    "text": "Galluccio",
+    "box_2d": [
+     989,
+     796,
+     1000,
+     856
+    ]
+   },
+   {
+    "text": "VCIA",
+    "box_2d": [
+     664,
+     186,
+     703,
+     246
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 403,
+  "totalTokenCount": 2548,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "clip": [
+  1,
+  8
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   591,
+   515,
+   644,
+   556
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     606,
+     155,
+     642,
+     289
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     664,
+     205,
+     695,
+     377
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     603,
+     521,
+     638,
+     677
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     784,
+     417,
+     805,
+     600
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 307,
+  "totalTokenCount": 2452,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

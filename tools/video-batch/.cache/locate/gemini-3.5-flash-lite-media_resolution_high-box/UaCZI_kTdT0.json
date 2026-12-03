@@ -1,0 +1,84 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   490,
+   589,
+   526
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Catalan Key",
+    "box_2d": [
+     217,
+     711,
+     244,
+     805
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     300,
+     551,
+     333,
+     642
+    ]
+   },
+   {
+    "text": "Southside",
+    "box_2d": [
+     299,
+     342,
+     333,
+     424
+    ]
+   },
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     388,
+     50,
+     429,
+     377
+    ]
+   },
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     576,
+     41,
+     617,
+     138
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 351,
+  "totalTokenCount": 2496,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

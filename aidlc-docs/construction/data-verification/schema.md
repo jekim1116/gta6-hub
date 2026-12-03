@@ -67,7 +67,7 @@ id 존재·차량 여부, status·location_match 값, 텍스트가 있으면 출
 - `human_reviewed: false`이면 "AI 수집, 사람 검토 전" 문구를 함께 표시
 
 ## 파일럿 결과 (2026-12-03)
-> 옛 상위 데이터의 장소 ID 기준이다. ADR-009로 장소를 비우면서 이 기록 34건은 `archive/upstream-a1eda8d/data/verified.json`으로 옮겼고, 사이트에서는 쓰지 않는다.
+> 옛 상위 데이터의 장소 ID 기준이다. ADR-009로 장소를 비우면서 이 기록 34건은 옛 데이터와 함께 지웠다(2026-12-03).
 
 - 게임 상태: GTA VI는 2026-11-19 PS5·Xbox Series X|S로 출시됨(Take-Two 발표 첫날 매출 기사 다수). 출시 후 공략 기사·위키가 많다.
 - 대상: 차량 455건 중 34건. Moses 의뢰 7건과 보상 Sultan, Randy 의뢰 9건, Vanessa의 Growler, Starfish·Rialto 섬 슈퍼카, 군 기지·수상기·헬기, '55 Stanier.

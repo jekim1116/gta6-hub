@@ -1,0 +1,73 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   444,
+   493,
+   511,
+   518
+  ],
+  "marker_kind": "destination waypoint",
+  "labels": [
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     438,
+     13,
+     457,
+     290
+    ]
+   },
+   {
+    "text": "Southside",
+    "box_2d": [
+     485,
+     179,
+     500,
+     259
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     438,
+     786,
+     457,
+     876
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     438,
+     818,
+     457,
+     910
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 300,
+  "totalTokenCount": 2445,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

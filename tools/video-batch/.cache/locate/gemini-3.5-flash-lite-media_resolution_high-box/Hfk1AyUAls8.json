@@ -1,0 +1,75 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   539,
+   493,
+   608,
+   556
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Southwind",
+    "box_2d": [
+     388,
+     551,
+     414,
+     650
+    ]
+   },
+   {
+    "text": "Zero Air Station",
+    "box_2d": [
+     438,
+     14,
+     473,
+     289
+    ]
+   },
+   {
+    "text": "e Zero Air Station",
+    "box_2d": [
+     438,
+     34,
+     473,
+     289
+    ]
+   },
+   {
+    "text": "Perm",
+    "box_2d": [
+     388,
+     867,
+     408,
+     910
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 298,
+  "totalTokenCount": 2154,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

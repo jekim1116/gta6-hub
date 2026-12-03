@@ -1,0 +1,82 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   395,
+   275,
+   441,
+   309
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Jason",
+    "box_2d": [
+     388,
+     508,
+     408,
+     539
+    ]
+   },
+   {
+    "text": "Frogwater",
+    "box_2d": [
+     391,
+     188,
+     414,
+     256
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     210,
+     588,
+     229,
+     664
+    ]
+   },
+   {
+    "text": "Belville",
+    "box_2d": [
+     532,
+     838,
+     551,
+     891
+    ]
+   },
+   {
+    "text": "Emerald Springs",
+    "box_2d": [
+     827,
+     278,
+     849,
+     377
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 349,
+  "totalTokenCount": 2493,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

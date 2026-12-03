@@ -1,0 +1,84 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3.75,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   391,
+   444,
+   434,
+   454
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     217,
+     642,
+     256,
+     965
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     727,
+     71,
+     762,
+     289
+    ]
+   },
+   {
+    "text": "Buckskin Swamp",
+    "box_2d": [
+     553,
+     342,
+     579,
+     499
+    ]
+   },
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     473,
+     284,
+     492,
+     382
+    ]
+   },
+   {
+    "text": "Lancelot Springs",
+    "box_2d": [
+     251,
+     377,
+     275,
+     508
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1279,
+  "candidatesTokenCount": 355,
+  "totalTokenCount": 1634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1158
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

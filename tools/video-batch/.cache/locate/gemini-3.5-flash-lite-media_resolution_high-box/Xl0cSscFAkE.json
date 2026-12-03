@@ -1,0 +1,57 @@
+{
+ "clip": [
+  34,
+  41
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 36.75,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   542,
+   511,
+   574,
+   539
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     472,
+     311,
+     500,
+     592
+    ]
+   },
+   {
+    "text": "NIDA",
+    "box_2d": [
+     805,
+     1,
+     838,
+     138
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 202,
+  "totalTokenCount": 2346,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   395,
+   500,
+   466,
+   542
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "VICE DALE COUNTY",
+    "box_2d": [
+     21,
+     459,
+     49,
+     714
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1279,
+  "candidatesTokenCount": 149,
+  "totalTokenCount": 1428,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1158
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

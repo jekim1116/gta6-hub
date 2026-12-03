@@ -1,0 +1,64 @@
+{
+ "clip": [
+  3,
+  10
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   497,
+   527,
+   521
+  ],
+  "marker_kind": "icon",
+  "labels": [
+   {
+    "text": "AMBROSIA",
+    "box_2d": [
+     574,
+     834,
+     588,
+     910
+    ]
+   },
+   {
+    "text": "AMBROSIA",
+    "box_2d": [
+     433,
+     832,
+     448,
+     908
+    ]
+   },
+   {
+    "text": "AMBROSIA",
+    "box_2d": [
+     361,
+     805,
+     377,
+     878
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 255,
+  "totalTokenCount": 2400,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

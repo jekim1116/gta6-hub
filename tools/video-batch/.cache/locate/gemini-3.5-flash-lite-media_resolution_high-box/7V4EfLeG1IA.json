@@ -1,0 +1,66 @@
+{
+ "clip": [
+  10,
+  17
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   435,
+   490,
+   500,
+   538
+  ],
+  "marker_kind": "circle",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     217,
+     641,
+     233,
+     729
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     455,
+     363,
+     472,
+     458
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     552,
+     377,
+     566,
+     470
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 252,
+  "totalTokenCount": 2397,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "clip": [
+  32,
+  39
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 35.75,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   438,
+   493,
+   466,
+   526
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Mile Zero Airport",
+    "box_2d": [
+     435,
+     344,
+     452,
+     493
+    ]
+   },
+   {
+    "text": "Goose Key",
+    "box_2d": [
+     521,
+     335,
+     536,
+     418
+    ]
+   },
+   {
+    "text": "Southound",
+    "box_2d": [
+     392,
+     715,
+     406,
+     805
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 252,
+  "totalTokenCount": 2396,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

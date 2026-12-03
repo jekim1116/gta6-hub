@@ -26,6 +26,7 @@ data/       사이트가 읽는 파일 (tools/build.py가 dist/data로 복사)
    python3 validate.py                       # 검사
    ```
    `build/classes_preview.png`로 분류 결과를 눈으로 확인할 수 있다.
+   출력은 좌표 소수 4자리이고, 레이어·종류별로 8도 격자 칸마다 Multi* 도형 하나로 묶는다. 파일 크기와 첫 로딩 시간을 줄이기 위해서다.
 
 ## 좌표
 
@@ -69,4 +70,4 @@ data/       사이트가 읽는 파일 (tools/build.py가 dist/data로 복사)
 
 포스터는 Rockstar Games가 공개한 자료이며 별도 라이선스가 없다. 비상업 팬 사이트로만 쓴다 (ADR-005 경로 A). 원본 이미지는 저장소에 넣지 않는다.
 
-옛 상위 데이터(Open GTA 6 Map `a1eda8d`)는 `archive/upstream-a1eda8d/`에 보관만 한다 (git 제외). 사이트는 이 데이터를 읽지 않는다.
+옛 상위 데이터(Open GTA 6 Map)는 2026-12-03에 저장소에서 완전히 지웠다. 지도 파일은 포스터 한 장과 `pipeline/`만으로 다시 만들 수 있고, 옛 데이터가 없는 상태에서 다시 만든 결과가 바이트 단위로 같았다.

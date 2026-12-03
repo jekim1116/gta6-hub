@@ -1,0 +1,57 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9.5,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   509,
+   466,
+   556,
+   528
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     256,
+     642,
+     278,
+     747
+    ]
+   },
+   {
+    "text": "Washington Beach",
+    "box_2d": [
+     231,
+     286,
+     260,
+     435
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 198,
+  "totalTokenCount": 2343,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

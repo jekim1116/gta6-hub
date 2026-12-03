@@ -1,0 +1,102 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   309,
+   419,
+   354,
+   441
+  ],
+  "marker_kind": "mission_or_activity",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     233,
+     425,
+     275,
+     570
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     275,
+     414,
+     297,
+     472
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     433,
+     242,
+     461,
+     364
+    ]
+   },
+   {
+    "text": "Wild Oats Country",
+    "box_2d": [
+     521,
+     275,
+     542,
+     363
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "box_2d": [
+     617,
+     248,
+     642,
+     326
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     786,
+     187,
+     811,
+     297
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     970,
+     597,
+     994,
+     747
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 463,
+  "totalTokenCount": 2319,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

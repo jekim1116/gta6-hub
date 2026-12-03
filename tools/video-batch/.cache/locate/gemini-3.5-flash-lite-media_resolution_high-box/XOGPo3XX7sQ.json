@@ -1,0 +1,93 @@
+{
+ "clip": [
+  55,
+  62
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 58,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   428,
+   466,
+   500,
+   493
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     46,
+     520,
+     78,
+     693
+    ]
+   },
+   {
+    "text": "Vice-Dale County",
+    "box_2d": [
+     859,
+     10,
+     888,
+     116
+    ]
+   },
+   {
+    "text": "Balsero",
+    "box_2d": [
+     435,
+     396,
+     451,
+     461
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     432,
+     856,
+     451,
+     917
+    ]
+   },
+   {
+    "text": "Buckskin Swamp",
+    "box_2d": [
+     345,
+     127,
+     368,
+     222
+    ]
+   },
+   {
+    "text": "Marker",
+    "box_2d": [
+     376,
+     501,
+     395,
+     545
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 359,
+  "totalTokenCount": 2504,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

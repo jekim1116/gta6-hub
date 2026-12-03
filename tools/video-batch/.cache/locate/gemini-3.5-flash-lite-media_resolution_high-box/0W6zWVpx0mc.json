@@ -1,0 +1,75 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   341,
+   632,
+   375,
+   648
+  ],
+  "marker_kind": "mission_blip",
+  "labels": [
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     243,
+     621,
+     260,
+     689
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     735,
+     107,
+     762,
+     172
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     376,
+     381,
+     396,
+     439
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     892,
+     91,
+     915,
+     159
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 272,
+  "totalTokenCount": 2128,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

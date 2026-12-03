@@ -1,0 +1,48 @@
+{
+ "clip": [
+  8,
+  15
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   512,
+   538,
+   526
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     471,
+     485,
+     491,
+     574
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 153,
+  "totalTokenCount": 2297,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   228,
+   215,
+   261,
+   240
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     229,
+     342,
+     268,
+     485
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     228,
+     658,
+     250,
+     786
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     577,
+     180,
+     599,
+     312
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     629,
+     187,
+     651,
+     308
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     910,
+     125,
+     930,
+     262
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1279,
+  "candidatesTokenCount": 354,
+  "totalTokenCount": 1633,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1158
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

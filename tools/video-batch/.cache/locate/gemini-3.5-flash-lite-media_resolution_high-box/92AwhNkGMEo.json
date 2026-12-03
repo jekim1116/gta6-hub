@@ -1,0 +1,82 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   556,
+   493,
+   589
+  ],
+  "marker_kind": "icon",
+  "labels": [
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     188,
+     381,
+     219,
+     532
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     187,
+     575,
+     209,
+     665
+    ]
+   },
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     932,
+     609,
+     963,
+     792
+    ]
+   },
+   {
+    "text": "Kelly County",
+    "box_2d": [
+     184,
+     187,
+     214,
+     303
+    ]
+   },
+   {
+    "text": "Leonida",
+    "box_2d": [
+     932,
+     389,
+     963,
+     494
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 317,
+  "totalTokenCount": 2173,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

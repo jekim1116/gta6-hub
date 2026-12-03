@@ -1,0 +1,82 @@
+{
+ "clip": [
+  0,
+  4
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3.666,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   493,
+   511,
+   538
+  ],
+  "marker_kind": "mission",
+  "labels": [
+   {
+    "text": "South Side",
+    "box_2d": [
+     891,
+     289,
+     913,
+     377
+    ]
+   },
+   {
+    "text": "Vice Dale",
+    "box_2d": [
+     889,
+     388,
+     914,
+     456
+    ]
+   },
+   {
+    "text": "Count",
+    "box_2d": [
+     888,
+     462,
+     913,
+     508
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "box_2d": [
+     786,
+     14,
+     805,
+     82
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     576,
+     711,
+     597,
+     811
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1279,
+  "candidatesTokenCount": 348,
+  "totalTokenCount": 1627,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1158
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

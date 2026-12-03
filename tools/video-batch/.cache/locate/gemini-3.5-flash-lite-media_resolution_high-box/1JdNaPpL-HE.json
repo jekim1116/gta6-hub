@@ -1,0 +1,84 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   498,
+   515,
+   511
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     290,
+     508,
+     313,
+     617
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     229,
+     96,
+     256,
+     155
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     82,
+     677,
+     107,
+     762
+    ]
+   },
+   {
+    "text": "Banos Plaza",
+    "box_2d": [
+     377,
+     179,
+     395,
+     251
+    ]
+   },
+   {
+    "text": "Wakman Island",
+    "box_2d": [
+     574,
+     485,
+     597,
+     578
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 350,
+  "totalTokenCount": 2494,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "version": 1,
+ "updated": "2026-12-03",
+ "note": "In-game map labels missing from the poster, positioned by locate.mjs from 2+ well-located videos. AI-derived; used only as anchors for estimates.",
+ "labels": []
+}

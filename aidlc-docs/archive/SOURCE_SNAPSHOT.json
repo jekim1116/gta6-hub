@@ -1,0 +1,19 @@
+{
+  "exported_date_kst": "2026-12-01",
+  "source_commit": "0d13e30f6a459ddfdf4f740f7186bd507c01ed15",
+  "site_url": "https://leonida-guide-jeongeun.jekim1116.chatgpt.site",
+  "runtime_dist_files_byte_identical_to_source": true,
+  "runtime_file_count": 17,
+  "export_changes": [
+    "Korean project and development documentation added",
+    "utility scripts placed under scripts/ with portable root resolution",
+    "validation does not depend on account-specific hosting manifest"
+  ],
+  "omitted": [
+    ".git/",
+    ".openai/",
+    "credentials",
+    "upstream full research archive"
+  ],
+  "upstream_data_commit": "a1eda8d82b21e452be02196f0f26a7b120d72d6d"
+}

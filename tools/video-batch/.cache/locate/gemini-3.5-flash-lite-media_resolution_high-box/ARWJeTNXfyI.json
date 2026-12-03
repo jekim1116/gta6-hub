@@ -1,0 +1,75 @@
+{
+ "clip": [
+  32,
+  39
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 37,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   428,
+   500,
+   466,
+   534
+  ],
+  "marker_kind": "mission",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     299,
+     456,
+     322,
+     561
+    ]
+   },
+   {
+    "text": "Wildflower",
+    "box_2d": [
+     617,
+     185,
+     638,
+     256
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     383,
+     425,
+     404,
+     499
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     805,
+     268,
+     827,
+     410
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 304,
+  "totalTokenCount": 2448,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

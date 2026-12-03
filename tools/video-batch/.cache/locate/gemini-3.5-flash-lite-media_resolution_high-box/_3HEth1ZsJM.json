@@ -1,0 +1,91 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 10.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   303,
+   512,
+   339,
+   528
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "South Vice Dale County",
+    "box_2d": [
+     827,
+     210,
+     867,
+     508
+    ]
+   },
+   {
+    "text": "Southside",
+    "box_2d": [
+     436,
+     370,
+     458,
+     459
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     438,
+     606,
+     462,
+     715
+    ]
+   },
+   {
+    "text": "Peacock Estates",
+    "box_2d": [
+     975,
+     597,
+     994,
+     710
+    ]
+   },
+   {
+    "text": "Catalan Key",
+    "box_2d": [
+     392,
+     811,
+     414,
+     910
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "box_2d": [
+     684,
+     2,
+     705,
+     79
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 403,
+  "totalTokenCount": 2547,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "clip": [
+  0,
+  7
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   341,
+   493,
+   400,
+   527
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     235,
+     155,
+     278,
+     256
+    ]
+   },
+   {
+    "text": "Mariana County",
+    "box_2d": [
+     438,
+     169,
+     467,
+     304
+    ]
+   },
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     239,
+     435,
+     268,
+     591
+    ]
+   },
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     322,
+     485,
+     355,
+     542
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     324,
+     110,
+     350,
+     197
+    ]
+   },
+   {
+    "text": "Bay",
+    "box_2d": [
+     367,
+     138,
+     383,
+     165
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 402,
+  "totalTokenCount": 2547,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

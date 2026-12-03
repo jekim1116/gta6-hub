@@ -1,0 +1,75 @@
+{
+ "clip": [
+  24,
+  31
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 28,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   342,
+   493,
+   375,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     383,
+     484,
+     397,
+     549
+    ]
+   },
+   {
+    "text": "Catalan Island",
+    "box_2d": [
+     438,
+     316,
+     452,
+     379
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     426,
+     642,
+     441,
+     715
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     551,
+     628,
+     565,
+     724
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 308,
+  "totalTokenCount": 2453,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

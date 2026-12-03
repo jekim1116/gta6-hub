@@ -1,0 +1,66 @@
+{
+ "clip": [
+  43,
+  50
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 46.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   500,
+   501,
+   529,
+   516
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     841,
+     485,
+     867,
+     642
+    ]
+   },
+   {
+    "text": "KELLY COUNTY",
+    "box_2d": [
+     607,
+     433,
+     641,
+     551
+    ]
+   },
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     571,
+     711,
+     591,
+     860
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 254,
+  "totalTokenCount": 2399,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

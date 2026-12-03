@@ -1,0 +1,48 @@
+{
+ "clip": [
+  35,
+  42
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 36.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   509,
+   419,
+   528,
+   432
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Boone Speedway",
+    "box_2d": [
+     233,
+     280,
+     256,
+     414
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 152,
+  "totalTokenCount": 2297,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

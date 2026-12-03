@@ -1,0 +1,48 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11.5,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   547,
+   339,
+   605,
+   444
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Peacock Estates",
+    "box_2d": [
+     574,
+     290,
+     597,
+     489
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 2294,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

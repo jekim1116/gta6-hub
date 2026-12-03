@@ -1,0 +1,57 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   273,
+   500,
+   309,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "San Malo Bay",
+    "box_2d": [
+     508,
+     50,
+     531,
+     146
+    ]
+   },
+   {
+    "text": "Grayson",
+    "box_2d": [
+     574,
+     229,
+     597,
+     290
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 200,
+  "totalTokenCount": 2344,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

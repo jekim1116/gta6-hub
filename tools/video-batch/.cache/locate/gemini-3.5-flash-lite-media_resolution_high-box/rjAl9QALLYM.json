@@ -1,0 +1,147 @@
+{
+ "clip": [
+  32,
+  39
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 35.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   818,
+   734,
+   888,
+   770
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Capri",
+    "box_2d": [
+     551,
+     344,
+     576,
+     414
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     508,
+     555,
+     536,
+     642
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     433,
+     286,
+     456,
+     361
+    ]
+   },
+   {
+    "text": "Belpoint",
+    "box_2d": [
+     606,
+     146,
+     629,
+     205
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     388,
+     683,
+     424,
+     838
+    ]
+   },
+   {
+    "text": "West Vice-Dale County",
+    "box_2d": [
+     597,
+     728,
+     632,
+     910
+    ]
+   },
+   {
+    "text": "North Mariana County",
+    "box_2d": [
+     621,
+     820,
+     651,
+     965
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     451,
+     186,
+     475,
+     286
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     731,
+     354,
+     756,
+     420
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     708,
+     521,
+     739,
+     677
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     450,
+     732,
+     485,
+     902
+    ]
+   },
+   {
+    "text": "Clovis Way",
+    "box_2d": [
+     911,
+     47,
+     930,
+     121
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 714,
+  "totalTokenCount": 2858,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

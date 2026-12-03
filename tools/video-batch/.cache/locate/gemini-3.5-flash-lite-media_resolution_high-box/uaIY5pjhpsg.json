@@ -1,0 +1,48 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   264,
+   574,
+   286,
+   592
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Belville",
+    "box_2d": [
+     471,
+     482,
+     497,
+     526
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 143,
+  "totalTokenCount": 1999,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

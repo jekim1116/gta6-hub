@@ -71,7 +71,11 @@ def check_place(p, places):
     if not str(p.get('kind', '')).strip(): raise Bad('place needs a kind')
 
 
-def video_record(item, place_id, note):
+REASON = {'ai': 'AI가 영상 속 지도를 읽은 위치를 검토자가 영상과 대조해 확인함',
+          'reviewer': '검토자가 영상을 보고 지도에 직접 표시함'}
+
+
+def video_record(item, place_id, note, located_by='reviewer'):
     a = item['analysis']
     scene = a.get('map_scene_s')
     return {
@@ -83,12 +87,14 @@ def video_record(item, place_id, note):
                      'location_ko': a.get('location_ko', ''), 'area': a.get('area', ''), 'landmarks': a.get('landmarks') or [],
                      'map_scene_s': scene if isinstance(scene, int) and 0 <= scene < item['duration_s'] else None,
                      'confidence': a.get('confidence', 0), 'how_to_get_ko': a.get('how_to_get_ko', ''),
-                     'match_reason': note or '검토자가 영상을 보고 지도에 직접 표시함', 'model': a.get('model', ''),
+                     'match_reason': note or REASON[located_by], 'model': a.get('model', ''),
                      'analyzed_at': a.get('analyzed_at', item['fetched_at'])}}
 
 
 def approve(body):
     vid = body.get('video_id')
+    located_by = body.get('located_by', 'reviewer')
+    if located_by not in REASON: raise Bad('located_by must be ai or reviewer')
     queue = read(QUEUE, {'items': []})
     item = next((x for x in queue['items'] if x['id'] == vid), None)
     if not item: raise Bad('unknown video')
@@ -106,11 +112,11 @@ def approve(body):
         place_id = body.get('place_id')
         if not any(r.get('id') == place_id for r in places): raise Bad('choose an existing place or make a new one')
     vdoc = videos_doc()
-    vdoc['videos'] = [v for v in vdoc['videos'] if v.get('id') != vid] + [video_record(item, place_id, body.get('note'))]
+    vdoc['videos'] = [v for v in vdoc['videos'] if v.get('id') != vid] + [video_record(item, place_id, body.get('note'), located_by)]
     vdoc['updated'] = today()
     if created: write(DATA / 'locations.json', places)
     write(DATA / 'videos.json', vdoc)
-    item['review'] = {'status': 'approved', 'place_id': place_id, 'created_place': created, 'point': body.get('point'),
+    item['review'] = {'status': 'approved', 'place_id': place_id, 'created_place': created, 'point': body.get('point'), 'located_by': located_by,
                       'reviewed_at': today(), 'note': body.get('note', '')}
     queue['updated'] = today()
     write(QUEUE, queue)

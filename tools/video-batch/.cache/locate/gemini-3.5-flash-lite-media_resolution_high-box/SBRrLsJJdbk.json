@@ -1,0 +1,48 @@
+{
+ "clip": [
+  41,
+  48
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 43,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   500,
+   765,
+   527,
+   777
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Bastion St",
+    "box_2d": [
+     957,
+     13,
+     989,
+     78
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 142,
+  "totalTokenCount": 2287,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

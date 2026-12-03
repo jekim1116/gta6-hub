@@ -1,0 +1,102 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   298,
+   648,
+   345,
+   675
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     212,
+     574,
+     260,
+     775
+    ]
+   },
+   {
+    "text": "North Leonard County",
+    "box_2d": [
+     212,
+     804,
+     260,
+     999
+    ]
+   },
+   {
+    "text": "South West Lummox County",
+    "box_2d": [
+     47,
+     396,
+     88,
+     597
+    ]
+   },
+   {
+    "text": "Kell County",
+    "box_2d": [
+     584,
+     150,
+     638,
+     273
+    ]
+   },
+   {
+    "text": "Leonard County",
+    "box_2d": [
+     587,
+     831,
+     626,
+     976
+    ]
+   },
+   {
+    "text": "Leonida",
+    "box_2d": [
+     890,
+     483,
+     937,
+     636
+    ]
+   },
+   {
+    "text": "Bridgwater",
+    "box_2d": [
+     964,
+     381,
+     1000,
+     485
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 407,
+  "totalTokenCount": 2551,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

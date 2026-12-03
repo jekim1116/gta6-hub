@@ -1,0 +1,102 @@
+{
+ "clip": [
+  19,
+  26
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 23.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   619,
+   639,
+   723,
+   700
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     299,
+     561,
+     322,
+     656
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     383,
+     180,
+     407,
+     259
+    ]
+   },
+   {
+    "text": "North Beach",
+    "box_2d": [
+     377,
+     711,
+     399,
+     790
+    ]
+   },
+   {
+    "text": "Mid-Park East",
+    "box_2d": [
+     606,
+     568,
+     629,
+     666
+    ]
+   },
+   {
+    "text": "Ocean Beach",
+    "box_2d": [
+     786,
+     297,
+     805,
+     392
+    ]
+   },
+   {
+    "text": "Little Seoul",
+    "box_2d": [
+     744,
+     89,
+     766,
+     155
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     513,
+     771,
+     531,
+     882
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 451,
+  "totalTokenCount": 2595,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   440,
+   581,
+   493,
+   608
+  ],
+  "marker_kind": "pin",
+  "labels": []
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 2238,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "clip": [
+  12,
+  19
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 16.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   630,
+   428,
+   662
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     425,
+     342,
+     452,
+     508
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     606,
+     37,
+     632,
+     146
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     923,
+     786,
+     943,
+     878
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 253,
+  "totalTokenCount": 2398,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

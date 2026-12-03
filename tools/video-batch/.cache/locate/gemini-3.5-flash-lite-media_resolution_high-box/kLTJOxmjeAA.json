@@ -1,0 +1,145 @@
+{
+ "clip": [
+  5,
+  12
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 8.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   430,
+   581,
+   466
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Manifest Canyon",
+    "box_2d": [
+     183,
+     678,
+     203,
+     804
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     363,
+     169,
+     388,
+     280
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     447,
+     186,
+     467,
+     269
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     759,
+     321,
+     792,
+     442
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     755,
+     39,
+     781,
+     126
+    ]
+   },
+   {
+    "text": "Hopkinson Sound",
+    "box_2d": [
+     852,
+     230,
+     874,
+     325
+    ]
+   },
+   {
+    "text": "South Lummox County",
+    "box_2d": [
+     33,
+     442,
+     57,
+     579
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     257,
+     597,
+     276,
+     730
+    ]
+   },
+   {
+    "text": "KELLY COUNTY",
+    "box_2d": [
+     637,
+     439,
+     664,
+     576
+    ]
+   },
+   {
+    "text": "LEONIDAS",
+    "box_2d": [
+     748,
+     622,
+     794,
+     829
+    ]
+   },
+   {
+    "text": "North Leonard",
+    "box_2d": [
+     254,
+     868,
+     274,
+     999
+    ]
+   },
+   {
+    "text": "Frogwater",
+    "box_2d": [
+     418,
+     856,
+     438,
+     936
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 625,
+  "totalTokenCount": 2770,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

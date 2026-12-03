@@ -1,0 +1,57 @@
+{
+ "clip": [
+  8,
+  15
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   500,
+   502,
+   515,
+   526
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     210,
+     256,
+     229,
+     329
+    ]
+   },
+   {
+    "text": "Downtown",
+    "box_2d": [
+     759,
+     497,
+     778,
+     563
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 193,
+  "totalTokenCount": 2337,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

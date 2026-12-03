@@ -1,0 +1,75 @@
+{
+ "clip": [
+  24,
+  31
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 26.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   648,
+   419,
+   662
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     75,
+     477,
+     93,
+     563
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     791,
+     163,
+     824,
+     290
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     468,
+     608,
+     499,
+     672
+    ]
+   },
+   {
+    "text": "Leonida Straits",
+    "box_2d": [
+     984,
+     304,
+     1000,
+     411
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 274,
+  "totalTokenCount": 2419,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6.25,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   419,
+   625,
+   493,
+   675
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     256,
+     146,
+     286,
+     342
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     438,
+     311,
+     462,
+     484
+    ]
+   },
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     286,
+     47,
+     310,
+     187
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 253,
+  "totalTokenCount": 2397,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "clip": [
+  9,
+  16
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 13.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   500,
+   519,
+   539,
+   542
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Downtown",
+    "box_2d": [
+     215,
+     414,
+     233,
+     484
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     218,
+     658,
+     242,
+     783
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     330,
+     617,
+     348,
+     731
+    ]
+   },
+   {
+    "text": "Galleon Bay",
+    "box_2d": [
+     383,
+     711,
+     399,
+     786
+    ]
+   },
+   {
+    "text": "Gloriana Key",
+    "box_2d": [
+     551,
+     695,
+     566,
+     789
+    ]
+   },
+   {
+    "text": "Dalton",
+    "box_2d": [
+     358,
+     867,
+     377,
+     930
+    ]
+   },
+   {
+    "text": "Tequesta Retreat",
+    "box_2d": [
+     433,
+     499,
+     456,
+     646
+    ]
+   },
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     383,
+     286,
+     404,
+     372
+    ]
+   },
+   {
+    "text": "Catalan Key",
+    "box_2d": [
+     606,
+     589,
+     629,
+     691
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     606,
+     329,
+     629,
+     452
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 609,
+  "totalTokenCount": 2754,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

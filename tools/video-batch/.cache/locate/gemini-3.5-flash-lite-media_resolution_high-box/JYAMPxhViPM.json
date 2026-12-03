@@ -1,0 +1,66 @@
+{
+ "clip": [
+  3,
+  10
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   396,
+   493,
+   487,
+   538
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice City",
+    "box_2d": [
+     551,
+     458,
+     576,
+     542
+    ]
+   },
+   {
+    "text": "VICEDALE COUNTY",
+    "box_2d": [
+     438,
+     424,
+     459,
+     597
+    ]
+   },
+   {
+    "text": "ONIDA",
+    "box_2d": [
+     383,
+     0,
+     405,
+     96
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 249,
+  "totalTokenCount": 2394,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

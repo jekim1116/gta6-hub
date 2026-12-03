@@ -35,6 +35,50 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     464.3,
+     578.1
+    ],
+    "quality": "fair",
+    "rms": 1.7,
+    "reach": 0.76,
+    "anchors": [
+     {
+      "name": "SOUTHSIDE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "BLUEGRASS",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Southside",
+     "South Vice-Dale County",
+     "Peacock Bay",
+     "Bluegrass",
+     "MAP"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -72,6 +116,42 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     552.7,
+     484.8
+    ],
+    "quality": "poor",
+    "rms": 2.4,
+    "reach": 1.85,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "OCEAN BEACH",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Vice Beach",
+     "Ocean Beach"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1920,
+     1080
+    ],
+    "clip_s": [
+     2,
+     9
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -107,6 +187,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "El Joven Blvd"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     17,
+     24
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -173,6 +274,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Casanova Island"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     8,
+     15
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -206,6 +328,30 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Rialto Islands",
+     "Vespucci Island",
+     "Casanova Island",
+     "Salton Memorial Island"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     1,
+     8
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -241,6 +387,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Bastion St"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     41,
+     48
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -276,6 +443,33 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "North Kelly County",
+     "North Leonard County",
+     "South West Lummox County",
+     "Kell County",
+     "Leonard County",
+     "Leonida",
+     "Bridgwater"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -316,6 +510,36 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Port Gellhorn",
+     "Wildflower",
+     "Draper Bay",
+     "Borrachero Sound"
+    ],
+    "marker_kind": "mission",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     32,
+     39
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -351,6 +575,52 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     584.1,
+     532.7
+    ],
+    "quality": "poor",
+    "rms": 4.8,
+    "reach": 1.58,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "OCEAN BEACH",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Vice Beach",
+     "Vice City",
+     "North Beach",
+     "Mid-Park East",
+     "Ocean Beach",
+     "Little Seoul",
+     "Atlantic Ocean"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     19,
+     26
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -386,6 +656,29 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "LEONARD COUNTY",
+     "LEONIDA",
+     "Atlantic Ocean"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     12,
+     19
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -422,6 +715,42 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     494.9,
+     500.1
+    ],
+    "quality": "fair",
+    "rms": 2.1,
+    "reach": 0.53,
+    "anchors": [
+     {
+      "name": "ROCKRIDGE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "DOWNTOWN",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Rockridge",
+     "Downtown"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     8,
+     15
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -455,6 +784,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "car",
+    "frame": [
+     720,
+     1280
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -491,6 +839,34 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "GRAYSON",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "San Malo Bay",
+     "Grayson"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -527,6 +903,52 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     398.1,
+     553.1
+    ],
+    "quality": "poor",
+    "rms": 3,
+    "reach": 4.8,
+    "anchors": [
+     {
+      "name": "CAPRI",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "BELPOINT",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Capri",
+     "Tortoise Lake",
+     "Capri Sound",
+     "Belpoint",
+     "South Kelly County",
+     "West Vice-Dale County",
+     "North Mariana County",
+     "Gulf of Leonida",
+     "Tola Bay",
+     "Gulf of Leonida",
+     "LEONIDA",
+     "Clovis Way"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     32,
+     39
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -563,6 +985,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Boone Speedway"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     35,
+     42
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -600,6 +1043,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Tallaloko"
+    ],
+    "marker_kind": "pin",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -636,6 +1100,30 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Vespucci Island",
+     "Catalan Island",
+     "Casanova Island",
+     "Salton Memorial Island"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     24,
+     31
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -671,6 +1159,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -706,6 +1213,34 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "DRAPER ISLAND",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Draper Island",
+     "Draper Bay"
+    ],
+    "marker_kind": "destination_waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -781,6 +1316,49 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "DRAPER ISLAND",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "KELLY COUNTY",
+     "Draper Island Docks",
+     "KARIN FUTO",
+     "STEAL VEHICLES FOR MOSES",
+     "There's a Karin Futo stored in a lockup\nin the Draper Island Docks.",
+     "Port Gellhorn",
+     "Draper Bay",
+     "Draper Island",
+     "Port Gellhorn",
+     "North Kelly",
+     "South West Lummox County",
+     "Borrachero Sound"
+    ],
+    "marker_kind": "mission",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -817,6 +1395,67 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     317.1,
+     372.6
+    ],
+    "quality": "fair",
+    "rms": 0.1,
+    "reach": 1.07,
+    "anchors": [
+     {
+      "name": "MANIFEST CANYON",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "DRAPER ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "WILD HOG POINT",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "FROGSWATER",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Manifest Canyon",
+     "Draper Island",
+     "Draper Bay",
+     "Port Gellhorn",
+     "Wild Hog Point",
+     "Hopkinson Sound",
+     "South Lummox County",
+     "North Kelly County",
+     "KELLY COUNTY",
+     "LEONIDAS",
+     "North Leonard",
+     "Frogwater"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -852,6 +1491,48 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     537.7,
+     353.8
+    ],
+    "quality": "poor",
+    "rms": 0.6,
+    "reach": 8.89,
+    "anchors": [
+     {
+      "name": "DRAPER ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "WILD HOG POINT",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Jason & Lucia",
+     "Map",
+     "Brief",
+     "Progress",
+     "SanTest Canyon",
+     "Draper Island",
+     "Draper Bay",
+     "Wild Hog Point"
+    ],
+    "marker_kind": "red target icon",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -885,6 +1566,29 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "LEONIDA",
+     "KELLY COUNTY",
+     "LEONARD COUNTY"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     43,
+     50
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -920,6 +1624,47 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "FROGSWATER",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "BELVILLE",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "EMERALD SPRINGS",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Jason",
+     "Frogwater",
+     "Lake Leonida",
+     "Belville",
+     "Emerald Springs"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -953,6 +1698,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "AMBROSIA",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "AMBROSIA",
+     "AMBROSIA",
+     "AMBROSIA"
+    ],
+    "marker_kind": "icon",
+    "frame": [
+     1080,
+     1920
+    ],
+    "clip_s": [
+     3,
+     10
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -991,6 +1765,31 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "North Kelly County",
+     "Lake Leonida",
+     "South Leonard County",
+     "Kelly County",
+     "Leonida"
+    ],
+    "marker_kind": "icon",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1027,6 +1826,38 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Port Gellhorn",
+     "Draper Bay",
+     "Wildflower Trail",
+     "DECLASSE YOSEMITE 1500",
+     "There's a Yosemite 1500 on Bastion St.",
+     "Tanglewood Ln"
+    ],
+    "marker_kind": "destination_waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     2,
+     9
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1067,6 +1898,30 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "MARIANA COUNTY",
+     "MARIANA COUNTY",
+     "Destination",
+     "Leonida Straits"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     24,
+     31
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1103,6 +1958,58 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     282.8,
+     378.7
+    ],
+    "quality": "poor",
+    "rms": 1.8,
+    "reach": 2.64,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "DRAPER ISLAND",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "WILD HOG POINT",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "CRUDE ISLANDS",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Port Gellhorn",
+     "North Kelly County",
+     "Draper Island",
+     "Draper Bay",
+     "Borrachero Sound",
+     "Wild Hog Point",
+     "Crude Islands",
+     "Gulf of Leonids"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1138,6 +2045,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1173,6 +2099,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "STARFISH ISLAND",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Salton Memorial Island",
+     "Starfish Island",
+     "Rialto Islands"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1208,6 +2163,34 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "WASHINGTON BEACH",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Atlantic Ocean",
+     "Washington Beach"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1243,6 +2226,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Peach Palm Dr"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     7,
+     14
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1276,6 +2280,47 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     287.9,
+     405.7
+    ],
+    "quality": "fair",
+    "rms": 1.1,
+    "reach": 0.49,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "CRUDE ISLANDS",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Port Gellhorn",
+     "Draper Bay",
+     "Borrachero Sound",
+     "Wild Oats Country",
+     "Crude Islands",
+     "Gulf of Leonida",
+     "South Kelly County"
+    ],
+    "marker_kind": "mission_or_activity",
+    "frame": [
+     1920,
+     1080
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1313,6 +2358,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "icon",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     7
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1349,6 +2413,37 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "BUCKSKIN SWAMP",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "South Leonard County",
+     "South Kelly County",
+     "Buckskin Swamp",
+     "Emerald River",
+     "Lancelot Springs"
+    ],
+    "marker_kind": "blip",
+    "frame": [
+     1920,
+     1080
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1384,6 +2479,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1421,6 +2535,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "BUCKSKIN SWAMP",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Buckskin Swamp",
+     "Emerald River",
+     "South Leonard County"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1454,6 +2597,32 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Gulf of Leonida",
+     "LEONIDA",
+     "South Kelly County",
+     "West Vice-Dale County",
+     "North Mariana County",
+     "Tola Bay"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     3,
+     10
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1489,6 +2658,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Vice Dale County",
+     "El Leonaro County",
+     "Vice Beach"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1525,6 +2723,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Vice City",
+     "VICEDALE COUNTY",
+     "ONIDA"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1080,
+     1920
+    ],
+    "clip_s": [
+     3,
+     10
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1564,6 +2791,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Bowsprit St"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     17,
+     24
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1637,6 +2885,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1673,6 +2940,28 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Peacock Estates",
+     "Destination"
+    ],
+    "marker_kind": "destination",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     2,
+     9
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1710,6 +2999,41 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "PORT VICE CITY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Atlantic Ocean",
+     "Vice City",
+     "Catalan Bay",
+     "Port Vice City"
+    ],
+    "marker_kind": "mission_blip",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1746,6 +3070,55 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     478.6,
+     604.4
+    ],
+    "quality": "good",
+    "rms": 3,
+    "reach": 0.36,
+    "anchors": [
+     {
+      "name": "CATALAN KEY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "SOUTHSIDE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "HAMLET",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Catalan Key",
+     "Peacock Bay",
+     "Southside",
+     "South Vice-Dale County",
+     "Hamlet"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1782,6 +3155,42 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "BLUEGRASS",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "South Side",
+     "Vice Dale",
+     "Count",
+     "Bluegrass",
+     "Peacock Bay"
+    ],
+    "marker_kind": "mission",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1817,6 +3226,44 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     468.7,
+     584.2
+    ],
+    "quality": "fair",
+    "rms": 2.1,
+    "reach": 0.11,
+    "anchors": [
+     {
+      "name": "SOUTHSIDE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "South Vice-Dale County",
+     "Southside",
+     "Destination",
+     "Peacock Bay"
+    ],
+    "marker_kind": "destination waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1853,6 +3300,56 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     471.8,
+     578
+    ],
+    "quality": "fair",
+    "rms": 1.1,
+    "reach": 0.59,
+    "anchors": [
+     {
+      "name": "SOUTHSIDE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "CATALAN KEY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "BLUEGRASS",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "South Vice Dale County",
+     "Southside",
+     "Peacock Bay",
+     "Peacock Estates",
+     "Catalan Key",
+     "Bluegrass"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": null
    }
   },
   {
@@ -1888,6 +3385,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "VICE DALE COUNTY"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1923,6 +3441,60 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     495.2,
+     497.2
+    ],
+    "quality": "good",
+    "rms": 2.4,
+    "reach": 0.51,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "STARFISH ISLAND",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "WAXMAN ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "DOWNTOWN",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Vice Beach",
+     "Vice City",
+     "Starfish Island",
+     "Waxman Island",
+     "Downtown"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1956,6 +3528,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Peacock Estates"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -1991,6 +3584,51 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     429.5,
+     610.7
+    ],
+    "quality": "fair",
+    "rms": 3.3,
+    "reach": 1,
+    "anchors": [
+     {
+      "name": "GRASSRIVERS",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "HAMLET",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "WATSON BAY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Grassrivers",
+     "Mariana County",
+     "South Vice-Dale County",
+     "Hamlet",
+     "Watson Bay",
+     "Bay"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     7
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2027,6 +3665,51 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     445.3,
+     488.6
+    ],
+    "quality": "fair",
+    "rms": 0.6,
+    "reach": 0.78,
+    "anchors": [
+     {
+      "name": "BALSERO",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "ROCKRIDGE",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "BUCKSKIN SWAMP",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "South Leonard County",
+     "Vice-Dale County",
+     "Balsero",
+     "Rockridge",
+     "Buckskin Swamp",
+     "Marker"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     55,
+     62
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2062,6 +3745,55 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     550.1,
+     482.2
+    ],
+    "quality": "fair",
+    "rms": 1.4,
+    "reach": 0.94,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "STARFISH ISLAND",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "WAXMAN ISLAND",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "PORT VICE CITY",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Vice Beach",
+     "Atlantic Ocean",
+     "Starfish Island",
+     "Waxman Island",
+     "Port Vice City"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2095,6 +3827,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "MARIANA COUNTY"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     54,
+     61
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2131,6 +3884,57 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     282,
+     404.1
+    ],
+    "quality": "fair",
+    "rms": 4.4,
+    "reach": 0.53,
+    "anchors": [
+     {
+      "name": "PORT GELLHORN",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "WILD HOG POINT",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "SANDBARS",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "CRUDE ISLANDS",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Port Gellhorn",
+     "Draper Bay",
+     "Wild Hog Point",
+     "Borrachero Sound",
+     "Sandbars",
+     "Crude Islands",
+     "Gulf of Leonida"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2166,6 +3970,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Sycamore Ave"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     11,
+     18
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2201,6 +4026,36 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "SOUTHWIND",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Southwind",
+     "Zero Air Station",
+     "e Zero Air Station",
+     "Perm"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2273,6 +4128,35 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "GOOSE KEY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Mile Zero Airport",
+     "Goose Key",
+     "Southound"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     32,
+     39
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2308,6 +4192,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     12,
+     19
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2344,6 +4247,33 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "KEY LENTO",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Key Lento"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     24,
+     31
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2381,6 +4311,34 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "KEY LENTO",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Peach Palm Dr",
+     "Key Lento"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     39,
+     46
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2418,6 +4376,27 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "Last Driven"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     14,
+     21
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2460,6 +4439,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "pin",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2493,6 +4491,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1080,
+     1920
+    ],
+    "clip_s": [
+     2,
+     9
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2570,6 +4587,34 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "MILE ZERO AIR STATION",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Leonida Bay",
+     "Mile Zero Air Station"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2612,6 +4657,28 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "LEONARD COUNTY",
+     "NIDA"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1080,
+     1920
+    ],
+    "clip_s": [
+     34,
+     41
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2649,6 +4716,28 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [
+     "MARIANA COUNTY",
+     "Destination"
+    ],
+    "marker_kind": "destination_waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     57,
+     64
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2685,6 +4774,37 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "CAPRI",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Capri",
+     "Tortoise Lake",
+     "West",
+     "North Maria",
+     "Harding River"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2759,6 +4879,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     720,
+     1280
+    ],
+    "clip_s": [
+     0,
+     4
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2795,6 +4934,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     17,
+     24
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2828,6 +4986,33 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "BELVILLE",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Belville"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     5,
+     12
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2863,6 +5048,33 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "BELVILLE",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Belville"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1920,
+     1080
+    ],
+    "clip_s": [
+     0,
+     6
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2899,6 +5111,39 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Vice City",
+     "Vice Beach"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     360,
+     640
+    ],
+    "clip_s": [
+     6,
+     13
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2934,6 +5179,49 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "VCIA",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "South Leonard County",
+     "VICE-DALE COUNTY",
+     "VICE CITY",
+     "Vice Beach",
+     "Atlantic Ocean",
+     "Galluccio",
+     "VCIA"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     0,
+     7
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -2969,6 +5257,25 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": null,
+    "quality": "poor",
+    "rms": null,
+    "reach": null,
+    "anchors": [],
+    "labels": [],
+    "marker_kind": "",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     39,
+     46
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -3002,6 +5309,55 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     530.7,
+     507.1
+    ],
+    "quality": "fair",
+    "rms": 2.5,
+    "reach": 0.62,
+    "anchors": [
+     {
+      "name": "STARFISH ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "VICE CITY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "WAXMAN ISLAND",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Starfish Island",
+     "Vice City",
+     "Vice Beach",
+     "Banos Plaza",
+     "Wakman Island"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     4,
+     11
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -3039,6 +5395,48 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     540.7,
+     499.1
+    ],
+    "quality": "fair",
+    "rms": 4.2,
+    "reach": 1.18,
+    "anchors": [
+     {
+      "name": "VICE BEACH",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "STARFISH ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "WAXMAN ISLAND",
+      "src": "poster",
+      "used": true
+     }
+    ],
+    "labels": [
+     "Vice Beach",
+     "Starfish Island",
+     "Waxman Island"
+    ],
+    "marker_kind": "circle",
+    "frame": [
+     1080,
+     1920
+    ],
+    "clip_s": [
+     10,
+     17
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   },
   {
@@ -3072,6 +5470,85 @@
    },
    "review": {
     "status": "new"
+   },
+   "located": {
+    "point": [
+     471.8,
+     563.6
+    ],
+    "quality": "good",
+    "rms": 2.7,
+    "reach": 1.23,
+    "anchors": [
+     {
+      "name": "DOWNTOWN",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "WAXMAN ISLAND",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PORT VICE CITY",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "GLORIANA KEY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "SALTON",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "TEQUESTA RETREAT",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "TEQUESTA",
+      "src": "poster",
+      "used": false
+     },
+     {
+      "name": "CATALAN KEY",
+      "src": "poster",
+      "used": true
+     },
+     {
+      "name": "PEACOCK BAY",
+      "src": "poster",
+      "used": false
+     }
+    ],
+    "labels": [
+     "Downtown",
+     "Waxman Island",
+     "Port Vice City",
+     "Galleon Bay",
+     "Gloriana Key",
+     "Dalton",
+     "Tequesta Retreat",
+     "Tequesta",
+     "Catalan Key",
+     "Peacock Bay"
+    ],
+    "marker_kind": "waypoint",
+    "frame": [
+     1280,
+     720
+    ],
+    "clip_s": [
+     9,
+     16
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "located_at": "2026-12-03"
    }
   }
  ]

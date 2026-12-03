@@ -1,0 +1,57 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   493,
+   526,
+   524,
+   546
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Leonida Bay",
+    "box_2d": [
+     210,
+     711,
+     240,
+     839
+    ]
+   },
+   {
+    "text": "Mile Zero Air Station",
+    "box_2d": [
+     472,
+     345,
+     503,
+     617
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 201,
+  "totalTokenCount": 2345,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   500,
+   504,
+   581,
+   542
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Buckskin Swamp",
+    "box_2d": [
+     820,
+     388,
+     846,
+     508
+    ]
+   },
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     377,
+     185,
+     392,
+     286
+    ]
+   },
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     210,
+     783,
+     229,
+     994
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 252,
+  "totalTokenCount": 2108,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

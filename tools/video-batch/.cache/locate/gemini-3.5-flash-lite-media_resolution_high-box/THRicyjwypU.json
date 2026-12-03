@@ -1,0 +1,66 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1.75,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   391,
+   419,
+   428,
+   439
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice Dale County",
+    "box_2d": [
+     577,
+     434,
+     600,
+     608
+    ]
+   },
+   {
+    "text": "El Leonaro County",
+    "box_2d": [
+     185,
+     417,
+     206,
+     563
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     438,
+     778,
+     449,
+     874
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 238,
+  "totalTokenCount": 2094,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

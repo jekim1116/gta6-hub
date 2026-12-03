@@ -1,0 +1,57 @@
+{
+ "clip": [
+  2,
+  9
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   428,
+   466,
+   500,
+   511
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     433,
+     508,
+     456,
+     603
+    ]
+   },
+   {
+    "text": "Ocean Beach",
+    "box_2d": [
+     574,
+     521,
+     588,
+     591
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 198,
+  "totalTokenCount": 2342,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

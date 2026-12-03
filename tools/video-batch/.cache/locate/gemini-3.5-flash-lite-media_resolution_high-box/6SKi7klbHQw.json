@@ -1,0 +1,48 @@
+{
+ "clip": [
+  11,
+  18
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 14.5,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   515,
+   419,
+   556,
+   443
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Sycamore Ave",
+    "box_2d": [
+     975,
+     1,
+     998,
+     99
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 148,
+  "totalTokenCount": 2293,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

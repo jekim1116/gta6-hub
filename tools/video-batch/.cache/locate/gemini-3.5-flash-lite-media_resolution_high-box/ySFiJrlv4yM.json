@@ -1,0 +1,48 @@
+{
+ "clip": [
+  7,
+  14
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   339,
+   442,
+   375,
+   466
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Peach Palm Dr",
+    "box_2d": [
+     891,
+     28,
+     916,
+     146
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 151,
+  "totalTokenCount": 2296,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

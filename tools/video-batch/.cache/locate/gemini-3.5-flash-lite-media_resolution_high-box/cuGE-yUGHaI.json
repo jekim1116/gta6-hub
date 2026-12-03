@@ -1,0 +1,57 @@
+{
+ "clip": [
+  57,
+  64
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 63,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   581,
+   448,
+   644,
+   509
+  ],
+  "marker_kind": "destination_waypoint",
+  "labels": [
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     757,
+     360,
+     785,
+     638
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     595,
+     765,
+     617,
+     915
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 186,
+  "totalTokenCount": 2331,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

@@ -8,7 +8,7 @@
 // Cache: tools/video-batch/.cache (search results and analyses). YouTube API data must be refreshed or deleted
 // within 30 days, and so must review-queue.json entries (fetched_at).
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
-import {yt} from './lib.mjs';import {itemMatches} from './match.mjs';import {analyze,MODEL} from './analyze.mjs';
+import {yt} from './lib.mjs';import {itemMatches} from './match.mjs';import {analyze,MODEL} from './analyze.mjs';import {locate} from './locate.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url)),CACHE=path.join(HERE,'.cache'),QUEUE=path.join(HERE,'review-queue.json');
 const arg=(k,d)=>{const a=process.argv.find(x=>x.startsWith(`--${k}=`));return a?a.split('=')[1]:d};
@@ -73,6 +73,10 @@ for(const x of done.filter(Boolean)){const {t,v,r}=x,a=r.result;
  if(old)Object.assign(old,item);else{byId.set(v.id,{...item,review:{status:'new'}});added++}
 }
 queue.items=[...byId.values()];queue.updated=TODAY;
+// Read the map scene of videos not located yet (cached per video; see locate.mjs). Only item.located is written.
+const toLocate=queue.items.filter(x=>!x.located&&x.analysis.map_scene_s!=null);
+await pool(toLocate,CONC,async x=>{if(stop)return;try{const L=await locate(x);if(L){x.located=L;log(`located ${x.id}: ${L.quality} ${L.point?.join(',')||'-'}`)}}
+ catch(e){if(e.daily)stop=true;log(`locate ${x.id} FAILED: ${e.message.split('\n')[0]}`)}});
 writeJ(QUEUE,queue);
 const c=s=>queue.items.filter(x=>x.review.status===s).length;
 log(`review-queue.json: ${queue.items.length} videos (+${added} new; new ${c('new')}, approved ${c('approved')}, rejected ${c('rejected')})`);

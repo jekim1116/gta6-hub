@@ -1,0 +1,109 @@
+{
+ "clip": [
+  0,
+  6
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   416,
+   515,
+   432
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     381,
+     792,
+     412,
+     912
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     188,
+     874,
+     219,
+     999
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     334,
+     469,
+     363,
+     567
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     394,
+     381,
+     423,
+     460
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     471,
+     302,
+     502,
+     434
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     588,
+     363,
+     617,
+     477
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "box_2d": [
+     664,
+     331,
+     690,
+     421
+    ]
+   },
+   {
+    "text": "Gulf of Leonids",
+    "box_2d": [
+     759,
+     235,
+     788,
+     337
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 1856,
+  "candidatesTokenCount": 454,
+  "totalTokenCount": 2310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 1735
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

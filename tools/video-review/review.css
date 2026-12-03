@@ -56,3 +56,4 @@ input[type=text],select,textarea{font:inherit;width:100%;padding:5px 7px;border:
 #toast.err{background:#b42318}
 .note{font-size:12px;color:#777}
 .actions .approve kbd{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.located button{border:1px solid #e0457b;color:#b0245a;background:#fff;border-radius:6px;padding:1px 8px;margin-left:6px;font-size:12px}

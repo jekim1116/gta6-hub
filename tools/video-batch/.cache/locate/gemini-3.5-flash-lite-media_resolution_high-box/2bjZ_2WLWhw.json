@@ -1,0 +1,93 @@
+{
+ "clip": [
+  3,
+  10
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   515,
+   500,
+   556,
+   530
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     383,
+     229,
+     399,
+     305
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     226,
+     820,
+     256,
+     960
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     286,
+     729,
+     317,
+     891
+    ]
+   },
+   {
+    "text": "West Vice-Dale County",
+    "box_2d": [
+     438,
+     778,
+     467,
+     994
+    ]
+   },
+   {
+    "text": "North Mariana County",
+    "box_2d": [
+     518,
+     778,
+     548,
+     991
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     576,
+     775,
+     593,
+     838
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 408,
+  "totalTokenCount": 2553,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

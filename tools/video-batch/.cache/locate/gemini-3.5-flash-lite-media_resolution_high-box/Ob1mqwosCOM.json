@@ -1,0 +1,38 @@
+{
+ "clip": [
+  2,
+  9
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   394,
+   490,
+   481,
+   553
+  ],
+  "marker_kind": "waypoint",
+  "labels": []
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2241,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

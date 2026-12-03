@@ -1,0 +1,84 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   440,
+   448,
+   500,
+   508
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Capri",
+    "box_2d": [
+     299,
+     308,
+     320,
+     345
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     273,
+     418,
+     286,
+     479
+    ]
+   },
+   {
+    "text": "West",
+    "box_2d": [
+     268,
+     924,
+     282,
+     957
+    ]
+   },
+   {
+    "text": "North Maria",
+    "box_2d": [
+     456,
+     897,
+     475,
+     999
+    ]
+   },
+   {
+    "text": "Harding River",
+    "box_2d": [
+     329,
+     591,
+     342,
+     654
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 349,
+  "totalTokenCount": 2493,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

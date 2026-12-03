@@ -1,0 +1,109 @@
+{
+ "clip": [
+  4,
+  11
+ ],
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   394,
+   466,
+   465,
+   493
+  ],
+  "marker_kind": "red target icon",
+  "labels": [
+   {
+    "text": "Jason & Lucia",
+    "box_2d": [
+     21,
+     317,
+     34,
+     415
+    ]
+   },
+   {
+    "text": "Map",
+    "box_2d": [
+     21,
+     430,
+     33,
+     457
+    ]
+   },
+   {
+    "text": "Brief",
+    "box_2d": [
+     22,
+     476,
+     34,
+     513
+    ]
+   },
+   {
+    "text": "Progress",
+    "box_2d": [
+     21,
+     532,
+     34,
+     600
+    ]
+   },
+   {
+    "text": "SanTest Canyon",
+    "box_2d": [
+     185,
+     715,
+     202,
+     839
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     431,
+     0,
+     448,
+     90
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     519,
+     0,
+     537,
+     81
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     606,
+     0,
+     624,
+     86
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 485,
+  "totalTokenCount": 2629,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

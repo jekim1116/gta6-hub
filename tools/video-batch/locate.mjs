@@ -1,60 +1,133 @@
-// Experiment: locate the marker of a video's map scene on our map, without capturing frames.
-// Gemini watches only the seconds around the map scene and returns, in normalised frame coordinates (0-1000),
-// the destination marker and every place-name label it can read on the in-game map. Labels that match poster
-// names (gazetteer) are anchors; a per-axis linear fit (the pause map is north-up) maps frame -> map units.
-// No image is stored. Output: .cache/locate/<model>/<id>.json and a summary on stdout.
+// Read where a video's in-game pause map points, in our map units, without capturing frames.
+// Gemini watches only the seconds around the map scene and returns box_2d boxes (its trained detection format,
+// normalised 0-1000) for the destination marker and every place-name label it can read, plus the frame size.
+// Labels whose names match poster labels are anchors; a similarity fit (north-up, one scale for both axes, in
+// frame pixels) maps the marker to map x/y. No image is stored; results are cached in .cache/locate/.
+// This is an AI estimate for the reviewer (ADR-003): the review tool shows it, a person confirms or moves it.
 //
-// Usage: GEMINI_MODEL=... node tools/video-batch/locate.mjs id1 id2 ...
+//   node tools/video-batch/locate.mjs id1 id2 ...   locate these videos, print a line each
+//   node tools/video-batch/locate.mjs --all         locate every queued video with a map scene, write item.located
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
 import {gemini} from './lib.mjs';import {words,near1} from './gazetteer.mjs';
 
 const HERE=path.dirname(fileURLToPath(import.meta.url)),ROOT=path.resolve(HERE,'../..');
-const MODEL=process.env.GEMINI_MODEL||'gemini-3.5-flash-lite';
-const RES=process.env.MEDIA_RES||'',MODE=process.env.LOCATE_MODE||'point';// box: ask for box_2d (Gemini's trained detection format) and use the centre
-// e.g. MEDIA_RESOLUTION_HIGH
-const OUT=path.join(HERE,'.cache/locate',MODEL+(RES?'-'+RES.toLowerCase():'')+(MODE==='box'?'-box':''));fs.mkdirSync(OUT,{recursive:true});
-const queue=new Map(JSON.parse(fs.readFileSync(path.join(HERE,'review-queue.json'),'utf8')).items.map(x=>[x.id,x]));
-const labels=JSON.parse(fs.readFileSync(path.join(ROOT,'units/map-data/data/labels.json'),'utf8')).map(r=>({name:r[0],x:r[1],y:r[2]}));
+export const LOCATE_MODEL=process.env.GEMINI_MODEL||'gemini-3.5-flash-lite';
+const RES='MEDIA_RESOLUTION_HIGH';
+const OUT=path.join(HERE,'.cache/locate',`${LOCATE_MODEL}-${RES.toLowerCase()}-box`);
+const QUEUE=path.join(HERE,'review-queue.json');
+// Anchors: poster labels, minus counties and the state name. Those are spread over huge areas and the game also
+// prints the current county as a HUD caption, which Gemini reads as a map label.
+const POSTER=JSON.parse(fs.readFileSync(path.join(ROOT,'units/map-data/data/labels.json'),'utf8')).map(r=>({name:r[0],x:r[1],y:r[2],src:'poster'}))
+ .filter(l=>!/COUNTY$/.test(l.name)&&l.name!=='LEONIDA');
+// In-game map labels that are not on the poster (Draper Bay, Casanova Island...), positioned from frames that were
+// already located well and confirmed by 2+ videos. Rebuilt by `--all` from the cache; never published (ADR-003).
+const LEARNED_FILE=path.join(HERE,'map-labels.json');
+let LEARNED=fs.existsSync(LEARNED_FILE)?JSON.parse(fs.readFileSync(LEARNED_FILE,'utf8')).labels.map(l=>({...l,src:'learned'})):[];
+const X_RANGE=[177,625],Y_RANGE=[177,802];
 
-const P={type:'ARRAY',items:{type:'INTEGER'},description:'[y, x] normalised 0-1000 in the video frame'};
-const schema={type:'OBJECT',properties:{
- map_visible:{type:'BOOLEAN'},t:{type:'NUMBER',description:'second (from clip start) of the frame used'},
- marker:{...P,description:'[y, x] of the destination marker / waypoint / highlighted spot the video points at'},
- marker_kind:{type:'STRING',description:'what the marker looks like (waypoint pin, blip icon, circle, cursor)'},
- labels:{type:'ARRAY',items:{type:'OBJECT',properties:{text:{type:'STRING'},point:P},required:['text','point']},
-  description:'every place-name text printed on the in-game map in that same frame (districts, islands, areas), with the centre of the text'}},
- required:['map_visible','t','marker','marker_kind','labels']};
-const PROMPT_POINT=`This clip comes from a GTA VI guide video and shows the in-game pause map. Pick the single frame where the destination marker (waypoint, pin, or highlighted blip the video is about) is clearest. In that frame give the marker position and the position of every place-name label printed on the map (district or area names such as "PORT GELLHORN", "VICE CITY"). Positions are [y, x] normalised to 0-1000 of the full video frame. Only report text you can actually read.`;
-const PROMPT_BOX=`This clip comes from a GTA VI guide video and shows the in-game pause map. Pick the single frame where the destination marker (waypoint, pin, or highlighted blip the video is about) is clearest. Detect the marker and every place-name label printed on the map in that frame. Give each as box_2d [ymin, xmin, ymax, xmax] normalised to 0-1000 of the full video frame, and report frame_w and frame_h, the pixel size of the video frame. Only report text you can actually read.`;
-const B={type:'ARRAY',items:{type:'INTEGER'},description:'box_2d [ymin, xmin, ymax, xmax] 0-1000'};
-const schemaBox={type:'OBJECT',properties:{map_visible:{type:'BOOLEAN'},t:{type:'NUMBER'},frame_w:{type:'INTEGER'},frame_h:{type:'INTEGER'},marker:B,marker_kind:{type:'STRING'},labels:{type:'ARRAY',items:{type:'OBJECT',properties:{text:{type:'STRING'},box_2d:B},required:['text','box_2d']}}},required:['map_visible','t','frame_w','frame_h','marker','marker_kind','labels']};
-const PROMPT=MODE==='box'?PROMPT_BOX:PROMPT_POINT,SCHEMA=MODE==='box'?schemaBox:schema;
-const ctr=b=>[(b[0]+b[2])/2,(b[1]+b[3])/2];
+const B={type:'ARRAY',items:{type:'INTEGER'},description:'box_2d [ymin, xmin, ymax, xmax] normalised 0-1000'};
+const SCHEMA={type:'OBJECT',properties:{
+ map_visible:{type:'BOOLEAN'},t:{type:'NUMBER',description:'second of the frame used'},
+ frame_w:{type:'INTEGER'},frame_h:{type:'INTEGER'},
+ marker:{...B,description:'box_2d of the destination marker / waypoint / highlighted blip the video points at'},
+ marker_kind:{type:'STRING'},
+ labels:{type:'ARRAY',items:{type:'OBJECT',properties:{text:{type:'STRING'},box_2d:B},required:['text','box_2d']},
+  description:'every place-name label printed on the map in that frame'}},
+ required:['map_visible','t','frame_w','frame_h','marker','marker_kind','labels']};
+const PROMPT=`This clip comes from a GTA VI guide video and shows the in-game pause map. Pick the single frame where the destination marker (waypoint, pin, or highlighted blip the video is about) is clearest. Detect the marker and every place-name label printed on the map in that frame. Give each as box_2d [ymin, xmin, ymax, xmax] normalised to 0-1000 of the full video frame, and report frame_w and frame_h, the pixel size of the video frame. Only report text you can actually read.`;
 
-const match=t=>{const w=words(t);return labels.find(l=>{const n=words(l.name);return n.length===w.length&&n.every((x,i)=>near1(x,w[i]))})};
-// Similarity fit (north-up, one scale for both axes) in frame pixels: x = s*(px-mu)+mx, y = s*(py-mv)+my.
-// Needs the frame aspect: box mode asks for frame_w/frame_h; without it the frame is taken as square (old point runs).
+const ctr=b=>[(b[0]+b[2])/2,(b[1]+b[3])/2];   // [y, x]
+const same=(a,b)=>{const p=words(a),q=words(b);return p.length===q.length&&p.every((x,i)=>near1(x,q[i]))};
+const isCounty=t=>/county$/i.test(t.trim())||/^leonida$/i.test(t.trim());
+const matchLabel=(t,learned)=>POSTER.find(l=>same(l.name,t))||learned.find(l=>same(l.name,t));
+
+// x = s*(px-mu)+mx, y = s*(py-mv)+my
 function fit(pairs){const n=pairs.length,m=k=>pairs.reduce((t,p)=>t+p[k],0)/n,mu=m('u'),mv=m('v'),mx=m('x'),my=m('y');
  const den=pairs.reduce((t,p)=>t+(p.u-mu)**2+(p.v-mv)**2,0);if(den<400)return null;
- const s=pairs.reduce((t,p)=>t+(p.u-mu)*(p.x-mx)+(p.v-mv)*(p.y-my),0)/den;if(s<=0)return null;
+ const s=pairs.reduce((t,p)=>t+(p.u-mu)*(p.x-mx)+(p.v-mv)*(p.y-my),0)/den;if(!(s>0))return null;
  const f=(u,v)=>[s*(u-mu)+mx,s*(v-mv)+my],res=pairs.map(p=>{const q=f(p.u,p.v);return Math.hypot(q[0]-p.x,q[1]-p.y)});
  return {s,f,res,rms:Math.sqrt(res.reduce((t,r)=>t+r*r,0)/n)}}
 
-for(const id of process.argv.slice(2)){
- const item=queue.get(id);if(!item){console.log(id,'not in queue');continue}
- const s=item.analysis.map_scene_s;if(s==null){console.log(id,'no map scene');continue}
- const f=path.join(OUT,id+'.json');let r;
+// Gemini sometimes boxes a label in the wrong place, so one bad anchor must not drag the fit. Try every pair of
+// anchors as a model, keep the one most other anchors agree with (within TOL map units), refit on those.
+const TOL=6;
+function robust(anchors){let best=null;
+ for(let i=0;i<anchors.length;i++)for(let j=i+1;j<anchors.length;j++){const F=fit([anchors[i],anchors[j]]);if(!F)continue;
+  const inl=anchors.filter(p=>{const q=F.f(p.u,p.v);return Math.hypot(q[0]-p.x,q[1]-p.y)<=TOL});
+  if(inl.length>=2&&(!best||inl.length>best.length||(inl.length===best.length&&(fit(inl)?.rms??1e9)<(fit(best)?.rms??1e9))))best=inl}
+ const F=best&&fit(best);return F?{F,inliers:best}:null}
+
+// good: 3+ labels agree, at least one from the poster. fair: only 2 labels (cannot be cross-checked), marker not far outside them. poor: text only.
+function grade(n,F,reach,poster){if(n>=3&&F.rms<=4&&poster)return 'good';if(n>=2&&F.rms<=6&&reach<=1.5)return 'fair';return 'poor'}
+
+// Pure: turn a cached Gemini answer into a located record (and the fitted transform, for learning labels).
+function solveFull(r,learned=LEARNED){
+ const a=r.result,W=(a.frame_w||1000)/1000,H=(a.frame_h||1000)/1000;
+ const anchors=[];for(const l of a.labels||[]){if(isCounty(l.text))continue;const m=matchLabel(l.text,learned);if(!m||anchors.some(x=>x.name===m.name))continue;const [v,u]=ctr(l.box_2d);anchors.push({name:m.name,src:m.src,u:u*W,v:v*H,x:m.x,y:m.y})}
+ const R=a.map_visible&&anchors.length>=2?robust(anchors):null,F=R?.F;
+ let point=null,reach=Infinity;
+ if(F){const [mv,mu]=ctr(a.marker);point=F.f(mu*W,mv*H).map(v=>+v.toFixed(1));
+  // how far the marker lies from the anchors, relative to their spread (extrapolation is less reliable)
+  const cx=R.inliers.reduce((t,p)=>t+p.x,0)/R.inliers.length,cy=R.inliers.reduce((t,p)=>t+p.y,0)/R.inliers.length;
+  const spread=Math.max(...R.inliers.map(p=>Math.hypot(p.x-cx,p.y-cy)));reach=Math.hypot(point[0]-cx,point[1]-cy)/Math.max(spread,1)}
+ const inside=!!point&&point[0]>=X_RANGE[0]&&point[0]<=X_RANGE[1]&&point[1]>=Y_RANGE[0]&&point[1]<=Y_RANGE[1];
+ const quality=F&&inside?grade(R.inliers.length,F,reach,R.inliers.some(p=>p.src==='poster')):'poor';
+ const rec={point:inside?point:null,quality,rms:F?+F.rms.toFixed(1):null,reach:isFinite(reach)?+reach.toFixed(2):null,
+  anchors:anchors.map(x=>({name:x.name,src:x.src,used:!!R?.inliers.includes(x)})),
+  labels:(a.labels||[]).map(l=>l.text),marker_kind:a.marker_kind||'',frame:[a.frame_w||null,a.frame_h||null],
+  clip_s:r.clip,model:r.model||LOCATE_MODEL,located_at:r.located_at||null};
+ return {rec,F,W,H}}
+export const solve=(r,learned)=>solveFull(r,learned).rec;
+
+// Learn labels the poster lacks: project every unmatched label of each good/fair frame onto the map, keep names
+// seen in 2+ videos whose projections agree within AGREE units, at their mean.
+const AGREE=8;
+export function learnLabels(cached,learned){
+ const seen=[];
+ for(const {id,r} of cached){const {rec,F,W,H}=solveFull(r,learned);if(!F||rec.quality==='poor')continue;
+  for(const l of r.result.labels||[]){if(isCounty(l.text)||POSTER.some(p=>same(p.name,l.text)))continue;
+   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y})}}
+ const groups=[];for(const s of seen){const g=groups.find(g=>same(g.name,s.name));if(g)g.items.push(s);else groups.push({name:s.name,items:[s]})}
+ const out=[];
+ for(const g of groups){let best=[];for(const c of g.items){const near=g.items.filter(o=>Math.hypot(o.x-c.x,o.y-c.y)<=AGREE);
+   const ids=new Set(near.map(o=>o.id));if(ids.size>best.length)best=[...ids].map(id=>near.find(o=>o.id===id))}
+  if(best.length<2)continue;const mx=best.reduce((t,o)=>t+o.x,0)/best.length,my=best.reduce((t,o)=>t+o.y,0)/best.length;
+  out.push({name:g.name,x:+mx.toFixed(1),y:+my.toFixed(1),n:best.length,spread:+Math.max(...best.map(o=>Math.hypot(o.x-mx,o.y-my))).toFixed(1),refs:best.map(o=>o.id)})}
+ return out.sort((a,b)=>a.name.localeCompare(b.name))}
+
+// Ask Gemini (or read the cache) for one queue item. Returns null when the video has no map scene.
+export async function locate(item){
+ const s=item.analysis?.map_scene_s;if(s==null)return null;
+ fs.mkdirSync(OUT,{recursive:true});const f=path.join(OUT,item.id+'.json');let r;
  if(fs.existsSync(f))r=JSON.parse(fs.readFileSync(f,'utf8'));
  else{const start=Math.max(0,s-3),end=Math.min(item.duration_s,s+4);
-  const j=await gemini(MODEL,{contents:[{parts:[{fileData:{fileUri:`https://www.youtube.com/watch?v=${id}`},videoMetadata:{startOffset:start+'s',endOffset:end+'s',fps:4}},{text:PROMPT}]}],
-   generationConfig:{responseMimeType:'application/json',responseSchema:SCHEMA,temperature:0,...(RES?{mediaResolution:RES}:{})}});
-  r={clip:[start,end],result:JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join('')),usage:j.usageMetadata};fs.writeFileSync(f,JSON.stringify(r,null,1))}
- const a=r.result,W=(a.frame_w||1000)/1000,H=(a.frame_h||1000)/1000;if(MODE==='box'){a.marker=ctr(a.marker);a.labels=a.labels.map(l=>({text:l.text,point:ctr(l.box_2d)}))}
- const anchors=a.labels.map(l=>({l,m:match(l.text)})).filter(x=>x.m).map(x=>({name:x.m.name,u:x.l.point[1]*W,v:x.l.point[0]*H,x:x.m.x,y:x.m.y}));
- const F=a.map_visible&&anchors.length>=2?fit(anchors):null;
- const at=F?F.f(a.marker[1]*W,a.marker[0]*H):null;
- const out={id,topic:item.topic,area:item.analysis.area,labels:a.labels.map(l=>l.text),anchors:anchors.map(x=>x.name),rms:F?+F.rms.toFixed(1):null,
-  frame:[a.frame_w||null,a.frame_h||null],scale:F?+F.s.toFixed(4):null,res:F?F.res.map(r=>+r.toFixed(1)):null,point:at?at.map(v=>+v.toFixed(1)):null,marker_kind:a.marker_kind};
- fs.writeFileSync(path.join(OUT,id+'.located.json'),JSON.stringify(out,null,1));
- console.log(JSON.stringify(out));
+  const j=await gemini(LOCATE_MODEL,{contents:[{parts:[{fileData:{fileUri:`https://www.youtube.com/watch?v=${item.id}`},videoMetadata:{startOffset:start+'s',endOffset:end+'s',fps:4}},{text:PROMPT}]}],
+   generationConfig:{responseMimeType:'application/json',responseSchema:SCHEMA,temperature:0,mediaResolution:RES}});
+  r={clip:[start,end],model:LOCATE_MODEL,located_at:new Date().toISOString().slice(0,10),
+   result:JSON.parse(j.candidates[0].content.parts.map(p=>p.text||'').join('')),usage:j.usageMetadata};
+  fs.writeFileSync(f,JSON.stringify(r,null,1))}
+ return solve(r)}
+
+// ---------- CLI ----------
+if(process.argv[1]&&fileURLToPath(import.meta.url)===path.resolve(process.argv[1])){
+ const args=process.argv.slice(2),all=args.includes('--all'),conc=+(args.find(a=>a.startsWith('--conc='))||'--conc=3').slice(7);
+ const queue=JSON.parse(fs.readFileSync(QUEUE,'utf8'));
+ const todo=all?queue.items.filter(x=>x.analysis?.map_scene_s!=null):args.filter(a=>!a.startsWith('--')).map(id=>queue.items.find(x=>x.id===id)).filter(Boolean);
+ let i=0,stop=false;const out=new Map();
+ await Promise.all(Array.from({length:conc},async()=>{while(!stop&&i<todo.length){const x=todo[i++];
+  try{const L=await locate(x);out.set(x.id,L);console.log(x.id.padEnd(12),x.topic.padEnd(24),L.quality.padEnd(5),'rms',String(L.rms).padEnd(5),'pt',L.point?.join(',')||'-',L.anchors.map(a=>(a.used?'':'x')+a.name).join('|'),'reach',L.reach)}
+  catch(e){if(e.daily)stop=true;console.log(x.id,'FAILED',String(e.message).split('\n')[0])}}}));
+ if(all){// re-read the queue so review decisions made meanwhile are kept; touch only item.located
+  // bootstrap: learn non-poster labels from good frames, re-solve everything from the cache, until stable
+  const cached=todo.map(x=>({id:x.id,f:path.join(OUT,x.id+'.json')})).filter(c=>fs.existsSync(c.f)).map(c=>({id:c.id,r:JSON.parse(fs.readFileSync(c.f,'utf8'))}));
+  let learned=[];for(let round=1;round<=5;round++){const next=learnLabels(cached,learned);const key=l=>l.map(x=>x.name+x.x+x.y).join();
+   const stable=key(next)===key(learned);learned=next;console.log(`round ${round}: ${learned.length} learned labels`);if(stable)break}
+  LEARNED=learned.map(l=>({...l,src:'learned'}));
+  fs.writeFileSync(LEARNED_FILE,JSON.stringify({version:1,updated:new Date().toISOString().slice(0,10),
+   note:'In-game map labels missing from the poster, positioned by locate.mjs from 2+ well-located videos. AI-derived; used only as anchors for estimates.',labels:learned},null,1)+'\n');
+  for(const c of cached)out.set(c.id,solve(c.r,LEARNED));
+  const q=JSON.parse(fs.readFileSync(QUEUE,'utf8'));for(const x of q.items)if(out.has(x.id))x.located=out.get(x.id);
+  fs.writeFileSync(QUEUE+'.tmp',JSON.stringify(q,null,1)+'\n');fs.renameSync(QUEUE+'.tmp',QUEUE);
+  const c=k=>[...out.values()].filter(L=>L.quality===k).length;
+  console.log(`review-queue.json: located ${out.size}/${todo.length} (good ${c('good')}, fair ${c('fair')}, poor ${c('poor')})`)}
 }

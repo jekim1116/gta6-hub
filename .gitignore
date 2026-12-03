@@ -4,9 +4,7 @@ __pycache__/
 node_modules/
 test-results/
 playwright-report/
-leonida-site.zip
 .vercel-link/
-archive/
 units/map-data/source/
 units/map-data/.venv/
 units/map-data/build/

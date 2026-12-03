@@ -1,0 +1,102 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   311,
+   439,
+   354,
+   466
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     210,
+     606,
+     244,
+     715
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     185,
+     392,
+     217,
+     472
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     604,
+     342,
+     629,
+     458
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     805,
+     259,
+     831,
+     377
+    ]
+   },
+   {
+    "text": "Sandbars",
+    "box_2d": [
+     683,
+     9,
+     705,
+     64
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "box_2d": [
+     867,
+     138,
+     889,
+     213
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     975,
+     14,
+     998,
+     112
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 455,
+  "totalTokenCount": 2599,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

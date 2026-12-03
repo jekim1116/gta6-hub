@@ -1,0 +1,48 @@
+{
+ "clip": [
+  14,
+  21
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 17,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   466,
+   428,
+   487
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Last Driven",
+    "box_2d": [
+     383,
+     508,
+     408,
+     576
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 2295,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

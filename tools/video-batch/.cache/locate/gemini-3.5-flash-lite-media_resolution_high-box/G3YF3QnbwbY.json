@@ -1,0 +1,48 @@
+{
+ "clip": [
+  17,
+  24
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 19.25,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   298,
+   523,
+   339,
+   556
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "El Joven Blvd",
+    "box_2d": [
+     924,
+     28,
+     965,
+     138
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 152,
+  "totalTokenCount": 2296,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

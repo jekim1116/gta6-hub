@@ -1,0 +1,48 @@
+{
+ "clip": [
+  17,
+  24
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 20.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   391,
+   493,
+   444,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Bowsprit St",
+    "box_2d": [
+     949,
+     11,
+     990,
+     83
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 144,
+  "totalTokenCount": 2288,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

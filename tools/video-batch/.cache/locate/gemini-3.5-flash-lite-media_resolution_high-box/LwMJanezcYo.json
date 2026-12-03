@@ -1,0 +1,57 @@
+{
+ "clip": [
+  39,
+  46
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 41.75,
+  "frame_w": 1280,
+  "frame_h": 720,
+  "marker": [
+   493,
+   332,
+   515,
+   354
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Peach Palm Dr",
+    "box_2d": [
+     849,
+     34,
+     882,
+     146
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     233,
+     500,
+     256,
+     561
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 202,
+  "totalTokenCount": 2347,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   },
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2024
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

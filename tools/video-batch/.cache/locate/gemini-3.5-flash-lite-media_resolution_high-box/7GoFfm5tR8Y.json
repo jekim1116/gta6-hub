@@ -1,0 +1,57 @@
+{
+ "clip": [
+  6,
+  13
+ ],
+ "model": "gemini-3.5-flash-lite",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 360,
+  "frame_h": 640,
+  "marker": [
+   493,
+   416,
+   565,
+   456
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Vice City",
+    "box_2d": [
+     637,
+     73,
+     655,
+     185
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     635,
+     592,
+     655,
+     715
+    ]
+   }
+  ]
+ },
+ "usage": {
+  "promptTokenCount": 2144,
+  "candidatesTokenCount": 183,
+  "totalTokenCount": 2327,
+  "promptTokensDetails": [
+   {
+    "modality": "VIDEO",
+    "tokenCount": 2023
+   },
+   {
+    "modality": "TEXT",
+    "tokenCount": 121
+   }
+  ],
+  "serviceTier": "standard"
+ }
+}

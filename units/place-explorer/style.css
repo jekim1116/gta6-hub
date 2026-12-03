@@ -214,3 +214,14 @@ dialog h3.about-sub{font-size:15px;margin:18px 0 0}
 .result-video{font-size:11px;padding:1px 5px;border-radius:3px;background:#fdecec;color:#c4302b;white-space:nowrap}
 @media(max-width:740px){.video-panel .video-stage-host{max-height:70%}}
 @media(max-width:740px){.video-grid .video-thumb{aspect-ratio:4/3}}
+/* news dot, news list, my-records stats */
+#newsBtn{position:relative}
+#newsBtn.has-news::after{content:"";position:absolute;top:6px;right:6px;width:8px;height:8px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 2px #fff}
+.news-list{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:14px}
+.news-list li{padding-bottom:14px;border-bottom:1px solid rgba(0,0,0,.08)}
+.news-list time{display:block;font-size:12px;color:#7a8a80;margin-bottom:2px}
+.news-list p{margin:6px 0 0}
+.records-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.records-stats div{background:#f2f8f4;border-radius:12px;padding:12px;text-align:center}
+.records-stats strong{display:block;font-size:24px;color:#03a64a}
+.records-stats span{font-size:12px;color:#5d6e64}
