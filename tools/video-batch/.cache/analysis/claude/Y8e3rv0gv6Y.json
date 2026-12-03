@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["La Polilla Negra VF-GI Assault Rifle","Gun Nut SMS-01 Sniper","scoped assault rifle","LMG","revolver","sticky bombs"],
+"shows_map":true,"map_scene_s":5,
+"area":"Watson Bay",
+"landmarks":["Watson Bay","Grassrivers","Pelican River","gang house with blue blanket on fence","boat dock behind house"],
+"location_desc":"A gang-guarded house on the northern edge of Watson Bay, just south of the main road below Grassrivers, where the gold silenced assault rifle sits in a gun case on a table past the kitchen.",
+"map_position":"Waypoint just north-east of the Watson Bay town label, south of the east-west highway and Grassrivers, west of Pelican River.",
+"how_to_get":"Park by the trees, sneak past the front guard, go straight to the fence covered by a blue blanket and climb over, kill the armed gang members, go up the stairs and clear the house; the gun case with the rifle is on a table past the kitchen. Optional: open the box for sticky bombs, blow the safe for cash, escape by boat out the back.",
+"location_ko":"Grassrivers 남쪽 간선도로 바로 아래, Watson Bay 북쪽 가장자리에 있는 갱단이 지키는 집으로, 부엌을 지나 테이블 위 총기 케이스에 금색 소음 돌격소총이 있습니다.",
+"how_to_get_ko":"나무 옆에 차를 세우고 정문 경비를 몰래 지나 파란 담요가 덮인 울타리까지 직진해 넘어간 뒤, 무장한 갱단원을 처치하고 계단을 올라 집 안의 갱단원도 정리합니다. 부엌을 지나 테이블 위 총기 케이스에서 소총을 얻습니다. 선택: 상자에서 스티키 폭탄을 꺼내 금고를 폭파해 현금을 얻고, 뒤쪽 보트로 탈출.",
+"evidence":"0:02/0:24-0:25 weapon pickup text 'LA POLILLA NEGRA VF-GI ASSAULT RIFLE'; 0:04-0:05 narration 'located in Watson Bay' with pause map showing waypoint between Grassrivers and Watson Bay labels (Pelican River to the east); 0:10-0:36 route and house described. Second spot (0:37-1:02): map near Shoeless Keys/Gambit Bay, 'down the street from Jason's house', kitchen gun case with 'GUN NUT SMS-01 SNIPER' (0:44), plus scoped assault rifle from an enemy, ammo/body armor on bed, LMG in corner, revolver on table (0:58).",
+"confidence":0.85}}

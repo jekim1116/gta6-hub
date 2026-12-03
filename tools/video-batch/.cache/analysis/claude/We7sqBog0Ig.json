@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Mercenary LMG 6"],"shows_map":true,"map_scene_s":8,
+ "area":"Vice-Dale County (port / dockyard south of Waxman Island)",
+ "landmarks":["Starfish Island","Waxman Island","Catalan Bay","Vice-Dale County","dockyard","Scoop containers"],
+ "location_desc":"On the north edge of the container dockyard (port) just south of Waxman Island in Vice-Dale County, on top of a blue container that you open with the lock.",
+ "map_position":"East side of Vice City area: the port island south of Starfish and Waxman Island, north of Catalan Bay, marked by the map cursor at its northern edge.",
+ "how_to_get":"Go to the dockyard (objective: search the dockyard for the Scoop containers), climb onto the blue container, get onto the higher one and open the door with the lock; the LMG is inside.",
+ "location_ko":"Vice-Dale County의 Waxman Island 바로 남쪽 컨테이너 부두(항구) 북쪽 가장자리, 자물쇠로 여는 파란 컨테이너 안입니다.",
+ "how_to_get_ko":"부두로 가서(목표: Scoop 컨테이너를 찾아 부두 수색) 파란 컨테이너 위로 올라간 뒤 더 높은 컨테이너로 올라가 자물쇠가 달린 문을 열면 안에 LMG가 있습니다.",
+ "evidence":"Title and 0:03-0:04/0:17 text 'MERCENARY LMG 6'; 0:05-0:09 pause map zooms out from a cursor on the dock edge, 0:08 shows Starfish Island, Waxman Island, Catalan Bay with the cursor at the port's north edge, 0:09 shows VICE-DALE COUNTY; objective text 'Search the dockyard for the Scoop containers'; 0:09-0:16 captions 'a bunch of containers', 'the blue one', 'top of it', 'onto the higher', 'open up the door with the lock', 'it inside'.",
+ "confidence":0.8}}

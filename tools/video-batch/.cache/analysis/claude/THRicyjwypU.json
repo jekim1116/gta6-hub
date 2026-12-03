@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Pegassi Infernus"],
+ "shows_map":true,"map_scene_s":3,
+ "area":"Vice City",
+ "landmarks":["Crosstown Police Station","Vice Beach","Leonida Auto World","Pay 'n' Spray"],
+ "location_desc":"The Pegassi Infernus is kept in police parking and must be stolen from the Crosstown Police Station parking lot in Vice City.",
+ "map_position":"Central Vice City, just west of the bay separating it from Vice Beach (marker sits by the 'Vice City' map label).",
+ "how_to_get":"Randy's Wish List robbery (Robberies menu): steal the Pegassi Infernus from the Crosstown Police Station parking lot; a key cloner is used (Randy: 'You have a key cloner, yeah?'); the car has a tracker so Pay 'n' Spray will not service it; then deliver it to Randy, shown arriving at Leonida Auto World.",
+ "location_ko":"Pegassi Infernus는 경찰 주차장에 보관되어 있으며, Vice City의 Crosstown Police Station 주차장에서 훔쳐야 합니다.",
+ "how_to_get_ko":"Randy's Wish List 강도(Robberies 메뉴): Crosstown Police Station 주차장에서 Pegassi Infernus를 훔칩니다. key cloner를 사용하며(Randy: 'You have a key cloner, yeah?'), 차량에 추적기가 달려 있어 Pay 'n' Spray에서 처리해 주지 않습니다. 이후 Randy에게 넘기며 Leonida Auto World에 도착하는 장면이 나옵니다.",
+ "evidence":"00:01-00:05 pause map Robberies > Randy's Wish List tooltip 'PEGASSI INFERNUS - Kept in police parking - Steal the Pegassi Infernus from the Crosstown Police Station parking lot', marker beside 'Vice City' label with Vice Beach to the east (key frame t003); 00:38-00:43 Randy dialogue about a key cloner; 01:07 Pay 'n' Spray tracker message; 01:12-01:18 Leonida Auto World / Randy dialogue. Locate solve at t=3 failed (no OCR anchors).",
+ "confidence":0.85}}

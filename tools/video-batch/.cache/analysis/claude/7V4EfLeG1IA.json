@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Benefactor Dubsta","Gilded Dubsta"],
+  "shows_map":true,
+  "map_scene_s":12,
+  "area":"Starfish Island",
+  "landmarks":["Starfish Island","Waxman Island","Vice City","Vice Beach","Leonida Auto World","Randy's garage","Aural Expert"],
+  "location_desc":"The Benefactor Dubsta is always parked in the garage of the mansion on Starfish Island where the bridge comes onto the island, reached by hopping the gate and running up the driveway.",
+  "map_position":"Starfish Island, a small island between Vice City and Vice Beach, just north of Waxman Island and the causeway; the cursor is at the island's west-centre where the bridge arrives.",
+  "how_to_get":"Hop the mansion gate, at the garage door pick Break In and fill the circle to lift it; scanning shows it needs the Key Cloner from Chapter 3 (standard tracker); pick Clone Key at the driver's door, beat the minigame, then drive it into Randy's garage at Leonida Auto World for $5,650 (less if damaged). Randy's list shows it as 'Unknown location'.",
+  "location_ko":"Benefactor Dubsta는 Starfish Island에서 다리가 섬으로 들어오는 지점의 저택 차고에 항상 주차되어 있으며, 정문을 넘어 진입로를 올라가면 됩니다.",
+  "how_to_get_ko":"저택 정문을 넘어 차고 문에서 Break In을 선택하고 원을 채워 문을 올립니다. 스캔하면 Chapter 3에서 얻는 Key Cloner가 필요하며 트래커는 일반(standard)입니다. 운전석 문에서 Clone Key를 선택해 미니게임을 통과한 뒤, Leonida Auto World의 Randy 차고로 몰고 가면 $5,650을 받습니다(손상 시 감액). Randy의 목록에는 'Unknown location'으로 표시됩니다.",
+  "evidence":"00:00-00:05 narration: always parked in this garage on Starfish Island; 00:06-00:09 list card 'Unknown location, Steal a Benefactor Dubsta and sell it to Randy at Leonida Auto World'; 00:10-00:14 pause map with cursor in red circle on Starfish Island beside Waxman Island, narration 'between Vice City and Vice Beach'; 00:16-00:20 'Hop the mansion gate', mansion where the bridge comes in; 00:21-00:31 Break In, scan shows 'Gilded Dubsta', Key Cloner needed, standard tracker, Chapter 3; 00:32-00:37 Clone Key; 00:38-00:44 Leonida Auto World / Randy's garage, sell value $5,650; 00:45-00:49 marked off the list.",
+  "confidence":0.85}}

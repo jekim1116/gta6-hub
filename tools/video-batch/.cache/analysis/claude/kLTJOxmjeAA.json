@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["'82 Canis Crawler"],
+  "shows_map":true,
+  "map_scene_s":8,
+  "area":"Port Gellhorn",
+  "landmarks":["old Trader's Union building","Burnout Scooters","Old Post Rd","US-9","Wild Hog Point","Draper Bay"],
+  "location_desc":"The '82 Canis Crawler is parked by the old Trader's Union building in northern Port Gellhorn, and is delivered to Moses at Burnout Scooters further south in Port Gellhorn.",
+  "map_position":"Northern part of Port Gellhorn, on the peninsula between Draper Bay (west) and Frogswater (east), in the north-west of Leonida.",
+  "how_to_get":"Job 'Steal the Crawler for Moses': Moses wants an '82 Canis Crawler stolen from clients who didn't pay; search the area by the old Trader's Union building (a reference photo is in the phone Gallery), steal it and deliver it to Moses at Burnout Scooters to complete the job for $1,110.",
+  "location_ko":"'82 Canis Crawler는 Port Gellhorn 북부의 old Trader's Union building 옆에 주차되어 있으며, Port Gellhorn 남쪽의 Burnout Scooters에 있는 Moses에게 배달합니다.",
+  "how_to_get_ko":"'Steal the Crawler for Moses' 작업: Moses가 돈을 내지 않은 고객들의 '82 Canis Crawler를 훔쳐 달라고 의뢰합니다. old Trader's Union building 주변을 수색하고(휴대폰 Gallery에 참고 사진 있음) 차량을 훔쳐 Burnout Scooters의 Moses에게 배달하면 $1,110을 받고 작업이 완료됩니다.",
+  "evidence":"00:02-00:10 pause map job card 'STEAL THE CRAWLER FOR MOSES ... parked by the old Trader's Union building', pin 385 ft away in north Port Gellhorn; 00:30-00:37 'Search the area for the '82 Crawler' + Gallery photo; 01:03-01:05 vehicle name 'CANIS '82 CRAWLER', 'Deliver the '82 Crawler to Moses'; 02:07 delivery map near Port Gellhorn; 02:26-02:28 Burnout Scooters, 'Moses Bucked You $1,110', 'Off-roader'.",
+  "confidence":0.85}}

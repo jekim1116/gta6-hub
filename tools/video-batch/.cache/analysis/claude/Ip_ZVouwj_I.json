@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["BF Bandito","'77 Bandito"],
+"shows_map":true,"map_scene_s":7,
+"area":"Buckskin Swamp, South Leonard County",
+"landmarks":["Buckskin Swamp","South Leonard County","Belville","Emerald River","Port Gellhorn"],
+"location_desc":"The BF Bandito is driven by a group of guys who hang out and race at a swamp race track in Buckskin Swamp, South Leonard County.",
+"map_position":"Swamp area in South Leonard County, with Belville and Emerald River labels nearby on the pause map; exact map fit could not be solved (only one anchor).",
+"how_to_get":"Part of the 'Steal Vehicles for Moses' job: block the bridge on the race track with your car to stop the racers, steal the '77 Bandito, and drive it carefully to Moses (payout $3,350 plus $500 bonus shown). Community warning: the car is not respawning currently, so do not destroy it; if lost, load an old save.",
+"location_ko":"BF Bandito는 South Leonard County의 Buckskin Swamp에 있는 늪지대 레이스 트랙에서 모여 레이스를 하는 무리가 타고 있습니다.",
+"how_to_get_ko":"'Steal Vehicles for Moses' 의뢰의 일부입니다. 레이스 트랙의 다리를 자신의 차로 막아 레이서들을 멈춘 뒤 '77 Bandito를 훔쳐 Moses에게 조심히 운전해 가져가면 됩니다(화면상 보상 $3,350 + 보너스 $500). 커뮤니티 경고: 현재 차량이 리스폰되지 않으므로 파괴하지 말고, 잃어버렸다면 이전 세이브를 불러오세요.",
+"evidence":"00:01 title 'BF Bandito - Steal Vehicle for Moses'; 00:03-00:11 pause map job card 'STEAL VEHICLES FOR MOSES / BF BANDITO: A group of guys hang out and race at Buckskin Swamp. Steal their BF Bandito.' with map labels South Leonard County, Belville (00:07), Emerald River (00:08) and marker under cursor at ~(487,476); 00:11 text 'block the bridge with your car on the race track'; 00:46-00:52 '77 BANDITO, 'Take this vehicle to Moses', respawn warning; 01:01 'drive carefully to Moses'; 01:22-01:26 Moses payout $3,350 and $500. No captions.",
+"confidence":0.75}}

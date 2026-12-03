@@ -1,0 +1,51 @@
+{
+ "clip": [
+  30,
+  30
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 30,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   485,
+   508,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     387,
+     418,
+     402,
+     586
+    ]
+   },
+   {
+    "text": "Capri",
+    "box_2d": [
+     414,
+     268,
+     440,
+     387
+    ]
+   },
+   {
+    "text": "Nehrling River",
+    "box_2d": [
+     575,
+     762,
+     591,
+     939
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

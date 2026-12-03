@@ -1,0 +1,42 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   466,
+   480,
+   490,
+   508
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     375,
+     368,
+     401,
+     697
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     968,
+     670,
+     989,
+     989
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Assassin Nipper","Smuggler Shotgun","Kingfishers W-22 Small Game Rifle"],
+ "shows_map":true,"map_scene_s":5,
+ "area":"Permit Keys",
+ "landmarks":["Permit Keys","Southwind","Mile Zero Air Station","Wetman Bay","Mariana County","Leonida Straits","wrecked boat"],
+ "location_desc":"The Assassin Nipper is in a wrecked boat on the beach of a tiny island in Permit Keys, east of Southwind just north of the highway causeway; climb on deck and open the hatch.",
+ "map_position":"Far south of Leonida in the Keys: a small island in the Permit Keys group, east of Southwind and the Air Station, just north of the highway causeway.",
+ "how_to_get":"Find the wrecked boat on the island's beach, climb on deck and open the hatch; the pistol comes with a suppressor already fitted.",
+ "location_ko":"Assassin Nipper는 Permit Keys의 작은 섬 해변에 있는 난파선 안에 있습니다. Southwind 동쪽, 고속도로 바로 북쪽이며 갑판에 올라가 해치를 열면 됩니다.",
+ "how_to_get_ko":"섬 해변의 난파선을 찾아 갑판에 올라가 해치를 열면 됩니다. 소음기가 이미 장착된 권총입니다.",
+ "evidence":"0:04-0:14 narration 'Number one, the Assassin Nipper on a tiny island in the Perico Keys... wrecked boat on the beach, climb on deck and open the hatch... pistol with a suppressor'; pause map 0:05-0:07 shows the cursor on a small island, with 'Permit Keys' label at 0:07 and Southwind/Air Station to the west (so 'Perico' is a mishearing). Other items: 0:16-0:23 Smuggler Shotgun on the northernmost island of the Keys next to a tipped-over boat (map near Southwind/Permit Keys/Leonida Bay); 0:25-0:36 Kingfishers W-22 Small Game Rifle in a case inside the fishing shack at Wetman Bay, Mariana County, guarded, come by boat and bring armor, scope and suppressor included (on-screen name at 0:35). Location solved by terrain on t=5 (5 control points, rms 0.5).",
+ "confidence":0.8}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Legendary SMG","Legendary Rifle","Turnt Nipper .38 Pistol","Legendary Hunting Rifle","Automatic Pistol (Glock with a switch)"],
+ "shows_map":true,
+ "map_scene_s":3,
+ "area":"Pelican Valley",
+ "landmarks":["Pelican Valley","Pelican River","Gullet Marsh","Wetman Bay","Cottonmouth","wooden deck","shed"],
+ "location_desc":"In the marsh islands by Pelican Valley, walk to the end of a wooden deck to a shed that needs code 0212; a legendary SMG is inside.",
+ "map_position":"Southern marsh islands on the pause map: the waypoint sits among marsh islands just west of the Pelican Valley label, with Pelican River to the north, Gullet Marsh to the northeast, Wetman Bay to the southwest and Cottonmouth to the southeast.",
+ "how_to_get":"Enter code 0212 to open the shed at the end of the deck.",
+ "location_ko":"Pelican Valley 근처 습지 섬에서 나무 데크 끝까지 가면 코드 0212가 필요한 창고가 있고, 그 안에 전설 SMG가 있습니다.",
+ "how_to_get_ko":"데크 끝 창고에 코드 0212를 입력해 엽니다.",
+ "evidence":"0:03-0:05 pause map with waypoint, labels Pelican River, Gullet Marsh, Wetman Bay, Cottonmouth and (0:04) Pelican Valley; narration 0:03-0:13 'by Pelican Valley... end of the deck... shed... code is 0 2 1 2... legendary SMG'; on-screen 'IS 0212' at 0:10. Other items: 0:13-0:20 legendary rifle inside a building south of Mariana County (map 0:14-0:16); 0:20-0:31 'more northern of Mariana County', shoot the glider strings to drop a .38 'Turnt Nipper' pistol (on-screen 'TURNT NIPPER.38 PISTOL' 0:29; map 0:21-0:23 shows Capri Sound, Tola Bay, Bobcat Bight); 0:33-0:47 broken-down motel with a tiger, room next door has a legendary hunting rifle on the table (map 0:33 near Cottonmouth Lake); 0:47-0:58 Glock with a switch (automatic pistol) on the floor of room 115 (map 0:48 near Ambrosia).",
+ "confidence":0.75}}

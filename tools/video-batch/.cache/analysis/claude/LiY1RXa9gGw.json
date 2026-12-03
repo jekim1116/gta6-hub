@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["FF-SR Sniper","Turnt Nipper .38 Pistol"],
+ "shows_map":true,"map_scene_s":14,
+ "area":"Watson Bay (Grassrivers)",
+ "landmarks":["Watson Bay","Grassrivers","Bobcat Key","Tola Bay","Loggerhead Rd","Ockola Way","Samir Cargo Shipping Inc","Bobcat Bight","Key Lento"],
+ "location_desc":"The FF-SR Sniper is picked up among cargo crates at a small building complex at the tip of the sandy spit just west of Watson Bay (south-west of Grassrivers), near Loggerhead Rd and Ockola Way, by a Samir Cargo Shipping Inc sign; the second weapon, the Turnt Nipper .38 Pistol, is at Bobcat Bight further north-west.",
+ "map_position":"South-west Leonida mainland coast: the spit west of Watson Bay, below Grassrivers and south-east of Bobcat Key / Tola Bay.",
+ "how_to_get":"Go to the spot and pick the weapon up (LB prompt); the sniper is shown as suppressed.",
+ "location_ko":"FF-SR Sniper는 Watson Bay 바로 서쪽(Grassrivers 남서쪽) 모래톱 끝의 작은 건물 단지, Loggerhead Rd와 Ockola Way 근처의 화물 상자들 사이(Samir Cargo Shipping Inc 간판 옆)에서 주울 수 있고, 두 번째 무기 Turnt Nipper .38 Pistol은 더 북서쪽의 Bobcat Bight에 있습니다.",
+ "how_to_get_ko":"해당 위치로 가서 무기를 줍습니다(LB 프롬프트). 저격총은 소음기 장착(SUPPRESSED)으로 소개됩니다.",
+ "evidence":"0:01-0:03 captions SNIPER / PISTOL; 0:12-0:15 pause map centred on Grassrivers / Watson Bay / Bobcat Key / Tola Bay with the player marker on the spit west of Watson Bay; 0:16 zoomed out to Mariana County; 0:19-0:21 pan to Key Lento (caption 'LENTO', role unclear); 0:22-0:26 zoom in on the spit (Loggerhead Rd, Ockola Way labels) with the cursor on the building at its tip, caption 'AREA'; 0:57 pickup prompt 'FF-SR SNIPER' + caption 'SUPPRESSED' among crates; 1:01 'Samir Cargo Shipping Inc' sign; 1:08-1:16 second map: Bobcat Bight with player marker, Tola Bay / Nehring River nearby, caption 'BOBCAT'; 1:32 pickup prompt 'TURNT NIPPER .38 PISTOL'; 1:42 caption 'LEGENDARY'. No spoken captions available.",
+ "confidence":0.7}}

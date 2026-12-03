@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Granforma Tsunami Zorrusso"],
+  "shows_map":true,"map_scene_s":14,
+  "area":"Peacock Estates, South Vice-Dale County",
+  "landmarks":["Peacock Estates","Peacock Bay","Catalan Key","Southside","Corsair Key","Hamlet"],
+  "location_desc":"The unique Street Racer Granforma Tsunami Zorrusso is parked at a luxury residence in Peacock Estates, South Vice-Dale County, near Peacock Bay and Catalan Key.",
+  "map_position":"South Vice-Dale County, in the Peacock Estates area beside Peacock Bay, with Southside to the north-west and Catalan Key / Corsair Key nearby",
+  "how_to_get":"Requires a key cloner, unlocked in Chapter 3 mission 'Clonin' Keys, Makin' Gs'; clone the key (or smash the window) to take it. It is a standout vehicle whose unique parts can't be reapplied if modified.",
+  "location_ko":"고유 Street Racer 차량 Granforma Tsunami Zorrusso는 South Vice-Dale County의 Peacock Estates에 있는 고급 주택에 주차되어 있으며, Peacock Bay와 Catalan Key 근처입니다.",
+  "how_to_get_ko":"Key Cloner가 필요하며, Chapter 3 미션 'Clonin' Keys, Makin' Gs'에서 해금됩니다. 키를 복제(Clone Key)하거나 창문을 깨서(Smash Window) 가져갈 수 있습니다. 스탠드아웃 차량이라 개조하면 일부 고유 파츠를 다시 장착할 수 없습니다.",
+  "evidence":"0:00-0:15 pause map with Destination waypoint and on-screen text 'TSUNAMI ZORRUSSO REQUIRES A KEY CLONER / UNLOCKS IN CHAPTER 3 CLONIN' KEYS, MAKIN' GS MISSION'; 0:06-0:14 map labels South Vice-Dale County, Peacock Est(ates), Peacock Bay, Catalan Key, Southside, Corsair Key; 0:51-0:52 'CLONE KEY / SMASH WINDOW' prompt; 0:56 'Street Racer GRANFORMA TSUNAMI ZORRUSSO'; 0:59 vehicle card 'One-of-a-kind Granforma Zorrusso modified to racing specifications, found at a luxury residence in Peacock Estates'; 1:12 'You've found a standout vehicle'. Waypoint solved at t=14 (good, rms 0.9).",
+  "confidence":0.9}}

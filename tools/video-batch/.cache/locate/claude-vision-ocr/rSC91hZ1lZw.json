@@ -1,0 +1,42 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   505,
+   440,
+   527,
+   462
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Capri",
+    "box_2d": [
+     226,
+     628,
+     255,
+     767
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     60,
+     30,
+     85,
+     275
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

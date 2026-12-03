@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Michael's Boat","The Eye Is Back (Chiliad mystery truck)","Dexter's Kill Kit","Skunk Ape","Rockstar Roasts Us (RAC7 / Race 'N' Chase)"],
+ "shows_map":false,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":["Jason's front yard","Bay Harbor","Dexter Morgan's apartment","docks"],
+ "location_desc":"Michael's boat from GTA 5 sits in Jason's front yard; the video gives no map location for it.",
+ "map_position":"",
+ "how_to_get":"Climb onto the boat and check its GPS, which still shows Los Santos; picking the Wind Chimes ringtone on the phone gives Michael's ringtone.",
+ "location_ko":"GTA 5의 Michael's boat가 Jason의 앞마당에 놓여 있으며, 영상에는 지도상 위치가 나오지 않는다.",
+ "how_to_get_ko":"보트에 올라 GPS를 확인하면 여전히 Los Santos가 표시되며, 휴대폰 벨소리에서 Wind Chimes를 고르면 Michael의 벨소리가 된다.",
+ "evidence":"Captions/on-screen text 00:04-00:17: 'MICHAEL'S BOAT', boat in Jason's front yard, 'GPS: LOS SANTOS' (00:12), phone ringtones/wind chimes (00:14-00:16). Other items: 00:18-00:33 'THE EYE IS BACK' truck with Mount Chiliad eye symbol, 'FOLLOW ME TO FIND OUT THE TRUTH', QR code to Rockstar's website (no location given); 00:34-00:44 'DEXTER'S KILL KIT' - Dexter Morgan's apartment in Bay Harbor, knife/rope/plastic on the roof, his boat parked at the docks; 00:45-00:54 'SKUNK APE' hunting wildlife, warning signs around the map; 00:55-01:07 in-game social media posts about RAC7 delays (Race 'N' Chase = GTA's first name). No pause-map scene anywhere in the OCR timeline.",
+ "confidence":0.6}}

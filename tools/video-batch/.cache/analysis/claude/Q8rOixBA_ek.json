@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Western Nightblade","Final Chapter KVGA-12 Shotgun"],
+"shows_map":true,"map_scene_s":6,
+"area":"Ambrosia",
+"landmarks":["Final Chapter motorcycle club warehouse","Shrewsbury"],
+"location_desc":"The Western Nightblade is in the far corner of the Final Chapter motorcycle club's warehouse in Ambrosia, a fenced compound on the edge of town next to the water.",
+"map_position":"Mission blip in Ambrosia beside a shoreline on the zoomed-in pause map; no poster place names visible, so the exact spot on the full Leonida map was not solved.",
+"how_to_get":"Part of the Moses mission 'Steal Vehicles for Moses' (worth $6,500). Climb a green container behind a small shack near the warehouse to jump the fence, wait for the guard to leave the door, open the gate, take out the guards inside, grab the bike from the far corner and ride it back to Moses.",
+"location_ko":"Western Nightblade는 Ambrosia에 있는 Final Chapter 모터사이클 클럽 창고 안쪽 구석에 있으며, 창고는 마을 가장자리 물가 옆 울타리로 둘러싸인 부지에 있습니다.",
+"how_to_get_ko":"Moses의 'Steal Vehicles for Moses' 미션의 일부입니다(가치 $6,500). 창고 근처 작은 판잣집 뒤의 초록색 컨테이너에 올라가 울타리를 넘고, 경비원이 문에서 벗어나길 기다린 뒤 게이트를 열고, 안의 경비원들을 처리한 다음 가장 안쪽 구석에서 바이크를 가져와 Moses에게 타고 돌아가면 됩니다.",
+"evidence":"00:00-00:05 vehicle card 'Western Nightblade' $6,500; 00:06-00:08 pause map with 'Steal Vehicles for Moses' brief: 'The Final Chapter motorcycle club ... a Western Nightblade in Ambrosia', mission blip near shoreline; 00:07-00:23 narration on shack, green container, fence, gate; 00:29-00:35 'Final Chapter KVGA-12 Shotgun' pickup; 00:46-00:53 bike in far corner, ride back to Moses. Map solve poor: no anchors.",
+"confidence":0.75}}

@@ -1,0 +1,94 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   488,
+   512,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     24,
+     65,
+     46,
+     933
+    ]
+   },
+   {
+    "text": "STEP I OF 7",
+    "box_2d": [
+     155,
+     391,
+     166,
+     608
+    ]
+   },
+   {
+    "text": "RADIO TOWER",
+    "box_2d": [
+     177,
+     283,
+     199,
+     717
+    ]
+   },
+   {
+    "text": "ABANDONED",
+    "box_2d": [
+     640,
+     308,
+     662,
+     689
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "inlet north tip at town edge",
+    "screen": [
+     245,
+     650
+    ],
+    "map": [
+     434.3,
+     636.5
+    ]
+   },
+   {
+    "name": "highway / boundary road junction",
+    "screen": [
+     707,
+     943
+    ],
+    "map": [
+     437.3,
+     653
+    ]
+   },
+   {
+    "name": "boundary road turns south",
+    "screen": [
+     915,
+     179
+    ],
+    "map": [
+     430.3,
+     657.5
+    ]
+   }
+  ]
+ }
+}

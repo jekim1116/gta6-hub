@@ -1,0 +1,123 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   488,
+   512,
+   508
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "Belville",
+    "box_2d": [
+     62,
+     161,
+     91,
+     349
+    ]
+   },
+   {
+    "text": "MAР",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "ounty",
+    "box_2d": [
+     308,
+     0,
+     347,
+     222
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": ".83 ml-",
+    "box_2d": [
+     530,
+     464,
+     550,
+     559
+    ]
+   },
+   {
+    "text": "TR",
+    "box_2d": [
+     547,
+     456,
+     580,
+     517
+    ]
+   },
+   {
+    "text": "TO THIS",
+    "box_2d": [
+     612,
+     360,
+     642,
+     625
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     796,
+     210,
+     844,
+     575
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Grotti Itali RSX"],"shows_map":true,"map_scene_s":42,
+  "area":"Gellhorn",
+  "landmarks":["Gellhorn Raceway","Wild Hog Point","Borrachero Sound","Motorsports racing signage"],
+  "location_desc":"The Grotti Itali RSX is found at the motorsports/racing complex just north of Gellhorn Raceway in Gellhorn, on the shore of Borrachero Sound east of Wild Hog Point.",
+  "map_position":"Gellhorn, Kelly County: north edge of Gellhorn Raceway on the east shore of Borrachero Sound, east of Wild Hog Point airstrip",
+  "how_to_get":"",
+  "location_ko":"Grotti Itali RSX는 Gellhorn의 Gellhorn Raceway 바로 북쪽 모터스포츠/레이싱 시설에 있으며, Wild Hog Point 동쪽 Borrachero Sound 해안가입니다.",
+  "how_to_get_ko":"",
+  "evidence":"0:02 racing/motorsports signage; 0:36-0:40 vehicle card 'GROTTI ITALI RSX' (access unlocked, security deactivated, tracker advanced); 0:42 pause map with cursor on player next to the raceway complex, labels Wild Hog Point, Borrachero Sound, Gellhorn, Gellhorn Raceway; 0:43/0:49 zoomed-out map shows Kelly County.",
+  "confidence":0.7}}

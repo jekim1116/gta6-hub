@@ -2,7 +2,8 @@
 
   data/land.json     land polygons (holes are lakes and bays)
   data/surface.json  polygons with a 'layer': park (green), sand, urban, building, paved (runways, plazas)
-  data/roads.json    road centre lines with a 'kind': highway, main, street
+  data/roads.json    road centre lines with a 'kind': highway, main
+  data/streets.json  street centre lines (kind 'street'), loaded by the site after the first screen
   data/rails.json    railway centre lines
 
 Roads are skeletons of the poster's road pixels. Where a place name covered a road, the two loose ends on
@@ -185,8 +186,13 @@ def prune(paths, min_len):
     return out
 
 
-def link_gaps(paths, covered, max_gap=320, max_angle=28):
-    """Join loose ends that face each other across a place name (covered = label mask)."""
+def link_gaps(paths, covered, cls=None, max_gap=420, max_angle=30):
+    """Join loose ends that face each other across a place name or route shield (covered = their mask).
+
+    cls, if given, is a class per path (e.g. white route or grey street): only ends of the same class are joined, so a
+    street that stops at a name is never tied to the highway on the far side. Pairs are taken cheapest first over the
+    whole map (short, straight gaps before long or bent ones), so two lanes ending side by side pair up straight
+    instead of crossing."""
     ends = []
     counts = {}
     for p in paths:
@@ -200,38 +206,36 @@ def link_gaps(paths, covered, max_gap=320, max_angle=28):
             y, x = int(round(e[0])), int(round(e[1]))
             if not covered[max(0, y - 6):y + 7, max(0, x - 6):x + 7].any():
                 continue
-            ends.append((np.array(e, float), end_direction(p, at_start), i))
+            ends.append((np.array(e, float), end_direction(p, at_start, n=20), i))
     if not ends:
         return []
     P = np.array([e[0] for e in ends])
-    used = set()
-    links = []
     cosmax = math.cos(math.radians(max_angle))
-    order = sorted(range(len(ends)), key=lambda i: 0)
-    for a in order:
-        if a in used:
-            continue
-        pa, da, ia = ends[a]
+    cands = []
+    for a, (pa, da, ia) in enumerate(ends):
         v = P - pa
         dist = np.hypot(v[:, 0], v[:, 1])
-        best, bd = None, max_gap
         for b in np.nonzero((dist > 2) & (dist < max_gap))[0]:
-            if b in used or ends[b][2] == ia:
+            if b <= a or ends[b][2] == ia or (cls is not None and cls[ia] != cls[ends[b][2]]):
                 continue
             u = v[b] / dist[b]
-            if u @ da < cosmax or -(u @ ends[b][1]) < cosmax:
+            ca, cb = u @ da, -(u @ ends[b][1])
+            if ca < cosmax or cb < cosmax:
                 continue
             # the gap must lie mostly under the name
             t = np.linspace(0, 1, max(4, int(dist[b] / 4)))
             yy = (pa[0] + v[b, 0] * t).astype(int)
             xx = (pa[1] + v[b, 1] * t).astype(int)
-            if covered[yy, xx].mean() < 0.6:
+            if covered[yy, xx].mean() < 0.5:
                 continue
-            if dist[b] < bd:
-                best, bd = b, dist[b]
-        if best is not None:
-            used.update((a, best))
-            links.append((ia, ends[best][2], np.stack([pa, ends[best][0]])))
+            cands.append((dist[b] * (1 + 4 * (2 - ca - cb)), a, b))
+    used = set()
+    links = []
+    for _, a, b in sorted(cands):
+        if a in used or b in used:
+            continue
+        used.update((a, b))
+        links.append((ends[a][2], ends[b][2], np.stack([ends[a][0], ends[b][0]])))
     return links
 
 
@@ -291,6 +295,22 @@ def save(name, fc):
     print(f'{name}: {len(fc["features"])} features, {p.stat().st_size / 1e6:.2f} MB')
 
 
+# ---------- route shields ----------
+
+# Half size in print px of each shield type's drawing (interstate shields carry a word band and are bigger).
+SHIELD_HALF = {'interstate': (70, 62), 'us': (54, 56), 'state': (52, 52), 'toll': (46, 56), 'county': (44, 46)}
+
+
+def shield_mask(shape):
+    m = np.zeros(shape, np.uint8)
+    p = DATA / 'shields.json'
+    for kind, _, u, v in (json.loads(p.read_text()) if p.exists() else []):
+        x, y = (u - OFFSET) * SCALE - X0, (v - OFFSET) * SCALE - Y0
+        hx, hy = SHIELD_HALF[kind]
+        cv2.ellipse(m, (int(x), int(y)), (hx, hy), 0, 0, 360, 1, -1)
+    return m.astype(bool)
+
+
 # ---------- main ----------
 
 def main():
@@ -310,8 +330,12 @@ def main():
     save('land.json', feature_collection([{'type': 'Feature', 'properties': {}, 'geometry': {
         'type': 'Polygon', 'coordinates': p}} for p in polygons(land, eps=1.2, min_area=60, min_hole=80)]))
 
+    # Route shields are white too, and their outlines would trace as small loop roads. Blank the road pixels under each
+    # shield (positions from labels_source.py) and count the shield as covering, so the road is joined across it.
+    shields = shield_mask(c.shape)
+    labels = labels | shields
     # Roads: road pixels minus wide blobs (runways, plazas, car parks), which become 'paved' ground.
-    road = (c == ROAD) & land
+    road = (c == ROAD) & land & ~shields
     wide = cv2.morphologyEx(road.astype(np.uint8), cv2.MORPH_OPEN, disk(9)).astype(bool)
     paved = clean(cv2.dilate(wide.astype(np.uint8), disk(2)).astype(bool) & road, open_=2, min_size=400)
     road_lines = clean(road & ~paved, close=1, min_size=12)
@@ -338,7 +362,6 @@ def main():
     width = ndimage.distance_transform_edt(road_lines) * 2
     sk = skeletonize(road_lines)
     paths = merge_chains(prune(trace(sk), min_len=12))
-    links = link_gaps(paths, labels)
     rows = []
     for p in paths:
         q = np.round(p).astype(int)
@@ -346,19 +369,22 @@ def main():
         wh = float(np.median(whiteness[q[:, 0], q[:, 1]]))
         L = length(p)
         rows.append((p, w, wh, L))
+    links = link_gaps(paths, labels, cls=[wh >= WHITE for _, _, wh, _ in rows])
     np.save(BUILD / 'road_stats.npy', np.array([(w, wh, L) for _, w, wh, L in rows]))
     feats = []
     for p, w, wh, L in rows:
-        kind = road_kind(w, wh)
+        kind = road_kind(w, wh, L)
         feats.append({'type': 'Feature', 'properties': {'kind': kind},
                       'geometry': {'type': 'LineString', 'coordinates': line_ll(p, 0.9)}})
     for ia, ib, seg in links:
-        kind = road_kind(*rows[ia][1:3])
+        kind = max(road_kind(*rows[ia][1:]), road_kind(*rows[ib][1:]), key=KINDS.index)
         feats.append({'type': 'Feature', 'properties': {'kind': kind},
                       'geometry': {'type': 'LineString', 'coordinates': ring_ll(seg[:, ::-1].tolist())}})
     feats = [f for f in feats if len(f['geometry']['coordinates']) >= 2]
     print(f'  roads: {len(rows)} lines, {len(links)} joined under names')
-    save('roads.json', feature_collection(feats, 'kind'))
+    # Streets go to their own file: they are invisible on the first screen, so the site loads them after it opens.
+    save('roads.json', feature_collection([f for f in feats if f['properties']['kind'] != 'street'], 'kind'))
+    save('streets.json', feature_collection([f for f in feats if f['properties']['kind'] == 'street'], 'kind'))
 
     # Railways.
     rail = clean(c == RAIL, close=2, min_size=30)
@@ -372,15 +398,21 @@ def main():
     save('rails.json', feature_collection(feats))
 
 
-# Road kind from the drawn width (px) and how white the line is (min RGB channel): the poster draws
-# highways as wide pure-white bands, main roads white, and streets light grey.
-HIGHWAY_WIDTH, MAIN_WIDTH, WHITE = 13, 6, 236
+# Road kind from how white the line is (min RGB channel) and its drawn width (px). The poster draws only its
+# numbered routes (interstate, U.S., state, county, toll) in pure white, nearly all as two or more lanes with a divider;
+# the next tier is wider light-grey roads, and streets are thin light-grey lines. Colour alone separates the routes:
+# an earlier rule that also asked a route to be 13 px wide flipped one highway between classes wherever its lanes
+# drew apart.
+# A grey road counts as main only over a long run (MAIN_LENGTH px): the width of short pieces between junctions is
+# too noisy, and they drew as scattered yellow dashes.
+MAIN_WIDTH, MAIN_LENGTH, WHITE = 6.5, 150, 236
+KINDS = ['street', 'main', 'highway']
 
 
-def road_kind(width, whiteness):
-    if whiteness >= WHITE and width >= HIGHWAY_WIDTH:
+def road_kind(width, whiteness, length):
+    if whiteness >= WHITE:
         return 'highway'
-    if whiteness >= WHITE and width >= MAIN_WIDTH:
+    if width >= MAIN_WIDTH and length >= MAIN_LENGTH:
         return 'main'
     return 'street'
 

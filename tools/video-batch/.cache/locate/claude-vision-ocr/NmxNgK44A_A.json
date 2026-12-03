@@ -1,0 +1,42 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   489,
+   510,
+   511
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Peregrine Bay",
+    "box_2d": [
+     543,
+     161,
+     558,
+     318
+    ]
+   },
+   {
+    "text": "Corsair Key",
+    "box_2d": [
+     491,
+     457,
+     507,
+     573
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

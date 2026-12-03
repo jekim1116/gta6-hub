@@ -1,0 +1,248 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   465,
+   480,
+   495,
+   500
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "10:37 pm",
+    "box_2d": [
+     34,
+     15,
+     62,
+     76
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     383,
+     187,
+     410,
+     261
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     38,
+     325,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     33,
+     364,
+     63,
+     451
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     66,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     172,
+     659,
+     192,
+     741
+    ]
+   },
+   {
+    "text": "$505,174",
+    "box_2d": [
+     119,
+     892,
+     149,
+     966
+    ]
+   },
+   {
+    "text": "$14,508",
+    "box_2d": [
+     157,
+     903,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "Wani",
+    "box_2d": [
+     268,
+     953,
+     299,
+     998
+    ]
+   },
+   {
+    "text": "84 ft",
+    "box_2d": [
+     532,
+     478,
+     564,
+     520
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     418,
+     545,
+     441,
+     677
+    ]
+   },
+   {
+    "text": "WESTERN NIGHTBLADE",
+    "box_2d": [
+     475,
+     573,
+     506,
+     718
+    ]
+   },
+   {
+    "text": "The Final Chapter motorcycle club has",
+    "box_2d": [
+     521,
+     547,
+     544,
+     795
+    ]
+   },
+   {
+    "text": "a Western Nightblade in Ambrosia.",
+    "box_2d": [
+     556,
+     545,
+     582,
+     767
+    ]
+   },
+   {
+    "text": "Belville",
+    "box_2d": [
+     751,
+     791,
+     786,
+     851
+    ]
+   },
+   {
+    "text": "Emerald Springs",
+    "box_2d": [
+     900,
+     306,
+     935,
+     414
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     828,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     878,
+     961
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION X",
+    "box_2d": [
+     900,
+     841,
+     923,
+     978
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     973,
+     961
+    ]
+   }
+  ]
+ }
+}

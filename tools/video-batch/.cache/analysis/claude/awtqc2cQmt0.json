@@ -1,0 +1,29 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "weapon",
+  "items": [
+   "VF5 SMG",
+   "Stash Bag ($10,000)"
+  ],
+  "shows_map": true,
+  "map_scene_s": 17,
+  "area": "Pelican Valley",
+  "landmarks": [
+   "Pelican Valley",
+   "Gullet Marsh",
+   "Crab Shack",
+   "boat house",
+   "main building (computer)"
+  ],
+  "location_desc": "A few buildings on the west (left) side of Pelican Valley in the marsh, reachable by boat; the SMG and $10,000 stash bag are looted from the nearby Crab Shack by the boat house.",
+  "map_position": "Marsh islands at the west edge of Pelican Valley, south-east of Gullet Marsh, south-central Leonida wetlands.",
+  "how_to_get": "Reach the buildings by boat, flip the switch on the side of the building to turn the power on, find the hidden note reading CLEAVES in the main building's rooms, enter CLEAVES on the computer inside to get a safe code (grocery list note), knock off the giant crab that attacks, enter code 0072 in the safe, which gives another code (0212); enter 0212 on the boat house / Crab Shack door and loot the VF5 SMG and $10,000 stash bag. The video says doing this after Chapter 1 lets you keep the SMG forever (otherwise you lose everything).",
+  "location_ko": "Pelican Valley 서쪽(왼쪽) 습지에 있는 몇 채의 건물로, 보트로 갈 수 있으며 SMG와 $10,000 Stash Bag은 보트 하우스 옆 Crab Shack에서 획득합니다.",
+  "how_to_get_ko": "보트로 건물에 도착해 건물 옆 스위치를 올려 전원을 켜고, 본관 방에서 CLEAVES라고 적힌 숨겨진 쪽지를 찾은 뒤 내부 컴퓨터에 CLEAVES를 입력해 금고 코드(장보기 목록 쪽지)를 얻습니다. 공격해 오는 거대 게를 떨쳐낸 뒤 금고에 0072를 입력하면 다른 코드(0212)가 나오고, 보트 하우스/Crab Shack 문에 0212를 입력해 VF5 SMG와 $10,000 Stash Bag을 획득합니다. 영상에 따르면 Chapter 1 이후에 해야 SMG를 계속 보유할 수 있습니다(그 전에는 모두 잃음).",
+  "evidence": "On-screen text 00:00-00:15 'You can get ultra rare SMG + stash bag, free bag of cash $10,000 right at the start of the game ... after Chapter 1 keep that SMG forever'; 00:16-00:21 pause map 'come to the left side of Pelican Valley, few buildings' with Destination waypoint next to the Pelican Valley label (00:17 wider view shows Gullet Marsh to the NW); 00:22-00:38 boat, switch/power, hidden note CLEAVES, computer menu, grocery list safe code; 00:40-00:51 giant crab, code 0072 into the safe, another code; 00:52-00:62 boat house, 0212 code into the door, loot Crab Shack 'VF5 SMG'; 00:63 '$10000 bag - Stash Bag'; 00:65-00:69 warning about Chapter 1 / losing everything. Located by terrain at 00:17 (wider pause map; sand islands of Wetman Bay + Gullet Marsh label, rms 0.5) using the player arrow; at 00:21 the Destination waypoint is 331 ft east-northeast of the player, so the target is a few map units ENE of the solved point.",
+  "confidence": 0.75
+ }
+}

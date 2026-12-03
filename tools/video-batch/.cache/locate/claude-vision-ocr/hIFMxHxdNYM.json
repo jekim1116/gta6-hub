@@ -1,0 +1,42 @@
+{
+ "clip": [
+  23,
+  23
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 23,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   470,
+   525,
+   515
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     238,
+     364,
+     267,
+     764
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     673,
+     186,
+     703,
+     526
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

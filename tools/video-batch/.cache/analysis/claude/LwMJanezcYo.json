@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Vapid Stanier G2"],
+  "shows_map":true,
+  "map_scene_s":42,
+  "area":"Key Lento",
+  "landmarks":["Peach Palm Dr","Gambit Bay"],
+  "location_desc":"The Vapid Stanier G2 is found in Key Lento near Peach Palm Dr, just southeast of the Gambit Bay label on the pause map.",
+  "map_position":"Key Lento near Gambit Bay; the zoomed-out map view shows Mariana County and the Leonida Straits.",
+  "how_to_get":"Scanning the car shows Access: Locked, Security: Alarmed, Tracker: None; it is listed under Sedans in the vehicle stats.",
+  "location_ko":"Vapid Stanier G2는 Key Lento의 Peach Palm Dr 근처, 일시정지 지도에서 Gambit Bay 표기 바로 남동쪽에 있습니다.",
+  "how_to_get_ko":"차량을 스캔하면 접근: 잠김(Locked), 보안: 경보(Alarmed), 추적기: 없음(None)으로 표시되며, 차량 통계의 Sedans 항목에 들어갑니다.",
+  "evidence":"00:36-00:38 scanner card 'VAPID STANIER G2' LOCKED/ALARMED/NONE; 00:42 and 00:44 pause map with cursor at centre, labels Gambit Bay, Key Lento, Peach Palm Dr; 00:43 zoomed-out map shows MARIANA COUNTY / Leonida Straits; 00:54 stats list SEDANS. Other scanned cars at 00:06 (Nagasaki Carbon RS) and 00:17 (Bravado Bison 3800) appear incidental. No captions. Map solve poor (only one anchor).",
+  "confidence":0.6}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Guardia Brothers FRA Assault Rifle","Benefactor Nightlight Schafter","Stash Bag","Marked Bills","Jewelry"],
+"shows_map":true,"map_scene_s":9,
+"area":"Vice City (between Rockridge and Little Cuba)",
+"landmarks":["Rockridge","Little Cuba","Crosstown","Vice City"],
+"location_desc":"The waypoint sits in Vice City just north of the Little Cuba label and south of Rockridge, where a guarded building holds a safe, a stash of cash and a legendary assault rifle.",
+"map_position":"Central Vice City on the east side of the map, west of the main highway interchange, between Rockridge (north) and Little Cuba (south)",
+"how_to_get":"Go to the marked spot, enter the building (a roof jump is shown), clear or sneak past the enemies (stealth bonuses shown), loot the safe and tables for cash, stash bags, marked bills and jewelry, and take the Guardia Brothers FRA Assault Rifle; a Benefactor Nightlight Schafter is also unlocked there. Marked bills and jewelry are sold afterwards.",
+"location_ko":"웨이포인트는 Vice City에서 Little Cuba 표기 바로 북쪽, Rockridge 남쪽에 있으며, 경비가 지키는 건물 안에 금고, 현금 더미, 전설급 돌격소총이 있습니다.",
+"how_to_get_ko":"표시된 지점으로 가서 건물에 들어가고(지붕으로 점프하는 모습이 나옴), 적을 처치하거나 몰래 지나가며(Stealth Bonus 표시), 금고와 테이블에서 현금, Stash Bag, Marked Bills, Jewelry를 챙기고 Guardia Brothers FRA Assault Rifle을 획득합니다. 같은 장소에서 Benefactor Nightlight Schafter도 잠금 해제된 상태로 나옵니다. Marked Bills와 Jewelry는 이후 판매합니다.",
+"evidence":"Title promises $50,000 and a legendary AR at a secret location. 0:05-0:09 pause map with waypoint between Rockridge and Little Cuba labels (Crosstown to the NE). 0:21-0:24 vehicle card BENEFACTOR NIGHTLIGHT SCHAFTER, access unlocked, sell value $8,500. 0:30 roof jump; 0:39-0:53 safe looted, Stealth Bonus +$2,761/+$6,287; 1:03-1:05 pickup GUARDIA BROTHERS FRA ASSAULT RIFLE; 1:08-1:21 STASH BAG pickups ($12,600); 1:23-1:27 JEWELRY and MARKED BILLS; 1:35-1:37 marked bills $26,640 sold via Yasmani. No captions.",
+"confidence":0.75}}

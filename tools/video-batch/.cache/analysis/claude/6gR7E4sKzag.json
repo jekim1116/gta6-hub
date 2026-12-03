@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["La Polilla Negra VF-G1 Assault Rifle","Gun Nut SMS-01 Sniper","Kalinga .50 Pistol","Duke 556 Assault Rifle","LMG Machine Gun","Body Armor"],
+ "shows_map":true,
+ "map_scene_s":6,
+ "area":"Watson Bay",
+ "landmarks":["Watson Bay","little house with blue cover by the fence","backyard boat dock","Jason's house","Cayo Perico"],
+ "location_desc":"The gold suppressed AR is in a small gang-occupied house in Watson Bay, on the green point north of the main road junction east of the town; park by the trees, run along the side of the house, hop the fence by the blue cover and go upstairs to a small room.",
+ "map_position":"South-west Leonida, Watson Bay: the green point just north of the east-west road junction east of Watson Bay town, west of the marsh channels toward Grassrivers.",
+ "how_to_get":"Pull over by the trees, run along the side of the house, hop the fence at the blue cover, kill the gang members downstairs and upstairs, and pick the AR up in the small room (a watch and a safe there give extra cash); escape the cops by the boat in the backyard. Second gun: in Cayo Perico near Jason's house, break in through the door up the stairs, kill the armed man in the hallway (drops a Duke 556 Assault Rifle) and take the gold sniper from the case on the kitchen counter; body armor, ammo and an LMG are in one of the rooms.",
+ "location_ko":"골드 소음기 AR은 Watson Bay 마을 동쪽 큰 도로 교차로 북쪽의 초록 곶에 있는, 갱단이 점거한 작은 집에 있다. 나무 옆에 차를 세우고 집 옆으로 달려가 파란 덮개가 있는 곳에서 울타리를 넘은 뒤 계단을 올라 작은 방으로 가면 된다.",
+ "how_to_get_ko":"나무 옆에 차를 세우고 집 옆으로 달려가 파란 덮개 쪽 울타리를 넘은 뒤, 아래층과 위층의 갱단원을 처치하고 작은 방에서 AR을 줍는다(같은 방의 시계와 금고로 추가 돈 획득). 경찰이 오면 뒷마당의 보트로 탈출한다. 두 번째 총: Cayo Perico의 Jason's house 근처 집에서 계단 위 문을 부수고 들어가 복도의 무장한 남자를 처치(Duke 556 Assault Rifle 드롭)한 뒤 주방 카운터 위 케이스의 골드 스나이퍼를 줍는다. 한 방에는 방탄복, 탄약, LMG가 있다.",
+ "evidence":"Narration 0:03-0:41: gold suppressed AR 'located in Watson Bay in this little house'; pause map 0:05-0:07 with cursor on a green point north of a road junction, caption 'IN WATSON'; pickup prompt 0:28 'La Polilla Negra VF-G1 Assault Rifle'; 0:25 Kalinga .50 Pistol pickup; 0:43-0:72 second spot 'in Cayo Perico, right by Jason's house' (zoomed map 0:45 with Destination pin, 139 ft, no labels/terrain), 0:54 'Gun Nut SMS-01 Sniper', 0:60 'Duke 556 Assault Rifle', 0:65 body armor, 0:70 LMG Machine Gun. Main location solved by terrain matching at 0:06 (4 points, rms 0.6).",
+ "confidence":0.75}}

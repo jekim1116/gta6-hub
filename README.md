@@ -43,6 +43,9 @@ practice/                   이 프로젝트와 무관한 학습 자료(손대�
 3. `aidlc-docs/decisions/README.md` — 결정 목록
 4. `aidlc-docs/inception/application-design/units-of-work.md` — 유닛 구성과 의존
 
+## 언어
+한국어가 기본이고, 헤더의 `EN` 버튼이나 `?lang=en` 링크로 영어로 볼 수 있다. 문구는 `units/place-explorer/src/messages.js`에 있다(`aidlc-docs/construction/place-explorer/i18n.md`).
+
 ## 장소 채우기
 1. `python3 tools/dev_server.py`로 사이트를 연다.
 2. 지도에서 장소 자리를 **오른쪽 클릭**하면 좌표 `x, y`가 복사된다.

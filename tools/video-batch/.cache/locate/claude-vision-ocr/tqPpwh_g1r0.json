@@ -1,0 +1,42 @@
+{
+ "clip": [
+  81,
+  81
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 81,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   663,
+   494,
+   688,
+   518
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     475,
+     0,
+     503,
+     240
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     843,
+     467,
+     862,
+     617
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

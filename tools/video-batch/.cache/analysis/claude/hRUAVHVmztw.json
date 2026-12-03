@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Assassin Nipper .38","Smuggler Gorse 425"],
+ "shows_map":true,"map_scene_s":18,
+ "area":"Permit Keys",
+ "landmarks":["Permit Keys","Southwind","Maroon Key","Mile Zero Air Station","Abismo Key","Leonida Straits","Jason's dock"],
+ "location_desc":"The Assassin Nipper .38 silenced pistol is in the hatch of a beached wooden boat on the Permit Keys, west of Maroon Key; the Smuggler Gorse 425 shotgun lies on the ground next to a small tilted boat on the shore of the northernmost Permit Keys island.",
+ "map_position":"Southern Keys chain at the bottom of the map: the Permit Keys islands between Southwind (west) and Maroon Key (east); the marker sits on the eastern Permit Keys islet.",
+ "how_to_get":"Available in chapter one for $0. Take the boat parked at Jason's dock to the Permit Keys west of Maroon Key, find the beached wooden boat, climb on deck and open the hatch (Assassin Nipper .38). For the Smuggler Gorse 425, go to the northernmost Permit Keys island and follow the shore to a small tilted boat; the gun is on the ground beside it.",
+ "location_ko":"Assassin Nipper .38 소음 권총은 Maroon Key 서쪽 Permit Keys에 있는 해변에 걸린 나무 보트의 해치 안에 있고, Smuggler Gorse 425 샷건은 Permit Keys 최북단 섬 해안의 작게 기울어진 보트 바로 옆 땅에 놓여 있습니다.",
+ "how_to_get_ko":"챕터 1에서 무료($0)로 얻을 수 있습니다. Jason의 선착장에 정박된 보트를 타고 Maroon Key 서쪽의 Permit Keys로 가서 해변에 걸린 나무 보트를 찾아 갑판에 올라 해치를 엽니다(Assassin Nipper .38). Smuggler Gorse 425는 Permit Keys 최북단 섬으로 가서 해안을 따라 작게 기울어진 보트까지 가면 바로 옆 땅에 총이 있습니다.",
+ "evidence":"0:11 on-screen title 'ASSASSIN NIPPER .38' (captions 0:11-0:14: silenced pistol); 0:16-0:21 captions: boat at Jason's dock, Permit Keys west of Maroon Key, beached wooden boat, open the hatch; 0:16-0:18 pause map with Permit Keys, Southwind, Mile Zero, Maroon Key labels and a reticle on the eastern Permit Keys islet (solved at 0:18). 0:31 on-screen 'SMUGGLER GORSE 425' shotgun (captions say 'Goras'); 0:36-0:42 captions + map (Permit Keys, Southwind, Mile Zero): northernmost Permit Keys island, small tilted boat, gun on the ground. 0:25 mentions La Perla guns (part one).",
+ "confidence":0.8}}

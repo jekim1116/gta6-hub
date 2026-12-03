@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "only map (0:18-0:20) is zoomed in, mostly fog, no place labels or coastline; one highway fragment cannot be matched confidently; area Waning Sands/Leonard Co. from HUD banner, player on Sassafrass Rd"
+ }
+}

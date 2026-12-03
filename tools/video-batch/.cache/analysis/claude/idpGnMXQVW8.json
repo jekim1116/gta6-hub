@@ -1,0 +1,28 @@
+{
+ "model": "claude-local-frames",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "fighter jet"
+  ],
+  "shows_map": true,
+  "map_scene_s": 37,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Mile Zero Air Station",
+   "Southwind docks",
+   "Goose Key",
+   "Sunbelt Hwy",
+   "bridge"
+  ],
+  "location_desc": "The easiest fighter jets to steal are on the north-east apron of Mile Zero Air Station, west of Jason's house, in Chapter 1.",
+  "map_position": "Leonida Keys, south-west of mainland (Mile Zero Air Station next to Southwind)",
+  "how_to_get": "Available in Chapter 1; entering the base gives a wanted level, so stock up on health items. Steal a boat at the Southwind docks, take it around the island and park in front of the bridge; steal an armored car on the left (instant five-star wanted level), drive up the sand-dune ramp over the fence, turn right and follow the perimeter, crash through the inner gate, then take a jet at the north-east location and keep health up during the startup sequence.",
+  "location_ko": "가장 훔치기 쉬운 전투기는 챕터 1에서 Jason의 집 서쪽에 있는 Mile Zero Air Station 북동쪽 계류장에 있습니다.",
+  "how_to_get_ko": "챕터 1부터 가능. 기지에 들어가면 수배가 붙으니 체력 아이템을 준비하세요. Southwind 부두에서 보트를 훔쳐 섬을 돌아 다리 앞에 세운 뒤, 왼쪽의 장갑차를 훔치고(즉시 5성 수배), 모래 언덕 램프로 울타리를 넘어 우회전해 외곽을 따라가다 안쪽 게이트를 들이받고 들어가 북동쪽의 제트기를 탑니다. 시동 중 체력을 유지하세요.",
+  "evidence": "Captions 00:00-00:43 (IGN): Mile Zero Air Station, west of Jason's house, boat from Southwind docks, armored car, sand dune ramp, jets to the northeast 'right at this location on the map'; 00:34-00:38 map shows Mile Zero Air, Southwind, Goose Key with an arrow pointing to the cursor on the base's north-east apron. 2 OCR anchors but solver 'poor'.",
+  "confidence": 0.8
+ }
+}

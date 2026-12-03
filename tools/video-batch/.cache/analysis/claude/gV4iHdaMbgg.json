@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Bravado Gauntlet Hellfire"],
+  "shows_map":true,
+  "map_scene_s":6,
+  "area":"Hamlet",
+  "landmarks":["M7 junkyard","Hamlet","Grassrivers","South Vice-Dale County","Leonida Auto World"],
+  "location_desc":"The Bravado Gauntlet Hellfire is stolen from the M7 junkyard in Hamlet, marked by the Randy's Wish List pin just south-east of the Hamlet label.",
+  "map_position":"Hamlet, below Grassrivers and near the South Vice-Dale County label (solved poster point x435, y620)",
+  "how_to_get":"Randy's Wish List job: steal the Bravado Gauntlet Hellfire from the M7 junkyard in Hamlet; the car is only there if you got the hint from Randy. Unlock it with the Key Cloner (alarmed, standard tracker) and take it to Randy at Leonida Auto World for $9,160. It can also spawn randomly in free roam; save and reload until it appears. Sell value $4,300, cost to register $28,400.",
+  "location_ko":"Bravado Gauntlet Hellfire는 Hamlet의 M7 junkyard에서 훔칠 수 있으며, 지도에서 Hamlet 표시 바로 남동쪽의 Randy's Wish List 핀 위치입니다.",
+  "how_to_get_ko":"Randy's Wish List 의뢰: Hamlet의 M7 junkyard에서 Bravado Gauntlet Hellfire를 훔치세요. Randy에게 힌트를 받은 경우에만 차량이 그 자리에 있습니다. Key Cloner로 문을 열고(경보 있음, 표준 추적기) Leonida Auto World의 Randy에게 가져가면 $9,160을 받습니다. 프리 로밍에서도 무작위로 스폰되므로, 저장 후 차량이 나타날 때까지 다시 불러오면 됩니다. 판매가 $4,300, 등록 비용 $28,400.",
+  "evidence":"00:03-00:11 pause map with Randy's Wish List card 'Steal the Bravado Gauntlet Hellfire from the M7 junkyard in Hamlet' and reminder the car is only there with Randy's hint; 00:06 map labels Grassrivers, Hamlet, South Vice-Dale County with M7 pin at 164 ft; 01:32 'CLONE KEY' prompt; 01:40 vehicle name card 'Take this vehicle to Randy'; 01:50-01:58 Leonida Auto World, Randy pays $9,160; 02:01-02:11 free-roam random spawn note; 02:13 stats Key Cloner, Alarmed, Standard tracker, $4,300 / $28,400.",
+  "confidence":0.85}}

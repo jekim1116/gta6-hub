@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Hunter's Sniper (scoped sniper reward)","SM-69 Sniper (\"Shrewsbury sniper\")","Duke 556 Assault Rifle","Kalenga .50 Pistol","Marabunta Grande Hobo Shotgun","Conspiracist Type 9 SMG","H-AT Launcher"],
+"shows_map":true,"map_scene_s":81,
+"area":"Hamlet, South Vice-Dale County",
+"landmarks":["Hamlet","Hamlet Pawn","Jason's House","large red warehouse","industrial storage building behind the pawn shop","Griffin Firing Range","trailer park","Gambit Bay","Grassrivers"],
+"location_desc":"The hunters' sniper comes from a roadside event west of Hamlet Pawn in southern Hamlet: listen for gunshots, find the hunters at a dirt-road intersection and drive the wounded one to the hospital to receive a scoped sniper rifle.",
+"map_position":"South Vice-Dale County, southern edge of Hamlet town, north of Gambit Bay and east of Grassrivers",
+"how_to_get":"Go to the marked spot west of Hamlet Pawn, listen for gunshots, find the hunters at a dirt-road intersection, take them to the hospital and do what they ask; they give you a scoped sniper. No purchase needed.",
+"location_ko":"헌터 저격소총은 Hamlet 남쪽, Hamlet Pawn 서쪽 길가 이벤트에서 얻습니다. 총소리를 따라가 비포장도로 교차로에 있는 사냥꾼들을 찾고 다친 사람을 병원에 데려다주면 스코프 저격소총을 받습니다.",
+"how_to_get_ko":"Hamlet Pawn 서쪽의 표시 지점으로 가서 총소리를 듣고, 비포장도로 교차로의 사냥꾼들을 찾아 병원까지 태워다 주고 요청을 들어주면 스코프 저격소총을 줍니다. 구매 불필요.",
+"evidence":"On-screen captions only (no audio captions). 01:21-01:28 'next is the Hunter's sniper ... staying in Hamlet, head west to this location on the map' with pause map (South Vice-Dale County, Grassrivers, Gambit Bay labels, waypoint 362 ft); 01:29-01:44 'listen for gunshot, hunters at the intersection of a dirt road ... take them to the hospital ... powerful scoped sniper, no weapon purchase necessary'. Other items: 00:19-00:36 Shrewsbury sniper 61 ft from Jason's house, climb stairs to top office, balcony, ladders, pickup 'SM-69 Sniper' (map too zoomed in, no labels); 00:40-00:51 Duke 556 Assault Rifle inside large red warehouse in Hamlet near dead bodies (map t42, only Hamlet label); 00:52-00:58 Kalenga .50 Pistol on table inside; 00:59-01:19 Marabunta Grande Hobo Shotgun in case in industrial storage building behind Hamlet Pawn (follow screams); 01:45-02:20 Conspiracist Type 9 SMG in tattered RV with antennas/satellite dishes in trailer park behind Griffin Firing Range, Vice-Dale County, under hidden floor latch; 02:21-02:30 H-AT Launcher beside the locker ($16,000 weapon).",
+"confidence":0.6}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Grotti Itali RSX"],
+  "shows_map":true,
+  "map_scene_s":9,
+  "area":"Vespucci Island",
+  "landmarks":["Vespucci Island","Vice City","Vice Beach","Leonida Auto World"],
+  "location_desc":"The Itali RSX is always parked in a garage on the north end of Vespucci Island, between Vice City and Vice Beach, behind a wooden gate and up a driveway.",
+  "map_position":"North end of Vespucci Island, a small island group in the bay between Vice City (west) and Vice Beach (east); waypoint sits on the northern island just west of the 'Vice Beach' map label.",
+  "how_to_get":"Hop the wooden gate, run up the driveway and break open the side door next to the garage. Scan shows Access: Key Cloner, Security: Alarmed, Tracker: Advanced, sell value $16,600, cost to register $40,650. Hit the switch on the wall first to open the garage door, pick Clone Key at the car door and beat the quick minigame, then drive out the gate. Take it to Leonida Auto World and park it in Randy's garage; Randy pays up to $16,600, less if scratched.",
+  "location_ko":"Itali RSX는 Vice City와 Vice Beach 사이 Vespucci Island 북쪽 끝의 차고에 항상 주차되어 있으며, 나무 대문을 넘어 진입로를 올라가면 있습니다.",
+  "how_to_get_ko":"나무 대문을 넘고 진입로를 올라가 차고 옆 쪽문을 부수고 들어갑니다. 스캔 결과 접근: Key Cloner, 보안: 경보, 추적기: Advanced, 판매가 $16,600, 등록비 $40,650. 먼저 벽의 스위치를 눌러 차고 문을 열고, 차 문에서 Clone Key를 선택해 짧은 미니게임을 통과한 뒤 대문 밖으로 몰고 나갑니다. Leonida Auto World로 가져가 Randy의 차고에 주차하면 최대 $16,600을 받으며, 흠집이 있으면 덜 받습니다.",
+  "evidence":"Captions 0:00-0:12 'always parked in this garage on Vespucci Island... north end of Vespucci Island between Vice City and Vice Beach'; 0:07-0:12 on-screen 'STEP 1 VESPUCCI ISLAND' with map Destination waypoint (0:09, Vice Beach label visible); 0:21-0:23 scan card GROTTI ITALI RSX, KEY CLONER, ALARMED, ADVANCED tracker, $16,600 / $40,650; 0:25-0:36 steps 3-5 on screen; 0:37-0:44 STEP 6 LEONIDA AUTO WORLD, Randy wants this Grotti Itali RSX, DONE/OFF THE LIST.",
+  "confidence":0.85}}

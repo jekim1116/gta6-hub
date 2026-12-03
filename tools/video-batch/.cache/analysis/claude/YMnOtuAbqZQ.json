@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Pfister Growler"],
+  "shows_map":true,
+  "map_scene_s":59,
+  "area":"Vice Beach",
+  "landmarks":["Shore Dr","valet parking","The Snowbird (sign, OCR uncertain)"],
+  "location_desc":"The Pfister Growler is parked at a valet parking stand on the east (ocean) side of Vice Beach near Shore Dr, close to the beach.",
+  "map_position":"East side of Vice Beach on the barrier island east of Vice City, a short way inland from the Atlantic beach, roughly level with the middle of the Vice Beach label.",
+  "how_to_get":"It is on Randy's Wish List (shown under Unknown Locations in the map Robberies tab); the car is alarmed with standard security and can be taken with Clone Key or Smash Window, then delivered to Randy's showroom (sell value $12,100).",
+  "location_ko":"Pfister Growler는 Vice Beach 동쪽(바다 쪽) Shore Dr 근처, 해변 가까이에 있는 발레 파킹(valet parking) 스탠드에 주차되어 있습니다.",
+  "how_to_get_ko":"Randy's Wish List 차량으로(지도 Robberies 탭의 Unknown Locations에 표시), 경보 장치(Alarmed)·Standard 보안 차량이며 Clone Key 또는 Smash Window로 탈취한 뒤 Randy의 쇼룸에 넘기면 됩니다(판매가 $12,100).",
+  "evidence":"00:00-00:15 pause map Robberies tab lists Pfister Growler under Randy's Wish List / Unknown Locations; 00:24-00:29 vehicle card PFISTER GROWLER, Alarmed, Standard, sell $12,100, register $29,450, 'This vehicle is wanted by Randy'; 00:51-00:56 valet parking 'STOP HERE' stand with Clone Key / Smash Window prompts; 00:58-00:59 map shows Shore Dr and player arrow with purple car icon on east Vice Beach; 01:02 Randy destination 'Wants this Pfister Growler'. No narration.",
+  "confidence":0.6}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Lyle's H&L .38 Revolver","Martha's Vamos","Martha's 1922 Pistol","Brianna Blue collector's card","Leonida Lovebirds Strike Again scrapbook"],
+ "shows_map":true,
+ "map_scene_s":33,
+ "area":"Bonanza, Lummox County",
+ "landmarks":["Bonanza","Moreau","MacAlister Gold Mine","Mount Kalaga (Table Rock)","Mt. Kalaga National Park","old wooden shed with green doors","Outlaws Cabin north of Moreau"],
+ "location_desc":"An old wooden shed with green doors tucked in the trees in Bonanza, Lummox County, just north of the MacAlister Gold Mine; the second stop is the Outlaws Cabin just north of Moreau.",
+ "map_position":"Lummox County in north-central Leonida: the pin sits just below the Moreau label and south of the Bonanza label, north of Mount Kalaga / Mt. Kalaga National Park (shown on the GTADB community map, not the in-game map).",
+ "how_to_get":"1) Go to the shed in Bonanza and enter through the side door (main doors are shut). 2) Read the scrapbook 'Leonida Lovebirds Strike Again' on the table behind the old muscle car. 3) Open the car's trunk for Lyle's H&L .38 Revolver. 4) Take the car (Martha's Vamos; register it at a Pay 'n' Spray to keep it) and drive it to the Outlaws Cabin north of Moreau, read the plaque outside, then go down the open cellar hatch with a torch. 5) Climb the ladder into the cabin and search the fireplace: Martha's 1922 Pistol drops out of the chimney. The Brianna Blue collector's card is in the same room.",
+ "location_ko":"Lummox County의 Bonanza, MacAlister Gold Mine 바로 북쪽 숲속에 있는 초록색 문의 낡은 목조 창고이며, 두 번째 장소는 Moreau 바로 북쪽의 Outlaws Cabin입니다.",
+ "how_to_get_ko":"1) Bonanza의 창고로 가서 옆문으로 들어갑니다(정문은 닫혀 있음). 2) 낡은 머슬카 뒤 테이블 위의 스크랩북 'Leonida Lovebirds Strike Again'을 읽습니다. 3) 차 트렁크를 열면 Lyle's H&L .38 Revolver가 있습니다. 4) 차(Martha's Vamos, Pay 'n' Spray에서 등록하면 보관 가능)를 타고 Moreau 북쪽의 Outlaws Cabin으로 가서 밖의 명판을 읽고, 열린 지하실 해치로 손전등을 들고 내려갑니다. 5) 사다리로 오두막 안에 올라가 벽난로를 조사하면 굴뚝에서 Martha's 1922 Pistol이 떨어집니다. 같은 방에 Brianna Blue 수집 카드도 있습니다.",
+ "evidence":"Narration 0:11-0:22 'head to Bonanza in Lummox County, just north of the MacAlister gold mine... old wooden shed with green doors... side door'; on-screen card 0:12 'FIND THE SHED ... VERIFIED IN-GAME'. 0:23-0:30 scrapbook 'LEONIDA LOVEBIRDS STRIKE AGAIN'. 0:33-0:36 card 'LYLE'S REVOLVER - Open the car's trunk for Lyle's H&L .38 Revolver'. 0:39-0:50 'Drive Martha's Vamos to the second cabin, north of Moreau. Read the plaque, then take the open cellar hatch'. 0:54-1:01 'MARTHA'S PISTOL ... search the fireplace for Martha's 1922 Pistol. The Brianna Blue card is in the same room' (marked REPORTED, not verified). Map at 0:33 (GTADB community map, CC BY 4.0) shows a pink pin just below MOREAU, below BONANZA, with MOUNT KALAGA (Table Rock) to the south-east; solved fair from Bonanza + Mount Kalaga (Moreau rejected as outlier by solver).",
+ "confidence":0.75}}

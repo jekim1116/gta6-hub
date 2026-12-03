@@ -1,0 +1,248 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   470,
+   493,
+   498,
+   517
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "IAOAN A THIAIA",
+    "box_2d": [
+     31,
+     366,
+     50,
+     453
+    ]
+   },
+   {
+    "text": "THE CAR WILL DRIVE AROUND AT THE AREA. YOU CAN SHOOT THE DRIVER.",
+    "box_2d": [
+     57,
+     13,
+     111,
+     875
+    ]
+   },
+   {
+    "text": "E BF BANDITO",
+    "box_2d": [
+     126,
+     99,
+     157,
+     196
+    ]
+   },
+   {
+    "text": "A group of guys hang out and race at",
+    "box_2d": [
+     172,
+     93,
+     195,
+     330
+    ]
+   },
+   {
+    "text": "Buckskin Swamp. Steal their BF",
+    "box_2d": [
+     206,
+     93,
+     230,
+     284
+    ]
+   },
+   {
+    "text": "Bandito.",
+    "box_2d": [
+     240,
+     90,
+     265,
+     145
+    ]
+   },
+   {
+    "text": "$10,309",
+    "box_2d": [
+     119,
+     901,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "$170",
+    "box_2d": [
+     157,
+     922,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "South Leonard Cou",
+    "box_2d": [
+     241,
+     776,
+     280,
+     998
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     303,
+     39
+    ]
+   },
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     425,
+     244,
+     444,
+     319
+    ]
+   },
+   {
+    "text": "266 ft",
+    "box_2d": [
+     517,
+     491,
+     540,
+     524
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     418,
+     545,
+     441,
+     677
+    ]
+   },
+   {
+    "text": "BF BANDITO",
+    "box_2d": [
+     474,
+     573,
+     507,
+     653
+    ]
+   },
+   {
+    "text": "A group of guys hang out and race at",
+    "box_2d": [
+     521,
+     547,
+     548,
+     791
+    ]
+   },
+   {
+    "text": "Buckskin Swamp. Steal their BF Bandito.",
+    "box_2d": [
+     556,
+     547,
+     582,
+     800
+    ]
+   },
+   {
+    "text": "Buckskin Swamp",
+    "box_2d": [
+     724,
+     369,
+     751,
+     483
+    ]
+   },
+   {
+    "text": "County",
+    "box_2d": [
+     893,
+     0,
+     939,
+     82
+    ]
+   },
+   {
+    "text": "Search the area for the 77 Bandito",
+    "box_2d": [
+     935,
+     384,
+     958,
+     619
+    ]
+   },
+   {
+    "text": "RECENTER C3",
+    "box_2d": [
+     754,
+     907,
+     783,
+     979
+    ]
+   },
+   {
+    "text": "Balsero",
+    "box_2d": [
+     820,
+     810,
+     839,
+     864
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     804,
+     918,
+     832,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     874,
+     963
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION &",
+    "box_2d": [
+     896,
+     845,
+     931,
+     978
+    ]
+   },
+   {
+    "text": "TROPHY TOM",
+    "box_2d": [
+     939,
+     832,
+     989,
+     989
+    ]
+   }
+  ]
+ }
+}

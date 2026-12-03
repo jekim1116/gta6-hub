@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,
+"category":"weapon",
+"items":["HELLSPAWN COMSHOT 12 SHOTGUN","SAN4SAN K17 PISTOL","MARABUNTA GRANDE TYPE (SMG)"],
+"shows_map":true,
+"map_scene_s":2,
+"area":"Port Gellhorn",
+"landmarks":["Port Gellhorn","Sound4Sound studio","M7 Weed Grow","Lake Tallaloko","Millport","East Lummox County"],
+"location_desc":"The Hellspawn Comshot 12 shotgun quest starts at a waypoint in the industrial blocks north-east of the Port Gellhorn label, where a group of guys hang out in a red-lit garage; their ritual then moves to a campsite.",
+"map_position":"Port Gellhorn urban/industrial district, on the land between the western bay and the highway that runs along its eastern edge.",
+"how_to_get":"Shotgun: talk to the guys in the garage, follow them to the campsite fire ritual ('Dethrone the pretender!'), fight the demons (mushroom sequence), then pick up the Hellspawn Comshot 12 Shotgun. Pistol: during the Sound4Sound studio score, go into the studio storage and pick up the San4San K17 Pistol. SMG: at the M7 Weed Grow by Lake Tallaloko north of Millport, look over the containers (about $70,000 in cash) and pick up the Marabunta Grande Type SMG.",
+"location_ko":"Hellspawn Comshot 12 샷건 퀘스트는 Port Gellhorn 라벨 북동쪽 산업 구역의 웨이포인트, 빨간 조명의 차고에 모여 있는 무리에게서 시작되며, 이후 의식은 캠프장(campsite)으로 이어집니다.",
+"how_to_get_ko":"샷건: 차고의 무리와 대화한 뒤 캠프장 모닥불 의식('Dethrone the pretender!')을 따라가 악마들을 처치(버섯 장면)하고 Hellspawn Comshot 12 Shotgun을 획득합니다. 권총: Sound4Sound 스튜디오 작전 중 스튜디오 창고(storage)에 들어가 San4San K17 Pistol을 줍습니다. SMG: Millport 북쪽 Lake Tallaloko 옆 M7 Weed Grow에서 컨테이너들을 살피면(현금 약 $70,000) Marabunta Grande Type SMG를 얻을 수 있습니다.",
+"evidence":"00:01-00:03 pause map with waypoint and cyan route in Port Gellhorn ('Port Gellhorn' label lower left); 00:04 red-lit garage with a group ('GUYS', 'TALK TO'); 00:09-00:11 dialogue 'Hail Satan! ... Dethrone the pretender!', 'CAMPSITE', 'FIRE'; 00:13-00:21 'DEMONS', 'MUSHROOMS', 'DEFEATED'; 00:23-00:24 pickup prompt 'HELLSPAWN COMSHOT 12 SHOTG(UN)'; 00:27-00:28 map with Sound4Sound score panel ('San4San use this...'); 00:37-00:41 'STUDIO', 'STORAGE', pickup 'SAN4SAN K17 PISTOL'; 00:44-00:45 map: M7 WEED GROW blip beside Lake Tallaloko, Millport to the south, East Lummox County label, 'EASTSIDE'; 00:47-00:52 'CONTAINERS', '$70,000 OF CASH'; 00:57-00:59 pickup 'MARABUNTA GRANDE TYP(E)', caption 'SMG'. No captions; text from burned-in subtitles/OCR. The Port Gellhorn waypoint is assumed to be the garage start of the shotgun quest (shown right before it).",
+"confidence":0.55}}

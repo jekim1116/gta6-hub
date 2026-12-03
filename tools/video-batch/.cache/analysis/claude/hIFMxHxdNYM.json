@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["La Polilla Negra VF-G1 Special Carbine","Duke Mustang .357 Revolver","KZ-59 Assault Rifle","Duke 1922 Pistol","Hammer","Frag Grenade"],
+ "shows_map":true,"map_scene_s":23,
+ "area":"Grassrivers, Mariana County",
+ "landmarks":["Grassrivers","Watson Bay","Pelican River","Mariana County","Robbery Opportunity (isolated house)"],
+ "location_desc":"A Robbery Opportunity at an isolated guarded house (mansion) in the southern outskirts of Mariana County, between the Grassrivers label and Watson Bay, where a silenced La Polilla Negra special carbine can be looted.",
+ "map_position":"South-west Leonida, Mariana County: just south of the Grassrivers label and north-east of Watson Bay, west of Pelican River.",
+ "how_to_get":"Go to the 'isolated house' Robbery Opportunity on the map, clear the guards inside the mansion, and loot the La Polilla Negra VF-G1 Special Carbine (silenced) from the house; a phone message reveals the code 1819 for a computer/safe that gives about $3,000-$4,000 cash.",
+ "location_ko":"Mariana County 남부 외곽, Grassrivers 라벨과 Watson Bay 사이에 있는 경비가 지키는 외딴 저택(Robbery Opportunity)에서 소음기가 달린 La Polilla Negra 스페셜 카빈을 얻을 수 있습니다.",
+ "how_to_get_ko":"지도의 '외딴 집' Robbery Opportunity로 가서 저택 안의 경비를 처치하고 La Polilla Negra VF-G1 Special Carbine(소음기 장착)을 루팅합니다. 휴대폰 메시지에 나오는 코드 1819를 컴퓨터/금고에 입력하면 약 $3,000-$4,000의 현금도 얻습니다.",
+ "evidence":"0:05-0:06 weapon card 'LA POLILLA NEGRA VF-G1 / SPECIAL CARBINE', silenced; 0:14-0:29 pause map zooms into Mariana County, panel 'ROBBERY OPPORTUNITY - This isolated house ... guard.', subtitles 'Mariana County', 'south', 'outskirts section'; 0:23 map shows marker between Grassrivers and Watson Bay (Pelican River at right edge); 0:53 'Mansion' label; 1:25-2:06 enemies drop Duke Mustang .357 Revolver, KZ-59 Assault Rifle, Hammer, Duke 1922 Pistol, frag grenade; 2:10-2:12 'La Polilla Negra V... Pick up'; 2:19 phone message gives code 1819; 2:22-2:30 computer 'Enter code', $3,000/$4,000 cash. Name suffix VF-G1 read from low-res text (could be VF-61). A different robbery op (The Kingfishers, crocodile icon) was hovered briefly at 0:14.",
+ "confidence":0.75}}

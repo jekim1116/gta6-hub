@@ -1,0 +1,33 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   478,
+   512,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     549,
+     688,
+     564,
+     873
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

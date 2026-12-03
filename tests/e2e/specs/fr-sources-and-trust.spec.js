@@ -15,6 +15,17 @@ test('FR-09 소개 창에 지도 원본(Rockstar 포스터)과 비공식 고지�
   await expect(m).not.toContainText('a1eda8d');
 });
 
+test('지도 원본 출처는 왼쪽 사이드바 맨 아래에 있고, 지도 위에는 출처·비공식 문구가 없다',async({page})=>{
+  await ready(page);
+  const c=page.locator('#sidebar .sidebar-credit');
+  await expect(c).toHaveText('지도 원본: Rockstar Games 레오니다 지도');
+  await expect(c.locator('a')).toHaveAttribute('href','https://www.rockstargames.com/VI/media/artwork-wallpapers');
+  expect(await page.evaluate(()=>document.querySelector('#sidebar').lastElementChild.className)).toBe('sidebar-credit');
+  await expect(page.locator('.map-credit')).toHaveCount(0);
+  await expect(page.locator('.map-area')).not.toContainText('Rockstar');
+  await expect(page.locator('.map-area')).not.toContainText('비공식');
+});
+
 test('NFR-03 기본 배지 없이, 직접 쓴 설명만 보여준다',async({page})=>{
   test.slow();   // 페이지를 7번 새로 연다
   for(const g of ['vehicles','weapons','secrets','activities','collectibles','places']){

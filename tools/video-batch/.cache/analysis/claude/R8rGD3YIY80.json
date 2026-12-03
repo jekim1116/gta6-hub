@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Bravado Banshee"],
+  "shows_map":true,
+  "map_scene_s":10,
+  "area":"Southside",
+  "landmarks":["Sunrise Autos","Peacock Bay","Leonida Auto World","Randy's garage"],
+  "location_desc":"The Bravado Banshee for Randy is always parked by the windows inside the Sunrise Autos car showroom in Southside, near the highway on the east edge of Southside with Peacock Bay across it.",
+  "map_position":"Waypoint marked 'Destination' at the north-east edge of the Southside label, just west of a north-south highway, with Peacock Bay to the east across the highway and an airport-like strip to the north-west.",
+  "how_to_get":"Walk in through the front doors; scanning shows it needs the Key Cloner (from Chapter 3) and is alarmed with an advanced tracker. Walk to the door, pick Clone Key and beat the mini-game, drive straight through the showroom glass (unlocks the Capital Offense achievement), lose the cops (a couple of stars), then deliver it to Randy's garage at Leonida Auto World for about $6,000 (Randy's Wish List).",
+  "location_ko":"랜디용 Bravado Banshee는 Southside의 Sunrise Autos 자동차 전시장 안 창가 쪽에 항상 세워져 있으며, Southside 동쪽 가장자리 고속도로 옆, 고속도로 건너편에 Peacock Bay가 있는 위치입니다.",
+  "how_to_get_ko":"정문으로 들어가 차량을 스캔하면 Key Cloner(챕터 3에서 획득)가 필요하고 고급 추적기 알람이 달려 있음을 알 수 있습니다. 문으로 다가가 Clone Key를 선택하고 미니게임을 클리어한 뒤, 전시장 유리를 그대로 뚫고 나가면 Capital Offense 업적도 달성됩니다. 수배 별 몇 개가 붙으니 경찰을 따돌리고, Leonida Auto World의 랜디 차고에 주차하면 Randy's Wish List에서 지워지고 약 6,000달러를 받습니다.",
+  "evidence":"00:06-00:10 pause map with 'Destination' waypoint near 'Southside' and 'Peacock Bay' labels, caption card 'STEP 1 SUNRISE AUTOS, SOUTHSIDE'; 00:11-00:15 showroom interior 'WALK IN THE FRONT DOOR'; 00:16-00:21 scan card 'BRAVADO BANSHEE', 'Access: Cloner', 'Security: Alarmed, Tracker Advanced', 'Register $24,500', 'KEY CLONER NEEDED'; 00:22-00:31 'CLONE THE KEY', 'SMASH THROUGH THE WINDOW', narration of Capital Offense achievement; 00:32-00:36 'LOSE THE COPS'; 00:37-00:44 'LEONIDA AUTO WORLD', 'RANDY'S WISH LIST ... Deliver the vehicle to Randy', 'DONE OFF THE LIST', narration 'pays you around six grand'.",
+  "confidence":0.85}}

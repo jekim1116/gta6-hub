@@ -1,0 +1,79 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   430,
+   524,
+   456,
+   550
+  ],
+  "marker_kind": "cursor",
+  "labels": [],
+  "ctrl": [
+   {
+    "name": "thin sand islet N tip",
+    "screen": [
+     190,
+     375
+    ],
+    "map": [
+     331.5,
+     701.3
+    ]
+   },
+   {
+    "name": "thin sand islet S end",
+    "screen": [
+     271,
+     419
+    ],
+    "map": [
+     333.5,
+     707.9
+    ]
+   },
+   {
+    "name": "large sand island N tip",
+    "screen": [
+     232,
+     581
+    ],
+    "map": [
+     342,
+     705.3
+    ]
+   },
+   {
+    "name": "large sand island S tip",
+    "screen": [
+     359,
+     646
+    ],
+    "map": [
+     344.9,
+     716.5
+    ]
+   },
+   {
+    "name": "W tip of land where highway lands (SE)",
+    "screen": [
+     590,
+     810
+    ],
+    "map": [
+     354.6,
+     737.4
+    ]
+   }
+  ]
+ }
+}

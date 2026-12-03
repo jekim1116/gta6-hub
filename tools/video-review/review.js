@@ -8,7 +8,7 @@ const getData=f=>fetch('/data/'+f).then(r=>r.ok?r.json():null).catch(()=>null);
 let toastT;const toast=(m,err)=>{const t=$('#toast');t.textContent=m;t.className='on'+(err?' err':'');clearTimeout(toastT);toastT=setTimeout(()=>t.className='',2600)};
 const STATUS_KO={new:'대기',approved:'승인',rejected:'거절'};
 
-const S={items:[],gaz:[],places:[],filter:'new',q:'',cur:null,pick:null,pickFrom:null,names:[],map:null,learned:[],extra:[]};window.__review=S;   // for tests and the console
+const S={items:[],gaz:[],places:[],filter:'new',qual:'all',q:'',cur:null,pick:null,pickFrom:null,names:[],map:null,learned:[],extra:[]};window.__review=S;   // for tests and the console
 
 // ---------- map ----------
 function toFC(geo){if(!geo)return {type:'FeatureCollection',features:[]};if(!GEOMETRY_IS_XY)return geo;
@@ -50,16 +50,23 @@ function renderExtraLabels(){if(!S.map)return;S.extra.forEach(m=>m.remove());S.e
  const add=(name,xy,cls)=>{const el=document.createElement('div');el.className='label-marker '+cls;el.textContent=name;S.extra.push(new maplibregl.Marker({element:el}).setLngLat(toLngLat(xy)).addTo(S.map))};
  for(const e of S.gaz)if(e.source?.type==='review'&&e.status==='approved'&&e.points?.length){const n=e.points.length;add(e.name,[e.points.reduce((t,p)=>t+p[0],0)/n,e.points.reduce((t,p)=>t+p[1],0)/n],'reviewed')}
  const known=new Set(S.gaz.map(e=>norm(e.name)));
- for(const l of S.learned)if(!known.has(norm(l.name)))add(l.name,[l.x,l.y],'learned')}
+ let n=0;for(const l of S.learned)if(!known.has(norm(l.name))){add(l.name,[l.x,l.y],'learned');n++}
+ $('#legend-learned')&&($('#legend-learned').textContent=n?`AI가 읽은 지명 ${n} (검토 전)`:'AI가 읽은 지명 (아직 없음)')}
 async function refreshLearned(){try{const [m,q]=await Promise.all([api('/api/map-labels'),api('/api/queue')]);S.learned=m.labels||[];
  const loc=new Map((q.items||[]).map(x=>[x.id,x.located]));for(const x of S.items)if(loc.get(x.id))x.located=loc.get(x.id);
- renderExtraLabels();renderList();const n=S.learned.length;$('#legend-learned').textContent=n?`AI가 읽은 지명 ${n}`:'AI가 읽은 지명 (아직 없음)'}catch{}}
+ renderExtraLabels();renderList()}catch{}}
+S.refreshLearned=()=>refreshLearned();   // for tests
 function renderSugg(list){S.map?.getSource('sugg')?.setData(pointsFC(list.map(s=>[s.point,{kind:s.kind}])))}
 
 // ---------- queue ----------
-function visible(){const q=norm(S.q);return S.items.filter(x=>(S.filter==='all'||x.review.status===S.filter)&&(!q||norm([x.title,x.topic,x.channel].join(' ')).includes(q)))}
+// Locate quality of a queue item: good | fair | poor, or none when there was no map scene to read.
+const qualOf=x=>x.located?.quality||'none';
+const byStatus=x=>S.filter==='all'||x.review.status===S.filter;
+function visible(){const q=norm(S.q);return S.items.filter(x=>byStatus(x)&&(S.qual==='all'||qualOf(x)===S.qual)&&(!q||norm([x.title,x.topic,x.channel].join(' ')).includes(q)))}
 function renderList(){
  const c=s=>S.items.filter(x=>x.review.status===s).length;
+ const QL={all:'위치 전체',good:'좋음',fair:'보통',poor:'못 읽음',impossible:'불가능',none:'지도 없음'};
+ document.querySelectorAll('[data-qual]').forEach(b=>{const k=b.dataset.qual;b.textContent=`${QL[k]} ${S.items.filter(x=>byStatus(x)&&(k==='all'||qualOf(x)===k)).length}`});
  $('#counts').textContent=`대기 ${c('new')} · 승인 ${c('approved')} · 거절 ${c('rejected')} · 장소 ${S.places.length} · 지명 ${S.gaz.filter(e=>e.status==='approved').length}`;
  $('#list').innerHTML=visible().map(x=>{const a=x.analysis;return `<li data-id="${esc(x.id)}" class="${S.cur?.id===x.id?'on':''}">
   <img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg">
@@ -75,11 +82,11 @@ function select(id){S.cur=S.items.find(x=>x.id===id)||null;
 function step(d){const v=visible();if(!v.length)return;const i=v.findIndex(x=>x.id===S.cur?.id);select(v[Math.max(0,Math.min(v.length-1,i<0?0:i+d))].id)}
 
 // ---------- panel ----------
-const QUALITY_KO={good:'좋음',fair:'보통',poor:'못 읽음'};
+const QUALITY_KO={good:'좋음',fair:'보통',poor:'못 읽음',impossible:'불가능'};
 function locatedBox(x){const L=x.located;if(!L)return x.analysis.map_scene_s==null?'':'<fieldset><legend>AI가 읽은 위치</legend><div class="note">아직 읽지 않았어요 (locate.mjs).</div></fieldset>';
  const used=L.anchors.filter(a=>a.used).map(a=>a.name),unused=L.anchors.filter(a=>!a.used).map(a=>a.name);
  return `<fieldset class="located"><legend>AI가 읽은 위치 · 검토 전 <span class="tag ${L.quality==='good'?'ok':L.quality==='fair'?'warn':'no'}">${QUALITY_KO[L.quality]}</span></legend>
-  ${L.point&&L.quality!=='poor'?`<div>x ${L.point[0]}, y ${L.point[1]} <button type="button" data-act="use-ai">이 위치로</button></div>`:`<div class="note">영상 속 지도에서 위치를 계산하지 못했어요. 영상을 보고 직접 찍어 주세요.${L.point?` (참고: x ${L.point[0]}, y ${L.point[1]})`:''}</div>`}
+  ${L.quality==='impossible'?`<div class="note">이 영상의 지도로는 위치를 정할 수 없어요: ${esc(L.reason||'')}. 영상을 보고 직접 찍어 주세요.</div>`:L.point&&L.quality!=='poor'?`<div>x ${L.point[0]}, y ${L.point[1]} <button type="button" data-act="use-ai">이 위치로</button></div>`:`<div class="note">영상 속 지도에서 위치를 계산하지 못했어요. 영상을 보고 직접 찍어 주세요.${L.point?` (참고: x ${L.point[0]}, y ${L.point[1]})`:''}</div>`}
   <div class="note">맞춘 지명: ${esc(used.join(', ')||'없음')}${unused.length?` · 버린 지명: ${esc(unused.join(', '))}`:''}${L.rms!=null?` · 오차 ${L.rms}`:''}</div>
   ${L.clip_s?`<div class="note"><a href="#" data-play="${L.clip_s[0]}" data-end="${L.clip_s[1]}">읽은 장면 ${L.clip_s[0]}~${L.clip_s[1]}초 보기</a></div>`:''}</fieldset>`}
 const nearby=()=>S.pick?S.places.map(p=>({p,d:Math.hypot(placeXY(p)[0]-S.pick[0],placeXY(p)[1]-S.pick[1])})).filter(x=>x.d<=REUSE_RADIUS).sort((a,b)=>a.d-b.d):[];
@@ -126,10 +133,11 @@ async function reset(){const x=S.cur;if(!x||!confirm('대기 상태로 되돌릴
  try{const r=await api('/api/reset',{video_id:x.id});if(r.removed_place)S.places=S.places.filter(p=>p.id!==r.removed_place);x.review={status:'new'};renderPlaces();select(x.id);toast('되돌렸어요');refreshLearned()}catch(e){toast('실패: '+e.message,true)}}
 
 // ---------- events ----------
-document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-play],[data-act],[data-sugg],[data-filter]');if(!t)return;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-id],[data-play],[data-act],[data-sugg],[data-filter],[data-qual]');if(!t)return;
  if(t.dataset.id)select(t.dataset.id);
  else if(t.dataset.play!=null){e.preventDefault();play(+t.dataset.play,t.dataset.end?+t.dataset.end:0)}
- else if(t.dataset.filter){S.filter=t.dataset.filter;document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b===t));renderList()}
+ else if(t.dataset.filter){S.filter=t.dataset.filter;t.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===t));renderList()}
+ else if(t.dataset.qual){S.qual=t.dataset.qual;t.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===t));renderList()}
  else if(t.dataset.sugg!=null){const s=suggest(S.cur.analysis,S.gaz)[+t.dataset.sugg];S.map.flyTo({center:toLngLat(s.point),zoom:s.kind==='district'?5:6.5});toast('제안 위치로 이동했어요. 정확한 지점을 클릭하세요')}
  else if(t.dataset.act==='approve')approve();else if(t.dataset.act==='reject')reject();else if(t.dataset.act==='reset')reset();else if(t.dataset.act==='next')step(1);
  else if(t.dataset.act==='use-ai'&&aiPoint(S.cur)){S.pick=aiPoint(S.cur);S.pickFrom='ai';renderPick();renderPanel();S.map.flyTo({center:toLngLat(S.pick),zoom:5.5})}});

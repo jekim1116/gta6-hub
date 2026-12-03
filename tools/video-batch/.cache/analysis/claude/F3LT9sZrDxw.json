@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"weapon",
+  "items":["Golden rifle","Golden weapon (Palmer Fish warehouse)"],
+  "shows_map":true,
+  "map_scene_s":5,
+  "area":"Watson Bay",
+  "landmarks":["La Polilla Negra house (Watson Bay)","Palmer Fish (La Polilla Negra group warehouse)"],
+  "location_desc":"A gold rifle is found at the La Polilla Negra cartel house in Watson Bay, a walled compound on a small peninsula with water to the west; a second gold weapon is at the Palmer Fish warehouse used by La Polilla Negra to distribute cocaine.",
+  "map_position":"Watson Bay; the in-game map is zoomed to a single compound on a peninsula tip, too close to place on the whole Leonida map",
+  "how_to_get":"Go to the La Polilla Negra house in Watson Bay (map task: Security, Take value, Key valuables) and take the golden rifle from a table; the second is at the Palmer Fish La Polilla Negra warehouse.",
+  "location_ko":"황금 라이플은 Watson Bay의 La Polilla Negra 카르텔 저택에 있습니다. 서쪽이 물에 면한 작은 반도 끝의 담장 두른 단지입니다. 두 번째 황금 무기는 La Polilla Negra가 코카인을 유통하는 Palmer Fish 창고에 있습니다.",
+  "how_to_get_ko":"Watson Bay의 La Polilla Negra 저택으로 가서(지도 과제: Security, Take value, Key valuables) 테이블 위의 황금 라이플을 챙기세요. 두 번째는 Palmer Fish의 La Polilla Negra 창고에 있습니다.",
+  "evidence":"Title '2 Secret Gold Weapons Locations in GTA 6 (Chapter 1)'. 00:02 'rifles'; 00:04-00:05 pause map zoomed on a butterfly-icon compound, panel 'WATSON BAY / La Polilla Negra ... house in Watson [Bay] ... store valuables / SECURITY / TAKE VALUE / KEY VALUABLES', marker 2.13 mi; 00:07 'cartel'; 00:11-00:13 'rifle', 'table', 'golden' with Jason holding a gold AK-style rifle; 00:14 map panel 'PALMER FISH / All key valuables / La Polilla Negra ... Group warehouse ... distribute cocaine', marker 0.16 mi; 00:21-00:23 weapon loadout screen.",
+  "confidence":0.6}}

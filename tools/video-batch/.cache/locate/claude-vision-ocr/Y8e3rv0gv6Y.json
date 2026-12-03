@@ -1,0 +1,51 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   480,
+   508,
+   506,
+   532
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     308,
+     424,
+     332,
+     726
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     624,
+     300,
+     644,
+     548
+    ]
+   },
+   {
+    "text": "Pelican River",
+    "box_2d": [
+     641,
+     763,
+     654,
+     923
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

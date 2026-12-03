@@ -1,0 +1,202 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   448,
+   432,
+   468,
+   452
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "ark",
+    "box_2d": [
+     550,
+     0,
+     562,
+     34
+    ]
+   },
+   {
+    "text": "WHERE TO FIND THE PEGASSI",
+    "box_2d": [
+     252,
+     146,
+     274,
+     854
+    ]
+   },
+   {
+    "text": "TEMPESTA FOR RANDY IN GTA 6",
+    "box_2d": [
+     284,
+     115,
+     308,
+     885
+    ]
+   },
+   {
+    "text": "Lummox Count",
+    "box_2d": [
+     349,
+     437,
+     369,
+     747
+    ]
+   },
+   {
+    "text": "17/m",
+    "box_2d": [
+     468,
+     418,
+     481,
+     464
+    ]
+   },
+   {
+    "text": "RANDY'S WISH LIST",
+    "box_2d": [
+     424,
+     510,
+     435,
+     659
+    ]
+   },
+   {
+    "text": "PEGASSI TEMPESTA",
+    "box_2d": [
+     453,
+     556,
+     470,
+     762
+    ]
+   },
+   {
+    "text": "Steal the Pegassi Tempesta from the",
+    "box_2d": [
+     476,
+     510,
+     491,
+     908
+    ]
+   },
+   {
+    "text": "Tallaloko Resort.",
+    "box_2d": [
+     496,
+     510,
+     506,
+     686
+    ]
+   },
+   {
+    "text": "Kalaga",
+    "box_2d": [
+     511,
+     84,
+     524,
+     149
+    ]
+   },
+   {
+    "text": "Millport Bas",
+    "box_2d": [
+     530,
+     885,
+     545,
+     996
+    ]
+   },
+   {
+    "text": "Millport®",
+    "box_2d": [
+     543,
+     559,
+     558,
+     686
+    ]
+   },
+   {
+    "text": "Narth lannard Calintv",
+    "box_2d": [
+     670,
+     176,
+     685,
+     590
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     711,
+     425,
+     731,
+     571
+    ]
+   },
+   {
+    "text": "TALLALOKO RESORT",
+    "box_2d": [
+     739,
+     284,
+     759,
+     716
+    ]
+   },
+   {
+    "text": "on the Tallaloko",
+    "box_2d": [
+     849,
+     226,
+     884,
+     774
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Millport town spur meets highway",
+    "screen": [
+     603,
+     600
+    ],
+    "map": [
+     470.5,
+     320.5
+    ]
+   },
+   {
+    "name": "highway east of Millport bending SE",
+    "screen": [
+     652,
+     806
+    ],
+    "map": [
+     493.5,
+     330
+    ]
+   },
+   {
+    "name": "highway west of Millport curving SW",
+    "screen": [
+     634,
+     444
+    ],
+    "map": [
+     453.5,
+     325.8
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Assassin Nipper .38 Pistol","Scrapper VF5C SMG","Cockroach Xtreme 556 Assault Rifle"],
+"shows_map":true,"map_scene_s":11,
+"area":"Permit Keys",
+"landmarks":["Permit Keys","Abismo Key","Maroon Key","abandoned boat","Draper Bay","Wild Hog Point","Tequesta"],
+"location_desc":"The suppressed Assassin Nipper .38 pistol is hidden inside an abandoned wrecked boat on the beach of a small island in Permit Keys, north-west of Abismo Key.",
+"map_position":"Southern Keys island chain: a small island in the Permit Keys group, west of Maroon Key and north-west of Abismo Key and the overseas highway bridge.",
+"how_to_get":"Go to the island, climb inside the abandoned boat and open the container hidden inside to get the suppressed Assassin Nipper .38 pistol. (Second weapon: a long compound full of enemies on the left side of Draper Bay; break open the gate door at the far left building, stay crouched, clear enemies, and the safe there opens with code 6969 (cash and pills); the Scrapper VF-5C SMG, suppressed, is in a case at the back of the building. Third weapon: a garage at a parking building on the bottom side of Tequesta that can be broken into, holding the Cockroach Xtreme 556 assault rifle plus a launcher, frag grenades and protein bars.)",
+"location_ko":"소음기가 달린 Assassin Nipper .38 권총은 Keys의 Permit Keys에 있는 작은 섬 해변의 버려진 난파선 안에 숨겨져 있으며, Abismo Key의 북서쪽에 있습니다.",
+"how_to_get_ko":"섬으로 가서 버려진 보트 안으로 들어가 숨겨진 상자를 열면 소음기 달린 Assassin Nipper .38 권총을 얻을 수 있습니다. (두 번째 무기: Draper Bay 왼쪽의 적이 가득한 긴 시설 단지에서 맨 왼쪽 건물의 게이트 문을 부수고, 웅크린 채 적을 처리하면 금고(코드 6969, 현금과 알약)가 있고, 건물 뒤쪽 케이스에 소음기 달린 Scrapper VF-5C SMG가 있습니다. 세 번째 무기: Tequesta 아래쪽 주차 건물의 차고를 부수고 들어가면 Cockroach Xtreme 556 돌격소총과 런처, 세열 수류탄, 단백질 바가 있습니다.)",
+"evidence":"00:10-00:13 pause map zoomed on Permit Keys with the cursor on a small island (Permit Keys label; Maroon Key and Abismo Key labels cut at the right edge at 00:11); 00:14-00:24 captions 'this island and this abandoned [boat] ... inside of ... open up one of ... which is hiding one of the Assassin Nipper .38 pistols that is suppressed', item pickup text ASSASSIN NIPPER .38 PISTOL at 00:22-00:24, wrecked boat on beach seen at 00:15; 00:25-00:30 map near Draper Bay / Wild Hog Point, 'long compound of enemies', safe code 6969 at 00:46-00:47, SCRAPPER VF5C SMG pickup 00:55-01:00; 01:01-01:05 map 'bottom side of Tequesta', parking building garage 01:07-01:11, COCKROACH XTREME 556 ASSAULT RIFLE pickup 01:15-01:19, launcher, frag grenades, protein bars 01:21-01:24. Locate solve at t=11 used Permit Keys plus a partial Abismo Key label (cut by the frame edge; the only way to reach 2 anchors).",
+"confidence":0.75}}

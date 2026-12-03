@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Assassin Nipper .38 Pistol","Smuggler Gorse 425 Shotgun"],
+ "shows_map":true,
+ "map_scene_s":18,
+ "area":"Permit Keys",
+ "landmarks":["Permit Keys","Southwind","Mile Zero Air Station"],
+ "location_desc":"The Assassin Nipper .38 Pistol is on a small narrow island in the southern keys, just south-east of the Permit Keys label and east of Southwind, near the southernmost edge of the map.",
+ "map_position":"Far south of Leonida in the Keys: small island SE of the Permit Keys label, east of Southwind (Mile Zero Air Station is nearby to the west).",
+ "how_to_get":"",
+ "location_ko":"Assassin Nipper .38 Pistol은 남쪽 Keys 제도의 작고 길쭉한 섬에 있으며, 지도의 Permit Keys 라벨 바로 남동쪽, Southwind 동쪽, 지도 최남단 부근입니다.",
+ "how_to_get_ko":"",
+ "evidence":"No captions. 0:09-0:20 pause map (inset 16:9 frame inside a zoomed portrait background) with a black blip + teal pin on a narrow island SE of the 'Permit Keys' label, 'Southwind' town to the west, overlay text 'SOUTHERNMOST'; 0:10-0:11 'Mile Zero Air Station' label also on map. 0:38-0:39 overlay 'ISLAND'. 0:46 pickup prompt 'ASSASSIN NIPPER .38 PISTOL' (0:48 current gun 'DONNIE'S H&L .38 REVOLVER'). Second weapon: 0:53-0:60 another pause-map view near 'Mile Zero Air Station' (overlay 'SHOTG...'), 0:61-0:64 boat ride, 0:65-0:68 pickup prompt 'SMUGGLER GORSE 425 SHOTGUN' on a beach (also 'MACIZO CIGAR' prompt); its exact spot was not solved. Location solved at 0:18 from inset labels Permit Keys + Southwind (fair).",
+ "confidence":0.6}}

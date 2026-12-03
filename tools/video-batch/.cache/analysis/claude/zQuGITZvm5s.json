@@ -1,0 +1,25 @@
+{
+ "model": "claude-local-frames",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Pfister Growler"
+  ],
+  "shows_map": true,
+  "map_scene_s": 5,
+  "area": "South Vice-Dale County",
+  "landmarks": [
+   "NEW & USED car dealership",
+   "VCIA"
+  ],
+  "location_desc": "A Pfister Growler sits on the forecourt of a 'NEW & USED' car dealership just south of the VCIA airport in South Vice-Dale County.",
+  "map_position": "south-east, just south of the VCIA airport on the mainland west of Catalan Bay",
+  "how_to_get": "Vehicle panel shows Access: Key Cloner, Security: Alarmed, Tracker: Standard, sell value $5,700, cost to register $29,450.",
+  "location_ko": "Pfister Growler는 South Vice-Dale County의 VCIA 공항 바로 남쪽에 있는 'NEW & USED' 중고차 매장 앞마당에 세워져 있습니다.",
+  "how_to_get_ko": "차량 정보 패널: 접근 Key Cloner, 보안 Alarmed(경보), 추적기 Standard, 판매가 $5,700, 등록비 $29,450.",
+  "evidence": "0:01-0:11 pause map zooms in on the cursor south of VCIA (labels VCIA, Grassrivers, Hamlet, South Vice-Dale County); 0:15-0:30 player walks to a 'NEW & USED' dealership; 0:30-0:33 vehicle info panel (Key Cloner / Alarmed / Standard) on a silver sports car with SALE windshield reads Pfister Growler.",
+  "confidence": 0.8
+ }
+}

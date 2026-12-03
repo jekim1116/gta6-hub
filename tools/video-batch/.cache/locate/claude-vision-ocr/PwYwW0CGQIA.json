@@ -1,0 +1,33 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   495,
+   500,
+   515,
+   525
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     511,
+     220,
+     528,
+     447
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

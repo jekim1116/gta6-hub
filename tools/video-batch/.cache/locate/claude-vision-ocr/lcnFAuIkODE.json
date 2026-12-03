@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "all pause-map frames (0:09-0:40) zoomed into one subdivision (oval loop road round a pond, canal, kart track) with no labels; too fine to match the poster map; area HUD says Waning Sands, Leonard County"
+ }
+}

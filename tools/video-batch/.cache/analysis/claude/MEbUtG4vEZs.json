@@ -1,0 +1,13 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Mammoth Dodo","Seaplane","Helicopter"],
+"shows_map":false,"map_scene_s":null,
+"area":"Southwind",
+"landmarks":["Jason's house","Key Lento","Route 1","Abismo Key","Southwind","Sherwin Boatworks","Chicki's Tiki Bar"],
+"location_desc":"The Mammoth Dodo seaplanes sit in a small hangar by the water and are moored at the dock next to Sherwin Boatworks and Chicki's Tiki Bar in Southwind, reached by driving southwest from Jason's house in Key Lento on Route 1 through Abismo Key and across two long bridges.",
+"map_position":"",
+"how_to_get":"Available from Chapter 1 right after the mission Gone Fishing; take it with no wanted level. A free helicopter is at the same dock. Watch the fuel.",
+"location_ko":"Mammoth Dodo 수상비행기는 Southwind의 Sherwin Boatworks와 Chicki's Tiki Bar 옆 물가의 작은 격납고 안과 부두에 정박해 있으며, Key Lento의 Jason's house에서 Route 1을 따라 남서쪽으로 Abismo Key를 지나 긴 다리 두 개를 건너면 도착합니다.",
+"how_to_get_ko":"Chapter 1의 Gone Fishing 미션 직후부터 이용 가능하며, 수배 레벨 없이 가져갈 수 있습니다. 같은 부두에 무료 헬리콥터도 있습니다. 연료에 주의하세요.",
+"evidence":"Captions/overlays 0:00-0:29: 'Grab the Mammoth Dodo seaplane from Jason's house in Key Lento' (overlay 0:04), 'drive southwest on Route 1 through Abismo Key across two long bridges to Southwind' (0:06-0:10), 'turn right at the lot signed Sherwin Boatworks and Chicki's Tiki Bar' (0:10-0:12), 'small hangar by the water and the dock' (0:14), 'from Chapter 1 right after Gone Fishing' (0:22). Only driving footage; no pause map and the plane/hangar itself is not clearly shown in the sampled frames.",
+"confidence":0.6}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Cursed Knife"],
+ "shows_map":true,
+ "map_scene_s":13,
+ "area":"Little Hardin Island, Leonard County",
+ "landmarks":["Little Hardin Island","Lighthouse","Leonard County"],
+ "location_desc":"A ghost easter egg at the lighthouse on the northern tip of Little Hardin Island in Leonard County, which ends with a Cursed Knife recovered from a wooden box on the seabed near a boat offshore.",
+ "map_position":"Northern tip of Little Hardin Island, among the Leonard County islands; the map cursor sits on the island's north end.",
+ "how_to_get":"Go to the lighthouse, examine the logbook/journal inside (by the fireplace) which mentions a locked container washed up on the beach; get scuba gear, dive from the boat near the island to find the metal/wooden box, and return it to the ghost (Godfrey) to receive the Cursed Knife.",
+ "location_ko":"Leonard County의 Little Hardin Island 북쪽 끝에 있는 등대에서 진행되는 유령 이스터에그로, 섬 앞바다 보트 근처 해저의 나무 상자에서 Cursed Knife를 얻으며 끝납니다.",
+ "how_to_get_ko":"등대로 가서 내부(벽난로 근처)의 일지를 조사하면 해변에 떠밀려 온 잠긴 상자에 대한 내용이 나옵니다. 스쿠버 장비를 챙겨 섬 근처 보트에서 잠수해 금속/나무 상자를 찾은 뒤 유령(Godfrey)에게 돌려주면 Cursed Knife를 받습니다.",
+ "evidence":"Title 'This GHOST Easter Egg Gives You a SECRET Knife'. 00:07-00:13 pause map zooms from Leonard County to 'Little Hardin Island' with the cursor on the island's north tip; 00:16 and 00:59 text 'LIGHTHOUSE'; ghost dialogue 'Godfrey!' 00:41-00:56; 01:30 'SCUBA GEAR', 01:39 'FIREPLACE' and 'EXAMINE'; 01:43-01:45 logbook about a 'strange, locked container' washed up on the beach; 01:58-02:12 'BOAT', 'DIVE', 'METAL', 'WOODEN', 'Godfrey ... I return it'; 02:18-02:20 pickup 'CURSED KNIFE' with on-screen text 'GREEN'. No captions; steps inferred from fragmentary on-screen words.",
+ "confidence":0.7}}

@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Ocelot Jugular"],"shows_map":true,"map_scene_s":2,
+"area":"Belville, South Leonard County",
+"landmarks":["Belville","Ambrosia","Flea Market","Leonida Auto World"],
+"location_desc":"The Ocelot Jugular wanted by Randy spawns in Belville in South Leonard County, near a flea market and Leonida Auto World.",
+"map_position":"Belville in South Leonard County, near Ambrosia on the pause map",
+"how_to_get":"It is on Randy's wish list ('This vehicle is wanted by Randy'); on-screen tip says if it is not there, save and reload the game.",
+"location_ko":"Randy가 원하는 Ocelot Jugular는 South Leonard County의 Belville, Flea Market과 Leonida Auto World 근처에 스폰됩니다.",
+"how_to_get_ko":"Randy의 위시리스트 차량입니다('This vehicle is wanted by Randy'). 없으면 저장 후 게임을 다시 불러오라는 화면 팁이 있습니다.",
+"evidence":"00:00-00:07 pause map with cursor on Belville, pin marker just south-east, 'REMOVE DESTINATION' (destination set); 00:19-00:21 tip 'make a save & reload the game'; 00:43-00:52 'OCELOT BLOODLESS JUGULAR', 'This vehicle is wanted by Randy'; 01:07-01:28 Flea Market, Auto World / 'Leonida Auto World' signage.",
+"confidence":0.7}}

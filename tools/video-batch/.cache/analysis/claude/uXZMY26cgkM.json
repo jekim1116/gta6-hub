@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Stoner K17 MCD Pistol","Conspiracist Type 9 SMG","Final Chapter Shortstraw"],
+ "shows_map":true,
+ "map_scene_s":1,
+ "area":"Ambrosia",
+ "landmarks":["Florence & Co. (pawn shop)","Ambrosia","Griffin Shooting (range)","Hog Stars","Joe's Car Wash","Titanvault safe"],
+ "location_desc":"The gold Stoner K17 MCD Pistol is in an apartment about 200 ft from the Florence & Co. pawn shop on the north side of Ambrosia, inside a Titanvault safe behind the bathtub.",
+ "map_position":"Florence & Co. pawn shop just north of Ambrosia town, beside the north-south highway, between the Kelly County and North Leonard County map labels",
+ "how_to_get":"Go to the apartment near the Florence & Co. pawn shop, open the safe behind the bathtub with code 4242 and take the Stoner K17 MCD Pistol. Other guns: the Conspiracist Type 9 SMG is reached by going south of Griffin Shooting, through a gate and into a hatch; the Final Chapter Shortstraw is near Hog Stars (a safe/table area tied to a car, $20,000 shown).",
+ "location_ko":"금색 Stoner K17 MCD Pistol은 Ambrosia 북쪽 Florence & Co. 전당포에서 약 200ft 떨어진 아파트 안, 욕조 뒤 Titanvault 금고에 있습니다.",
+ "how_to_get_ko":"Florence & Co. 전당포 근처 아파트로 가서 욕조 뒤 금고를 코드 4242로 열고 Stoner K17 MCD Pistol을 챙깁니다. 다른 총: Conspiracist Type 9 SMG는 Griffin Shooting 남쪽으로 가서 문을 지나 해치 안으로 들어가면 있고, Final Chapter Shortstraw는 Hog Stars 근처에 있습니다(차량 관련, $20,000 표시).",
+ "evidence":"0:01-0:02 pause map cursor on Florence & Co. pawn shop (0.15 mi) with Kelly County / North Leonard County labels and Ambrosia label below; 0:04 'apartment'; 0:05-0:22 HUD blip 198-209 ft away, 0:09 pickup 'Stoner K17 MCD Pistol', 0:15 'back of bathtub', 0:16-0:21 Titanvault safe, code tried 'on 4242'; 0:25-0:26 map on Griffin Shooting, 0:27-0:31 'go south ... gate ... go in the hatch', 0:36 pickup 'Conspiracist Type 9 SMG'; 0:43 map on Hog Stars (Ambrosia), 0:50 '$20,000', 0:57-0:59 'MC Ambrosia 1982', 0:59 pickup 'Final Chapter Shortstraw' (name cut at frame edge). No captions.",
+ "confidence":0.7}}

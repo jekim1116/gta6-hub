@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Killer clown in the Haymarket Hotel elevator","Ghosts fighting at the lighthouse","Cursed Knife","UFO over the Ambrosia rooftop chair","Legendary silent sniper"],
+ "shows_map":true,
+ "map_scene_s":7,
+ "area":"Vice Beach",
+ "landmarks":["Haymarket Hotel","Vice Beach","Little Hardin Island","lighthouse","sunken ship","Ambrosia","parking garage","red building"],
+ "location_desc":"The Haymarket Hotel stands on the bay (west) side of Vice Beach, by the marina piers between the two causeways and east of the park island; take its elevator to the top floor at midnight and a killer clown appears.",
+ "map_position":"West (bay-side) shore of Vice Beach on the east coast, opposite Starfish Island, between the northern and southern causeways.",
+ "how_to_get":"At midnight go to the Haymarket Hotel in Vice Beach and take the elevator all the way to the top; a killer clown pops up during the ride. The other eggs: ghosts fight at the lighthouse at the top of the map; after they are gone swim down to a nearby sunken ship to get the Cursed Knife (kept forever); sit in the rooftop chair in Ambrosia and look up to see a UFO; at a parking garage a man gets sniped and a UFO flies off the red building; the legendary silent sniper is on that red building's roof.",
+ "location_ko":"Haymarket Hotel은 Vice Beach의 만(서쪽) 쪽 해안, 두 둑길 사이 마리나 부두 옆, 공원 섬의 동쪽에 있으며, 자정에 엘리베이터를 타고 꼭대기 층으로 가면 살인 광대가 나타납니다.",
+ "how_to_get_ko":"자정에 Vice Beach의 Haymarket Hotel로 가서 엘리베이터를 타고 꼭대기까지 올라가면 도중에 살인 광대가 튀어나옵니다. 다른 이스터에그: 지도 맨 위 등대에서 유령들이 싸우고, 유령이 사라진 뒤 바다로 뛰어들어 근처 침몰선으로 내려가면 영구 보관 가능한 Cursed Knife가 있습니다. Ambrosia의 옥상 의자에 앉아 위를 보면 UFO가 지나갑니다. 주차장에서 한 남자가 저격당하고 빨간 건물에서 UFO가 날아가며, 그 빨간 건물 옥상에 전설의 소음 저격총이 있습니다.",
+ "evidence":"0:04-0:07 narration 'go to the Haymarket Hotel in Vice Beach right here' with hotel sign ('AYMARKET') at 0:05 and pause map labelled Vice Beach with cursor at 0:07; elevator clown 0:09-0:13. Lighthouse at the top of the map 0:13-0:16 (map with lighthouse icon, Destination waypoint 2.90 mi, 'Little Hardin Island' label 0:14); sunken ship and on-screen 'CURSED KNIFE' 0:18-0:24. Ambrosia rooftop chair UFO 0:29-0:36 (map waypoint 2.26 mi at 0:31). Parking garage sniping, red building UFO and legendary sniper on the roof 0:36-0:48 (map waypoint 1.22 mi at 0:37-0:38). Map position of the hotel from terrain matching of the 0:07 map (4 points, rms 1.2).",
+ "confidence":0.75}}

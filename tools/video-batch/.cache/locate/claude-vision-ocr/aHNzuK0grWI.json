@@ -1,0 +1,95 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   640,
+   508,
+   662
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Vesiu si IJASON & LUCIA",
+    "box_2d": [
+     21,
+     0,
+     54,
+     494
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     26,
+     567,
+     52,
+     651
+    ]
+   },
+   {
+    "text": "BRIEF PROG",
+    "box_2d": [
+     26,
+     716,
+     54,
+     996
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     228,
+     203,
+     252,
+     709
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     513,
+     257,
+     541,
+     625
+    ]
+   },
+   {
+    "text": "STARFISH",
+    "box_2d": [
+     653,
+     217,
+     714,
+     776
+    ]
+   },
+   {
+    "text": "Wasman ISLAND",
+    "box_2d": [
+     718,
+     50,
+     778,
+     728
+    ]
+   },
+   {
+    "text": "@icantseegaming",
+    "box_2d": [
+     823,
+     345,
+     847,
+     655
+    ]
+   }
+  ]
+ }
+}

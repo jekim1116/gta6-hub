@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Golden AK-47","Duke 556 Assault Rifle","GLR40 Launcher","Watch"],
+ "shows_map":true,
+ "map_scene_s":3,
+ "area":"Watson Bay, Mariana County",
+ "landmarks":["The Kingfishers","Watson Bay","Mariana County"],
+ "location_desc":"A fenced facility (The Kingfishers hideout) in Watson Bay, on the small islands south of Watson Bay in Mariana County, not far from Jason's house in the starting area; the golden AK-47 is upstairs in the main house.",
+ "map_position":"South-west Leonida coast: the island cluster just south of the Watson Bay town and east of the Bobcat Key beach spit, Mariana County.",
+ "how_to_get":"Crawl through a hole in the facility's outer fence, kill the armed occupants of the main house (a GLR40 grenade launcher lies on the bottom floor), read the email on the PC for safe code 1886, then go upstairs for the golden AK-47 (permanent unlock). The safe holds about $9,000 and a gold watch sits on a table; drugs can also be looted.",
+ "location_ko":"Watson Bay의 울타리가 쳐진 시설(The Kingfishers 아지트)로, Mariana County의 Watson Bay 마을 남쪽 작은 섬들에 있으며 시작 지역의 Jason 집에서 멀지 않습니다. 골든 AK-47은 본채 위층에 있습니다.",
+ "how_to_get_ko":"시설 바깥 울타리의 구멍으로 기어 들어가 본채의 무장한 적들을 처치합니다(1층에 GLR40 유탄발사기가 있음). PC의 이메일에서 금고 코드 1886을 확인한 뒤 위층으로 올라가면 골든 AK-47을 영구 해금할 수 있습니다. 금고에는 약 9,000달러가 있고 테이블 위에 금시계가 있으며, 마약도 챙길 수 있습니다.",
+ "evidence":"Title card 0:00-0:03 'WEAPON LOCATION | GOLDEN AK-47'; pause map 0:01-0:07 shows MARIANA COUNTY and a gang-hideout blip with info panel 'The Kingfishers ... in Watson Bay' (1.00 mi); narration 0:03-0:57 gives fence hole, enemies, grenade launcher, PC email, safe code 1886, golden AK47 upstairs, ~$9,000 in safe, gold watch, drugs; on-screen 0:21 'GLR40 LAUNCHER', 0:30 'SAFE CODE 1886 | DUKE 556 ASSAULT RIFLE', 0:31 email 'cambie el codigo de la caja fuerte: 1886', 0:51 'WATCH'. Map position from terrain match of the 0:03 map frame (islets S of Watson Bay, Bobcat Key spit), rms 1.9.",
+ "confidence":0.75}}

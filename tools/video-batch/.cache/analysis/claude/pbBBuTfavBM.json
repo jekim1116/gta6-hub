@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Declasse Yosemite 1500"],
+  "shows_map":true,"map_scene_s":27,
+  "area":"Key Lento, Mariana County",
+  "landmarks":["Key Lento","Gambit Bay","Shoeless Keys","Dolphin Dr"],
+  "location_desc":"The Declasse Yosemite 1500 pickup is found on the east shore of northern Key Lento, near Dolphin Dr, with Gambit Bay to the west and Shoeless Keys to the north.",
+  "map_position":"Key Lento island in the Keys of Mariana County, south of the Leonida mainland toward the Leonida Straits",
+  "how_to_get":"Parked vehicle; access Locked, security Alarmed, no tracker; sell value $750, cost to register $5,750.",
+  "location_ko":"Declasse Yosemite 1500 픽업트럭은 Key Lento 북부 동쪽 해안, Dolphin Dr 근처에 있으며 서쪽에는 Gambit Bay, 북쪽에는 Shoeless Keys가 있습니다.",
+  "how_to_get_ko":"주차된 차량입니다. 잠금 상태(Locked), 경보 장치(Alarmed), 추적기 없음, 판매가 $750, 등록 비용 $5,750.",
+  "evidence":"00:00-00:14 vehicle card DECLASSE YOSEMITE1500 (pickup, 2000s modern, off-road, locked, alarmed, sell $750, register $5,750); 00:20-00:26 pause map shows Mariana County; 00:27 map with Destination waypoint (118 ft) on east side of northern Key Lento, Gambit Bay and Shoeless Keys labelled; 00:30-00:32 zoomed map shows Dolphin Dr; no captions.",
+  "confidence":0.8}}

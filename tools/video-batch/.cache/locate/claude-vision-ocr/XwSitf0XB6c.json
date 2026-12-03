@@ -1,0 +1,221 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   464,
+   482,
+   488,
+   505
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "TAOAN A THAIA",
+    "box_2d": [
+     31,
+     366,
+     50,
+     453
+    ]
+   },
+   {
+    "text": "KILL THE TRUCK DRIVER OR SHOOT THE TIRES FROM THE TRUCK. THEN STEAL THE",
+    "box_2d": [
+     47,
+     15,
+     117,
+     972
+    ]
+   },
+   {
+    "text": "CAR.",
+    "box_2d": [
+     126,
+     13,
+     176,
+     69
+    ]
+   },
+   {
+    "text": "SSIS",
+    "box_2d": [
+     126,
+     925,
+     149,
+     963
+    ]
+   },
+   {
+    "text": "SO",
+    "box_2d": [
+     157,
+     940,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     17,
+     303,
+     41
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     289,
+     360,
+     320,
+     429
+    ]
+   },
+   {
+    "text": "Frogswate",
+    "box_2d": [
+     310,
+     929,
+     333,
+     998
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     383,
+     472,
+     429,
+     640
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     437,
+     545,
+     460,
+     679
+    ]
+   },
+   {
+    "text": "215 ft-",
+    "box_2d": [
+     502,
+     478,
+     529,
+     511
+    ]
+   },
+   {
+    "text": "DECLASSE YOSEMITE 1500",
+    "box_2d": [
+     490,
+     573,
+     525,
+     739
+    ]
+   },
+   {
+    "text": "There's a Yosemite 1500 on Bastion St.",
+    "box_2d": [
+     536,
+     547,
+     563,
+     793
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     651,
+     315,
+     678,
+     409
+    ]
+   },
+   {
+    "text": "Sandbars",
+    "box_2d": [
+     751,
+     0,
+     774,
+     58
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     851,
+     203,
+     870,
+     317
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     874,
+     963
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     869,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "TROPHY TOM",
+    "box_2d": [
+     939,
+     832,
+     989,
+     989
+    ]
+   }
+  ]
+ }
+}

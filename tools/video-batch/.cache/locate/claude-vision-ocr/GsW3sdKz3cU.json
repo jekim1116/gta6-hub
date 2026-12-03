@@ -1,0 +1,136 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   492,
+   506,
+   512,
+   526
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     24,
+     65,
+     46,
+     933
+    ]
+   },
+   {
+    "text": "thwind",
+    "box_2d": [
+     371,
+     29,
+     393,
+     205
+    ]
+   },
+   {
+    "text": "FATEH2R GAMING",
+    "box_2d": [
+     404,
+     95,
+     414,
+     318
+    ]
+   },
+   {
+    "text": "ol",
+    "box_2d": [
+     485,
+     494,
+     518,
+     566
+    ]
+   },
+   {
+    "text": "CAR IN k•li",
+    "box_2d": [
+     605,
+     295,
+     629,
+     593
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "NE island north tip",
+    "screen": [
+     309,
+     556
+    ],
+    "map": [
+     342.2,
+     705.3
+    ]
+   },
+   {
+    "name": "NE island south tail tip",
+    "screen": [
+     425,
+     616
+    ],
+    "map": [
+     345.4,
+     716.6
+    ]
+   },
+   {
+    "name": "NW thin island north tip",
+    "screen": [
+     271,
+     367
+    ],
+    "map": [
+     331.5,
+     701.2
+    ]
+   },
+   {
+    "name": "NW thin island south end",
+    "screen": [
+     339,
+     408
+    ],
+    "map": [
+     333.6,
+     707.8
+    ]
+   },
+   {
+    "name": "target island north knob",
+    "screen": [
+     426,
+     492
+    ],
+    "map": [
+     338.9,
+     716.1
+    ]
+   },
+   {
+    "name": "west sliver islet north tip",
+    "screen": [
+     444,
+     475
+    ],
+    "map": [
+     337.6,
+     718.7
+    ]
+   }
+  ]
+ }
+}

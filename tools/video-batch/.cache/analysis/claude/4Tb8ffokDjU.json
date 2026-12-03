@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Declasse '74 Vamos"],
+"shows_map":true,"map_scene_s":8,
+"area":"Grayson",
+"landmarks":["San Malo Bay","Rockledge Rd","Mount Kalaga National Park","Moreau"],
+"location_desc":"The souped-up Declasse Vamos for the Steal Vehicles for Moses task is parked inside a locked garage of a house in Grayson, marked by a car-icon destination about 0.13 mi from the player on the pause map.",
+"map_position":"Grayson district, shown on the pause map beside San Malo Bay with Rockledge Rd and Mount Kalaga National Park labels nearby; exact point not solved (only one poster anchor).",
+"how_to_get":"Part of 'Steal Vehicles for Moses' ('There's a souped up Declasse Vamos in Grayson'). Enter the building and find the code/way into the garage (loot such as a Gorse 425 shotgun and a collectible card is picked up on the way), then Slim Jim or smash the window of the Declasse '74 Vamos and take it to Moses.",
+"location_ko":"Steal Vehicles for Moses 임무의 개조된 Declasse Vamos는 Grayson의 한 주택 잠긴 차고 안에 있으며, 일시정지 지도에서 플레이어로부터 약 0.13 mi 떨어진 자동차 아이콘 목적지로 표시된다.",
+"how_to_get_ko":"'Steal Vehicles for Moses'의 일부('There's a souped up Declasse Vamos in Grayson'). 건물 안으로 들어가 차고로 들어가는 코드/방법을 찾고(도중에 Gorse 425 shotgun, collectible card 등을 획득), Declasse '74 Vamos를 Slim Jim으로 열거나 창문을 깨서 탈취한 뒤 Moses에게 가져간다.",
+"evidence":"00:04-00:08 pause map labelled Grayson / San Malo Bay / Rockledge Rd with mission card 'STEAL VEHICLES FOR MOSES - DECLASSE VAMOS ... in Grayson' and car blip at 0.13 mi; 00:17 minimap Grayson/Moreau; 00:52-00:55 'inside building'; 01:38 Gorse 425 Shotgun; 02:23 Collectible Card; 02:29 garage interior with red car; 02:30 Slim Jim / Smash Window prompts; 02:34-02:43 'DECLASSE '74 VAMOS' and 'Take this vehicle to Moses'.",
+"confidence":0.75}}

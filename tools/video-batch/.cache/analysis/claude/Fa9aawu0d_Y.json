@@ -1,0 +1,16 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6": true,
+  "category": "weapon",
+  "items": ["Guardia Brothers VF5 SMG", "Dazzler DW-9", "Black Eagle Import M306 TMR"],
+  "shows_map": true,
+  "map_scene_s": 20,
+  "area": "Rockridge, Vice City",
+  "landmarks": ["Saber Cargo & Shipping Inc", "Rockridge", "South Leonard County", "Iron & Oak (Ammu-Nation distributor)", "Bayside", "Leonard County"],
+  "location_desc": "The Guardia Brothers VF5 SMG is inside the Saber Cargo & Shipping Inc compound (a Robbery Opportunity), on the left side of the compound just south-west of Rockridge in Vice City, beside a canal.",
+  "map_position": "Central Vice City, just south-west of the Rockridge label and south of a large domed stadium, beside a canal, with a highway just to the south.",
+  "how_to_get": "Start the Robbery Opportunity at the shipping compound (Karim's tip about the Guardias storing drugs there). Take out the two enemies at the gate, go up the stairs to the door, take out the guy counting cash and pick up the cash on the table, then go into the next room and pick up the Guardia Brothers VF5 SMG (a suppressed MP5-style SMG). The video says these weapons stay in your inventory permanently, even if you die.",
+  "location_ko": "Guardia Brothers VF5 SMG는 Saber Cargo & Shipping Inc 컴파운드(강도 기회) 안에 있으며, Vice City의 Rockridge 바로 남서쪽, 운하 옆 컴파운드의 왼쪽 편에 있습니다.",
+  "how_to_get_ko": "선적 컴파운드에서 강도 기회(Karim이 말한 Guardia 일당의 마약 보관 정보)를 시작합니다. 정문의 적 두 명을 처리하고 계단을 올라 문으로 들어가, 현금을 세던 남자를 처리하고 테이블 위 현금을 챙긴 뒤 옆방으로 가서 Guardia Brothers VF5 SMG(소음기 달린 MP5 계열 SMG)를 획득합니다. 영상에 따르면 이 무기들은 죽더라도 인벤토리에 영구히 남습니다.",
+  "evidence": "Title: best suppressed weapon. 0:00-0:16 on-screen narration: weapons stay in inventory permanently even if you die. 0:18-0:22 pause map with ROBBERY OPPORTUNITY panel (Karim mentioned the Guard... store drugs at this shipping...), cursor on the robbery icon (1.11 mi) just SW of the Rockridge label, South Leonard County label visible when zoomed out (0:18). 0:25-0:27 SABER CARGO & SHIPPING INC sign. 0:28-0:40 enemies at gate, stairs, door, cash on table. 0:42-0:46 pickup GUARDIA BROTHERS VF5 SMG, called a suppressed MP5. Other items: 0:47-0:56 map to IRON & OAK (Ammu-Nation distributor, 'at the top of Vice City', Bayside label) selling the exclusive DAZZLER DW-9 ($3,680); 0:57-1:26 warehouse in (South) Leonard County, clear the enemies and trucks, use a forklift, get the BLACK EAGLE IMPORT M306 TMR rifle (best for enemies from afar).",
+  "confidence": 0.8
+}}

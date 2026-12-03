@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Abandoned Radio Tower alien easter egg (max all stats)","Keypad code (24 possible combos)","Milk","Alien","UFO"],
+ "shows_map":true,"map_scene_s":4,
+ "area":"just below Hamlet",
+ "landmarks":["Abandoned radio tower","Basement elevator","Creepy tunnel","Control room","Three doors"],
+ "location_desc":"An abandoned radio tower complex on a small green peninsula beside an inlet, just below (south of) Hamlet, west of a large multi-lane highway.",
+ "map_position":"Hamlet area; pause map zoomed in on the radio tower site on a peninsula in an inlet, with a big highway to the east and a pink-outlined restricted zone across the water to the south.",
+ "how_to_get":"Go to the abandoned radio tower just below Hamlet and bust through the door. Downstairs, enter the keypad code (different for everyone; try all 24 combinations of 1-4). Take the elevator to the basement, follow the tunnel to the control room, flip the bulbs until every light is green, then pull the lever. Three doors open: skip the middle one. Go through the first door to the end and grab the milk, take it to door three and put it in the machine. An alien comes out; carry it back out the door you came in. A cutscene plays, a UFO appears, and focus, stamina and health are permanently maxed; the alien also deals with the cops.",
+ "location_ko":"Hamlet 바로 아래(남쪽) 만(灣) 옆 작은 녹지 반도에 있는 버려진 라디오 타워 단지로, 동쪽에 큰 다차선 고속도로가 있습니다.",
+ "how_to_get_ko":"Hamlet 바로 아래의 버려진 라디오 타워로 가서 문을 부수고 들어갑니다. 아래층 키패드 코드는 사람마다 다르므로 1-4로 만든 24가지 조합을 모두 시도하세요. 엘리베이터로 지하로 내려가 터널을 따라 제어실로 가서, 모든 불이 초록색이 될 때까지 전구를 켜고 끈 뒤 레버를 당깁니다. 문 세 개가 열리면 가운데 문은 피하고, 첫 번째 문 끝까지 가서 우유를 집어 세 번째 문의 기계에 넣습니다. 나온 외계인을 들고 들어온 문으로 나가면 컷신과 함께 UFO가 나타나고 집중력·스태미나·체력이 영구적으로 최대가 되며, 외계인이 경찰도 처리해 줍니다.",
+ "evidence":"Narration 0:02-0:07 'abandoned radio tower just below Hamlet'; pause map at 0:04 (cursor on the tower site, 'STEP 1 OF 7 RADIO TOWER'); 0:10-0:11 overlay lists all 24 keypad codes; steps 3-7 narrated 0:13-0:37; 'Focus buffed / Max focus/stamina/health increased' notifications 0:02 and 0:39-0:41. Map shows no place-name labels.",
+ "confidence":0.6}}

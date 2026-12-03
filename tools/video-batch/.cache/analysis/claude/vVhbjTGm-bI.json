@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Western Nightblade","Final Chapter KVGA-12"],
+"shows_map":true,"map_scene_s":8,
+"area":"Ambrosia",
+"landmarks":["Birch St","Irons Building Supply","Lake Leonida","Frogswater","Belville","Emerald Springs"],
+"location_desc":"The Western Nightblade is held by The Final Chapter motorcycle club at their spot in Ambrosia, where the job marker sits on the map.",
+"map_position":"Ambrosia, inland near Lake Leonida, with Frogswater, Belville and Emerald Springs labelled nearby on the map",
+"how_to_get":"Part of the Steal Vehicles for Moses job: travel to Ambrosia (a RydeMe trip is used), search the Final Chapter area for the Nightblade, take it and deliver it to Moses (sell value $6,500).",
+"location_ko":"Western Nightblade는 Ambrosia에 있는 The Final Chapter 모터사이클 클럽 거점에 있으며, 지도에 작업 마커가 표시됩니다.",
+"how_to_get_ko":"Steal Vehicles for Moses 작업의 일부입니다. Ambrosia로 이동(영상에서는 RydeMe 이용)한 뒤 Final Chapter 구역에서 Nightblade를 찾아 훔치고 Moses에게 배달합니다(판매가 $6,500).",
+"evidence":"00:07-00:08 map card 'STEAL VEHICLES FOR MOSES / WESTERN NIGHTBLADE - The Final Chapter motorcycle club has a Western Nightblade in Ambrosia' with marker 84 ft away; 00:18 'Search the area for the Nightblade'; 01:05 'Nightblade. Not a bad bike.'; 01:32-01:46 Final Chapter KVGA-12 shotgun found; 02:06-02:16 'Take this vehicle to Moses', Ambrosia label; 02:36 'Deliver the vehicle to Moses', sell value $6,500.",
+"confidence":0.85}}

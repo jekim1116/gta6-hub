@@ -1,0 +1,16 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6": true,
+  "category": "weapon",
+  "items": ["GRX 556 Assault Rifle", "PD-90 SMG", "Duke 556 Assault Rifle", "H-AT Launcher", "Laird 350 Sniper", "H&L Mediator Rifle", "KZ-59 Assault Rifle", "Boomer Launcher"],
+  "shows_map": true,
+  "map_scene_s": 7,
+  "area": "Balsero",
+  "landmarks": ["Balsero", "rail yard", "canal", "No Trespassing sign"],
+  "location_desc": "A yellow-highlighted building with a '?' blip in Balsero, south of the canal and the highway, right beside the west edge of a rail yard.",
+  "map_position": "Balsero: south of the canal and the east-west highway, at the west edge of the rail yard (pause map at 0:07)",
+  "how_to_get": "Go into the marked building past a 'No Trespassing' sign; several weapons lie inside; a safe can be opened (Plant Explosive / Enter Code prompt) for cash, plus more cash pickups (one $8,000).",
+  "location_ko": "Balsero 지역, 운하와 동서 방향 고속도로 남쪽, 철도 차량기지 서쪽 가장자리 바로 옆에 있는 노란색으로 표시된 건물('?' 아이콘).",
+  "how_to_get_ko": "'No Trespassing' 표지판을 지나 표시된 건물 안으로 들어가면 여러 무기가 놓여 있고, 금고(Plant Explosive / Enter Code 안내)를 열어 현금을 얻을 수 있으며 $8,000 등 현금 픽업도 있다.",
+  "evidence": "Title: $30,000, legendary weapons and a truck that rips out ATMs. 0:07-0:10 pause map labelled Balsero with the cursor on a yellow '?' building west of the rail yard. 0:24 'Attention No Trespassing' sign. Weapon pickup prompts: GRX 556 Assault Rifle (0:03, 0:31-0:33), PD-90 SMG (0:20), Duke 556 Assault Rifle (0:25-0:27), H-AT Launcher (0:35), Laird 350 Sniper (0:36-0:37, 0:47), H&L Mediator Rifle (0:39-0:42, suppressor mentioned), KZ-59 Assault Rifle (0:43-0:46), Boomer Launcher (0:49). 0:56 safe prompt 'Plant Explosive / Enter Code', cash pickups 0:53-0:60, '$8,000' at 1:09. No captions; text from on-screen OCR.",
+  "confidence": 0.6
+}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"secret",
+"items":["Little boy's voice in the tall grass (cane fields)","Hay Market balloon / rooftop elevator","Ghost lady in the fog (Lumx County)","Serial killer's ghost at the mine"],
+"shows_map":true,"map_scene_s":10,
+"area":"near the cane fields, north of Belville",
+"landmarks":["cane fields","Belville","Hay Market","Vice City","Lumx County","Moreau River","Kalaga","Reservoir","mine"],
+"location_desc":"Tall grass near the cane fields, marked on the pause map in an open area north of Belville, where at night a little boy's voice calls to you.",
+"map_position":"Map cursor in an inland field area just north of the Belville label, with a lake/water body to the north-west; no poster anchors visible to fix it on the full Leonida map.",
+"how_to_get":"Go to the marked spot near the cane fields at night; you notice tall grass and hear a little boy's voice saying 'I'm right over here... turn around... don't move'.",
+"location_ko":"Belville 북쪽 사탕수수밭(cane fields) 근처의 키 큰 풀숲으로, 일시정지 지도에 표시된 열린 들판 지점이며 밤에 어린 소년의 목소리가 들립니다.",
+"how_to_get_ko":"밤에 사탕수수밭 근처 표시된 지점으로 가면 키 큰 풀이 보이고 '여기야... 뒤를 돌아봐... 움직이지 마'라는 어린 소년의 목소리가 들립니다.",
+"evidence":"00:00-00:08 narration: after killing the serial killer, visiting the mine days later shows his ghost; 00:08-00:23 first egg near the cane fields at night, tall grass and boy's voice; pause map at 00:10 shows cursor reticle centre with 'Belville' label below; 00:24-00:40 second egg: Hay Market building near Vice City, balloon in front of elevator on the left, take the elevator next to it to the rooftop floor (map at 00:25); 00:42-01:07 third egg near Lumx County between 2:00-4:00 AM, fog and a ghost lady appears, then in the passenger seat (map at 00:44 shows Moreau River, Kalaga, Reservoir labels).",
+"confidence":0.55}}

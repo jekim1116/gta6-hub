@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Annis Hellion","'95 Hellion"],"shows_map":true,"map_scene_s":2,
+ "area":"Port Gellhorn","landmarks":["Orchard Avenue","Port Gellhorn","Borrachero Sound","Draper Bay","South Kelly County","Watkins"],
+ "location_desc":"The Annis Hellion is parked in the driveway of a blue house on Orchard Avenue, on the southern edge of Port Gellhorn.",
+ "map_position":"west coast on the Gulf of Leonida",
+ "how_to_get":"Steal Vehicles for Moses job: search the area on Orchard Avenue for the '95 Hellion, break in and take it to Moses.",
+ "location_ko":"Annis Hellion이 Port Gellhorn 남쪽 끝 Orchard Avenue에 있는 파란 집 진입로에 주차되어 있습니다.",
+ "how_to_get_ko":"Steal Vehicles for Moses 의뢰: Orchard Avenue 일대에서 '95 Hellion을 찾아 침입한 뒤 Moses에게 가져갑니다.",
+ "evidence":"0:00-0:06 pause map, job card 'Annis Hellion - There's an Annis Hellion parked at one of the houses on Orchard Avenue', cursor street label 'Orchard Ave', search-area blip just south of the 'Port Gellhorn' label, objective 'Search the area for the '95 Hellion'; 0:20-0:40 Hellion SUV at a blue house, player breaks in; 1:05-1:15 delivered to Watkins garage ('95 Hellion -> Moses). Only one OCR anchor, map point unsolved.",
+ "confidence":0.8}}

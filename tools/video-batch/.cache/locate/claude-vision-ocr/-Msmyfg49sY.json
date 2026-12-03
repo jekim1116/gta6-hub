@@ -1,0 +1,172 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   488,
+   508,
+   508
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     61,
+     675
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Souchwind",
+    "box_2d": [
+     388,
+     42,
+     425,
+     326
+    ]
+   },
+   {
+    "text": "Station",
+    "box_2d": [
+     426,
+     30,
+     467,
+     299
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "136 ft",
+    "box_2d": [
+     524,
+     452,
+     547,
+     548
+    ]
+   },
+   {
+    "text": "IT'S",
+    "box_2d": [
+     567,
+     418,
+     616,
+     586
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "hook islet north tip",
+    "screen": [
+     367,
+     339
+    ],
+    "map": [
+     327.1,
+     706
+    ]
+   },
+   {
+    "name": "green islet (west of Permit Keys) north tip",
+    "screen": [
+     434,
+     297
+    ],
+    "map": [
+     323.7,
+     715.4
+    ]
+   },
+   {
+    "name": "long east-west islet west tip",
+    "screen": [
+     500,
+     342
+    ],
+    "map": [
+     328,
+     724
+    ]
+   },
+   {
+    "name": "long east-west islet east end",
+    "screen": [
+     510,
+     429
+    ],
+    "map": [
+     334.1,
+     725.1
+    ]
+   },
+   {
+    "name": "tall islet north tip",
+    "screen": [
+     446,
+     484
+    ],
+    "map": [
+     338.2,
+     716.2
+    ]
+   },
+   {
+    "name": "causeway island west tip",
+    "screen": [
+     623,
+     539
+    ],
+    "map": [
+     343,
+     741.1
+    ]
+   }
+  ]
+ }
+}

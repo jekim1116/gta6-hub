@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Bravado Banshee"],
+  "shows_map":true,"map_scene_s":0,
+  "area":"Southside",
+  "landmarks":["Sunrise Premium Autos","Sunrise Autos","Peacock Bay","Bluegrass","Pay 'n' Spray"],
+  "location_desc":"The Bravado Banshee is inside the Sunrise Premium Autos showroom in Southside, near the edge of the water with Peacock Bay to the east and Bluegrass nearby on the pause map.",
+  "map_position":"Southside, just west of the Peacock Bay label, beside the coastline (solved poster point 464.8,572.7)",
+  "how_to_get":"Part of the Randy's Wish List job: steal the Bravado Banshee from Sunrise Premium Autos in Southside, then deliver it to Randy to complete the job (sell value $6,650).",
+  "location_ko":"Bravado Banshee는 Southside의 Sunrise Premium Autos 쇼룸 안에 있으며, 일시정지 지도에서 물가 근처로 동쪽에 Peacock Bay, 가까이에 Bluegrass가 있습니다.",
+  "how_to_get_ko":"Randy's Wish List 작업의 일부입니다. Southside의 Sunrise Premium Autos에서 Bravado Banshee를 훔친 뒤 Randy에게 전달하면 작업이 완료됩니다(판매가 $6,650).",
+  "evidence":"0:00-0:03 pause map with Randy's Wish List card 'Steal the Bravado Banshee from Sunrise Premium Autos in Southside' and highlighted car blip 266 ft away (labels Peacock Bay, Bluegrass, Southside); 0:12-0:21 Sunrise Autos showroom signage; 0:29-0:32 'BRAVADO BANSHEE' name on screen; 0:34-0:40 'Take this vehicle to Randy'; 0:48 map card 'Deliver the vehicle to Randy to complete the job', sell value $6,650. Marker solve quality good, rms 3.6.",
+  "confidence":0.85}}

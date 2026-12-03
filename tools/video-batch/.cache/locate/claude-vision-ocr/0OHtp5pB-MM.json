@@ -1,0 +1,346 @@
+{
+ "clip": [
+  11,
+  11
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 3840,
+  "frame_h": 2160,
+  "marker": [
+   322,
+   468,
+   350,
+   494
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "7:06 am",
+    "box_2d": [
+     34,
+     17,
+     58,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     638
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "North Leonasazou",
+    "box_2d": [
+     119,
+     784,
+     161,
+     998
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     161,
+     644,
+     203,
+     862
+    ]
+   },
+   {
+    "text": "5376",
+    "box_2d": [
+     157,
+     922,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     17,
+     303,
+     39
+    ]
+   },
+   {
+    "text": "Draper Isfa",
+    "box_2d": [
+     256,
+     312,
+     292,
+     403
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     272,
+     890,
+     295,
+     976
+    ]
+   },
+   {
+    "text": "Draper Ba",
+    "box_2d": [
+     382,
+     349,
+     408,
+     412
+    ]
+   },
+   {
+    "text": "Port 6",
+    "box_2d": [
+     421,
+     384,
+     460,
+     461
+    ]
+   },
+   {
+    "text": "AVERY PAWN",
+    "box_2d": [
+     410,
+     545,
+     441,
+     627
+    ]
+   },
+   {
+    "text": "$ $275 - Collectibles to sell",
+    "box_2d": [
+     460,
+     552,
+     483,
+     735
+    ]
+   },
+   {
+    "text": "Pawn shop that buys collectibles, like",
+    "box_2d": [
+     502,
+     547,
+     529,
+     789
+    ]
+   },
+   {
+    "text": "cards & doubloons",
+    "box_2d": [
+     540,
+     545,
+     563,
+     683
+    ]
+   },
+   {
+    "text": "and",
+    "box_2d": [
+     540,
+     705,
+     559,
+     733
+    ]
+   },
+   {
+    "text": "meteorites",
+    "box_2d": [
+     575,
+     547,
+     598,
+     642
+    ]
+   },
+   {
+    "text": "nbrosia",
+    "box_2d": [
+     433,
+     819,
+     456,
+     879
+    ]
+   },
+   {
+    "text": "0.38 mi",
+    "box_2d": [
+     483,
+     468,
+     513,
+     502
+    ]
+   },
+   {
+    "text": "Y4",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     659,
+     259,
+     682,
+     373
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     938,
+     91,
+     962,
+     188
+    ]
+   },
+   {
+    "text": "YOU EXACTLY",
+    "box_2d": [
+     805,
+     347,
+     893,
+     651
+    ]
+   },
+   {
+    "text": "Steal the '82 Crawler",
+    "box_2d": [
+     931,
+     429,
+     958,
+     573
+    ]
+   },
+   {
+    "text": "South LeO RECENER &",
+    "box_2d": [
+     732,
+     791,
+     786,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     850,
+     892,
+     878,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION &",
+    "box_2d": [
+     897,
+     871,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     933,
+     981,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Draper Island road / causeway highway junction",
+    "screen": [
+     215,
+     432
+    ],
+    "map": [
+     297,
+     350.5
+    ]
+   },
+   {
+    "name": "elongated island east of causeway (centre)",
+    "screen": [
+     232,
+     461
+    ],
+    "map": [
+     305.2,
+     356
+    ]
+   },
+   {
+    "name": "north end of inlet east of Wild Hog Point",
+    "screen": [
+     555,
+     455
+    ],
+    "map": [
+     303,
+     404.5
+    ]
+   }
+  ]
+ }
+}

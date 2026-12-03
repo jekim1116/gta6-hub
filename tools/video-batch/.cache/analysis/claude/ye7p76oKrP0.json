@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Coquette D10"],"shows_map":true,"map_scene_s":0,
+"area":"","landmarks":["SR-120","Evergreen Mall"],
+"location_desc":"A silver Coquette D10 is found being driven on a multi-lane road just north of a large shopping mall beside a highway (map cursor on SR-120), and is taken by pulling the driver out; the video ends in a parking lot the minimap labels Evergreen Mall.",
+"map_position":"",
+"how_to_get":"The car is driven by an NPC on the road; the player pulls the driver out and takes it.",
+"location_ko":"은색 Coquette D10이 고속도로 옆 대형 쇼핑몰 바로 북쪽의 다차선 도로(지도 커서가 SR-120 위)를 달리고 있으며, 운전자를 끌어내 차를 빼앗는다. 영상은 미니맵에 Evergreen Mall로 표시된 주차장에서 끝난다.",
+"how_to_get_ko":"NPC가 도로에서 운전하는 차량이며, 운전자를 끌어내고 차를 가져간다.",
+"evidence":"00:00 pause map zoomed in with cursor/route on a road north of a mall complex, bottom-left label SR-120, no district names visible; 00:03-00:12 player approaches the silver car on the road, a pink-clad driver lies on the ground; 00:21 vehicle panel reads COQUETTE D10; 00:48 minimap label appears to read Evergreen Mall (low resolution).",
+"confidence":0.5}}

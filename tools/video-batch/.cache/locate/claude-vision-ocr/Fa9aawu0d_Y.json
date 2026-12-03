@@ -1,0 +1,33 @@
+{
+ "clip": [
+  20,
+  20
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 20,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   646,
+   488,
+   668,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     503,
+     624,
+     519,
+     776
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

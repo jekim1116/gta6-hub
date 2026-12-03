@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Granforma Tsunami Zorrusso"],"shows_map":true,"map_scene_s":5,
+"area":"Peacock Estates","landmarks":["Peacock Estates"],
+"location_desc":"A custom blue Granforma Tsunami Zorrusso sits inside the garage of a gated mansion near the south-eastern tip of the Peacock Estates island; the player opens the garage door by hand to reach it.",
+"map_position":"",
+"how_to_get":"Walk through the mansion gate and lift the garage door; the car can be taken with Break In or Clone Key (vehicle panel: access Key Cloner, security Alarmed, tracker Advanced, sell value $23,375, cost to register $87,400).",
+"location_ko":"커스텀 블루 Granforma Tsunami Zorrusso가 Peacock Estates 섬 남동쪽 끝 부근의 대문 달린 저택 차고 안에 있으며, 차고 문을 손으로 열고 들어가면 된다.",
+"how_to_get_ko":"저택 대문을 지나 차고 문을 들어 올린 뒤 Break In 또는 Clone Key로 차량을 가져간다(차량 정보: 접근 Key Cloner, 보안 Alarmed, 추적기 Advanced, 판매가 $23,375, 등록 비용 $87,400).",
+"evidence":"00:00-00:03 overlay 'CUSTOM ZORUSSO LOCATION IN GTA 6'; 00:04-00:07 pause map with Destination waypoint on the island labelled Peacock Estates, overlay words 'HEAD TO ... IN PEACOCK ... ESTATE NEAR ... COUNTY' (rest of sentence not legible); 00:08-00:12 gated mansion, player lifts garage door, car inside; 00:22 vehicle panel GRANFORMA TSUNAMI ZORRUSSO; 00:24 prompts BREAK IN / CLONE KEY. OCR found no poster anchors, so no map solve.",
+"confidence":0.7}}

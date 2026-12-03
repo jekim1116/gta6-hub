@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Cruel Huntsman's SM-69 (hunting sniper rifle)","Swamp Bait Akulus Revolver","Gutterball Moreland 850 (pump action shotgun)","Mahi Nipper .38","Convict Kalinga .50 (pistol)","Drug Mule KZ-59 (assault rifle)"],
+ "shows_map":true,
+ "map_scene_s":42,
+ "area":"Pelican Flats",
+ "landmarks":["lonely hunting shack","Gambit Bay","Kingpin Bowling (Port Gellhorn)","Chuck's Tackle & Shot (Key Lento)","Leonida State Prison","Vercetti Estate"],
+ "location_desc":"A lonely hunting shack out in Pelican Flats, in the marshland west of a small airstrip and north-west of Gambit Bay; a scoped sniper rifle lies under a body stuck in the window and a heavy revolver is inside.",
+ "map_position":"South-west Leonida mainland coast, in the Pelican Valley marshes west of the airstrip, north-west of Gambit Bay and Shoeless Keys.",
+ "how_to_get":"Free pickups: the Cruel Huntsman's SM-69 sniper rifle is under the body stuck in the shack window and the Swamp Bait revolver is inside. Unique variants stay unlocked after being wasted or busted, are shared between Jason and Lucia, and can be recovered at any weapon locker; they cannot be modified.",
+ "location_ko":"Pelican Flats의 외딴 사냥 오두막으로, 작은 활주로 서쪽 습지대이자 Gambit Bay 북서쪽에 있습니다. 창문에 낀 시체 아래에 조준경 달린 저격소총이, 오두막 안에 헤비 리볼버가 있습니다.",
+ "how_to_get_ko":"무료 획득: 오두막 창문에 낀 시체 아래에서 Cruel Huntsman's SM-69 저격소총을, 안에서 Swamp Bait 리볼버를 주울 수 있습니다. 고유 변형 무기는 사망하거나 체포돼도 해금 상태가 유지되고 Jason과 Lucia가 공유하며, 잃어버려도 아무 무기 보관함에서 되찾을 수 있습니다. 개조는 불가능합니다.",
+ "evidence":"00:42 pause map with 'Destination' waypoint (0.99 mi) west of an airstrip, 'Gambit Ba(y)' label at bottom right, narration 'Out in Pelican Flats, find a lonely hunting shack'; 00:43-00:44 shack footage; 00:45-00:48 'Cruel Huntsman's SM-69 Sniper' card; 00:50-00:51 'Swamp Bait Akulus Revolver'. Other items: 00:29-00:41 Gutterball Moreland 850 pump shotgun at Kingpin Bowling, Port Gellhorn (pool table in the corner, after the Coffee Break robbery); 00:53-01:00 Mahi Nipper .38 sold at Chuck's Tackle & Shot in Key Lento (~$1,044, green and red); 01:01-01:10 Ultimate Edition revolvers from the Vercetti Estate and engraved pistols; 01:18-01:22 Convict Kalinga .50 pistol in a tunnel near Leonida State Prison (map at 01:20); 00:03-00:12 Drug Mule KZ-59 assault rifle card. Map location solved by terrain matching (airstrip, side road, sand spits) at T=42, rms 0.9.",
+ "confidence":0.75}}

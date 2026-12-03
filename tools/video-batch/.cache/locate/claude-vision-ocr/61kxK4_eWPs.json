@@ -1,0 +1,293 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   466,
+   487,
+   490,
+   510
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "8:54 am",
+    "box_2d": [
+     38,
+     15,
+     57,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     353,
+     61,
+     450
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     84,
+     323,
+     107,
+     397
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     571,
+     61,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "ANNIS HELLION",
+    "box_2d": [
+     126,
+     119,
+     157,
+     213
+    ]
+   },
+   {
+    "text": "Steal and deliver the vehicle to Moses",
+    "box_2d": [
+     172,
+     93,
+     192,
+     330
+    ]
+   },
+   {
+    "text": "to complete the job.",
+    "box_2d": [
+     206,
+     91,
+     230,
+     222
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     145,
+     405,
+     192,
+     573
+    ]
+   },
+   {
+    "text": "8",
+    "box_2d": [
+     199,
+     515,
+     222,
+     526
+    ]
+   },
+   {
+    "text": "$7,058",
+    "box_2d": [
+     119,
+     909,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "5141",
+    "box_2d": [
+     157,
+     922,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "(b)",
+    "box_2d": [
+     126,
+     968,
+     149,
+     983
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     299,
+     41
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "167f7°",
+    "box_2d": [
+     502,
+     487,
+     525,
+     519
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     517,
+     200,
+     540,
+     312
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     418,
+     545,
+     441,
+     677
+    ]
+   },
+   {
+    "text": "ANNIS HELLION",
+    "box_2d": [
+     475,
+     573,
+     506,
+     672
+    ]
+   },
+   {
+    "text": "Steal and deliver the vehicle to Moses",
+    "box_2d": [
+     521,
+     547,
+     544,
+     791
+    ]
+   },
+   {
+    "text": "to complete the job.",
+    "box_2d": [
+     556,
+     547,
+     582,
+     681
+    ]
+   },
+   {
+    "text": "Steal the '95 Hellion",
+    "box_2d": [
+     931,
+     433,
+     954,
+     569
+    ]
+   },
+   {
+    "text": "nida",
+    "box_2d": [
+     950,
+     0,
+     973,
+     28
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW &",
+    "box_2d": [
+     789,
+     916,
+     836,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     850,
+     892,
+     878,
+     979
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     869,
+     927,
+     978
+    ]
+   },
+   {
+    "text": "TROPHY TOM",
+    "box_2d": [
+     939,
+     832,
+     989,
+     989
+    ]
+   }
+  ]
+ }
+}

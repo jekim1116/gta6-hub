@@ -1,0 +1,159 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   490,
+   505,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     153,
+     84,
+     170,
+     123
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     153,
+     172,
+     172,
+     383
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     153,
+     433,
+     172,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     153,
+     544,
+     172,
+     628
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     153,
+     678,
+     173,
+     824
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     153,
+     874,
+     170,
+     923
+    ]
+   },
+   {
+    "text": "Peacock Estates",
+    "box_2d": [
+     409,
+     126,
+     429,
+     402
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     494,
+     613,
+     509,
+     785
+    ]
+   },
+   {
+    "text": "121it",
+    "box_2d": [
+     519,
+     471,
+     539,
+     533
+    ]
+   },
+   {
+    "text": "IN PEACOCK",
+    "box_2d": [
+     642,
+     280,
+     685,
+     720
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "inlet head W of peninsula",
+    "screen": [
+     427,
+     241
+    ],
+    "map": [
+     473.2,
+     594.4
+    ]
+   },
+   {
+    "name": "loop road on W lobe",
+    "screen": [
+     437,
+     150
+    ],
+    "map": [
+     470.6,
+     595.3
+    ]
+   },
+   {
+    "name": "NE coast of peninsula",
+    "screen": [
+     400,
+     395
+    ],
+    "map": [
+     479,
+     591.4
+    ]
+   },
+   {
+    "name": "peninsula SE tip",
+    "screen": [
+     570,
+     600
+    ],
+    "map": [
+     484.6,
+     601
+    ]
+   }
+  ]
+ }
+}

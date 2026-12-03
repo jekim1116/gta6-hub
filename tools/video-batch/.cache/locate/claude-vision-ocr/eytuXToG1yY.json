@@ -1,0 +1,42 @@
+{
+ "clip": [
+  13,
+  13
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 13,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   490,
+   506,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "TOLA BAY",
+    "box_2d": [
+     567,
+     65,
+     584,
+     172
+    ]
+   },
+   {
+    "text": "NEHRLING RIVER",
+    "box_2d": [
+     243,
+     230,
+     261,
+     368
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

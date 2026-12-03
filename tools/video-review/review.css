@@ -10,6 +10,8 @@ h1{font-size:17px;margin:0 0 4px}
 .tabs{display:flex;gap:4px;margin-bottom:8px}
 .tabs button{flex:1;border:1px solid #ddd;background:#fff;border-radius:6px;padding:4px 0}
 .tabs button.on{background:#1ec800;border-color:#1ec800;color:#fff;font-weight:600}
+.tabs.qual button{font-size:11px;padding:3px 0}
+.tabs.qual button.on{background:#333;border-color:#333}
 #q{width:100%;padding:6px 8px;border:1px solid #ddd;border-radius:6px}
 #list{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
 #list li{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:8px 12px;border-bottom:1px solid #f0f0f0;cursor:pointer}

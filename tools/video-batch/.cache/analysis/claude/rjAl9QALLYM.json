@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Declasse 74 Vamos"],
+  "shows_map":true,
+  "map_scene_s":46,
+  "area":"Capri",
+  "landmarks":["Capri","Capri Sound","South Kelly County","Nehrling River"],
+  "location_desc":"The car is found parked in the Capri island area on Capri Sound, at the western side of South Kelly County.",
+  "map_position":"Southwest coast of the Leonida mainland: the small Capri island cluster in Capri Sound, just west of South Kelly County and north-west of West Vice-Dale County, near the Gulf of Leonida.",
+  "how_to_get":"Break into the parked car using the on-screen options (Slim Jim or Smash Window; wrench/hammer/gas can tool prompts are also shown).",
+  "location_ko":"이 차량은 South Kelly County 서쪽, Capri Sound에 있는 Capri 섬 지역에 주차되어 있습니다.",
+  "how_to_get_ko":"주차된 차량에 화면에 표시되는 옵션(Slim Jim 또는 Smash Window)으로 침입합니다. Wrench, Hammer, Gas Can 도구 프롬프트도 표시됩니다.",
+  "evidence":"Item name from the video title (no captions; name not read on screen). 0:22-0:31 and 0:51 break-in prompts WRENCH, HAMMER, BREAK IN, GAS CAN, SLIM JIM, SMASH WINDOW. 0:32-0:48 pause map: 0:36 zoomed-out view with cursor/player reticle west of South Kelly County by Capri Sound; 0:46 zoomed-in view with reticle on the 'Capri' island area, labels Capri Sound, South Kelly County, Nehrling River. Map solve quality poor (single anchor).",
+  "confidence":0.6}}

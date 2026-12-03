@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Pegassi gold chrome SUV (plate CASHTLKS)","Collectible Card - John Morgan (Vice City Manatees)","Blinged Up 1/15"],"shows_map":false,"map_scene_s":null,
+"area":"","landmarks":["mansion with gated driveway and white double garage"],
+"location_desc":"A gold chrome Pegassi SUV is parked inside the garage of a yellow mansion behind a gated driveway; the garage also holds a John Morgan collectible card.",
+"map_position":"",
+"how_to_get":"Player opens the gate, lifts the closed garage door by hand, picks up the John Morgan collectible card from the garage wall, then enters the car; 'Blinged Up 1/15' appears on driving out.",
+"location_ko":"금색 크롬 Pegassi SUV가 대문이 있는 노란색 저택의 차고 안에 세워져 있으며, 차고 벽에는 John Morgan 수집 카드도 있습니다.",
+"how_to_get_ko":"대문을 지나 닫힌 차고 문을 손으로 들어 올려 연 뒤, 차고 벽의 John Morgan 수집 카드를 줍고 차에 탑니다. 차를 몰고 나오면 'Blinged Up 1/15'가 표시됩니다.",
+"evidence":"Vertical short, no captions, no map. 0:00-0:16 gate, mansion and garage door lifted; 0:16-0:20 gold SUV inside garage; 0:36-0:48 'COLLECTIBLE CARD' prompt and John Morgan Vice City Manatees card; 0:56-0:64 entering the gold car; 0:64 'Blinged Up 1/15' and plate CASHTLKS with Pegassi badge. Model name 'Lustrous Toros' is not shown in the video; location not identifiable without a map.",
+"confidence":0.35}}

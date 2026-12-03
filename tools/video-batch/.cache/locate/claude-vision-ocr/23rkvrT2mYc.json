@@ -1,0 +1,107 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   490,
+   510,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     73,
+     56,
+     925
+    ]
+   },
+   {
+    "text": "THIS",
+    "box_2d": [
+     584,
+     422,
+     624,
+     578
+    ]
+   },
+   {
+    "text": ")SrBel.ville",
+    "box_2d": [
+     818,
+     593,
+     858,
+     868
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "SE curve road meets east-west road (J1)",
+    "screen": [
+     469,
+     694
+    ],
+    "map": [
+     471.4,
+     390
+    ]
+   },
+   {
+    "name": "interchange at lake SE shore",
+    "screen": [
+     314,
+     561
+    ],
+    "map": [
+     466.8,
+     379.4
+    ]
+   },
+   {
+    "name": "rounded field block NW corner",
+    "screen": [
+     636,
+     376
+    ],
+    "map": [
+     458.9,
+     403
+    ]
+   },
+   {
+    "name": "runway / straight strip north end",
+    "screen": [
+     641,
+     517
+    ],
+    "map": [
+     464.3,
+     403
+    ]
+   },
+   {
+    "name": "N-S road meets Belville north boundary road",
+    "screen": [
+     782,
+     756
+    ],
+    "map": [
+     474.4,
+     413.1
+    ]
+   }
+  ]
+ }
+}

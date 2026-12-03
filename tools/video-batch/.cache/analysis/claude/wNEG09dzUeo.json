@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Gold Unpacked Comshot 12 Shotgun","Turnt Nipper .38 Pistol (gold)","Ruby Red Emerus","Kingpin Heathen Assault Rifle","Gold Soldier's Combat Knife","Gold Buntasaurus Bat"],
+ "shows_map":true,"map_scene_s":0,
+ "area":"",
+ "landmarks":["house with stairs","master bedroom","attached bathroom"],
+ "location_desc":"A house on the bay side of a long, built-up barrier island with a beach and a main highway along it; go up the stairs, break in, and look behind the door of the bathroom attached to the master bedroom.",
+ "map_position":"Pause map zoomed to building level on a barrier island strip (bay with two small sand islands to the north-west, ocean beach to the south-east); no place names visible, so its position on Leonida is not shown.",
+ "how_to_get":"Break into the house, enter the master bedroom's attached bathroom; the shotgun is behind the door.",
+ "location_ko":"만과 해변 사이의 길고 건물이 많은 방파섬(barrier island) 만 쪽에 있는 집으로, 계단을 올라가 침입한 뒤 안방(master bedroom)에 딸린 욕실 문 뒤를 확인하세요.",
+ "how_to_get_ko":"집에 침입해 안방에 딸린 욕실로 들어가면 문 뒤에 샷건이 있습니다.",
+ "evidence":"00:00-00:02 pause map (3D, building-level zoom, cursor on a house next to the highway, no labels); 00:00-00:11 narration: go up the stairs, break into the house, master bedroom bathroom, behind the door a gold Unpacked Comshot 12 shotgun; on-screen 00:08-00:11 'UNPACKED COMSHOT12 SHOTGUN', 'WEAPON LOCKER', 'VARIANTS'. Other items: 00:12 map (labels West Vice-Dale, North Marika) island with paraglider stuck in a tree, shoot ropes -> gold .38 pistol 'Turnt Nipper' (00:19 on screen); 00:25 map (labels Vespucci Mansion, Vice-Dale) jump the hedges -> ruby red Emerus to sell for $30,000, then inside up the stairs, office on the right: Kingpin Heathen assault rifle on the wall (00:38-00:41), two safes ~$10k each, six bricks ~$1,200 each; 00:52 map (label Mariana County) destroyed tank in the water, open the hatch -> gold soldier's combat knife (00:58); 01:01 map -> inside the cages, gold Buntasaurus bat (01:05).",
+ "confidence":0.6}}

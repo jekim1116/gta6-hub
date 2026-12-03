@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Vapid '98 Stanier"],
+  "shows_map":true,
+  "map_scene_s":28,
+  "area":"Key Lento",
+  "landmarks":["Key Lento","Gambit Bay","Leonida Straits","Mariana County"],
+  "location_desc":"The Vapid '98 Stanier is found on the Key Lento island, with the pause map centred on the player position in the middle of the island north-east of the Key Lento label, between Gambit Bay and the Leonida Straits in Mariana County.",
+  "map_position":"Central Key Lento island, north-east of the Key Lento label, Gambit Bay to the west",
+  "how_to_get":"",
+  "location_ko":"Vapid '98 Stanier는 Key Lento 섬에서 찾을 수 있으며, 일시정지 지도에서 플레이어 위치는 Key Lento 표시의 북동쪽, 섬 중앙부(서쪽 Gambit Bay와 Leonida Straits 사이, Mariana County)에 있습니다.",
+  "how_to_get_ko":"",
+  "evidence":"Title says '98 Vapid Stainer location; 00:21-00:24 and 00:42 vehicle card 'VAPID '98 STANIER' (Access: Locked, Alarmed, Security: None/Tracker); 00:27-00:31 pause map shows Key Lento, Gambit Bay, Leonida Straits, Mariana County with player blip centred on central Key Lento; 00:47-00:54 vehicle collection list (Sedans). No captions or narration.",
+  "confidence":0.6}}

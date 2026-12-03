@@ -1,0 +1,96 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   452,
+   515,
+   478
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "PF,",
+    "box_2d": [
+     105,
+     796,
+     125,
+     850
+    ]
+   },
+   {
+    "text": "JASON & LUCIAII MAP BRIEF PROGRESS",
+    "box_2d": [
+     233,
+     261,
+     251,
+     738
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     454,
+     585,
+     464,
+     812
+    ]
+   },
+   {
+    "text": "tI WESTERN NIGHTBLADE",
+    "box_2d": [
+     477,
+     583,
+     502,
+     881
+    ]
+   },
+   {
+    "text": "105",
+    "box_2d": [
+     522,
+     445,
+     531,
+     469
+    ]
+   },
+   {
+    "text": "The Final Chapter motorcycle club h",
+    "box_2d": [
+     510,
+     585,
+     523,
+     997
+    ]
+   },
+   {
+    "text": "a Western Nightblade in Ambrosia.",
+    "box_2d": [
+     530,
+     585,
+     543,
+     973
+    ]
+   },
+   {
+    "text": "get",
+    "box_2d": [
+     723,
+     413,
+     780,
+     587
+    ]
+   }
+  ],
+  "unlocatable": "pause map (6-8s) zoomed into a few town-grid blocks of Ambrosia bounded by fog; no coast, bridge or highway to match"
+ }
+}

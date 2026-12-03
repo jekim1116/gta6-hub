@@ -1,0 +1,222 @@
+{
+ "clip": [
+  42,
+  42
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 42,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   480,
+   490,
+   500,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "2:42 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     69
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     34,
+     323,
+     57,
+     343
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     571,
+     63,
+     636
+    ]
+   },
+   {
+    "text": "$627",
+    "box_2d": [
+     119,
+     922,
+     149,
+     961
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     303,
+     37
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     314,
+     341,
+     337,
+     414
+    ]
+   },
+   {
+    "text": "6ợ 10)",
+    "box_2d": [
+     471,
+     448,
+     525,
+     519
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     880,
+     366,
+     921,
+     459
+    ]
+   },
+   {
+    "text": "Peach Palm Dr",
+    "box_2d": [
+     946,
+     52,
+     969,
+     140
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     916,
+     828,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     851,
+     890,
+     874,
+     978
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     871,
+     923,
+     978
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway reaches Key Lento north coast",
+    "screen": [
+     290,
+     551
+    ],
+    "map": [
+     447.3,
+     675.5
+    ]
+   },
+   {
+    "name": "NE causeway leaves island",
+    "screen": [
+     410,
+     600
+    ],
+    "map": [
+     453,
+     680
+    ]
+   },
+   {
+    "name": "elongated islet east of Key Lento (centre)",
+    "screen": [
+     715,
+     670
+    ],
+    "map": [
+     458,
+     695.5
+    ]
+   },
+   {
+    "name": "highway over water north of island",
+    "screen": [
+     80,
+     505
+    ],
+    "map": [
+     443.1,
+     665.2
+    ]
+   }
+  ]
+ }
+}

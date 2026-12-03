@@ -1,0 +1,114 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   483,
+   512,
+   508
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     60,
+     931
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     185,
+     513,
+     209,
+     743
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     437,
+     540,
+     468,
+     832
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     651,
+     513,
+     885
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     485,
+     441,
+     517,
+     556
+    ]
+   },
+   {
+    "text": "•0.67 mi",
+    "box_2d": [
+     526,
+     441,
+     552,
+     559
+    ]
+   },
+   {
+    "text": "TO THIS",
+    "box_2d": [
+     612,
+     352,
+     647,
+     625
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

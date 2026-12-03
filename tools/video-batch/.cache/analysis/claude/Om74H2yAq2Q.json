@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["BF '77 Bandito"],"shows_map":true,"map_scene_s":8,
+  "area":"Buckskin Swamp","landmarks":["Buckskin Swamp","Emerald River","South Leonard County"],
+  "location_desc":"A group of racers drive the '77 Bandito around Buckskin Swamp in South Leonard County, near Emerald River; the job's search area is marked on the map just north of the Buckskin Swamp label.",
+  "map_position":"Buckskin Swamp, South Leonard County, near Emerald River (solver point 400,458)",
+  "how_to_get":"Part of the 'Steal Vehicles for Moses' job: search the area for the BF '77 Bandito that a group of guys race around Buckskin Swamp, steal it (the car drives around the area; you can shoot the driver), then deliver it to Moses to complete the job. Sell value shown as $3,350.",
+  "location_ko":"레이서 무리가 South Leonard County의 Buckskin Swamp 일대(Emerald River 인근)에서 '77 Bandito를 몰고 돌아다니며, 지도에는 Buckskin Swamp 표시 바로 북쪽에 탐색 구역이 표시됩니다.",
+  "how_to_get_ko":"'Steal Vehicles for Moses' 작업의 일부입니다. Buckskin Swamp에서 레이스하는 무리의 BF '77 Bandito를 구역 안에서 찾아 훔친 뒤(차량이 구역을 돌아다니며 운전자를 쏴도 됨) Moses에게 배달하면 작업이 완료됩니다. 판매 가치는 $3,350로 표시됩니다.",
+  "evidence":"00:02-00:11 pause map with STEAL VEHICLES FOR MOSES / BF BANDITO card: 'A group of guys hang out and race at Buckskin Swamp. Steal their BF Bandito', search circle 266 ft, labels South Leonard County, Emerald River, Buckskin Swamp; overlay 'THE CAR WILL DRIVE AROUND AT THE AREA. YOU CAN SHOOT THE DRIVER.'; 01:14 vehicle card BF '77 BANDITO; 01:24 'Take this vehicle to Moses'; 01:27-01:30 map 'Deliver the vehicle to Moses to complete the job', sell value $3,350.",
+  "confidence":0.85}}

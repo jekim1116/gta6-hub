@@ -1,0 +1,265 @@
+{
+ "clip": [
+  46,
+  46
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 46,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   505,
+   490,
+   525,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "5:50 am",
+    "box_2d": [
+     34,
+     17,
+     58,
+     69
+    ]
+   },
+   {
+    "text": "Y9",
+    "box_2d": [
+     529,
+     19,
+     567,
+     37
+    ]
+   },
+   {
+    "text": "Bapont",
+    "box_2d": [
+     697,
+     188,
+     724,
+     241
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     38,
+     325,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     33,
+     362,
+     67,
+     451
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$7,812",
+    "box_2d": [
+     119,
+     909,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "52,789",
+    "box_2d": [
+     149,
+     909,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "$120",
+    "box_2d": [
+     192,
+     922,
+     222,
+     963
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     386,
+     287,
+     414,
+     364
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     356,
+     675,
+     406,
+     897
+    ]
+   },
+   {
+    "text": "Capri",
+    "box_2d": [
+     586,
+     502,
+     625,
+     558
+    ]
+   },
+   {
+    "text": "West Vi",
+    "box_2d": [
+     647,
+     914,
+     686,
+     998
+    ]
+   },
+   {
+    "text": "U",
+    "box_2d": [
+     739,
+     621,
+     789,
+     640
+    ]
+   },
+   {
+    "text": "Nehrling River",
+    "box_2d": [
+     801,
+     718,
+     824,
+     793
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     828,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     851,
+     892,
+     878,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     871,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "North MaxiT Oia",
+    "box_2d": [
+     943,
+     838,
+     981,
+     998
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Capri west promontory tip (lower marina finger)",
+    "screen": [
+     546,
+     416
+    ],
+    "map": [
+     278.5,
+     501.5
+    ]
+   },
+   {
+    "name": "oval running track centre",
+    "screen": [
+     759,
+     633
+    ],
+    "map": [
+     311.5,
+     521.7
+    ]
+   },
+   {
+    "name": "river east of Capri bend",
+    "screen": [
+     660,
+     886
+    ],
+    "map": [
+     350,
+     512
+    ]
+   }
+  ]
+ }
+}

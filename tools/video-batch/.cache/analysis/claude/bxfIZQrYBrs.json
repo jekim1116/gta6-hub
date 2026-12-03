@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Easter Egg","Dexter Morgan's apartment","Paul Walker's Eclipse","GTA 5 Michael's Boat","Jet Ski Rescue Dog"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["tall lattice tower with a giant bird's nest at the top","Vespucci Island (said for #4)","garage with green tuned sports car","beached boat on a sandy shore"],
+  "location_desc":"The #1 easter egg is a collectible 'EASTER EGG' found in a giant bird's nest at the top of a tall lattice tower overlooking the city skyline and a river; the video gives no map location.",
+  "map_position":"",
+  "how_to_get":"Climb the ladder of the tall tower to the nest at the top and pick up the Easter Egg.",
+  "location_ko":"1위 이스터에그는 도시 스카이라인과 강이 내려다보이는 높은 철골 타워 꼭대기의 거대한 새 둥지 안에 있는 'EASTER EGG' 수집품이며, 영상에 지도 위치는 나오지 않습니다.",
+  "how_to_get_ko":"높은 타워의 사다리를 타고 꼭대기 둥지까지 올라가 Easter Egg를 줍습니다.",
+  "evidence":"Vertical 62s countdown short, no captions/voice text beyond burned-in word captions. 0:03-0:14 '#5 Dexter Morgan' (motel apartment, 'KNIFE' pickup prompt 0:08, boat at night 'also bodies' 0:11, 'seafloor' 0:12). 0:15-0:23 '#4 Paul Walker's Eclipse' (green tuned car at night; 'to Vespucci Island and' 0:18-0:19; garage with the car 0:22). 0:24-0:31 '#3 GTA 5 Michaels Boat' (boat towed on a trailer in a tunnel, then a beached sailboat behind 'Jason's' house 0:28-0:30). 0:32-0:43 '#2 Jet Ski Rescue Dog' (dog on a Jetshark jet ski in the ocean, 'Rescue'; dog joins at a beach). 0:44-0:51 '#1 A literal Easter Egg' ('Climbing - tower' 0:44-0:45, in-game 'EASTER EGG' pickup prompt in a giant nest atop the tower 0:46-0:48, holding the egg 0:49-0:51). No pause map anywhere in the video.",
+  "confidence":0.55}}

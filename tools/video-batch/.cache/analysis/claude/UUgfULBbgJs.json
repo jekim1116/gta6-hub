@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Convict Kalinga .50 Pistol","Shovel","Emancipator"],
+ "shows_map":true,
+ "map_scene_s":3,
+ "area":"Leonida State Prison (between Gellhorn and Emerald River)",
+ "landmarks":["Leonida State Prison","Emerald River","Gellhorn","Buckskin Swamp","South Kelly County","Ambrosia","Anthony's 24Hr Callout"],
+ "location_desc":"An escape tunnel at the Leonida State Prison, shown on the map on a patch of land west of the main north-south highway, west of Emerald River and east of Gellhorn, holds a failed prison escape with a Convict Kalinga .50 Pistol and a business card whose code opens a garage near Ambrosia containing an Emancipator.",
+ "map_position":"West of the north-south highway between Gellhorn (west) and Emerald River (east), north of South Kelly County and west of Buckskin Swamp; the second map (0:47) shows the garage just west of Ambrosia.",
+ "how_to_get":"Break into Leonida State Prison and find the tunnel next to it; in the tunnel find the rubble, the convict's Kalinga .50 Pistol and a Shovel, and a business card (Anthony's 24Hr Callout) with a code written on the back; use that code to open a garage (shown on the map near Ambrosia) containing an Emancipator with NOS and the licence plate 'SEE YA'.",
+ "location_ko":"Leonida State Prison의 탈옥 터널로, 지도상 남북 간선 고속도로 서쪽, Emerald River 서쪽·Gellhorn 동쪽의 땅에 있으며, 실패한 탈옥 흔적과 함께 Convict Kalinga .50 Pistol, 그리고 Ambrosia 근처 차고를 여는 코드가 적힌 명함이 있습니다. 차고 안에는 Emancipator가 있습니다.",
+ "how_to_get_ko":"Leonida State Prison에 들어가 바로 옆의 터널을 찾습니다. 터널 안 잔해 근처에서 죄수가 남긴 Kalinga .50 Pistol과 Shovel, 뒷면에 코드가 적힌 명함(Anthony's 24Hr Callout)을 얻습니다. 그 코드로 지도상 Ambrosia 근처의 차고를 열면 NOS가 장착되고 번호판이 'SEE YA'인 Emancipator가 있습니다.",
+ "evidence":"No captions; on-screen narration text. 0:02-0:05 pause map: cursor reticle on land west of the highway, labels Emerald River, Gellhorn (cut), Buckskin (cut), South Kelly County, caption 'THIS LOCATION', then zoomed with 'Leonida State Prison' label at 0:05. 0:09-0:12 'Leonida State Prison' sign, 'right next... in a tunnel'. 0:16-0:17 pickup 'CONVICT KALINGA .50 PISTOL'. 0:27-0:29 business card 'Anthony's 24Hr Callout ... we specialize in American & foreign cars and trucks' with a code written on the back. 0:30-0:35 in-game dialogue about the escape ('We got no time! The guards are gonna find...'). 0:39 'SHOVEL' prompt. 0:47 second pause map: cursor just west of Ambrosia (garage). 0:52-0:60 code from card opens the garage; inside an Emancipator with NOS. 0:61-0:66 plate reads 'SEE YA', the boss's message to the prison.",
+ "confidence":0.75}}

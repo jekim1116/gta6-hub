@@ -1,0 +1,96 @@
+{
+ "clip": [
+  13,
+  13
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 13,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   448,
+   512,
+   472
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     36,
+     57,
+     883
+    ]
+   },
+   {
+    "text": "TO",
+    "box_2d": [
+     741,
+     444,
+     772,
+     554
+    ]
+   },
+   {
+    "text": "Little Hardin Island",
+    "box_2d": [
+     791,
+     72,
+     810,
+     460
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "NW tip of beach hook at island north end",
+    "screen": [
+     485,
+     338
+    ],
+    "map": [
+     531.5,
+     309.3
+    ]
+   },
+   {
+    "name": "east point of island beach bulge",
+    "screen": [
+     634,
+     549
+    ],
+    "map": [
+     538,
+     317.1
+    ]
+   },
+   {
+    "name": "east corner of small sand islet W of hook",
+    "screen": [
+     542,
+     335
+    ],
+    "map": [
+     531.2,
+     312.7
+    ]
+   },
+   {
+    "name": "west tip of small sand islet",
+    "screen": [
+     561,
+     253
+    ],
+    "map": [
+     528.65,
+     313.9
+    ]
+   }
+  ]
+ }
+}

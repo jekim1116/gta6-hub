@@ -1,0 +1,89 @@
+{
+ "clip": [
+  17,
+  17
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 17,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   640,
+   457,
+   665,
+   482
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "Gullet Marsh",
+    "box_2d": [
+     497,
+     619,
+     509,
+     764
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "thin N-S sand island, north tip",
+    "screen": [
+     834,
+     397
+    ],
+    "map": [
+     383.4,
+     659.4
+    ]
+   },
+   {
+    "name": "southern beach, NE tip where sand meets land",
+    "screen": [
+     939,
+     665
+    ],
+    "map": [
+     396,
+     668.3
+    ]
+   },
+   {
+    "name": "Wetman Bay south sand island, east tip",
+    "screen": [
+     820,
+     298
+    ],
+    "map": [
+     378.6,
+     657.4
+    ]
+   },
+   {
+    "name": "Wetman Bay south sand island, west tip",
+    "screen": [
+     824,
+     97
+    ],
+    "map": [
+     369.2,
+     658.3
+    ]
+   },
+   {
+    "name": "sand island with icon, NE arm tip",
+    "screen": [
+     733,
+     229
+    ],
+    "map": [
+     375.5,
+     650.7
+    ]
+   }
+  ]
+ }
+}

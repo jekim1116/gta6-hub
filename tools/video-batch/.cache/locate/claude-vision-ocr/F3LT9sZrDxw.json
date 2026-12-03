@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "Map frames (4-5s, 14s) zoomed into a single compound; no map labels and too little coastline to match terrain (only panel header says Watson Bay)"
+ }
+}

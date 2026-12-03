@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["The Alien Mystery","The Toilet Conspiracy","The Giant Strawberries","The Mind Maze","Shooting Competition","Brainwashing Experiment","Hell Hole House (Satan boss fight)"],
+ "shows_map":true,
+ "map_scene_s":19,
+ "area":"Port Gellhorn",
+ "landmarks":["Port Gellhorn","Draper Bay","Wild Hog Point","Frogswater","Emerald Springs","abandoned car with hazard lights","forest trail"],
+ "location_desc":"In the woods on the eastern side of Port Gellhorn, where an abandoned car with flashing hazard lights sits at the start of a forest trail, visited around 2 AM.",
+ "map_position":"Northern Leonida, in the forest just east of Port Gellhorn town, between Port Gellhorn and Frogswater.",
+ "how_to_get":"Go to eastern Port Gellhorn around 2 AM, find the abandoned car with flashing hazard lights, follow the forest trail into the woods, find the UFO abducting a woman, help her, solve the puzzles and rescue the alien creature; rewards shown as max health, stamina and focus increases.",
+ "location_ko":"Port Gellhorn 동쪽 숲속으로, 비상등을 깜빡이는 버려진 차가 숲길 입구에 서 있는 곳이며 새벽 2시쯤 방문합니다.",
+ "how_to_get_ko":"새벽 2시쯤 Port Gellhorn 동쪽으로 가서 비상등이 깜빡이는 버려진 차를 찾고, 숲길을 따라 숲으로 들어가 여성을 납치하는 UFO를 찾아 그녀를 도운 뒤 퍼즐을 풀고 외계 생명체를 구출합니다. 보상으로 최대 체력·스태미나·집중력 증가가 표시됩니다.",
+ "evidence":"00:16-00:46 on-screen text 'SECRET 01/07 THE ALIEN MYSTERY', 'E. PORT GELLHORN // 2 AM', '02:00 AM // HAZARD LIGHTS', 'Find the abandoned car', 'Follow the forest trail', 'UFO abducting woman', 'Solve puzzles & rescue alien', 'Max health/stamina/focus increased'; 00:19 pause map with cursor reticle in woods east of Port Gellhorn label (Draper Bay, Wild Hog Point, Frogswater, Emerald Springs also visible). Other secrets: 00:47 Toilet Conspiracy (public bathroom QR code), 01:06 Giant Strawberries (Kyle's crop-dusting missions outside the Starlet Motel), 01:28 Mind Maze (orange shipping container near a lake), 01:48 Shooting Competition (pumpkin challenge east of Port Gellhorn), 02:00 Brainwashing Experiment (secret bunker near Big Pine), 02:17 Hell Hole House at night (Satan boss). Video is a heavily edited overlay/graphics compilation with no voice captions; claims unverified.",
+ "confidence":0.5}}

@@ -1,0 +1,78 @@
+{
+ "clip": [
+  19,
+  19
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 19,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   267,
+   490,
+   282,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     194,
+     131,
+     200,
+     198
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     222,
+     247,
+     233,
+     393
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     302,
+     89,
+     309,
+     176
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     200,
+     674,
+     207,
+     743
+    ]
+   },
+   {
+    "text": "Emerald Springs",
+    "box_2d": [
+     371,
+     802,
+     379,
+     896
+    ]
+   },
+   {
+    "text": "Gellhorn",
+    "box_2d": [
+     420,
+     411,
+     427,
+     469
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

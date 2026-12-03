@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,
+"category":"secret",
+"items":["Influencer NPC on radio tower"],
+"shows_map":false,
+"map_scene_s":null,
+"area":"Vice-Dale County",
+"landmarks":["red radio/antenna tower"],
+"location_desc":"An influencer NPC waits at the top of a tall red radio tower above farmland in Vice-Dale County; the player climbs the tower and parachutes off it.",
+"map_position":"",
+"how_to_get":"Climb to the top of the tall red radio tower; an NPC 'influencer' is already up there and talks to the player ('I knew this spot was gonna be played out... you're just gonna have to wait'). Pushing/killing her drops $13 to pick up; the player then parachutes down.",
+"location_ko":"Vice-Dale County 농지 위에 솟은 높은 빨간 라디오 송신탑 꼭대기에 인플루언서 NPC가 기다리고 있으며, 플레이어는 탑을 올라가 낙하산으로 뛰어내린다.",
+"how_to_get_ko":"높은 빨간 라디오 송신탑 꼭대기까지 올라가면 이미 올라와 있는 '인플루언서' NPC가 말을 건다('이 장소가 뻔해질 줄 알았어... 기다려야 할 거야'). 그녀를 밀거나 처치하면 13달러를 떨어뜨리며, 이후 낙하산으로 내려온다.",
+"evidence":"0:00-0:10 captions/subtitles: 'Is that a person? ... there's a fool up there', NPC line 'Ugh, I knew this spot was gonna be played out. Hey, I got here first, you're just gonna have to wait.'; 0:03 key frame shows tower platform with 'PARACHUTE' prompt over farmland; 0:12 'What are you doing? Influencer?'; 0:24 key frame shows woman at the top of a red lattice antenna tower; 0:47-0:49 'PICK UP' prompt and '13 bucks' on the tower platform; 0:57 parachuting over farmland, game HUD area label behind the streamer cam reads '...e-Dale County' (Vice-Dale County, partially cut by frame edge). No pause map shown.",
+"confidence":0.6}}

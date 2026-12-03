@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"weapon",
+  "items":["Legendary Sniper Rifle","Legendary Shotgun","Safe cash","Stash bags","Sunglasses"],
+  "shows_map":true,
+  "map_scene_s":3,
+  "area":"Hamlet",
+  "landmarks":["Hamlet","Gambit Bay","South Vice-Dale"],
+  "location_desc":"A building in the mangrove wetlands south of Hamlet, north of Gambit Bay, where a tiger is eating someone; the safe and table cash are in the back room and a legendary sniper rifle is in a gun case in the room to its right.",
+  "map_position":"South-east Leonida swamp coast, in the mangroves between the Hamlet built-up area and Gambit Bay (waypoint 1.29 mi away on the pause map).",
+  "how_to_get":"Go to the waypoint, walk around the room, open the safe at the back and take the money from the safe and tables, then enter the room to the right to pick up the legendary sniper rifle from the gun case.",
+  "location_ko":"Hamlet 남쪽 맹그로브 습지, Gambit Bay 북쪽에 있는 건물로, 호랑이가 사람을 먹고 있는 곳입니다. 뒷방에 금고와 테이블 위 현금이 있고, 그 오른쪽 방의 총기 케이스에 전설 등급 저격소총이 있습니다.",
+  "how_to_get_ko":"웨이포인트로 가서 방을 둘러보고 뒤쪽 금고를 열어 금고와 테이블 위의 돈을 챙긴 뒤, 오른쪽 방에 들어가 총기 케이스에서 전설 등급 저격소총을 줍습니다.",
+  "evidence":"00:03-00:05 pause map with waypoint (1.29 mi) between Hamlet and Gambit Bay labels; narration 00:05-00:17 tiger eating somebody, safe in back room, legendary sniper rifle in the room to the right; 00:15 key frame shows rifle in open gun case ('IN THIS ROOM'). Other spots: 00:18 map 'in Hamlet' (0.44 mi) with legendary shotgun, yellow car outside, two guys with a hostage and a yellow box (sunglasses, 00:31); 00:35 map 'by South Vice Dale County' (0.60 mi, T.H. Power Station label) with teddy bear vans, stash bags, safe and a garage.",
+  "confidence":0.7}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6": true,
+  "category": "weapon",
+  "items": ["Dirty Drifter Shotgun", "Soldier's Combat Knife", "Zodiac Nipper .38 Pistol"],
+  "shows_map": true,
+  "map_scene_s": 5,
+  "area": "Bonanza, Lummox County",
+  "landmarks": ["Bonanza", "Lummox County", "Moreau", "Okchiloha Bay", "Saint Attaway Islands", "Bobcat Keys", "Mariana County", "Tola Bay", "Ocean Beach"],
+  "location_desc": "The Dirty Drifter double-barrel shotgun is in the trunk of a blue car overgrown by nature just at Bonanza, near the very top of the map in Lummox County.",
+  "map_position": "Far north of Leonida, at the Bonanza label in Lummox County, between Okchiloha Bay and the Saint Attaway Islands, just north of Moreau.",
+  "how_to_get": "Open the trunk of the overgrown blue car to find the Dirty Drifter shotgun.",
+  "location_ko": "Dirty Drifter 더블배럴 샷건은 Lummox County 지도 최북단 Bonanza에 있는, 자연에 뒤덮인 파란색 자동차의 트렁크 안에 있습니다.",
+  "how_to_get_ko": "자연에 뒤덮인 파란색 자동차의 트렁크를 열면 Dirty Drifter 샷건을 얻을 수 있습니다.",
+  "evidence": "0:05-0:09 pause map with waypoint at the Bonanza label (Lummox County, Moreau, Okchiloha Bay visible), narration 'making our way to the very top of the map, just here in Bonanza, you can find this blue car here'; 0:12-0:18 'if you look in the trunk you'll end up finding the Dirty Drifter', pickup 'Dirty Drifter Shotgun' (double barrel). Other items: 0:19-0:36 tank sticking out of the sand on the Bobcat Keys beaches, Mariana County (map at 0:24-0:26 shows Bobcat Key / Tola Bay); climb on top, open the hatch for the Soldier's Combat Knife. 0:37-1:02 hidden drug room over at Ocean Beach (county label cut off on the map at 0:41): kill a couple of guys, safe with cash, cash on desk, ecstasy on counter worth $300 each; back room has the Zodiac Nipper .38 legendary pistol; Girardi ES9 and Klose K17 pistol pickups also shown (0:57, 1:00).",
+  "confidence": 0.8}}

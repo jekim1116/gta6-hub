@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Russo's 1922 Pistol","Cold War 556 Assault Rifle","Free Tank"],
+ "shows_map":true,
+ "map_scene_s":40,
+ "area":"Little Hardin Island, Leonard County",
+ "landmarks":["Little Hardin Island","Richard Barebone State Park","Waning Sands","Leith River","Millport Basin","Leonard County","Tola Bay","Downtown Vice City monument"],
+ "location_desc":"Russo's 1922 Pistol is in a bunker on a small islet at the southwest tip of Little Hardin Island in Leonard County, just north of the Waning Sands coast; a second bunker near Tola Bay holds the tank and the Cold War 556 Assault Rifle.",
+ "map_position":"Leonard County on the upper part of the map, a small islet at the southern tip of Little Hardin Island opposite Richard Barebone State Park, north of Waning Sands; second bunker near Tola Bay toward the bottom-left of the county",
+ "how_to_get":"Visit a monument in Downtown Vice City and talk to a person there, then visit a nearby apartment and interact with things there to learn about President Russo's assassination; on the island bunker type code 010317 at the door, turn on the power, then open the other door with code 2975 to get Russo's 1922 Pistol. Near Tola Bay follow a path to a hatch on a tree, enter code 085355, turn on the power, play the recording on the device and press the button in the far room to get the tank and the Cold War 556 Assault Rifle.",
+ "location_ko":"Russo's 1922 Pistol은 Leonard County의 Little Hardin Island 남서쪽 끝 작은 섬에 있는 벙커에 있으며, Waning Sands 해안 바로 북쪽입니다. Tola Bay 근처의 두 번째 벙커에는 탱크와 Cold War 556 Assault Rifle이 있습니다.",
+ "how_to_get_ko":"Downtown Vice City의 기념비에 가서 그곳 인물과 대화한 뒤, 근처 아파트에서 물건들과 상호작용해 Russo 대통령 암살 정보를 얻습니다. 섬 벙커 문에 코드 010317을 입력하고 전원을 켠 뒤, 다른 문을 코드 2975로 열면 Russo's 1922 Pistol을 얻습니다. Tola Bay 근처에서는 길을 따라가 나무에 있는 해치에 코드 085355를 입력하고, 전원을 켠 뒤 장치의 녹음을 재생하고 가장 안쪽 방의 버튼을 누르면 탱크와 Cold War 556 Assault Rifle을 얻습니다.",
+ "evidence":"00:04-00:06 text 'free tank, Cold War 556 AR and the President's 1922 pistol'; 00:20-00:29 map Downtown Vice City monument and nearby apartment; 00:35 newspaper 'President Russo killed'; 00:37-00:40 map Leonard County, cursor on islet at Little Hardin Island tip ('island right here'); 00:45 code 010317; 00:55 code 2975; 00:57 pickup 'Russo's 1922 Pistol'; 01:02-01:05 map Tola Bay 'another bunker here'; 01:13 code 085355; 01:25 pickup 'Cold War 556 Assault Rifle'. No captions; narration only from burned-in subtitles.",
+ "confidence":0.75}}

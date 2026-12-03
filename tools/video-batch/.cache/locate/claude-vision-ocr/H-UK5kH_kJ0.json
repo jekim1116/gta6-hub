@@ -1,0 +1,87 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   470,
+   512,
+   525
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     74,
+     56,
+     925
+    ]
+   },
+   {
+    "text": "WATSON BAY",
+    "box_2d": [
+     387,
+     744,
+     411,
+     993
+    ]
+   },
+   {
+    "text": "Q Gang tempor",
+    "box_2d": [
+     436,
+     652,
+     464,
+     989
+    ]
+   },
+   {
+    "text": "La Polilla Negra",
+    "box_2d": [
+     484,
+     653,
+     507,
+     971
+    ]
+   },
+   {
+    "text": "house in Watson",
+    "box_2d": [
+     520,
+     653,
+     538,
+     981
+    ]
+   },
+   {
+    "text": "and store valuabl",
+    "box_2d": [
+     556,
+     653,
+     574,
+     994
+    ]
+   },
+   {
+    "text": "KEY VALUABLES",
+    "box_2d": [
+     599,
+     653,
+     617,
+     877
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

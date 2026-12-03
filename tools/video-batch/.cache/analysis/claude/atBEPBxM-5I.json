@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Serial Killer Karen"],
+ "shows_map":true,
+ "map_scene_s":6,
+ "area":"Lake Bonner (homeowners association neighbourhood) near Waning Sands / Leith River",
+ "landmarks":["Lake Bonner Homeowners Association","Leith River","Waning Sands","oval street around a pond","port/industrial strip","causeway and highway interchange"],
+ "location_desc":"A house in an oval residential street around a small pond, west of the Leith River and a port strip, just north of a highway interchange and causeway; inside are a bloody garage with a body by a lawnmower, threatening graffiti and a wall of Lake Bonner Homeowners Association violation notices.",
+ "map_position":"East coast, south of Waning Sands: on the mainland west of the Leith River lagoon and its barrier-beach island, north of the causeway to the island with the golf course.",
+ "how_to_get":"",
+ "location_ko":"Leith River와 항만 지대 서쪽, 고속도로 인터체인지·둑길 바로 북쪽에 있는 작은 연못을 둘러싼 타원형 주택가의 한 집. 안에는 잔디깎이 옆 시신이 있는 피투성이 차고, 위협적인 낙서, Lake Bonner Homeowners Association 위반 통지서로 덮인 벽이 있습니다.",
+ "how_to_get_ko":"",
+ "evidence":"No captions. 0:00-0:04 title 'NEW GTA 6 SERIAL KILLER!' (file title 'Serial Killer Karen Easter Egg'); 0:04 and 0:36 bloody garage with a body and lawnmower, 'EXAMINE' prompt; 0:06 pause map with cursor on an oval street around a pond, 'Leith River' label and cut-off 'Waning Sands' label; 0:22 'WHITE WASH' painted on a wall; 0:27 note about HOA approved wall colour; 0:39 and 0:57 zoomed map with the cursor on the same oval; 0:45 'FILTHY FORNICATORS' written in red; 0:48 pool flamingo 'MY POOR EYES'; 0:53 'NOISE POLLUTION' sign; 1:05-1:09 'FINAL NOTICE' / 'NOTICE OF VIOLATION(S)' letters from 'Lake Bonner Homeowners Association'. How to trigger it is not explained.",
+ "confidence":0.75}}

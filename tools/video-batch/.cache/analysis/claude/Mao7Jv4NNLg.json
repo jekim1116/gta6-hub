@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Vom Feuer La Polilla Negra VF-G1"],
+ "shows_map":true,"map_scene_s":9,
+ "area":"Mariana County (Watson Bay)",
+ "landmarks":["Watson Bay safe house","Mariana County","Grassrivers"],
+ "location_desc":"A gold suppressed assault rifle lies inside the enemy compound at the Watson Bay safe house, the hostile marker just north of the coastal town in Mariana County, west of the Grassrivers wetlands.",
+ "map_position":"West coast of southern Leonida: Mariana County, at the hostile (mask) icon on the inlet just north-east of the coastal town, north of the Mariana County label and north-west of Grassrivers.",
+ "how_to_get":"Go to the Watson Bay safe house (unlocked or not), enter the compound and reach the gold gun; you do not need to kill all enemies. Once picked up you keep it even if you die without escaping.",
+ "location_ko":"황금색 소음기 돌격소총은 Mariana County 해안 마을 바로 북쪽, 적 표시가 있는 Watson Bay safe house 적 거점 안에 있으며, Grassrivers 습지 서쪽입니다.",
+ "how_to_get_ko":"Watson Bay safe house로 가서(해금 여부 무관) 거점 안으로 들어가 황금 총까지 가면 됩니다. 적을 전부 처치할 필요는 없고, 총을 주운 뒤에는 탈출하지 못하고 죽어도 총이 유지됩니다.",
+ "evidence":"00:00-00:03 title 'FREE GOLD SUPPRESSED AR' / 'La Polilla Negra VF-G1'; 00:09-00:12 pause map with MARIANA COUNTY and GRASSRIVERS labels, cursor reticle on a yellow hostile (mask) icon north of the town while narration says 'Watson Bay safe house'; 00:13-00:20 'once you come to the compound... get to the gold gun here'; 00:23-00:24 pickup 'LA POLILLA NEGRA VF-G1 ASSAULT RIFLE'; 00:28-00:33 narration 'Vom Feuer La Polilla Negra VF-G1, a gold suppressed AR'. Narration also says starting from 'Cayo Perico' (as captioned).",
+ "confidence":0.75}}

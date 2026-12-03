@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Kingfishers W-22 Small Game Rifle","La Polilla Negra KZ-59 Assault Rifle","GLR40 Launcher"],
+"shows_map":true,"map_scene_s":19,
+"area":"",
+"landmarks":["Kingfishers Lair","Gullet (OCR, uncertain)","Cottonmouth (OCR, uncertain)"],
+"location_desc":"A Kingfishers gang robbery-op hideout on a small offshore island (marked on the map as a spot where Kingfishers move drugs), where the rifle is in an open gun case inside a house.",
+"map_position":"Small sandy island in open water south of a larger green landmass with a beach arc; exact position on the Leonida map not determined (no place-name anchors).",
+"how_to_get":"Go to the Kingfishers robbery-op location marked on the map and loot the gun case inside the hideout.",
+"location_ko":"Kingfishers 갱이 마약을 운반하는 곳으로 지도에 표시된 작은 앞바다 섬의 Kingfishers 강도 작전(Robbery Op) 은신처로, 집 안의 열린 총기 케이스에 라이플이 있습니다.",
+"how_to_get_ko":"지도에 표시된 Kingfishers 강도 작전 위치로 가서 은신처 안의 총기 케이스를 루팅하세요.",
+"evidence":"46s short by /JORRAPTOR, no captions. 00:00 pickup prompt 'La Polilla Negra KZ-59 Assault Rifle' (intro); 00:02/00:15 'Kingfishers Lair' prompt; 00:14 rifle in open gun case with Kingfishers prompt; 00:18-00:21 map zoom on small island with reticle, OCR 'Gullet'/'Cottonmouth', Robbery Op card 'Kingfishers ... drugs on this r...'; 00:27 prompt 'Kingfishers W-22 Small Game Rifle'. Second item: 00:30 La Polilla Negra, 00:35-00:37 Spanish dialogue, 00:41 'GLR40 Launcher' find/loot, 00:44 pause map with La Polilla Negra butterfly Robbery Op marker 217 ft away ('You were confronted by ... criminals here'). Locate solves at 00:19 and 00:44 both poor (no anchors).",
+"confidence":0.45}}

@@ -108,3 +108,37 @@ test.describe('FR-04 장소 상세 / FR-05 장소 링크',()=>{
     await expect(page.locator('#detail h2')).toHaveText(r.name);
   });
 });
+
+test('첫 화면은 큰 길만 불러오고, 골목길(streets.json)은 로딩 화면이 닫힌 뒤에 불러온다',async({page})=>{
+  // MapLibre fetches GeoJSON from its worker, so the requests are timed here, not with the page's resource timing.
+  const first={};
+  page.on('request',r=>{const m=r.url().match(/\/data\/(\w+)\.json(?:\?|$)/);if(m&&!(m[1] in first))first[m[1]]=Date.now()});
+  await page.addInitScript(()=>{new MutationObserver(()=>{const l=document.getElementById('loading');if(l?.hidden&&!window.__hiddenAt)window.__hiddenAt=Date.now()}).observe(document,{subtree:true,attributes:true,attributeFilter:['hidden']})});
+  await ready(page);
+  await expect.poll(()=>first.streets).toBeTruthy();
+  const hiddenAt=await page.evaluate(()=>window.__hiddenAt);
+  expect(first.streets).toBeGreaterThanOrEqual(hiddenAt);
+  for(const f of ['land','surface','roads','rails'])expect(first[f]).toBeLessThan(hiddenAt);
+});
+
+test('지도 도형 주소에는 빌드 때 정한 버전(?v=)이 붙는다: 오래 캐시해도 지도를 다시 만들면 바로 바뀐다',async({page})=>{
+  const urls=[];
+  page.on('request',r=>{if(/\/data\/(land|surface|roads|streets|rails)\.json/.test(r.url()))urls.push(r.url())});
+  await ready(page);
+  const v=await page.evaluate(()=>document.documentElement.dataset.mapV);
+  expect(v).toMatch(/^[0-9a-f]{10}$/);
+  await expect.poll(()=>urls.some(u=>u.includes('/streets.json'))).toBe(true);
+  expect(urls.length).toBeGreaterThan(4);
+  for(const u of urls)expect(u).toContain(`.json?v=${v}`);
+});
+
+test('지도는 회전하지 않으므로 북쪽 정렬 버튼이 없고, Shift+방향키로도 돌아가지 않는다',async({page})=>{
+  await ready(page);
+  await expect(page.locator('#northBtn')).toHaveCount(0);
+  await expect(page.locator('.map-actions button')).toHaveCount(3);
+  const before=await page.screenshot({clip:{x:700,y:200,width:400,height:400}});
+  await page.locator('#map canvas').first().focus();
+  for(let i=0;i<4;i++)await page.keyboard.press('Shift+ArrowRight');
+  await page.waitForTimeout(800);
+  expect((await page.screenshot({clip:{x:700,y:200,width:400,height:400}})).equals(before)).toBe(true);
+});

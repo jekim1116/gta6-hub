@@ -1,0 +1,87 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   488,
+   510,
+   508
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     160,
+     189,
+     176,
+     809
+    ]
+   },
+   {
+    "text": "ON",
+    "box_2d": [
+     693,
+     606,
+     729,
+     713
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "N-S road meets upper E-W road (junction east of town)",
+    "screen": [
+     611,
+     561
+    ],
+    "map": [
+     371.4,
+     610.1
+    ]
+   },
+   {
+    "name": "N-S road meets lower E-W road (south junction)",
+    "screen": [
+     832,
+     568
+    ],
+    "map": [
+     371.7,
+     618.1
+    ]
+   },
+   {
+    "name": "NW tip of green land north of road (cursor peninsula)",
+    "screen": [
+     452,
+     417
+    ],
+    "map": [
+     370.1,
+     604.7
+    ]
+   },
+   {
+    "name": "upper E-W road east end at channel west bank",
+    "screen": [
+     612,
+     799
+    ],
+    "map": [
+     376.9,
+     610.1
+    ]
+   }
+  ]
+ }
+}

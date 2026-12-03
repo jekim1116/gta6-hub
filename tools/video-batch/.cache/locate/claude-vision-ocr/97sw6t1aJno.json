@@ -1,0 +1,87 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   472,
+   512,
+   508
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     132,
+     67,
+     143,
+     85
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     129,
+     160,
+     146,
+     839
+    ]
+   },
+   {
+    "text": "11",
+    "box_2d": [
+     150,
+     361,
+     167,
+     377
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     132,
+     912,
+     143,
+     936
+    ]
+   },
+   {
+    "text": "800ftTro llGOfflg]ffd (130fj",
+    "box_2d": [
+     236,
+     442,
+     262,
+     989
+    ]
+   },
+   {
+    "text": "IF",
+    "box_2d": [
+     537,
+     464,
+     567,
+     543
+    ]
+   },
+   {
+    "text": "(A4 •",
+    "box_2d": [
+     794,
+     244,
+     829,
+     485
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

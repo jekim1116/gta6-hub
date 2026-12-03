@@ -1,0 +1,161 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   476,
+   484,
+   508,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIAS MAP BRIEF",
+    "box_2d": [
+     151,
+     161,
+     175,
+     632
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     153,
+     682,
+     175,
+     835
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     153,
+     889,
+     172,
+     931
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     319,
+     115,
+     339,
+     375
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     489,
+     609,
+     514,
+     839
+    ]
+   },
+   {
+    "text": "1.30 mi",
+    "box_2d": [
+     536,
+     406,
+     576,
+     594
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     640,
+     253,
+     659,
+     513
+    ]
+   },
+   {
+    "text": "FIND",
+    "box_2d": [
+     653,
+     333,
+     692,
+     510
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     853,
+     395,
+     871,
+     563
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island road meets Waxman causeway",
+    "screen": [
+     355,
+     315
+    ],
+    "map": [
+     534.6,
+     512.2
+    ]
+   },
+   {
+    "name": "SE corner of strip south of causeway",
+    "screen": [
+     428,
+     595
+    ],
+    "map": [
+     544.6,
+     516.1
+    ]
+   },
+   {
+    "name": "S tip of east islet by causeway ramp",
+    "screen": [
+     431,
+     694
+    ],
+    "map": [
+     547.35,
+     516.4
+    ]
+   },
+   {
+    "name": "bay inner corner W of port north peninsula",
+    "screen": [
+     588,
+     430
+    ],
+    "map": [
+     537.3,
+     527.1
+    ]
+   },
+   {
+    "name": "causeway leaves port south shore",
+    "screen": [
+     808,
+     414
+    ],
+    "map": [
+     538.7,
+     541.3
+    ]
+   }
+  ]
+ }
+}

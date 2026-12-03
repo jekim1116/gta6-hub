@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Buckingham Volatus"],
+  "shows_map":true,
+  "map_scene_s":123,
+  "area":"Tequesta, Vice-Dale County",
+  "landmarks":["Tequesta","Tequesta Retreat","Port Vice City","Catalan Blvd","SE 3rd St","SE 2nd Ave","SW 3rd St","Bayside Dr","Harbor Sound Dr","Catalan Bay","VCIA"],
+  "location_desc":"Helicopters are found and stolen around the Tequesta district of Vice-Dale County, with the pause map centred just east of the Tequesta label toward Tequesta Retreat and Port Vice City.",
+  "map_position":"South-east coast of Leonida, Vice City area: Tequesta district in Vice-Dale County, near Port Vice City and Tequesta Retreat.",
+  "how_to_get":"Steal a parked helicopter and fly it away; stealing it reports a crime, and flying at a lower altitude reduces the chance of being spotted by law enforcement.",
+  "location_ko":"헬리콥터는 Vice-Dale County의 Tequesta 지구 주변에서 찾아 훔칠 수 있으며, 일시정지 지도는 Tequesta 표시 바로 동쪽, Tequesta Retreat와 Port Vice City 방향을 가리킵니다.",
+  "how_to_get_ko":"주차된 헬리콥터를 훔쳐 몰고 가면 범죄 신고가 되며, 낮은 고도로 비행하면 경찰에게 발각될 확률이 줄어듭니다.",
+  "evidence":"Title card 0:08 'GTA 6 Helicopter Locations and How to Steal Them'; pause map 0:16-0:49 shows Vice-Dale/Mariana County, Catalan Bay, VCIA, Tequesta (0:46); vehicle name 'Buckingham Volatus' 1:22-1:25; 'Crime reported' 1:46-1:48 and tip 'Flying at a lower altitude can reduce your chance of being spotted by law enforcement' 1:49-1:55; second map 2:03 with Port Vice City, Tequesta, Tequesta Retreat, cursor solved (good, rms 2.5). No captions; multiple locations implied but only one solved.",
+  "confidence":0.55}}

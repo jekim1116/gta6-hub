@@ -1,0 +1,42 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   488,
+   492,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Salton",
+    "box_2d": [
+     684,
+     362,
+     701,
+     468
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     212,
+     850,
+     228,
+     1000
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

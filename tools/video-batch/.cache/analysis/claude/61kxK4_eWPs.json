@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Annis Hellion","'95 Hellion"],"shows_map":true,"map_scene_s":5,
+ "area":"Port Gellhorn, Kelly County","landmarks":["Port Gellhorn","Borrachero Sound","Draper Bay","Kelly County"],
+ "location_desc":"The Annis Hellion SUV is parked in the driveway of a blue single-storey house in a residential area just south of central Port Gellhorn.",
+ "map_position":"west coast on the Gulf of Leonida",
+ "how_to_get":"Steal Vehicles for Moses job: steal the '95 Hellion and deliver it to Moses (player smashes the window to get in).",
+ "location_ko":"Annis Hellion SUV가 Port Gellhorn 중심부 바로 남쪽 주택가의 파란색 단층집 진입로에 주차되어 있습니다.",
+ "how_to_get_ko":"Steal Vehicles for Moses 의뢰: '95 Hellion을 훔쳐 Moses에게 전달합니다(창문을 깨고 탑승).",
+ "evidence":"0:00-0:08 pause map with job card 'Steal Vehicles for Moses - Annis Hellion: Steal and deliver the vehicle to Moses', 'Kelly County' label, vehicle blip (167 ft) south of the 'Port Gellhorn' label, objective 'Steal the '95 Hellion'; 0:12-0:40 player walks to a blue house and steals the white SUV; 0:42 vehicle name 'Annis '95 Hellion'; only one OCR anchor so the map point is unsolved.",
+ "confidence":0.75}}

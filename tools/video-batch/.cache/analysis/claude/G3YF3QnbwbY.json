@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Pfister Growler"],"shows_map":true,"map_scene_s":27,
+  "area":"Southside",
+  "landmarks":["Sunrise Premium Autos","El Joven Blvd","Peacock Bay"],
+  "location_desc":"The Pfister Growler is parked on the sales lot of the Sunrise Premium Autos new and used car dealership on El Joven Blvd, at the north-east edge of Southside near Peacock Bay.",
+  "map_position":"South-east Vice City area of the mainland: northern edge of Southside, west of Peacock Bay, south of Tequesta/Bluegrass.",
+  "how_to_get":"Walk up to the cars for sale on the dealership lot at night; the vehicle panel shows Access: Key Cloner, Security: Alarmed, Tracker: Standard.",
+  "location_ko":"Pfister Growler는 El Joven Blvd에 있는 Sunrise Premium Autos 신차·중고차 대리점 판매 주차장에 세워져 있으며, Southside 북동쪽 끝 Peacock Bay 근처입니다.",
+  "how_to_get_ko":"밤에 대리점 주차장의 판매 차량으로 다가가면 차량 정보 창에 Access: Key Cloner, Security: Alarmed, Tracker: Standard가 표시됩니다.",
+  "evidence":"0:15 'SUNRISE PREMIUM AUTOS' / 'NEW & USED' signage; 0:18-0:31 pause map with street label El Joven Blvd, cursor reticle at north edge of Southside next to a car-dealer icon (0:27, Southside and Peacock Bay labels); 0:46-0:50 vehicle panel 'PFISTER GROWLER' with Access Key Cloner / Security Alarmed / Tracker Standard beside SALE-priced cars on the lot. No captions.",
+  "confidence":0.8}}

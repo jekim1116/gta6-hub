@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Hidden hairstyle magazine (Braided Cornrows Top)","Hidden hairstyle magazine (Buzz Cut)","Hidden hairstyle magazine (facial hair style)","Hidden hairstyle magazine (Cowboy Mustache)","Hidden hairstyle magazine (Chops facial hairstyle)","Hidden hairstyle magazine (Light Blonde Wavy)","Hidden hairstyle magazine (hairstyle, Stockyard mall)"],
+  "shows_map":true,
+  "map_scene_s":20,
+  "area":"Shoeless Keys / Gambit Bay",
+  "landmarks":["Shoeless Keys","Gambit Bay","Key Lento","VCIA trailer park","RV homes","motel across from Watson Bay","Catalan Bay mansion","Stockyard district mall","Belville"],
+  "location_desc":"The first hidden magazine is on the islands near Shoeless Keys and Gambit Bay, at a waypoint by a circular road area just east of the Gambit Bay town, where the magazine can be found and scanned.",
+  "map_position":"Southern island chain of the map, between the Shoeless Keys and Gambit Bay labels with Key Lento to the south-west",
+  "how_to_get":"Go to the marked spot and scan the magazine; each magazine unlocks a signature hairstyle or beard you can then use at any barbershop.",
+  "location_ko":"첫 번째 숨겨진 잡지는 Shoeless Keys와 Gambit Bay 근처 섬에 있으며, Gambit Bay 마을 바로 동쪽 원형 도로 부근의 웨이포인트 지점에서 찾아 스캔할 수 있습니다.",
+  "how_to_get_ko":"표시된 지점으로 가서 잡지를 스캔하세요. 잡지마다 시그니처 헤어스타일이나 수염이 해금되며, 이후 아무 이발소에서나 사용할 수 있습니다.",
+  "evidence":"0:01-0:12 on-screen captions: hidden hair styles and beards locked behind magazines around the map, unlockable signature styles usable at any barbershop (examples shown: Patchy Chevron & Goatee, Circle Beard & Goatee, Van Dyke). 0:20-0:23 pause map with waypoint 'Destination 105 ft' between Shoeless Keys, Gambit Bay and Key Lento labels ('location is all the way back in ... this circular ... here'); 0:26-0:30 'magazine on the ... can scan with ... this one gives braided cornrows top'. Other magazines: 0:31-0:41 map near VCIA label, inside a trailer park, sliding door, living room -> Buzz Cut; 0:42-0:50 down the street, one of the RV homes, by the couch -> facial hair style; 0:51-0:62 steps, head into one -> Cowboy Mustache; 0:63-0:74 motel across from Watson Bay, reception table -> '...chops' facial hairstyle; 0:75-0:85 map at Catalan Bay, back of a mansion, through gate -> Light Blonde Wavy; 0:86-0:96 map with Belville/Stockyard labels, mall at top of Vice City in Stockyard district, magazine on the ground near a ball thing -> a hairstyle. Locate solve at 0:20: fair, 3 anchors.",
+  "confidence":0.7}}

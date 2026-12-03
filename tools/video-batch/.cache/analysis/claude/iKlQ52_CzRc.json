@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Midnight elevator blackout easter egg (balloon building)","Mario lucky block (Mario-style hats for Jason and Lucia)","Mystery substance parallel-universe parkour"],
+ "shows_map":true,"map_scene_s":4,
+ "area":"Vice Beach",
+ "landmarks":["Vice Beach","Vice City","Catalan Bay","Atlantic Ocean","Moreau","Mount Kalaga National Park","Lake Tallaloko","Millport"],
+ "location_desc":"A building in the middle of Vice Beach, west of the beach strip; go inside to a balloon and call the elevator on the right side at 12:00 a.m.",
+ "map_position":"Vice Beach on the barrier island east of Vice City, north of Catalan Bay (south-east Leonida)",
+ "how_to_get":"At 12:00 a.m. go to the marked building in Vice Beach, walk to the balloon, call the elevator on the right side and walk in; the electricity starts to cut out until the event happens.",
+ "location_ko":"Vice Beach 중심부, 해변 띠 서쪽에 있는 건물입니다. 안으로 들어가 풍선 쪽으로 간 뒤 밤 12시에 오른쪽 엘리베이터를 호출하면 됩니다.",
+ "how_to_get_ko":"밤 12:00에 Vice Beach의 표시된 건물로 가서 풍선 쪽으로 걸어간 뒤 오른쪽 엘리베이터를 호출하고 탑니다. 전기가 점점 나가다가 이벤트가 일어납니다.",
+ "evidence":"00:02-00:12 narration: at 12:00 a.m. head to this location, walk to the balloon, call the right elevator, electricity cuts out; 00:04 pause map (clock 12:00 am) shows cursor in Vice Beach between Vice City, Vice Beach and Catalan Bay labels (solved good, 3 anchors). Other items: 00:16-00:27 Mario lucky block up a wall, crouch underneath and jump for Mario hats for Jason and Lucia, map at 00:17 shows cursor in Moreau area just north of Mount Kalaga National Park; 00:28-00:39 mystery substance leads to a parallel-universe parkour (likely Chained Together reference), map at 00:28 shows the spot at the north end of Millport by Lake Tallaloko, East Lummox County.",
+ "confidence":0.8}}

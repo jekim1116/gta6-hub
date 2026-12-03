@@ -1,0 +1,266 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 2560,
+  "frame_h": 1440,
+  "marker": [
+   478,
+   490,
+   505,
+   510
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "7:14 am",
+    "box_2d": [
+     34,
+     15,
+     58,
+     65
+    ]
+   },
+   {
+    "text": "+",
+    "box_2d": [
+     161,
+     52,
+     203,
+     75
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "SLIAZE",
+    "box_2d": [
+     119,
+     901,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "513,338",
+    "box_2d": [
+     157,
+     901,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "Manifest Canyon",
+    "box_2d": [
+     203,
+     657,
+     230,
+     765
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     310,
+     172,
+     345,
+     284
+    ]
+   },
+   {
+    "text": "385 ft",
+    "box_2d": [
+     525,
+     481,
+     552,
+     519
+    ]
+   },
+   {
+    "text": "STEAL THE CRAWLER FOR MOSES",
+    "box_2d": [
+     417,
+     573,
+     449,
+     778
+    ]
+   },
+   {
+    "text": "Moses wants an '82 Canis Crawler stolen",
+    "box_2d": [
+     464,
+     547,
+     487,
+     806
+    ]
+   },
+   {
+    "text": "from some clients who didn't pay. It's",
+    "box_2d": [
+     502,
+     547,
+     525,
+     789
+    ]
+   },
+   {
+    "text": "parked by the old Trader's Union",
+    "box_2d": [
+     536,
+     545,
+     563,
+     759
+    ]
+   },
+   {
+    "text": "building.",
+    "box_2d": [
+     571,
+     547,
+     598,
+     601
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     586,
+     226,
+     610,
+     297
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     605,
+     884,
+     633,
+     957
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     681,
+     362,
+     749,
+     538
+    ]
+   },
+   {
+    "text": "RECENTER IT",
+    "box_2d": [
+     758,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     877,
+     961
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION A",
+    "box_2d": [
+     900,
+     845,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     933,
+     977,
+     981
+    ]
+   },
+   {
+    "text": "MIS",
+    "box_2d": [
+     977,
+     466,
+     996,
+     487
+    ]
+   }
+  ]
+ }
+}

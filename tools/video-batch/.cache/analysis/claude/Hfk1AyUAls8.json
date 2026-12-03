@@ -1,0 +1,25 @@
+{
+ "model": "claude-local-frames",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "fighter jet"
+  ],
+  "shows_map": true,
+  "map_scene_s": 2,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Mile Zero Air Station",
+   "Southwind"
+  ],
+  "location_desc": "Fighter jets are parked on the apron of the Mile Zero Air Station military base; the map cursor marks the southern part of the base, and you enter by driving a fast car up a ramp used as a stunt jump over the fence.",
+  "map_position": "Leonida Keys, south-west of mainland (Mile Zero Air Station island next to Southwind)",
+  "how_to_get": "Steal a fast car (not your personal vehicle), drive into the street, take a left past the military police, then take a right onto the ramp to jump into the base; police respond quickly, so steal the jet and fly out.",
+  "location_ko": "전투기는 Mile Zero Air Station 군사기지의 계류장에 세워져 있으며, 지도 커서는 기지 남쪽 부분을 가리킵니다. 빠른 차로 램프를 이용해 울타리를 넘어 들어갑니다.",
+  "how_to_get_ko": "개인 차량이 아닌 빠른 차를 훔쳐 길로 들어가 좌회전해 군경을 지나친 뒤, 우회전해 램프로 점프하여 기지 안으로 들어갑니다. 경찰이 빠르게 쫓아오므로 바로 제트기를 훔쳐 탈출하세요.",
+  "evidence": "Captions 00:00-00:30 describe stealing a jet inside the military base via a stunt-jump ramp; 00:02-00:05 pause map labelled Mile Zero Air Station and Southwind with cursor reticle at lower-centre of the base; 00:24-00:28 jets on the apron. Only 1 OCR anchor (Southwind); solver 'poor'.",
+  "confidence": 0.7
+ }
+}

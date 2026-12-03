@@ -1,0 +1,42 @@
+{
+ "clip": [
+  55,
+  55
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 55,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   483,
+   513,
+   507
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     553,
+     425,
+     585,
+     659
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     952,
+     199,
+     979,
+     483
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

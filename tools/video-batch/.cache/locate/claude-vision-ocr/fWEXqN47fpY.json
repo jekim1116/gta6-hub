@@ -1,0 +1,79 @@
+{
+ "clip": [
+  42,
+  42
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 42,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   385,
+   85,
+   415,
+   120
+  ],
+  "marker_kind": "waypoint",
+  "labels": [],
+  "ctrl": [
+   {
+    "name": "airstrip north end",
+    "screen": [
+     319,
+     706
+    ],
+    "map": [
+     426.7,
+     645.9
+    ]
+   },
+   {
+    "name": "airstrip south end",
+    "screen": [
+     529,
+     706
+    ],
+    "map": [
+     426.7,
+     658
+    ]
+   },
+   {
+    "name": "N-S side road south end",
+    "screen": [
+     556,
+     455
+    ],
+    "map": [
+     418.9,
+     657.8
+    ]
+   },
+   {
+    "name": "sand spit at peninsula tip by border",
+    "screen": [
+     844,
+     461
+    ],
+    "map": [
+     418.9,
+     676.3
+    ]
+   },
+   {
+    "name": "small sand island in bay",
+    "screen": [
+     690,
+     839
+    ],
+    "map": [
+     431.1,
+     668.1
+    ]
+   }
+  ]
+ }
+}

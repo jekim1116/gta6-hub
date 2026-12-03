@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Dodo Seaplane"],"shows_map":true,"map_scene_s":3,
+  "area":"Capri",
+  "landmarks":["Flying Whale","Capri","Tortoise Lake","Nehrling River","Bobcat Bight","Tola Bay","North Maria"],
+  "location_desc":"The Dodo seaplane sits on the waterfront beside the Flying Whale hangar, just south of Capri, west of the main road and below the oval track.",
+  "map_position":"West coast, at the southern edge of the Capri district where the coastal road meets the water, north of Bobcat Bight and Tola Bay, west of North Maria.",
+  "how_to_get":"Find the large FLYING WHALE sign at the hangar, walk to the water where the red-and-white seaplane is parked, and use the side steps to board it. Spawn availability may vary.",
+  "location_ko":"Dodo 수상비행기는 Capri 바로 남쪽, 큰길 서쪽이자 타원형 트랙 아래의 해안가 Flying Whale 격납고 옆에 있습니다.",
+  "how_to_get_ko":"격납고의 큰 FLYING WHALE 간판을 찾은 뒤 물가로 걸어가면 빨간색과 흰색의 수상비행기가 세워져 있으며, 옆 계단으로 탑승합니다. 스폰 여부는 달라질 수 있습니다.",
+  "evidence":"00:00 title 'How to get a Dodo Seaplane', 'Find the Dodo at Flying Whale'; 00:03 map 'SOUTH OF CAPRI' with CHECK HERE pin at the coast below Capri, labels Tortoise Lake, Nehrling River, Bobcat Bight, Tola Bay, North Maria; 00:07 'west of the main road, below the oval track'; 00:11 FLYING WHALE hangar sign; 00:16 red-and-white seaplane beside hangar; 00:22 board via side steps; 00:27 'Spawn availability may vary'.",
+  "confidence":0.8}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Golden AK","Assassin Nipper","Smuggler Gorse","Turnt Nipper","Type 9 SMG","rocket launcher"],
+ "shows_map":true,
+ "map_scene_s":55,
+ "area":"Hamlet",
+ "landmarks":["Hamlet","bandit compound","meeting table","Marabunta (partial in-world text 'ARABUNTA')","Permit Keys","North Beach","Ammu-Nation weapon locker"],
+ "location_desc":"The Golden AK (a custom weapon) sits on the bandits' meeting table inside a compound in Hamlet, next to an elevated multi-lane highway.",
+ "map_position":"Hamlet; the pause map is zoomed to a few blocks showing the compound beside a curving elevated highway, with no place names visible.",
+ "how_to_get":"Go to Hamlet, clear out the bandits in the compound and take the Golden AK from their meeting table. Available in Chapter 1. Weapons you cannot carry later appear in the weapon locker at any Ammu-Nation.",
+ "location_ko":"골든 AK(커스텀 무기)는 Hamlet의 한 단지 안, 갱단의 회의 테이블 위에 놓여 있으며 단지 옆으로 고가 다차선 고속도로가 지나간다.",
+ "how_to_get_ko":"Hamlet으로 가서 단지 안의 갱단을 처치한 뒤 회의 테이블 위의 골든 AK를 획득한다. 챕터 1에서 얻을 수 있다. 들고 다닐 수 없는 무기는 이후 아무 Ammu-Nation의 무기 보관함에 나타난다.",
+ "evidence":"Title 'Golden AK Location'; 0:55 pause map (LUCIA/MAP tab) shows a 'Custom weapon' icon at 5 ft in a highlighted compound, labelled 'AK' by the creator; 0:56 caption and overlay 'HEAD TO HAMLET'; 0:57-1:00 'clear out the bandits in the compound... on their meeting table', 'ARABUNTA' text visible in-world. Other items: #5 Assassin Nipper silenced .38 pistol in a wrecked boat on the bottom-right island, overlay 'PERMIT KEYS' (0:08-0:15); #4 Smuggler Gorse shotgun on the sand next to a boat on the island just north, by jet ski (0:16-0:22); #3 Turnt Nipper pistol stuck up a tree at North Beach, follow the highway north, shoot the ribbons and it drops onto a seat (0:23-0:31); #2 Type 9 SMG and rocket launcher behind a sealed door at the back of a caravan covered in satellite dishes, under the 'D' in LEONIDA on the map (0:39-0:53).",
+ "confidence":0.75}}

@@ -1,0 +1,139 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   450,
+   472,
+   470,
+   492
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "WHERE TO FIND THE ITALI RSX",
+    "box_2d": [
+     252,
+     115,
+     274,
+     866
+    ]
+   },
+   {
+    "text": "FOR RANDY IN GTA 6",
+    "box_2d": [
+     284,
+     249,
+     308,
+     751
+    ]
+   },
+   {
+    "text": "011 mi",
+    "box_2d": [
+     478,
+     456,
+     491,
+     513
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     461,
+     567,
+     472,
+     693
+    ]
+   },
+   {
+    "text": "og-a",
+    "box_2d": [
+     485,
+     835,
+     500,
+     923
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     500,
+     590,
+     522,
+     923
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     711,
+     425,
+     731,
+     571
+    ]
+   },
+   {
+    "text": "VESPUCCI ISLAND",
+    "box_2d": [
+     739,
+     310,
+     759,
+     690
+    ]
+   },
+   {
+    "text": "waypoint on the",
+    "box_2d": [
+     847,
+     232,
+     894,
+     764
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "west causeway island, west tip",
+    "screen": [
+     520,
+     312
+    ],
+    "map": [
+     513.4,
+     477.5
+    ]
+   },
+   {
+    "name": "central N-S island, south tip",
+    "screen": [
+     561,
+     535
+    ],
+    "map": [
+     532.5,
+     482.6
+    ]
+   },
+   {
+    "name": "east causeway island, east tip",
+    "screen": [
+     489,
+     692
+    ],
+    "map": [
+     546,
+     471.6
+    ]
+   }
+  ]
+ }
+}

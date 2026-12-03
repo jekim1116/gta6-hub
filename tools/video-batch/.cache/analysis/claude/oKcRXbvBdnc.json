@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Flooding easter egg (Stranger in convertible hits a police car)"],
+ "shows_map":false,"map_scene_s":null,
+ "area":"","landmarks":["flooded street","police car","palm trees","power lines"],
+ "location_desc":"A cutscene on a flooded, palm-lined street where a man in purple glasses driving a convertible says 'It's Leonida, a history of flooding is assumed' and then hits a police car; no map or place name is shown.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"야자수가 늘어선 침수된 도로에서 보라색 안경을 쓴 남자가 컨버터블을 몰며 'It's Leonida, a history of flooding is assumed'라고 말한 뒤 경찰차를 들이받는 컷신이며, 지도나 지명은 나오지 않습니다.",
+ "how_to_get_ko":"",
+ "evidence":"00:08-00:11 subtitle 'Stranger: I don't have to disclose a history of flooding! It's Leonida, a history of flooding is assumed!' while the man drives on the phone; 00:14 'Stranger: Oh shit! What the fuck was that?' with a police car beside the convertible on a flooded road; overlay 'Rockstar is way too obsessed with easter eggs'. Footage looks like trailer/cutscene material; no in-game map, no location named.",
+ "confidence":0.5}}

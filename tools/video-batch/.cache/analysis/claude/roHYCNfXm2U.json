@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Teenage Mutant Ninja Turtles easter egg"],
+ "shows_map":true,"map_scene_s":2,
+ "area":"East Lummox County (near Lake Tallaloko)",
+ "landmarks":["Lake Tallaloko","Millport","Lake Leonida","wooden railway trestle bridge","concrete drainage channel"],
+ "location_desc":"A concrete drainage channel beneath a wooden railway trestle bridge just east of Lake Tallaloko in East Lummox County, where pizza boxes and green ooze lie and, after 7:00 PM, four turtles and a rat appear around the pizza boxes.",
+ "map_position":"Marked on the pause map just east of the small Lake Tallaloko, south of the East Lummox County label, west of the Millport label and north-east of the Lake Leonida label (north-central Leonida).",
+ "how_to_get":"Go to the marked spot to find pizza boxes and green ooze; come back after 7:00 PM (once it gets dark) and four turtles and a rat appear around the pizza boxes. Getting too close makes the rat run away and the turtles retreat into their shells.",
+ "location_ko":"East Lummox County의 작은 호수 Lake Tallaloko 바로 동쪽, 나무 철도 트레슬 다리 아래 콘크리트 배수로입니다. 피자 상자와 초록색 점액(ooze)이 놓여 있고, 오후 7시 이후에는 피자 상자 주변에 거북이 네 마리와 쥐 한 마리가 나타납니다.",
+ "how_to_get_ko":"표시된 장소로 가면 피자 상자와 초록색 점액이 있습니다. 오후 7시 이후(어두워진 뒤) 다시 오면 피자 상자 주변에 거북이 네 마리와 쥐 한 마리가 나타납니다. 너무 가까이 가면 쥐는 달아나고 거북이들은 등껍질 속으로 숨습니다.",
+ "evidence":"00:02-00:03 pause map with a target reticle next to the Lake Tallaloko label, with East Lummox County, Millport, Leonard County and Lake Leonida labels; text 'if you go to this location'. 00:05-00:10 'find some mysterious ... ooze ... pizza boxes'. 00:11-00:14 player at a concrete channel under a wooden trestle bridge, 'if you come back after 7:00 PM, things are a little more lively'. 00:21-00:30 'there are now four turtles and a rat hanging around the pizza boxes; get too close and the rat runs, the turtles retreat into their shells'. 00:36-00:48 reference to 'heroes in a half shell', 'developed a taste for pizza'. 00:53-00:59 'any time after 7:00 PM should do the trick'. No captions; text from on-screen OCR.",
+ "confidence":0.7}}

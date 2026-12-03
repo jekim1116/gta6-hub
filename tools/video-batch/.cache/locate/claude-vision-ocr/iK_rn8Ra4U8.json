@@ -1,0 +1,188 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   490,
+   512,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     61,
+     675
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "FATEH",
+    "box_2d": [
+     403,
+     92,
+     416,
+     180
+    ]
+   },
+   {
+    "text": "GAMING",
+    "box_2d": [
+     401,
+     211,
+     418,
+     322
+    ]
+   },
+   {
+    "text": "Ocean",
+    "box_2d": [
+     442,
+     123,
+     463,
+     268
+    ]
+   },
+   {
+    "text": "ach",
+    "box_2d": [
+     442,
+     341,
+     461,
+     425
+    ]
+   },
+   {
+    "text": "(O)",
+    "box_2d": [
+     485,
+     444,
+     515,
+     552
+    ]
+   },
+   {
+    "text": "2.10 mi",
+    "box_2d": [
+     526,
+     448,
+     550,
+     556
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "o°",
+    "box_2d": [
+     724,
+     115,
+     746,
+     157
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "beach park north tip, NW corner",
+    "screen": [
+     141,
+     509
+    ],
+    "map": [
+     576.6,
+     484.5
+    ]
+   },
+   {
+    "name": "beach park north tip, NE corner",
+    "screen": [
+     148,
+     584
+    ],
+    "map": [
+     579.1,
+     484.8
+    ]
+   },
+   {
+    "name": "road/building break across park, centre",
+    "screen": [
+     350,
+     543
+    ],
+    "map": [
+     576.9,
+     494.6
+    ]
+   },
+   {
+    "name": "sea edge at the park break latitude",
+    "screen": [
+     350,
+     781
+    ],
+    "map": [
+     582.7,
+     494.6
+    ]
+   },
+   {
+    "name": "beach park south end, centre",
+    "screen": [
+     693,
+     530
+    ],
+    "map": [
+     574.2,
+     509.3
+    ]
+   }
+  ]
+ }
+}

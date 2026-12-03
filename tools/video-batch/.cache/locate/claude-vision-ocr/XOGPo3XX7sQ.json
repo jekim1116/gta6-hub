@@ -1,0 +1,248 @@
+{
+ "clip": [
+  15,
+  15
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 15,
+  "frame_w": 3840,
+  "frame_h": 2160,
+  "marker": [
+   474,
+   467,
+   496,
+   489
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "IMPORTANT Save and Load until Car shows up",
+    "box_2d": [
+     19,
+     6,
+     65,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     62,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     61,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "A",
+    "box_2d": [
+     119,
+     19,
+     153,
+     37
+    ]
+   },
+   {
+    "text": "SEOY.07H 0",
+    "box_2d": [
+     115,
+     892,
+     154,
+     983
+    ]
+   },
+   {
+    "text": "Stockyard",
+    "box_2d": [
+     206,
+     541,
+     231,
+     612
+    ]
+   },
+   {
+    "text": "La Perle",
+    "box_2d": [
+     418,
+     323,
+     468,
+     386
+    ]
+   },
+   {
+    "text": "*",
+    "box_2d": [
+     479,
+     487,
+     502,
+     500
+    ]
+   },
+   {
+    "text": "• 70 m",
+    "box_2d": [
+     517,
+     463,
+     544,
+     509
+    ]
+   },
+   {
+    "text": "Marker",
+    "box_2d": [
+     490,
+     545,
+     510,
+     593
+    ]
+   },
+   {
+    "text": "Bayside",
+    "box_2d": [
+     524,
+     567,
+     553,
+     627
+    ]
+   },
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     559,
+     858,
+     590,
+     955
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     643,
+     858,
+     671,
+     968
+    ]
+   },
+   {
+    "text": "HORIZON",
+    "box_2d": [
+     640,
+     62,
+     663,
+     123
+    ]
+   },
+   {
+    "text": "GAMING",
+    "box_2d": [
+     659,
+     62,
+     682,
+     123
+    ]
+   },
+   {
+    "text": "HG",
+    "box_2d": [
+     728,
+     82,
+     751,
+     103
+    ]
+   },
+   {
+    "text": "Catalan Island",
+    "box_2d": [
+     678,
+     735,
+     713,
+     843
+    ]
+   },
+   {
+    "text": "stown",
+    "box_2d": [
+     869,
+     427,
+     889,
+     470
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     893,
+     177,
+     923,
+     252
+    ]
+   },
+   {
+    "text": "RECENIER L3",
+    "box_2d": [
+     753,
+     903,
+     787,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     804,
+     914,
+     836,
+     981
+    ]
+   },
+   {
+    "text": "REMOVE MARKER M",
+    "box_2d": [
+     849,
+     868,
+     894,
+     998
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION X",
+    "box_2d": [
+     900,
+     845,
+     927,
+     978
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     933,
+     978,
+     981
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   455,
+   495,
+   480,
+   518
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "3:24 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     69
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     62,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "+",
+    "box_2d": [
+     169,
+     54,
+     203,
+     73
+    ]
+   },
+   {
+    "text": "GAMP",
+    "box_2d": [
+     38,
+     938,
+     96,
+     996
+    ]
+   },
+   {
+    "text": "$2.788",
+    "box_2d": [
+     119,
+     909,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "$700",
+    "box_2d": [
+     157,
+     922,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     295,
+     39
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     360,
+     474,
+     403,
+     597
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     418,
+     545,
+     441,
+     677
+    ]
+   },
+   {
+    "text": "0.26 mi",
+    "box_2d": [
+     509,
+     491,
+     533,
+     526
+    ]
+   },
+   {
+    "text": "KARIN FUTO",
+    "box_2d": [
+     474,
+     573,
+     506,
+     653
+    ]
+   },
+   {
+    "text": "There's a Karin Futo stored in a lockup",
+    "box_2d": [
+     521,
+     547,
+     544,
+     793
+    ]
+   },
+   {
+    "text": "in the Draper Island Docks.",
+    "box_2d": [
+     556,
+     547,
+     582,
+     718
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     659,
+     537,
+     682,
+     606
+    ]
+   },
+   {
+    "text": "RECENIER Y",
+    "box_2d": [
+     753,
+     903,
+     787,
+     979
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     778,
+     694,
+     808,
+     845
+    ]
+   },
+   {
+    "text": "THE ENTIRE AREA IS A SECURITY AREA AND YOU GET DETECTED VERY FAST. FOLLOW MY PATH.",
+    "box_2d": [
+     822,
+     33,
+     881,
+     963
+    ]
+   },
+   {
+    "text": "SET DESTINATION A",
+    "box_2d": [
+     896,
+     869,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT (B",
+    "box_2d": [
+     950,
+     935,
+     969,
+     978
+    ]
+   }
+  ]
+ }
+}

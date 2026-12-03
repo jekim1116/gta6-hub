@@ -1,0 +1,86 @@
+{
+ "clip": [
+  11,
+  11
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   535,
+   510,
+   555,
+   530
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     36,
+     54,
+     65,
+     356
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     37,
+     429,
+     65,
+     529
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     567,
+     65,
+     985
+    ]
+   },
+   {
+    "text": "PEACOCK ESTATES",
+    "box_2d": [
+     153,
+     96,
+     224,
+     920
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     501,
+     663,
+     535,
+     989
+    ]
+   },
+   {
+    "text": "2.08 mi",
+    "box_2d": [
+     595,
+     307,
+     681,
+     732
+    ]
+   },
+   {
+    "text": "MANSION",
+    "box_2d": [
+     851,
+     94,
+     958,
+     944
+    ]
+   }
+  ]
+ }
+}

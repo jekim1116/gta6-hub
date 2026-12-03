@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "no in-game map; only gameplay with a shooting range sign (Griffin Shooting Range north of Vice City, then Port Gellhorn range)"
+ }
+}

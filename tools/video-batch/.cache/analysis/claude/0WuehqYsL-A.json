@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Buntosaurus Bat","Shocker Stun Gun","Couch Potato legendary revolver"],
+"shows_map":true,"map_scene_s":30,
+"area":"Frogswater",
+"landmarks":["Frogswater","Fleeca Bank (Peacock Bay)"],
+"location_desc":"The legendary dinosaur-themed Buntosaurus Bat is inside a cage reached by following a path at a location just south of the Frogswater map label, near a road junction.",
+"map_position":"Frogswater area; pause-map cursor sits a short way south of the Frogswater label on a north-south road near a junction (only one place-name anchor, so not solved).",
+"how_to_get":"Travel to the marked location in Frogswater, follow the path, and pick up the bat inside the cage.",
+"location_ko":"전설 공룡 테마 야구방망이 Buntosaurus Bat은 Frogswater 지도 라벨 바로 남쪽, 도로 교차로 근처 위치에서 길을 따라가면 나오는 우리(cage) 안에 있습니다.",
+"how_to_get_ko":"Frogswater의 표시된 위치로 이동해 길을 따라간 뒤 우리 안에 있는 방망이를 집으세요.",
+"evidence":"Title '3 SECRET Legendary Weapons'. 0:00-0:16 Fleeca Bank in Peacock Bay: enter via parking-area door, take down guard, room on left, 'SHOCKER STUN GUN' pickup text at 0:14. 0:19-0:28 couch hanging from a tree: shoot it down and sit to unlock the 'couch potato legendary revolver' (spoken, no readable map label). 0:29-0:32 pause map with 'Frogswater' label and cursor reticle; narration 'travel to this location in Frog's Water. Follow this path'; 0:40 'BUNTOSAURUS BAT' pickup text inside a cage; 0:42 narration 'legendary dinosaur-themed baseball bat'. Solve at t=30 poor (single anchor FROGSWATER).",
+"confidence":0.6}}

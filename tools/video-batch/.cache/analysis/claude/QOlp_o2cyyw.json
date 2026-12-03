@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Bravado Gauntlet Hellfire"],
+  "shows_map":true,
+  "map_scene_s":2,
+  "area":"Ocean Beach",
+  "landmarks":["Ocean Beach","Leonida Auto World","Randy's workshop/garage"],
+  "location_desc":"The Bravado Gauntlet Hellfire spawns up a driveway at the bottom (south end) of Ocean Beach, where a black one and a silver-grey one were parked side by side.",
+  "map_position":"Ocean Beach on the east-coast barrier strip of Vice City, south of Starfish Island and near Waxman Island, beside the Atlantic Ocean",
+  "how_to_get":"Wanted by Randy (Muscle Cars wish list); access needs the Key Cloner, security is Alarmed with a Standard tracker (sell value $9,200, register cost $28,400). Clone/take it, set a waypoint to Randy's workshop first, drive back carefully and park it in his garage to tick it off the list.",
+  "location_ko":"Bravado Gauntlet Hellfire는 Ocean Beach 남쪽 끝(아래쪽)의 진입로 위에 스폰되며, 검은색과 은회색 차량이 나란히 주차되어 있었습니다.",
+  "how_to_get_ko":"Randy가 원하는 차량(Muscle Cars 위시리스트)입니다. 접근에는 Key Cloner가 필요하고 보안은 Alarmed, 추적기는 Standard입니다(판매가 $9,200, 등록비 $28,400). 차를 복제/획득한 뒤 먼저 지도에 Randy의 작업장을 찍어 두고, 조심히 운전해 돌아가 그의 차고에 주차하면 목록에서 지워집니다.",
+  "evidence":"00:04-00:22 narration: get the Bravado Gauntlet Hellfire, go to Ocean Beach, 'bottom of Ocean Beach', drive up the driveway; 00:00-00:13 pause map centred on Ocean Beach (anchors Starfish Island, Waxman Island, Ocean Beach; cursor solved at 00:02); 00:29-00:39 black and grey cars spawned; 00:31-00:38 vehicle card: Bravado Gauntlet Hellfire, Key Cloner, Alarmed, Standard tracker, $9,200 / $28,400, 'This vehicle is wanted by Randy', Muscle Cars; 01:02 map: Randy wants this Bravado Gauntlet Hellfire; 01:16-01:23 Leonida Auto World, 'Gauntlet Hellfire 4 Randy', 'Scratched from the list'.",
+  "confidence":0.8}}

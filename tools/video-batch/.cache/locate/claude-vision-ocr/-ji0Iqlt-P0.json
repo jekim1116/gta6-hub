@@ -1,0 +1,139 @@
+{
+ "clip": [
+  51,
+  51
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 51,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   700,
+   498,
+   724,
+   522
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "UUKNHP UUL",
+    "box_2d": [
+     0,
+     521,
+     24,
+     946
+    ]
+   },
+   {
+    "text": "JASON & LUCI/",
+    "box_2d": [
+     398,
+     218,
+     419,
+     399
+    ]
+   },
+   {
+    "text": "MA-REF",
+    "box_2d": [
+     370,
+     402,
+     421,
+     637
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     398,
+     670,
+     419,
+     805
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     399,
+     851,
+     416,
+     893
+    ]
+   },
+   {
+    "text": "OUNTY",
+    "box_2d": [
+     446,
+     0,
+     478,
+     169
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     608,
+     103,
+     655,
+     663
+    ]
+   },
+   {
+    "text": "VICE-DAL",
+    "box_2d": [
+     851,
+     758,
+     888,
+     996
+    ]
+   },
+   {
+    "text": "/JORRAPTOR",
+    "box_2d": [
+     966,
+     88,
+     991,
+     379
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "junction N-S dual road x upper E-W road (W of Belville)",
+    "screen": [
+     573,
+     460
+    ],
+    "map": [
+     421,
+     427
+    ]
+   },
+   {
+    "name": "N-S dual road meets lower E-W highway interchange",
+    "screen": [
+     812,
+     470
+    ],
+    "map": [
+     419,
+     487
+    ]
+   },
+   {
+    "name": "Buckskin Swamp NE lobe top (cyan patch in fog)",
+    "screen": [
+     647,
+     305
+    ],
+    "map": [
+     398,
+     448
+    ]
+   }
+  ]
+ }
+}

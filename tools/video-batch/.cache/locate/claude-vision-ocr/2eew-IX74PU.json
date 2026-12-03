@@ -1,0 +1,123 @@
+{
+ "clip": [
+  47,
+  47
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 47,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   475,
+   510,
+   495
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     60,
+     931
+    ]
+   },
+   {
+    "text": "Gullet Marsh",
+    "box_2d": [
+     265,
+     218,
+     284,
+     441
+    ]
+   },
+   {
+    "text": "Pelican Valley",
+    "box_2d": [
+     442,
+     169,
+     468,
+     471
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     485,
+     433,
+     517,
+     544
+    ]
+   },
+   {
+    "text": "0.96 mi",
+    "box_2d": [
+     528,
+     433,
+     550,
+     544
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "YOU",
+    "box_2d": [
+     612,
+     414,
+     647,
+     567
+    ]
+   },
+   {
+    "text": "Cottonmouth Lake",
+    "box_2d": [
+     942,
+     437,
+     964,
+     770
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

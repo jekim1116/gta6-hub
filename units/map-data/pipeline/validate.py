@@ -76,15 +76,36 @@ for i, x in enumerate(rows):
             xx, yy = to_xy(ll)
             if abs(xx - x['x']) > 1e-3 or abs(yy - x['y']) > 1e-3: err(f'{w}: ll does not match x/y')
 
+LABEL_KINDS = {'county', 'city', 'area', 'island', 'water', 'poi'}
+SHIELD_TYPES = {'interstate', 'us', 'state', 'county', 'toll'}
 lab = json.loads((D / 'labels.json').read_text(encoding='utf-8'))
 if len({e[0] for e in lab}) != len(lab): err('labels.json: duplicate names')
 for e in lab:
-    ok = isinstance(e, list) and len(e) in (4, 5) and isinstance(e[0], str) and e[0] == e[0].upper() \
-        and num(e[1]) and num(e[2]) and isinstance(e[3], bool) and (len(e) == 4 or (num(e[4]) and 0 <= e[4] <= 10))
+    ok = isinstance(e, list) and len(e) in (4, 5, 6) and isinstance(e[0], str) and e[0] == e[0].upper() \
+        and num(e[1]) and num(e[2]) and isinstance(e[3], bool) and (len(e) == 4 or (num(e[4]) and 0 <= e[4] <= 10)) \
+        and (len(e) < 6 or e[5] in LABEL_KINDS)
     if not ok or not (0 <= e[1] <= 1024 and 0 <= e[2] <= 1024): err(f'labels.json: bad row {e}')
 
+shields = D / 'shields.json'
+if shields.exists():
+    sh = json.loads(shields.read_text(encoding='utf-8'))
+    for e in sh if isinstance(sh, list) else [None]:
+        ok = isinstance(e, list) and len(e) == 4 and e[0] in SHIELD_TYPES and isinstance(e[1], str) and 0 < len(e[1]) <= 4 \
+            and num(e[2]) and num(e[3]) and 0 <= e[2] <= 1024 and 0 <= e[3] <= 1024
+        if not ok: err(f'shields.json: bad row {e}')
+
+learned = D / 'labels-learned.json'
+if learned.exists():
+    ll = json.loads(learned.read_text(encoding='utf-8'))
+    if not isinstance(ll, list): err('labels-learned.json: not a list')
+    for e in ll if isinstance(ll, list) else []:
+        ok = isinstance(e, list) and len(e) == 5 and isinstance(e[0], str) and e[0] == e[0].upper() and num(e[1]) and num(e[2]) \
+            and e[3] is False and num(e[4]) and 0 <= e[4] <= 10
+        if not ok or not (0 <= e[1] <= 1024 and 0 <= e[2] <= 1024): err(f'labels-learned.json: bad row {e}')
+        elif any(p[0] == e[0] for p in lab): err(f'labels-learned.json: {e[0]} is already a poster label')
+
 LAYERS = {'surface': ('layer', {'park', 'urban', 'sand', 'paved', 'building'}),
-          'roads': ('kind', {'highway', 'main', 'street'}), 'land': None, 'rails': None}
+          'roads': ('kind', {'highway', 'main'}), 'streets': ('kind', {'street'}), 'land': None, 'rails': None}
 for name, rule in LAYERS.items():
     a = json.loads((D / f'{name}.json').read_text())
     if a.get('type') != 'FeatureCollection' or not a.get('features'): err(f'{name}.json: empty or not a FeatureCollection'); continue

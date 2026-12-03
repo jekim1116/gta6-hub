@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["IAA SMS-01 Sniper","Internal Affairs FF-SR Sniper","FIB SM-69 Sniper","Crabshack VF5 SMG"],
+ "shows_map":true,
+ "map_scene_s":17,
+ "area":"Washington Beach",
+ "landmarks":["Washington Beach","Vice Beach","Washington Island","Gambit Bay","Pelican River","Gullet Marsh","Cottonmouth Lake"],
+ "location_desc":"The IAA SMS-01 Sniper is on top of a building at the north end of the Washington Beach peninsula (north of Vice Beach), just inland from the beach; you take the elevator up and can parachute off afterwards.",
+ "map_position":"East coast, Vice City area: northern tip of the Vice Beach / Washington Beach barrier strip, just west of the beach and east of Leaf Links.",
+ "how_to_get":"Take the building's elevator to the top to find the sniper; parachute down afterwards. (Crabshack VF5 SMG: reach the spot by airboat, log on to a computer with a password, open the safe with code 'DOUBLE SUCCESS'.)",
+ "location_ko":"IAA SMS-01 Sniper는 Vice Beach 북쪽, Washington Beach 반도 북쪽 끝의 해변 바로 안쪽 건물 옥상에 있으며, 엘리베이터로 올라가고 이후 낙하산으로 내려올 수 있습니다.",
+ "how_to_get_ko":"건물 엘리베이터를 타고 꼭대기로 올라가면 저격총이 있고, 이후 낙하산으로 내려옵니다. (Crabshack VF5 SMG: 에어보트로 이동해 비밀번호로 컴퓨터에 로그인하고 금고 코드 'DOUBLE SUCCESS'로 금고를 엽니다.)",
+ "evidence":"Burned-in captions, no audio captions. 00:06-00:07 and 00:17-00:18 pause map with a waypoint/cursor at a building at the north tip of the Vice Beach strip (labels 'Vice Beach', 'Washington Island', 'Washington Beach'); 00:08-00:09 'BUILDING', 'ELEVATOR'; 00:12-00:14 pickup prompt 'IAA SMS-01 SNIPER'; 00:15-00:16 'PARACHUTE'. Other items: 00:25 'INTERNAL AFFAIRS FF-SR SNIPER' (rooftop, 266ft elevator 00:29-00:31); 00:33-00:35 'FIB SM-69 SNIPER' (map near Gambit Bay 00:38); 00:41 map with Pelican River, Gullet Marsh, Cottonmouth Lake and 'AIRBOAT', 00:48-00:57 password and 'SAFE CODE = DOUBLE SUCCESS', 01:19 $27,000, 01:21-01:22 'CRABSHACK VF5 SMG'. Location solved by terrain (sand-strip tip, SE beach hook, Leaf Links edge) at 00:17.",
+ "confidence":0.7}}

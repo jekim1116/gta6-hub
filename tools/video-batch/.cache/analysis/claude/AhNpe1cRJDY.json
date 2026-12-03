@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["'98 Vapid Stanier"],
+  "shows_map":true,"map_scene_s":11,
+  "area":"Port Gellhorn (Leonard County)",
+  "landmarks":["Port Gellhorn","Draper Bay"],
+  "location_desc":"The '98 Vapid Stanier spawns in a wooded area just east-southeast of the Port Gellhorn map label, near a road junction, in Leonard County.",
+  "map_position":"Leonard County, just east of the Port Gellhorn label; solver could not georeference (only one anchor)",
+  "how_to_get":"If the car is not there, save and load until it shows up; it is a locked, alarmed sedan with no tracker (sell value $950).",
+  "location_ko":"'98 Vapid Stanier는 Leonard County의 Port Gellhorn 지명 바로 동남동쪽, 도로 교차점 근처 숲 지역에 나타납니다.",
+  "how_to_get_ko":"차량이 없으면 세이브 후 다시 로드해서 나타날 때까지 반복하세요. 잠겨 있고 경보가 있으며 트래커는 없는 세단입니다(판매가 $950).",
+  "evidence":"00:00-00:16 pause map zooms from Leonard County to Port Gellhorn/Draper Bay with cursor on target (00:11); on-screen note 'IMPORTANT - Incase its Not There, Save and Load until it shows up' throughout; 00:19-00:21 vehicle card 'VAPID '98 STANIER, Sedans, ACCESS LOCKED, SECURITY ALARMED, TRACKER NONE, SELL VALUE $950'; 00:23 '98 VAPID STANIER description card.",
+  "confidence":0.7}}

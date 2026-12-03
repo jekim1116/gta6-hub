@@ -1,0 +1,25 @@
+{
+ "model": "claude-local-frames",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "fighter jet"
+  ],
+  "shows_map": false,
+  "map_scene_s": null,
+  "area": "Mile Zero Air Station",
+  "landmarks": [
+   "Mile Zero Air Station (Leonida Keys) gate",
+   "Key Lento Police SUV"
+  ],
+  "location_desc": "Fighter jets are parked on the apron at Mile Zero Air Station in the Leonida Keys; the player drives a Key Lento police SUV through the main gate onto the runway and takes a jet.",
+  "map_position": "",
+  "how_to_get": "",
+  "location_ko": "전투기는 Leonida Keys의 Mile Zero Air Station 계류장에 있으며, 플레이어는 Key Lento 경찰 SUV로 정문을 지나 활주로로 들어가 제트기를 탑니다.",
+  "how_to_get_ko": "",
+  "evidence": "No captions or map. 00:06 gate sign reads 'MILE ZERO AIR STATION / LEONIDA KEYS'; 00:08-00:14 police SUV drives onto the runway; 00:14-00:18 parked jets; rest is flying. On-screen words only (steal, breach, runway, hop, take, swap rockets, controls); the 'keep the jet' method is not explained.",
+  "confidence": 0.55
+ }
+}

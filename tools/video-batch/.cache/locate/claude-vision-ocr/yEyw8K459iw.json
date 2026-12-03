@@ -1,0 +1,230 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   498,
+   493,
+   520,
+   513
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "• 2:54 pm",
+    "box_2d": [
+     33,
+     4,
+     63,
+     69
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     364,
+     57,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     63,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "S144514",
+    "box_2d": [
+     119,
+     892,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     157,
+     940,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "266 ft",
+    "box_2d": [
+     532,
+     485,
+     556,
+     519
+    ]
+   },
+   {
+    "text": "RANDY'S WISH LIST",
+    "box_2d": [
+     418,
+     545,
+     441,
+     638
+    ]
+   },
+   {
+    "text": "BRAVADO BANSHEE",
+    "box_2d": [
+     471,
+     573,
+     506,
+     698
+    ]
+   },
+   {
+    "text": "Steal the Bravado Banshee from Sunrise",
+    "box_2d": [
+     517,
+     547,
+     544,
+     804
+    ]
+   },
+   {
+    "text": "Premium Autos in Southside.",
+    "box_2d": [
+     556,
+     547,
+     579,
+     731
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     628,
+     668,
+     664,
+     761
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "box_2d": [
+     670,
+     22,
+     698,
+     91
+    ]
+   },
+   {
+    "text": "Southside",
+    "box_2d": [
+     766,
+     369,
+     793,
+     450
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     903,
+     782,
+     961
+    ]
+   },
+   {
+    "text": "2D VIEW R",
+    "box_2d": [
+     805,
+     918,
+     831,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     851,
+     890,
+     881,
+     961
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION",
+    "box_2d": [
+     900,
+     845,
+     927,
+     961
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     973,
+     961
+    ]
+   }
+  ]
+ }
+}

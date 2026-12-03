@@ -1,0 +1,150 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   482,
+   491,
+   502,
+   510
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "OBBERIES",
+    "box_2d": [
+     348,
+     9,
+     359,
+     92
+    ]
+   },
+   {
+    "text": "@ PegiryssI Infornu5",
+    "box_2d": [
+     393,
+     42,
+     403,
+     171
+    ]
+   },
+   {
+    "text": "y (S • Pega591 Tefflpasta",
+    "box_2d": [
+     491,
+     1,
+     503,
+     201
+    ]
+   },
+   {
+    "text": "11 a -', Ascot Paragon",
+    "box_2d": [
+     510,
+     3,
+     520,
+     178
+    ]
+   },
+   {
+    "text": "tJ PEGASSI INFERNUS",
+    "box_2d": [
+     479,
+     549,
+     494,
+     703
+    ]
+   },
+   {
+    "text": "V Kept In.pollce parklng",
+    "box_2d": [
+     501,
+     552,
+     509,
+     717
+    ]
+   },
+   {
+    "text": "' BucWngham Jublleo",
+    "box_2d": [
+     551,
+     74,
+     559,
+     212
+    ]
+   },
+   {
+    "text": "rf(11",
+    "box_2d": [
+     525,
+     408,
+     578,
+     508
+    ]
+   },
+   {
+    "text": "QE511iiITI(iMI",
+    "box_2d": [
+     630,
+     910,
+     639,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "causeway landfall on Vice Beach west shore",
+    "screen": [
+     560,
+     878
+    ],
+    "map": [
+     561,
+     509
+    ]
+   },
+   {
+    "name": "west end of island under causeway (Waxman Island)",
+    "screen": [
+     566,
+     731
+    ],
+    "map": [
+     533,
+     512
+    ]
+   },
+   {
+    "name": "port NW corner",
+    "screen": [
+     600,
+     658
+    ],
+    "map": [
+     517,
+     522
+    ]
+   },
+   {
+    "name": "bay west shore at Bayside",
+    "screen": [
+     430,
+     604
+    ],
+    "map": [
+     506,
+     465
+    ]
+   }
+  ]
+ }
+}

@@ -41,7 +41,12 @@ const same=(a,b)=>{const p=words(a),q=words(b);return p.length===q.length&&p.eve
 const isCounty=t=>/county$/i.test(t.trim())||/^leonida$/i.test(t.trim());
 // Not place labels: menu/HUD words, and open-water names spread over hundreds of units.
 const NOT_A_PLACE=/^(map|legend|waypoint|destination|recenter|3d view|add marker)$|\b(ocean|gulf of|sea)\b/i;
-const matchLabel=(t,learned)=>POSTER.find(l=>same(l.name,t))||learned.find(l=>same(l.name,t));
+// Local OCR (claude-vision-ocr) returns every piece of text on screen, not only map labels: menu tabs, button prompts,
+// the clock, captions, channel watermarks. Those sit at the same screen spot whatever the map shows, so learning them
+// as places pins every fit to one point. A map label is 1-4 words of letters only, without HUD words.
+const HUD=/\b(jason|lucia|brief|progress|legend|recenter|view|marker|destination|exit|waypoint|zoom|map)\b/i;
+const placeLike=t=>{const s=t.trim();return /^[A-Za-z][A-Za-z' &.-]*[A-Za-z]$/.test(s)&&!/[.,]\s|[.,]$/.test(s)&&s.replace(/[^A-Za-z]/g,'').length>=3&&s.split(/\s+/).length<=4&&!HUD.test(s)};
+const matchLabel=(t,learned)=>POSTER.find(l=>same(l.name,t))||(placeLike(t)?learned.find(l=>same(l.name,t)):null);
 
 // x = s*(px-mu)+mx, y = s*(py-mv)+my
 function fit(pairs){const n=pairs.length,m=k=>pairs.reduce((t,p)=>t+p[k],0)/n,mu=m('u'),mv=m('v'),mx=m('x'),my=m('y');
@@ -59,14 +64,19 @@ function robust(anchors){let best=null;
   if(inl.length>=2&&(!best||inl.length>best.length||(inl.length===best.length&&(fit(inl)?.rms??1e9)<(fit(best)?.rms??1e9))))best=inl}
  const F=best&&fit(best);return F?{F,inliers:best}:null}
 
-// good: 3+ labels agree, at least one from the poster. fair: only 2 labels (cannot be cross-checked), marker not far outside them. poor: text only.
-function grade(n,F,reach,poster){if(n>=3&&F.rms<=4&&poster)return 'good';if(n>=2&&F.rms<=6&&reach<=1.5)return 'fair';return 'poor'}
+// good: 3+ anchors agree, at least one from the poster or terrain, marker inside their spread. fair: 2+ agree, marker not far outside. poor: otherwise.
+// reach = marker distance from the anchors' centre / their spread: > 1.5 means the point is extrapolated outside them.
+// impossible (set by a reviewer/agent as result.unlocatable): the video has no usable in-game map at all.
+function grade(n,F,reach,poster){if(n>=3&&F.rms<=4&&poster&&reach<=1.5)return 'good';if(n>=2&&F.rms<=6&&reach<=2.5)return 'fair';return 'poor'}
 
 // Pure: turn a cached Gemini answer into a located record (and the fitted transform, for learning labels).
 // truth: the reviewer-approved map point of the marker, if any. It joins the fit as an exact anchor.
 function solveFull(r,learned=LEARNED,truth=null){
  const a=r.result,W=(a.frame_w||1000)/1000,H=(a.frame_h||1000)/1000;
  const anchors=[];for(const l of a.labels||[]){if(isCounty(l.text))continue;const m=matchLabel(l.text,learned);if(!m||anchors.some(x=>x.name===m.name))continue;const [v,u]=ctr(l.box_2d);anchors.push({name:m.name,src:m.src,u:u*W,v:v*H,x:m.x,y:m.y})}
+ // terrain control points: a screen point (0-1000 [y,x] of the frame) matched by eye to a map point of our poster map
+ // (coast corner, bridge end, junction). They come from the poster geometry, so they count like poster labels.
+ for(const c of a.ctrl||[]){if(!Array.isArray(c.screen)||!Array.isArray(c.map))continue;anchors.push({name:'⌖'+(c.name||'terrain'),src:'terrain',u:c.screen[1]*W,v:c.screen[0]*H,x:c.map[0],y:c.map[1]})}
  if(truth&&a.marker){const [v,u]=ctr(a.marker);anchors.push({name:'(검토한 위치)',src:'reviewed',u:u*W,v:v*H,x:truth[0],y:truth[1]})}
  const R=a.map_visible&&anchors.length>=2?robust(anchors):null,F=R?.F;
  let point=null,reach=Infinity;
@@ -75,29 +85,37 @@ function solveFull(r,learned=LEARNED,truth=null){
   const cx=R.inliers.reduce((t,p)=>t+p.x,0)/R.inliers.length,cy=R.inliers.reduce((t,p)=>t+p.y,0)/R.inliers.length;
   const spread=Math.max(...R.inliers.map(p=>Math.hypot(p.x-cx,p.y-cy)));reach=Math.hypot(point[0]-cx,point[1]-cy)/Math.max(spread,1)}
  const inside=!!point&&point[0]>=X_RANGE[0]&&point[0]<=X_RANGE[1]&&point[1]>=Y_RANGE[0]&&point[1]<=Y_RANGE[1];
- const quality=F&&inside?grade(R.inliers.length,F,reach,R.inliers.some(p=>p.src==='poster')):'poor';
+ const quality=F&&inside?grade(R.inliers.length,F,reach,R.inliers.some(p=>p.src==='poster'||p.src==='terrain')):'poor';
  const rec={point:inside?point:null,quality,rms:F?+F.rms.toFixed(1):null,reach:isFinite(reach)?+reach.toFixed(2):null,
   anchors:anchors.map(x=>({name:x.name,src:x.src,used:!!R?.inliers.includes(x)})),
   labels:(a.labels||[]).map(l=>l.text),marker_kind:a.marker_kind||'',frame:[a.frame_w||null,a.frame_h||null],
   clip_s:r.clip,model:r.model||LOCATE_MODEL,located_at:r.located_at||null};
+ if(a.unlocatable){rec.quality='impossible';rec.point=null;rec.reason=String(a.unlocatable).slice(0,200);return {rec,F:null,W,H}}
  return {rec,F,W,H}}
 export const solve=(r,learned,truth)=>solveFull(r,learned,truth).rec;
 
 // Learn labels the poster lacks: project every unmatched label of each good/fair frame, and of each frame whose
 // marker a reviewer placed (that point joins the fit), onto the map; keep names seen in 2+ videos whose projections
 // agree within AGREE units, at their mean. More approvals -> more frames with a known point -> more labels.
-const AGREE=8;
+const AGREE=8,SCREEN_FIXED=15;
+// A label cut off by the frame edge ("BAY" of WATSON BAY, "CORS" of CORSAIR KEY, "CTOWN" of CROSSTOWN) is not a
+// place of its own, and its box centre is not the label's centre: never learn a piece of a poster name.
+const letters=t=>t.toUpperCase().replace(/[^A-Z]/g,'');
+const isFragment=t=>{const T=letters(t);return POSTER.some(p=>{const P=letters(p.name);return P!==T&&P.includes(T)})};
 export function learnLabels(cached,learned){
  const seen=[];
  for(const {id,r,truth} of cached){const {rec,F,W,H}=solveFull(r,learned,truth);const usesTruth=rec.anchors.some(x=>x.src==='reviewed'&&x.used);
   if(!F||(rec.quality==='poor'&&!usesTruth))continue;
-  for(const l of r.result.labels||[]){if(isCounty(l.text)||NOT_A_PLACE.test(l.text.trim())||POSTER.some(p=>same(p.name,l.text)))continue;
-   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y,reviewed:usesTruth})}}
+  for(const l of r.result.labels||[]){if(isCounty(l.text)||NOT_A_PLACE.test(l.text.trim())||!placeLike(l.text)||POSTER.some(p=>same(p.name,l.text))||isFragment(l.text))continue;
+   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y,su:u,sv:v,reviewed:usesTruth})}}
  const groups=[];for(const s of seen){const g=groups.find(g=>same(g.name,s.name));if(g)g.items.push(s);else groups.push({name:s.name,items:[s]})}
  const out=[];
  for(const g of groups){let best=[];for(const c of g.items){const near=g.items.filter(o=>Math.hypot(o.x-c.x,o.y-c.y)<=AGREE);
    const ids=new Set(near.map(o=>o.id));if(ids.size>best.length)best=[...ids].map(id=>near.find(o=>o.id===id))}
-  if(best.length<2)continue;const mx=best.reduce((t,o)=>t+o.x,0)/best.length,my=best.reduce((t,o)=>t+o.y,0)/best.length;
+  if(best.length<2)continue;
+  // same screen spot in every video (within SCREEN_FIXED of 1000) = an overlay (watermark, caption), not a map label
+  const su=best.map(o=>o.su),sv=best.map(o=>o.sv);if(Math.max(...su)-Math.min(...su)<SCREEN_FIXED&&Math.max(...sv)-Math.min(...sv)<SCREEN_FIXED)continue;
+  const mx=best.reduce((t,o)=>t+o.x,0)/best.length,my=best.reduce((t,o)=>t+o.y,0)/best.length;
   out.push({name:g.name,x:+mx.toFixed(1),y:+my.toFixed(1),n:best.length,spread:+Math.max(...best.map(o=>Math.hypot(o.x-mx,o.y-my))).toFixed(1),refs:best.map(o=>o.id),reviewed:best.filter(o=>o.reviewed).length})}
  return out.sort((a,b)=>a.name.localeCompare(b.name))}
 

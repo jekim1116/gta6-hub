@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"vehicle",
+ "items":["Canis '82 Crawler"],
+ "shows_map":true,
+ "map_scene_s":11,
+ "area":"Port Gellhorn",
+ "landmarks":["Gellhorn Ave","Avery Pawn","Draper Bay","Borrachero Sound"],
+ "location_desc":"The '82 Canis Crawler sits on a fenced 'Trespassing - Violators Will Be Prosecuted' property in Port Gellhorn, marked by the vehicle mission icon on the map near Gellhorn Ave, just north of Avery Pawn.",
+ "map_position":"West side of the mainland in Port Gellhorn on the coast east of Draper Bay, north of Borrachero Sound and southwest of North Kelly County / Lake Leonida.",
+ "how_to_get":"Part of the job 'Daily Driver': steal the '82 Canis Crawler and deliver it to Moses. Sneak onto the guarded lot quietly, use the Slim Jim (convenience store item) on the car's window, then drive off and follow the GPS route to Moses to complete the mission.",
+ "location_ko":"'82 Canis Crawler는 Port Gellhorn의 'Trespassing - Violators Will Be Prosecuted' 표지판이 있는 울타리 쳐진 부지에 있으며, 지도에서 Gellhorn Ave 근처, Avery Pawn 바로 북쪽의 차량 미션 아이콘으로 표시됩니다.",
+ "how_to_get_ko":"'Daily Driver' 작업의 일부입니다: '82 Canis Crawler를 훔쳐 Moses에게 배달해야 합니다. 경비가 있는 부지에 조용히 잠입해 편의점 아이템인 Slim Jim으로 차 창문을 연 뒤, 차를 몰고 GPS 경로를 따라 Moses에게 가면 미션이 완료됩니다.",
+ "evidence":"00:03-00:10 pause map shows 'Steal the '82 Crawler' objective, 'Gellhorn Ave' and job card 'DAILY DRIVER - Steal and deliver the '82 Canis Crawler to Moses'; 00:11 zoomed map shows Port Gellhorn with pink vehicle icon above Avery Pawn, Draper Bay, Borrachero Sound, North Kelly County, Lake Leonida labels; 00:36-00:37 'TRESPASSING VIOLATORS WILL BE PROSECUTED' sign; 01:00-01:06 CRAWLER visible, 'OPEN' prompt; 01:15 'SLIM JIM' prompt at window, 01:23 'convenience store item' subtitle; 01:28-01:33 'CANIS '82 CRAWLER' and 'Deliver the '82 Crawler to Moses'; 01:34 'Guard: Yo! My ride!'.",
+ "confidence":0.75}}

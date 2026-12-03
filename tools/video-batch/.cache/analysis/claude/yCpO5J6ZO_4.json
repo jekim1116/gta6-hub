@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Piccia Furia"],
+  "shows_map":true,
+  "map_scene_s":11,
+  "area":"Peacock Estates",
+  "landmarks":["Peacock Estates","mansion"],
+  "location_desc":"The Piccia Furia car is found at a certain mansion in Peacock Estates, marked by a destination waypoint on a building on the pause map.",
+  "map_position":"",
+  "how_to_get":"",
+  "location_ko":"Piccia Furia 차량은 Peacock Estates의 한 저택에 있으며, 일시정지 지도에서 건물 위 목적지 웨이포인트로 표시됩니다.",
+  "how_to_get_ko":"",
+  "evidence":"0:00-0:04 on-screen title 'CAN'T FIND THE PICCIA FURIA' (narrator says 'Peacemaker' and admits possible mispronunciation); 0:08-0:11 narration 'head over to the Peacock Estates... a certain mansion'; 0:09-0:11 pause map with 'PEACOCK ESTATES' label, 'Destination 2.08 mi' waypoint and 'MANSION' text. Map zoomed in with no poster anchors, so whole-map position could not be solved.",
+  "confidence":0.6}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Alien Easter Egg","Max health increased","Max focus increased","Max stamina increased"],
+ "shows_map":true,
+ "map_scene_s":9,
+ "area":"Kelly County (east of Port Gellhorn)",
+ "landmarks":["Port Gellhorn","Kelly County","Draper Bay"],
+ "location_desc":"Part 1 starts at a spot in Kelly County just east of Port Gellhorn, where after 2:00 a.m. a woman is being abducted by aliens; the final part is at a separate gated restricted-area facility with a basement.",
+ "map_position":"North-west Leonida, in Kelly County a short way east of the Port Gellhorn town, north-west of a highway interchange",
+ "how_to_get":"After 2:00 a.m. go to the marked spot and save the woman being abducted by aliens; you are abducted and return 3 in-game days later. Keep playing and sleeping until a dream in a white room: get past the alien eggs, go to the solar system and look at Earth to find the final location, use the lines above the pin pad as the code, press light panel sequence 4 3 4 3 1, take the milk from door 1, skip door 2, insert the milk into the machine behind door 3. Then go to the final location, get past the restricted-area gates into the basement, enter the same light sequence 4 3 4 3 1, door 1 for milk, door 3 to insert it; after the cutscene, run outside when the alarm starts to get the final cutscene and permanent max health/focus/stamina boosts.",
+ "location_ko":"1단계는 Port Gellhorn 마을 바로 동쪽의 Kelly County 지점으로, 새벽 2시 이후 외계인에게 납치되는 여성이 나타납니다. 마지막 단계는 지하실이 있는 별도의 출입 제한 구역 시설입니다.",
+ "how_to_get_ko":"새벽 2시 이후 표시된 지점에 가서 외계인에게 납치되는 여성을 구하면 본인이 납치되어 3일(게임 내) 뒤에 돌아옵니다. 계속 플레이하며 잠을 자다 보면 흰 방 꿈을 꾸게 됩니다. 꿈에서 외계인 알을 지나 태양계로 가서 지구를 보면 최종 위치가 나오고, 핀 패드 위의 선을 코드로 입력해 방을 열고, 조명 패널에서 4 3 4 3 1 순서로 누른 뒤 1번 문에서 우유를 얻고 2번 문은 건너뛰고 3번 문의 기계에 우유를 넣습니다. 이후 최종 위치에서 출입 제한 게이트를 지나 지하실로 가서 같은 4 3 4 3 1 패턴을 입력, 1번 문에서 우유, 3번 문의 기계에 넣으면 컷신이 나옵니다. 경보가 울리면 밖으로 달려 나가 마지막 컷신을 보면 최대 체력/집중/스태미나 영구 강화가 해금됩니다.",
+ "evidence":"Captions 0:00-1:40 give all steps (after 2:00 a.m., save the lady, dream, code 4 3 4 3 1, milk door 1 -> door 3, alarm then run outside for permanent boosts). 0:05-0:07 on-screen 'Max health increased', 'Max focus increased', 'Max stamina increased'. 0:08-0:10 pause map with cursor east of the 'Port Gellhorn' label, zoomed out to 'KELLY COUNTY' (cursor beside the label); 'r Bay' (Draper Bay) cut at left edge. 0:53-0:54 second map for the final location (not analysed); 0:56-0:58 'RESTRICTED AREA / AUTHORIZED' gate signs; 1:38 'NHI escape protocol initiated'.",
+ "confidence":0.6}}

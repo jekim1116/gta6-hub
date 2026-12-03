@@ -1,0 +1,123 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   465,
+   470,
+   495,
+   515
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "Ll",
+    "box_2d": [
+     126,
+     60,
+     137,
+     79
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     122,
+     154,
+     141,
+     844
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     127,
+     919,
+     137,
+     943
+    ]
+   },
+   {
+    "text": "EONI",
+    "box_2d": [
+     352,
+     47,
+     402,
+     386
+    ]
+   },
+   {
+    "text": "GRIFFIN SHOOTING RAN",
+    "box_2d": [
+     409,
+     625,
+     429,
+     997
+    ]
+   },
+   {
+    "text": "Professlonal shootlng r",
+    "box_2d": [
+     445,
+     625,
+     464,
+     999
+    ]
+   },
+   {
+    "text": "sells guns, mods, and e",
+    "box_2d": [
+     474,
+     624,
+     493,
+     996
+    ]
+   },
+   {
+    "text": "equlpment.",
+    "box_2d": [
+     504,
+     624,
+     523,
+     807
+    ]
+   },
+   {
+    "text": "FEATURES",
+    "box_2d": [
+     538,
+     624,
+     554,
+     739
+    ]
+   },
+   {
+    "text": "WAIVER",
+    "box_2d": [
+     575,
+     622,
+     590,
+     707
+    ]
+   },
+   {
+    "text": "YOU RE GONNA NEED TO COAIE UP TO WCE aTY D A",
+    "box_2d": [
+     651,
+     110,
+     688,
+     990
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   466,
+   393,
+   496,
+   428
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "ASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     15,
+     57,
+     840
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     40,
+     931,
+     54,
+     962
+    ]
+   },
+   {
+    "text": ". fflO@I",
+    "box_2d": [
+     347,
+     12,
+     390,
+     220
+    ]
+   },
+   {
+    "text": "H2R",
+    "box_2d": [
+     403,
+     159,
+     414,
+     207
+    ]
+   },
+   {
+    "text": "GAMING",
+    "box_2d": [
+     403,
+     215,
+     414,
+     318
+    ]
+   },
+   {
+    "text": "WEAPONS",
+    "box_2d": [
+     605,
+     189,
+     629,
+     513
+    ]
+   },
+   {
+    "text": "tta arA",
+    "box_2d": [
+     602,
+     530,
+     632,
+     746
+    ]
+   },
+   {
+    "text": "IN",
+    "box_2d": [
+     606,
+     535,
+     629,
+     594
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

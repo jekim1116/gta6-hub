@@ -1,0 +1,293 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   498,
+   488,
+   530,
+   508
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "5:10 pm",
+    "box_2d": [
+     33,
+     15,
+     63,
+     69
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     66,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "GAMS",
+    "box_2d": [
+     38,
+     940,
+     92,
+     996
+    ]
+   },
+   {
+    "text": "$75.853",
+    "box_2d": [
+     119,
+     901,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "$5.337",
+    "box_2d": [
+     157,
+     909,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "crassrivers",
+    "box_2d": [
+     175,
+     52,
+     220,
+     181
+    ]
+   },
+   {
+    "text": "\". -South Vice-Dale County",
+    "box_2d": [
+     249,
+     394,
+     291,
+     696
+    ]
+   },
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     417,
+     405,
+     461,
+     500
+    ]
+   },
+   {
+    "text": "itson Bay",
+    "box_2d": [
+     456,
+     47,
+     491,
+     125
+    ]
+   },
+   {
+    "text": "Pelican Rivei",
+    "box_2d": [
+     475,
+     153,
+     494,
+     222
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "164 ft",
+    "box_2d": [
+     548,
+     481,
+     571,
+     515
+    ]
+   },
+   {
+    "text": "RANDY'S WISH LIST",
+    "box_2d": [
+     421,
+     545,
+     441,
+     638
+    ]
+   },
+   {
+    "text": "BRAVADO GAUNTLET HELLFIRE",
+    "box_2d": [
+     475,
+     573,
+     506,
+     767
+    ]
+   },
+   {
+    "text": "Steal the Bravado Gauntlet Hellfire",
+    "box_2d": [
+     517,
+     547,
+     544,
+     772
+    ]
+   },
+   {
+    "text": "from the M7 junkyard in Hamlet.",
+    "box_2d": [
+     556,
+     547,
+     582,
+     754
+    ]
+   },
+   {
+    "text": "Cors",
+    "box_2d": [
+     713,
+     756,
+     732,
+     784
+    ]
+   },
+   {
+    "text": "r Key",
+    "box_2d": [
+     713,
+     795,
+     732,
+     828
+    ]
+   },
+   {
+    "text": "Peregrine Bay",
+    "box_2d": [
+     758,
+     666,
+     782,
+     746
+    ]
+   },
+   {
+    "text": "RECENTER LT",
+    "box_2d": [
+     758,
+     905,
+     782,
+     978
+    ]
+   },
+   {
+    "text": "REMINDER: THE CAR IS ONLY THERE IF YOU GOT THE HINT FROM RANDY. OTHERWISE, IT'S NOT THERE!",
+    "box_2d": [
+     820,
+     6,
+     885,
+     998
+    ]
+   },
+   {
+    "text": "SET DESTINATION A",
+    "box_2d": [
+     900,
+     869,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     969,
+     961
+    ]
+   },
+   {
+    "text": "Cottonmouth Lake",
+    "box_2d": [
+     969,
+     261,
+     989,
+     362
+    ]
+   },
+   {
+    "text": "Keys",
+    "box_2d": [
+     973,
+     545,
+     992,
+     578
+    ]
+   }
+  ]
+ }
+}

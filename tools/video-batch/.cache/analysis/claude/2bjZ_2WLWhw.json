@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Pegassi '96 Infernus"],
+  "shows_map":true,
+  "map_scene_s":6,
+  "area":"Capri",
+  "landmarks":["Capri Sound","Capri","Belpoint","Tortoise Lake"],
+  "location_desc":"The Pegassi '96 Infernus spawns on a small point jutting into Capri Sound at the north-west edge of Capri; the spot can sometimes have a different car, in which case save and reload.",
+  "map_position":"West coast of Leonida, on the north-west tip of the Capri peninsula facing Capri Sound, south-west of Belpoint and west of Tortoise Lake.",
+  "how_to_get":"Part of Randy's Wish List (per video title). If a different car is parked at the spot, save the game and reload that save; enter by smashing the window or using a clone key.",
+  "location_ko":"Pegassi '96 Infernus는 Capri 북서쪽 끝, Capri Sound 쪽으로 튀어나온 작은 곶에 스폰됩니다. 가끔 다른 차가 있을 수 있으며, 그럴 땐 저장 후 다시 불러오세요.",
+  "how_to_get_ko":"Randy's Wish List 대상 차량(영상 제목 기준). 그 자리에 다른 차가 있으면 게임을 저장하고 해당 세이브를 다시 불러오세요. 창문을 깨거나 Clone Key로 탑승할 수 있습니다.",
+  "evidence":"0:00-0:09 pause map zooms to Capri Sound/Capri with cursor on the point NW of Capri (anchors Belpoint, Capri at 0:06); 0:15-0:24 text 'THIS WILL SOMETIMES BE ANOTHER CAR / IF IT IS, SAVE GAME AND RELOAD THAT SAVE'; 0:29 and 0:51 prompts 'SMASH WINDOW' / 'CLONE KEY'; 0:58-1:02 vehicle name 'PEGASSI '96 INFERNUS'; 0:36-0:40 'BRAVADO BISON1800' shown (the alternate car). Title: Randy's Wish List.",
+  "confidence":0.8}}

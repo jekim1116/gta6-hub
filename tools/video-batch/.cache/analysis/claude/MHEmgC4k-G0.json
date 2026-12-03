@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Benefactor Dubsta"],
+  "shows_map":true,"map_scene_s":11,
+  "area":"Bayside Dr waterfront, between Downtown and Port Vice City (north of Tequesta Retreat)",
+  "landmarks":["Bayside Dr","Downtown","Port Vice City","Tequesta Retreat","Waxman Island","Gloriana Key","Leonida Auto World","Scooter Bros"],
+  "location_desc":"The Benefactor Dubsta wanted by Randy is found on the waterfront by Bayside Dr, east of Downtown and west of Port Vice City, parked near other cars such as the Pfister Astron, Maibatsu Penumbra, Grotti Carbonizzare and Pfister Comet S2.",
+  "map_position":"East-coast Vice City waterfront, at the shoreline between Downtown and Port Vice City, just north of the Tequesta Retreat label",
+  "how_to_get":"Listed on Randy's wish list ('This vehicle is wanted by Randy'); access requires a Key Cloner, security Alarmed, tracker Standard; sell value $5,650, cost to register $20,750. The video then drives it to Leonida Auto World.",
+  "location_ko":"Randy가 원하는 Benefactor Dubsta는 Downtown 동쪽, Port Vice City 서쪽의 Bayside Dr 해안가에 있으며, Pfister Astron, Maibatsu Penumbra, Grotti Carbonizzare, Pfister Comet S2 같은 다른 차량들과 함께 주차되어 있습니다.",
+  "how_to_get_ko":"Randy의 위시리스트 차량('This vehicle is wanted by Randy')입니다. 탈취하려면 Key Cloner가 필요하고, 보안은 Alarmed, 추적기는 Standard입니다. 판매가 $5,650, 등록 비용 $20,750. 영상에서는 이후 Leonida Auto World로 차량을 가져갑니다.",
+  "evidence":"00:03-00:04 and 00:58-01:04 vehicle card BENEFACTOR DUBSTA, 'This vehicle is wanted by Randy', KEY CLONER, ALARMED, STANDARD, $5,650 / $20,750; 00:11-00:19 pause map with cursor on waterfront between Downtown and Port Vice City above Tequesta Retreat; 00:31-00:32 map label Bayside Dr; 00:41-00:55 nearby Pfister Astron, Maibatsu Penumbra, Grotti Carbonizzare, Pfister Comet S2 cards; 01:29-01:35 Leonida Auto World.",
+  "confidence":0.8}}

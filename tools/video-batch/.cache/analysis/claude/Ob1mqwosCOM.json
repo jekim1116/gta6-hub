@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Helicopter"],
+  "shows_map":true,
+  "map_scene_s":5,
+  "area":"Southwind",
+  "landmarks":["Southwind","gun shop icon in Southwind","coastal road","radio tower","concrete stadium-like structure"],
+  "location_desc":"The map zooms into the Southwind district and the player marker sits on the east waterfront of Southwind's southern dock area, next to a vehicle icon, where a white and yellow helicopter is shown near a concrete structure with a radio tower by the coast.",
+  "map_position":"Southwind district, east waterfront of its southern dock section (zoomed view only; position on the whole map not shown)",
+  "how_to_get":"",
+  "location_ko":"지도가 Southwind 지역을 확대하며, 플레이어 마커는 Southwind 남쪽 부두 구역의 동쪽 해안가, 차량 아이콘 옆에 있습니다. 해안가 무선 송신탑이 있는 콘크리트 구조물 근처에 흰색·노란색 헬리콥터가 보입니다.",
+  "how_to_get_ko":"",
+  "evidence":"00:00-00:04 title text 'COMPLETELY ... LOCATION'; 00:05 zoomed pause map with district label 'Southwind' and player marker with vehicle icon on its east waterfront; 00:08-00:12 'HELICOPTER' caption over a white/yellow helicopter beside a concrete structure with a radio tower near the coast; 00:13 'SUDDENLY'. No narration captions. Locate solve failed (only one OCR'd label, no anchors).",
+  "confidence":0.5}}

@@ -1,0 +1,60 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   497,
+   568,
+   512,
+   594
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     423,
+     692,
+     434,
+     822
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     515,
+     667,
+     524,
+     762
+    ]
+   },
+   {
+    "text": "Bobcat Key",
+    "box_2d": [
+     384,
+     362,
+     392,
+     437
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     319,
+     402,
+     326,
+     454
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

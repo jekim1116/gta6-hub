@@ -1,0 +1,13 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Pegassi Tempesta"],
+ "shows_map":true,"map_scene_s":13,
+ "area":"Peacock Estates, South Vice-Dale County",
+ "landmarks":["Peacock Estates","Corsair Key"],
+ "location_desc":"A blue Pegassi Tempesta sits inside a house garage on the southern tip of the Peacock Estates peninsula in South Vice-Dale County, where the player marker is shown on the map.",
+ "map_position":"small peninsula on the coast of South Vice-Dale County, east of Hamlet and north of Corsair Key",
+ "how_to_get":"",
+ "location_ko":"파란색 Pegassi Tempesta가 South Vice-Dale County의 Peacock Estates 반도 남쪽 끝 주택 차고 안에 있으며, 지도에 플레이어 마커가 그 위치에 표시됩니다.",
+ "how_to_get_ko":"",
+ "evidence":"No captions, no narration; overlay text 'NEW HIDDEN LAMBORGHINI SUPERCAR (PEGASSI TEMPESTA)'. 00:00-00:05 female character beside a blue supercar in a garage. 00:06-00:14 pause map zooms out from the player arrow (with cursor reticle and a teal star blip) on the tip of a peninsula labelled 'Peacock Estates' (00:12), then 'South Vice-Dale County' and 'Corsair Key' (00:13). Only one OCR anchor, map solve poor. Car is never named in-game on screen.",
+ "confidence":0.6}}

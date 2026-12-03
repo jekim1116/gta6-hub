@@ -1,0 +1,42 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   505,
+   474,
+   525,
+   494
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Permit Keys",
+    "box_2d": [
+     646,
+     617,
+     673,
+     878
+    ]
+   },
+   {
+    "text": "Southwind",
+    "box_2d": [
+     721,
+     141,
+     749,
+     417
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

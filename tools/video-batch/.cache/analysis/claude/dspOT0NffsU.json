@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Leonida Pest Control tented house (Breaking Bad reference)","Jason and Lucia Mario/Luigi hats","Tropical Green Paint","Stormy Blue Paint","Pastel Peach Paint","Lawyer in a dumpster random encounter (Better Call Saul reference)","Gunther Griffin Paper Company (The Office reference)","Arthur Morgan's cowboy hat (yard sale)"],
+ "shows_map":true,
+ "map_scene_s":30,
+ "area":"Capri",
+ "landmarks":["Capri","Tortoise Lake","Nehrling River","Leonida Pest Control","Gunther Griffin Paper Company","Vice City","Port Gellhorn","Mount Kalaga"],
+ "location_desc":"A house in Capri, just south of Tortoise Lake, is tented by Leonida Pest Control and its interior is modelled on Walter White's home from Breaking Bad.",
+ "map_position":"Capri, on the land strip just south of Tortoise Lake, west of the Nehrling River.",
+ "how_to_get":"Go to the tented house in Capri and walk inside.",
+ "location_ko":"Capri의 Tortoise Lake 바로 남쪽에 있는 집이 Leonida Pest Control 방역 텐트로 덮여 있으며, 내부는 Breaking Bad의 Walter White 집을 본떠 만들어졌습니다.",
+ "how_to_get_ko":"Capri에 있는 텐트로 덮인 집으로 가서 안으로 들어가면 됩니다.",
+ "evidence":"00:30-00:31 pause map centred on Capri with the cursor just south of Tortoise Lake while narration says 'This house located in Capri has been tented up by the Leonida pest control'; 00:32-00:40 show LEONIDA PEST CONTROL tent sign (786-555-0195) and DANGER DEADLY POISON signs; 00:35-00:41 narration links the interior to Walter White's home in Breaking Bad. Other eggs: 00:04-00:15 brick ruins near Mount Kalaga (on-screen 'Kalaga'; auto captions say 'Mount Chiliad'), smoke from a device, a translucent block spawns, shoot under it for Mario/Luigi hats; 00:20-00:29 paint choices TROPICAL GREEN / STORMY BLUE / PASTEL PEACH PAINT (Franklin/Michael/Trevor); 00:45-00:50 lawyer-in-dumpster random encounter; 00:50-00:53 pause map over Vice City then GUNTHER GRIFFIN PAPER COMPANY sign; 00:58-01:05 yard sale in Port Gellhorn selling Arthur Morgan's cowboy hat for $35.",
+ "confidence":0.8}}

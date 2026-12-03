@@ -1,0 +1,130 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   474,
+   480,
+   500,
+   508
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     74,
+     56,
+     925
+    ]
+   },
+   {
+    "text": ". utih",
+    "box_2d": [
+     277,
+     366,
+     306,
+     509
+    ]
+   },
+   {
+    "text": "BLACK EAGLE",
+    "box_2d": [
+     406,
+     653,
+     430,
+     910
+    ]
+   },
+   {
+    "text": "Ammu-Nation dis",
+    "box_2d": [
+     451,
+     652,
+     469,
+     994
+    ]
+   },
+   {
+    "text": "guns, mods, am",
+    "box_2d": [
+     487,
+     653,
+     509,
+     961
+    ]
+   },
+   {
+    "text": "INVENTORY",
+    "box_2d": [
+     530,
+     653,
+     547,
+     814
+    ]
+   },
+   {
+    "text": "FEATURES",
+    "box_2d": [
+     574,
+     653,
+     592,
+     795
+    ]
+   },
+   {
+    "text": "THIS",
+    "box_2d": [
+     614,
+     474,
+     639,
+     620
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "N-S highway x E-W road (top)",
+    "screen": [
+     192,
+     384
+    ],
+    "map": [
+     424.6,
+     427.5
+    ]
+   },
+   {
+    "name": "highway curve joins road south of swamp",
+    "screen": [
+     636,
+     281
+    ],
+    "map": [
+     417.3,
+     488
+    ]
+   },
+   {
+    "name": "northern river centre at screen x200",
+    "screen": [
+     145,
+     200
+    ],
+    "map": [
+     411,
+     419.5
+    ]
+   }
+  ]
+ }
+}

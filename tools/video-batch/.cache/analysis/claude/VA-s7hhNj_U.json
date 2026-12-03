@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":[],
+ "shows_map":false,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":["sandy island beach with many bodies","wooden shack with an 'ENTER CODE' door","shipping container","beach deck with speakers"],
+ "location_desc":"A small sandy island scattered with dead bodies, a beach deck with speakers, a shipping container and a wooden shack whose door asks for a code; no map or place name is shown.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"시체가 잔뜩 흩어져 있는 작은 모래섬으로, 스피커가 놓인 해변 데크, 컨테이너, 코드 입력을 요구하는 문이 달린 나무 오두막이 있습니다. 지도나 지명은 나오지 않습니다.",
+ "how_to_get_ko":"",
+ "evidence":"Title card 'THERE IS AN ISLAND FULL OF BODIES IN GTA 6' throughout; 0:05 gameplay of a beach with bodies (subtitle 'Damn... That's a lot of bodies'); 0:10 deck with speakers and a BOTTLE prompt; 0:25-0:44 phone video of a sunglasses influencer and a group on the beach ('Do not envy success! Achieve your own!', 'But when the yacht arrived, ooh, they did not like his grindset.'); 0:51 'ENTER CODE' prompt at a shack door, 0:58 'WATCH' prompt at a door peephole; 1:03-1:10 aerial/ground view of many bodies on the sand by a container; 1:20-1:37 shack interior ('Look how much lobster I have!'). No captions/narration text and no pause map at any second.",
+ "confidence":0.45}}

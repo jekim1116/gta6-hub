@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Canis '82 Crawler"],
+  "shows_map":true,
+  "map_scene_s":45,
+  "area":"Kelly County",
+  "landmarks":[],
+  "location_desc":"The Canis '82 Crawler is found in the northern part of Kelly County, where the pause map shows the player marker inside a small green zone just right of the 'KELLY COUNTY' label.",
+  "map_position":"Zoomed-out pause map: north-central Kelly County, east of the 'KELLY COUNTY' label, west of Leonard County and north of the 'LEONIDA' label (player arrow at about x500,y497 of the frame).",
+  "how_to_get":"",
+  "location_ko":"Canis '82 Crawler는 Kelly County 북부에 있으며, 일시정지 지도에서 'KELLY COUNTY' 표기 바로 오른쪽의 작은 녹색 구역 안에 플레이어 마커가 표시됩니다.",
+  "how_to_get_ko":"",
+  "evidence":"00:33-00:42 vehicle info card reads CANIS '82 CRAWLER (Access: Locked, Security, Tracker, Register); 00:44-00:46 pause map shows Kelly County / Leonard County / Leonida labels with the player arrow and a mission blip in north-central Kelly County; 00:12-00:15 card for a different vehicle (Lapwing, Kyle's Mallard) is the player's ride on the way. No captions or narration.",
+  "confidence":0.6}}

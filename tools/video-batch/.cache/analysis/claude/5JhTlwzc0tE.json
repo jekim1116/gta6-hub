@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Pegassi Lustrous Toros"],
+  "shows_map":true,"map_scene_s":6,
+  "area":"Casanova Island, Vice City (near Vice Beach)",
+  "landmarks":["Casanova Island","Vespucci Island","Catalan Island","Oldby Island","Salton Memorial Island","Rialto Cswy","Vice Beach","Rialto Islands"],
+  "location_desc":"The car is on Casanova Island, one of the Rialto Islands strung along the Rialto Causeway west of Vice Beach in Vice City, between Vespucci Island and Oldby Island.",
+  "map_position":"Southeast Leonida, in the bay between mainland Vice City and Vice Beach, on the islands along the Rialto Causeway just west of the Vice Beach label.",
+  "how_to_get":"Requires the Key Cloner; appears around 1:00 PM. Vehicle is alarmed with advanced security; options shown are Clone Key or Smash Window. Vehicle card lists sell value and cost to register as $6,250 and $29,900.",
+  "location_ko":"이 차량은 Vice City의 Vice Beach 서쪽, Rialto Cswy를 따라 이어진 Rialto Islands 중 하나인 Casanova Island에 있으며, Vespucci Island와 Oldby Island 사이에 위치합니다.",
+  "how_to_get_ko":"Key Cloner가 필요하며 오후 1:00 무렵에 등장합니다. 경보 장치와 고급 보안이 걸린 차량으로, Clone Key 또는 Smash Window를 선택할 수 있습니다. 차량 정보에 판매가와 등록 비용으로 $6,250와 $29,900이 표시됩니다.",
+  "evidence":"00:06 pause map cursor on island beside Vice Beach label (anchors Vice Beach, Vice City); 00:07-00:08 map labels Rialto Islands, Casanova/Vespucci/Catalan/Oldby Island; 00:11-00:17 Destination pin on Casanova Island, 76 ft; 00:19-01:11 overlay 'Pegassi Lustrous Toros | Requires the Key Cloner | Time: 1:00 PM'; 00:40-00:42 vehicle card ALARMED/ADVANCED, $6,250 / $29,900, KEY CLONER; 00:45 CLONE KEY / SMASH WINDOW prompt; 01:04 HUD Vespucci Island.",
+  "confidence":0.85}}

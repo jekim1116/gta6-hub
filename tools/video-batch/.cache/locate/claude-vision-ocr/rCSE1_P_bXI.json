@@ -1,0 +1,78 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   745,
+   512,
+   780
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     149,
+     441,
+     168,
+     648
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     149,
+     693,
+     168,
+     759
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     149,
+     808,
+     168,
+     893
+    ]
+   },
+   {
+    "text": "PRO",
+    "box_2d": [
+     149,
+     935,
+     168,
+     996
+    ]
+   },
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     551,
+     709,
+     574,
+     885
+    ]
+   },
+   {
+    "text": "THE MAP",
+    "box_2d": [
+     687,
+     318,
+     733,
+     651
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

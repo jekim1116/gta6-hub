@@ -1,0 +1,78 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   369,
+   490,
+   389,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     418,
+     290,
+     443,
+     592
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "beach spit tip",
+    "screen": [
+     393,
+     399
+    ],
+    "map": [
+     347.7,
+     614.8
+    ]
+   },
+   {
+    "name": "airstrip island centre",
+    "screen": [
+     341,
+     333
+    ],
+    "map": [
+     334.3,
+     596.2
+    ]
+   },
+   {
+    "name": "highway enters Hamlet grey",
+    "screen": [
+     377,
+     680
+    ],
+    "map": [
+     409,
+     605.5
+    ]
+   },
+   {
+    "name": "Hamlet loop/oval",
+    "screen": [
+     410,
+     694
+    ],
+    "map": [
+     416.7,
+     618.1
+    ]
+   }
+  ]
+ }
+}

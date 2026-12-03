@@ -1,0 +1,152 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   745,
+   492,
+   761,
+   508
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "ViceCityKey",
+    "box_2d": [
+     17,
+     88,
+     35,
+     241
+    ]
+   },
+   {
+    "text": "SEAPLANE - 16K",
+    "box_2d": [
+     32,
+     88,
+     43,
+     176
+    ]
+   },
+   {
+    "text": "• SUBSCRIBE",
+    "box_2d": [
+     21,
+     766,
+     42,
+     931
+    ]
+   },
+   {
+    "text": "FREE DODO SEAPLANE",
+    "box_2d": [
+     63,
+     356,
+     78,
+     651
+    ]
+   },
+   {
+    "text": "WOODEN PIER ON EAST LAKE LEONIDA!",
+    "box_2d": [
+     349,
+     295,
+     362,
+     705
+    ]
+   },
+   {
+    "text": "FREE MAMMOTH DODO SEAPLANE!",
+    "box_2d": [
+     433,
+     218,
+     453,
+     785
+    ]
+   },
+   {
+    "text": "EAST LAKE LEONIDA DOCK • VICECITYKEY.COM",
+    "box_2d": [
+     472,
+     299,
+     485,
+     701
+    ]
+   },
+   {
+    "text": "FREE DODO SEAPLANE • X: 2391 Y: 2629",
+    "box_2d": [
+     914,
+     314,
+     927,
+     690
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Lake Leonida north shore top",
+    "screen": [
+     703,
+     458
+    ],
+    "map": [
+     456,
+     342
+    ]
+   },
+   {
+    "name": "Lake Leonida south shore bottom",
+    "screen": [
+     777,
+     440
+    ],
+    "map": [
+     448,
+     388
+    ]
+   },
+   {
+    "name": "Leaf Links island centre",
+    "screen": [
+     853,
+     681
+    ],
+    "map": [
+     532,
+     434
+    ]
+   },
+   {
+    "name": "Vice Beach barrier NE corner (beach start)",
+    "screen": [
+     841,
+     775
+    ],
+    "map": [
+     560.5,
+     421.5
+    ]
+   },
+   {
+    "name": "Starfish Island centre",
+    "screen": [
+     955,
+     708
+    ],
+    "map": [
+     538,
+     496.5
+    ]
+   }
+  ]
+ }
+}

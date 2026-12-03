@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Assassin Nipper .38 Pistol","Black Eagle Import M306 TMR","Marabunta Grande KZ 59"],
+"shows_map":true,"map_scene_s":6,
+"area":"Southwind (east of Mile Zero Air Station)",
+"landmarks":["Mile Zero Air Station","Southwind","shipwreck","Black Eagle Munitions","Black Eagle warehouse","Hamlet gang hideout"],
+"location_desc":"A shipwrecked boat in the shallow islets just east of Mile Zero Air Station (Southwind), north of the causeway road, where an assassin variant of the Nipper .38 is hidden under a removable floor section.",
+"map_position":"Pause-map waypoint in the water/islet area just east of the Southwind / Mile Zero Air Station airfield, beside the coastal causeway heading east (southern Keys-style area).",
+"how_to_get":"Available even in Chapter One: go to the shipwreck east of Mile Zero Air Station, remove a section of the boat's floor and pick up the pistol hidden underneath.",
+"location_ko":"Mile Zero Air Station(Southwind) 바로 동쪽, 둑길 도로 북쪽의 얕은 섬들 사이에 있는 난파선으로, 바닥 한 부분을 들어내면 Nipper .38 암살자 버전이 숨겨져 있습니다.",
+"how_to_get_ko":"Chapter One에서도 획득 가능: Mile Zero Air Station 동쪽의 난파선으로 가서 배 바닥 한 부분을 치우고 그 아래 숨겨진 권총을 줍습니다.",
+"evidence":"Narration 0:04-0:18 'head over to the shipwreck... just east of Mile Zero Air Station... even if you're in Chapter One... remove the section of the floor to pick up a special assassin variant of the Nipper 38'; pause map 0:04-0:06 shows Destination waypoint (136 ft) east of 'Southwind ... Station' label; pickup text 0:15 'ASSASSIN NIPPER .38 PISTOL'. Other items: Black Eagle Import M306 TMR sniper behind pallets in the Black Eagle warehouse next to the Black Eagle Munitions gun shop (threaten workers, move pallets with forklift; 0:26-0:52, map 0:30); Marabunta Grande KZ 59 gold AK in a case in the middle of a gang hideout compound in Hamlet (jump wall with car, kill enemies; 0:55-1:11, map 0:60-0:61 shows ROBBERY OPPORTUNITY, HAMLET).",
+"confidence":0.8}}

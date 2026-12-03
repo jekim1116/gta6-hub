@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["M306 TMR"],
+"shows_map":true,"map_scene_s":51,
+"area":"",
+"landmarks":["Black Eagle Import factory","Rodgers Ranch & Shooting","Griffin Shooting Range","Vice-Dale (label cut off)","Leonard County"],
+"location_desc":"The M306 TMR rifle can be taken for free from a vehicle inside a factory (on-screen 'Black Eagle Import'), shown on the pause map at a selected marker by a highway interchange just west of the Vice-Dal... city area.",
+"map_position":"Zoomed pause map: selected cyan-ringed marker south of the 'LEONIDA' label, beside a highway interchange at the western edge of the urban area labelled 'VICE-DAL...', with 'Leonard County' named at the top; locate solve failed (no poster anchors).",
+"how_to_get":"Shop route: the TMR (Longarms > Tactical Rifles) is locked behind 'Get gold in all ranges' - gold medals in every shooting range challenge (Rodgers Ranch & Shooting, Griffin Shooting Range; multiple challenges and difficulties). Free route: enter the factory with your partner (one star wanted), go to the vehicle, remove the boxes and grab the M306 TMR with a silencer; optionally remove the camera footage, exit through the back door while the partner distracts NPCs.",
+"location_ko":"M306 TMR 소총은 공장(화면에 'Black Eagle Import' 표시) 안 차량에서 무료로 얻을 수 있으며, 일시정지 지도에서는 'VICE-DAL...' 도심 지역 바로 서쪽 고속도로 인터체인지 옆에 선택된 마커로 표시됩니다.",
+"how_to_get_ko":"상점 구매: TMR(Longarms > Tactical Rifles)은 'Get gold in all ranges' 조건으로 잠겨 있어 모든 사격장 챌린지(Rodgers Ranch & Shooting, Griffin Shooting Range 등, 여러 챌린지와 난이도)에서 금메달이 필요합니다. 무료 방법: 파트너와 함께 공장에 들어가(수배 1성) 차량으로 가서 상자를 치우고 소음기 달린 M306 TMR을 챙깁니다. 원하면 CCTV 영상을 지우고, 파트너가 NPC의 주의를 끄는 동안 뒷문으로 나갑니다.",
+"evidence":"Title/captions 00:00-00:10 name 'M306 TMR'; 00:09-00:12 gun shop Longarms > Tactical Rifles TMR 'Get gold in all ranges'; 00:16-00:19 range cards Rodgers Ranch & Shooting, Griffin Shooting Range; 00:25-00:48 factory run (OCR 'Black Eagle Import' at 00:01/00:47, vehicle, boxes, silencer, camera footage, back door); 00:50-00:52 pause map with selected marker near 'VICE-DAL...' and 'Leonard County'. Only one weapon covered. Map at 00:51 had no poster anchors, so no solved point.",
+"confidence":0.6}}

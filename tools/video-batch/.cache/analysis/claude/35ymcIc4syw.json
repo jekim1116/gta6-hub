@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"secret",
+"items":["Little Friend W-10 SMG","Tony's red Hawaiian shirt","Tony's maroon convertible"],
+"shows_map":true,"map_scene_s":13,
+"area":"Ocean Beach, Vice Beach",
+"landmarks":["Sunlight Motel","Shore Drive","Ocean Beach","Vice Beach","Catalan Bay","Atlantic Ocean","Waxman Island","Pay 'n' Spray"],
+"location_desc":"The Sunlight Motel at the south end of Ocean Beach on Shore Drive, on the Atlantic coast of Vice Beach; the second item (Tony's car with the shirt in the trunk) is parked by the water at the southeast corner of Waxman Island.",
+"map_position":"East coast of Vice Beach on the Atlantic shoreline, at the south end of Ocean Beach, north of Catalan Bay",
+"how_to_get":"Go between 12 PM and 1 PM. Take the stairs by the motel sign to the second floor; the first door on the right is locked. Go back down the far stairs, walk to the front of the motel to trigger a Scarface cutscene, then return to the room: the door is open with the Little Friend W-10 SMG, cash and a shotgun. Then go to the southeast corner of Waxman Island, pop the trunk of Tony's maroon convertible for the red Hawaiian shirt; take the car to a Pay 'n' Spray to register and keep it.",
+"location_ko":"Vice Beach의 대서양 해안, Shore Drive에 있는 Ocean Beach 남쪽 끝의 Sunlight Motel입니다. 두 번째 아이템(트렁크에 셔츠가 든 Tony의 차)은 Waxman Island 남동쪽 끝 물가에 주차되어 있습니다.",
+"how_to_get_ko":"낮 12시~1시 사이에 가세요. 모텔 간판 옆 계단으로 2층에 올라가면 오른쪽 첫 번째 문이 잠겨 있습니다. 올라온 계단이 아닌 반대편 계단으로 내려가 모텔 정면으로 걸어가면 Scarface 컷신이 나옵니다. 다시 그 방으로 가면 문이 열려 있고 Little Friend W-10 SMG, 현금, 샷건이 있습니다. 이후 Waxman Island 남동쪽 끝으로 가서 Tony의 적갈색 컨버터블 트렁크를 열면 빨간 하와이안 셔츠를 얻고, 차를 Pay 'n' Spray에 가져가 등록하면 계속 소유할 수 있습니다.",
+"evidence":"Narration 0:10-0:17 '12 p.m. to 1 p.m.... Sunlight Motel at the south end of Ocean Beach on Shore Drive'; 0:13-0:14 map with Vice Beach, Catalan Bay, Ocean Beach labels and player reticle on the coast; 0:17-0:42 stairs/door steps and on-screen 'LITTLE FRIEND W-10 SMG' pickup; 0:49-0:61 location #2 map (Starfish Island, Downtown, Port Vice City) and narration of Waxman Island car trunk with Hawaiian shirt; 0:64-0:70 Pay 'n' Spray registration.",
+"confidence":0.8}}

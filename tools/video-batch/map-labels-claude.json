@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "updated": "2026-12-03",
+ "note": "In-game map labels missing from the poster, positioned by locate.mjs from 2+ videos (well located by AI, or placed by a reviewer). AI-derived: anchors for estimates and hints in the review tool, not site data.",
+ "labels": [
+  {
+   "name": "BORRACHERO SOUND",
+   "x": 262,
+   "y": 433,
+   "n": 9,
+   "spread": 3.4,
+   "refs": [
+    "SBRrLsJJdbk",
+    "ARWJeTNXfyI",
+    "0OHtp5pB-MM",
+    "v6pQFWwjh7c",
+    "XwSitf0XB6c",
+    "61kxK4_eWPs",
+    "7i7k36IX2Oo",
+    "_hGIC4duwLw",
+    "39tZ8cKnrFk"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CAPRI SOUND",
+   "x": 264.3,
+   "y": 489.2,
+   "n": 5,
+   "spread": 0.6,
+   "refs": [
+    "rjAl9QALLYM",
+    "7i7k36IX2Oo",
+    "2bjZ_2WLWhw",
+    "TVyisX_VfiY",
+    "rSC91hZ1lZw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CATALAN BAY",
+   "x": 553.5,
+   "y": 564.7,
+   "n": 4,
+   "spread": 0.3,
+   "refs": [
+    "LJs981miHZE",
+    "Bg_JV5Mp8fM",
+    "35ymcIc4syw",
+    "iKlQ52_CzRc"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "COTTONMOUTH LAKE",
+   "x": 405.7,
+   "y": 663.6,
+   "n": 3,
+   "spread": 1.1,
+   "refs": [
+    "gV4iHdaMbgg",
+    "2eew-IX74PU",
+    "dx8YA3aVPt0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "DRAPER BAY",
+   "x": 282.3,
+   "y": 384.3,
+   "n": 11,
+   "spread": 3.5,
+   "refs": [
+    "SBRrLsJJdbk",
+    "bRkcMuXasZg",
+    "WAzFrBinhlw",
+    "kLTJOxmjeAA",
+    "XwSitf0XB6c",
+    "61kxK4_eWPs",
+    "7i7k36IX2Oo",
+    "_hGIC4duwLw",
+    "AhNpe1cRJDY",
+    "MIJEHc3l8fw",
+    "zhd-YslF9X4"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "EMERALD RIVER",
+   "x": 367.8,
+   "y": 456.1,
+   "n": 2,
+   "spread": 2.3,
+   "refs": [
+    "S6qmqOP--Yk",
+    "Om74H2yAq2Q"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "GAMBIT BAY",
+   "x": 432.4,
+   "y": 676.9,
+   "n": 10,
+   "spread": 2.4,
+   "refs": [
+    "pbBBuTfavBM",
+    "ySFiJrlv4yM",
+    "1tsxEaKWOAg",
+    "LwMJanezcYo",
+    "srsp0F-ctBU",
+    "-Xrya4xJQrI",
+    "eIlpqVY5PgA",
+    "un9-W41g-XE",
+    "tqPpwh_g1r0",
+    "xASL_aDK_J8"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "GULLET MARSH",
+   "x": 397.8,
+   "y": 632,
+   "n": 5,
+   "spread": 0.8,
+   "refs": [
+    "b5sQEF7QKqg",
+    "2eew-IX74PU",
+    "GJsRRqqYVYw",
+    "dx8YA3aVPt0",
+    "awtqc2cQmt0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "LAKE LEONIDA",
+   "x": 453.6,
+   "y": 361.4,
+   "n": 4,
+   "spread": 2.1,
+   "refs": [
+    "0OHtp5pB-MM",
+    "vVhbjTGm-bI",
+    "92AwhNkGMEo",
+    "6SKi7klbHQw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "NEHRLING RIVER",
+   "x": 332.4,
+   "y": 525.6,
+   "n": 4,
+   "spread": 1.2,
+   "refs": [
+    "rjAl9QALLYM",
+    "htmmaG7wcPk",
+    "dspOT0NffsU",
+    "eytuXToG1yY"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PEACOCK ESTATES",
+   "x": 475.1,
+   "y": 595.4,
+   "n": 2,
+   "spread": 1.6,
+   "refs": [
+    "G3YF3QnbwbY",
+    "ajTwtnZQNOk"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PELICAN RIVER",
+   "x": 386.4,
+   "y": 620.5,
+   "n": 6,
+   "spread": 2.2,
+   "refs": [
+    "b5sQEF7QKqg",
+    "gV4iHdaMbgg",
+    "Hhtu2o8QRsg",
+    "saRf5HsaJmQ",
+    "GJsRRqqYVYw",
+    "Y8e3rv0gv6Y"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PEREGRINE BAY",
+   "x": 470.6,
+   "y": 646.3,
+   "n": 3,
+   "spread": 1.8,
+   "refs": [
+    "b5sQEF7QKqg",
+    "gV4iHdaMbgg",
+    "NmxNgK44A_A"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "RIALTO ISLANDS",
+   "x": 531.2,
+   "y": 471.4,
+   "n": 6,
+   "spread": 1.8,
+   "refs": [
+    "ATfzL23LiTE",
+    "YNJ63aLXXcQ",
+    "XOGPo3XX7sQ",
+    "QOlp_o2cyyw",
+    "5SCPjpWB8PU",
+    "y6OaouCzliE"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SALTON MEMORIAL ISIAND",
+   "x": 537,
+   "y": 483.8,
+   "n": 2,
+   "spread": 1.2,
+   "refs": [
+    "xVL4W_1jlSE",
+    "aHNzuK0grWI"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "TOLA BAY",
+   "x": 321.4,
+   "y": 563.7,
+   "n": 5,
+   "spread": 2,
+   "refs": [
+    "cuGE-yUGHaI",
+    "htmmaG7wcPk",
+    "TVyisX_VfiY",
+    "eytuXToG1yY",
+    "LiY1RXa9gGw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "TORTOISE LAKE",
+   "x": 309.9,
+   "y": 503.5,
+   "n": 3,
+   "spread": 0.8,
+   "refs": [
+    "2bjZ_2WLWhw",
+    "htmmaG7wcPk",
+    "dspOT0NffsU"
+   ],
+   "reviewed": 0
+  }
+ ]
+}

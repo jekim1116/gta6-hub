@@ -1,0 +1,78 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   489,
+   503,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     173,
+     187,
+     225,
+     802
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "small park island west of Vice Beach, centre",
+    "screen": [
+     345,
+     120
+    ],
+    "map": [
+     538.5,
+     485.2
+    ]
+   },
+   {
+    "name": "east tip of island under north causeway",
+    "screen": [
+     145,
+     300
+    ],
+    "map": [
+     545.8,
+     470.6
+    ]
+   },
+   {
+    "name": "NW corner of island under south causeway",
+    "screen": [
+     705,
+     262
+    ],
+    "map": [
+     544.1,
+     509
+    ]
+   },
+   {
+    "name": "Starfish Island east tip",
+    "screen": [
+     505,
+     307
+    ],
+    "map": [
+     545.9,
+     498.3
+    ]
+   }
+  ]
+ }
+}

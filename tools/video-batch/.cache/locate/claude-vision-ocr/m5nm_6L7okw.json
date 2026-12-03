@@ -1,0 +1,195 @@
+{
+ "clip": [
+  45,
+  45
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 45,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   450,
+   475,
+   490,
+   502
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "12:08 pm",
+    "box_2d": [
+     34,
+     17,
+     62,
+     73
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     61,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     63,
+     636
+    ]
+   },
+   {
+    "text": "$43",
+    "box_2d": [
+     119,
+     931,
+     149,
+     961
+    ]
+   },
+   {
+    "text": "$O",
+    "box_2d": [
+     157,
+     940,
+     184,
+     961
+    ]
+   },
+   {
+    "text": "An",
+    "box_2d": [
+     556,
+     974,
+     582,
+     998
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     805,
+     916,
+     828,
+     963
+    ]
+   },
+   {
+    "text": "R3",
+    "box_2d": [
+     805,
+     961,
+     824,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     848,
+     890,
+     876,
+     961
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     871,
+     923,
+     978
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     969,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "vertical road meets river-side highway",
+    "screen": [
+     940,
+     290
+    ],
+    "map": [
+     372,
+     406
+    ]
+   },
+   {
+    "name": "river where it meets vertical road",
+    "screen": [
+     805,
+     290
+    ],
+    "map": [
+     372,
+     399.5
+    ]
+   },
+   {
+    "name": "river bend SE of highway curve",
+    "screen": [
+     929,
+     489
+    ],
+    "map": [
+     392,
+     406.5
+    ]
+   },
+   {
+    "name": "E-W road north of grid blocks",
+    "screen": [
+     508,
+     450
+    ],
+    "map": [
+     388,
+     384.3
+    ]
+   }
+  ]
+ }
+}

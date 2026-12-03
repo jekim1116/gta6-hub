@@ -1,0 +1,16 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Karin Futo","'85 Futo"],
+  "shows_map":true,
+  "map_scene_s":8,
+  "area":"Draper Island",
+  "landmarks":["Draper Island Docks","Draper Bay","Port Gellhorn","Port Leonida","Jetsam"],
+  "location_desc":"The Karin Futo is stored in a lockup at the Draper Island Docks, a security area on Draper Island above Draper Bay.",
+  "map_position":"Draper Island, on its central-south side just north of Draper Bay, near Port Gellhorn",
+  "how_to_get":"Part of the 'Steal Vehicles for Moses' job; the whole docks area is a security area where you get detected very fast. Open the lockup, get into the '85 Futo (Slim Jim or Smash Window option shown), drive out and take the vehicle to Moses, who pays $1,470.",
+  "location_ko":"Karin Futo는 Draper Island Docks의 창고(lockup)에 보관되어 있으며, 이곳은 Draper Bay 위쪽 Draper Island에 있는 보안 구역입니다.",
+  "how_to_get_ko":"'Steal Vehicles for Moses' 의뢰의 일부입니다. 부두 전체가 보안 구역이라 매우 빨리 발각됩니다. 창고를 열고 '85 Futo에 탑승(Slim Jim 또는 Smash Window 선택지 표시)한 뒤 차를 몰고 나가 Moses에게 가져가면 $1,470를 받습니다.",
+  "evidence":"0:01 title 'Karin Futo Location - Steal Car for Moses'; 0:03-0:10 pause map with job card 'STEAL VEHICLES FOR MOSES / KARIN FUTO - There's a Karin Futo stored in a lockup in the Draper Island Docks' and on-screen note 'The entire area is a security area and you get detected very fast'; 0:08 map shows Draper Island, Draper Bay, Port Gellhorn with vehicle blip 0.26 mi; 0:22 'Port Leonida' sign; 1:13 Slim Jim / Smash Window prompts; 1:19-1:23 'KARIN '85 FUTO' and 'Take this vehicle to Moses'; 1:53 'Moses Bucked You $1,470'.",
+  "confidence":0.85
+}}

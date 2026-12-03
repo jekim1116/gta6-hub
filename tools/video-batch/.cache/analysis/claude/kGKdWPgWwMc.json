@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Crabshack VF5","Stash Bag ($10,000)"],
+"shows_map":true,"map_scene_s":6,
+"area":"Mariana County",
+"landmarks":["Pelican (spoken/caption, likely Pelican Valley)","mangrove islands","computer (LOGON)","safe/vault"],
+"location_desc":"A small building among the mangrove islands of Mariana County, west of Pelican Valley and Hamlet, where a vault/safe holds an SMG and a $10,000 stash bag.",
+"map_position":"South-west Leonida, in the Mariana County mangrove maze between Watson Bay and Pelican Valley, south-west of Hamlet and north-west of Key Lento.",
+"how_to_get":"Go to the marked spot, use the computer (log on) to find the safe code; a grocery-list note gives SAFE CODE = DOUBLE SUCCESS. Enter the code to open the safe/vault and take the Crabshack VF5 SMG and a stash bag worth $10,000.",
+"location_ko":"Mariana County의 맹그로브 섬들 사이, Pelican Valley와 Hamlet 서쪽에 있는 작은 건물로, 금고 안에 SMG와 $10,000 Stash Bag이 있다.",
+"how_to_get_ko":"표시된 위치로 가서 컴퓨터에 로그인해 금고 코드를 찾는다. 장보기 목록 메모에 SAFE CODE = DOUBLE SUCCESS라고 적혀 있다. 이 코드로 금고를 열어 Crabshack VF5 SMG와 $10,000짜리 Stash Bag을 얻는다.",
+"evidence":"Title: '$10,000 AND a LEGENDARY SMG (Secret Location)'. 0:06 pause map with MARIANA COUNTY label and cursor on the mangrove area (zoomed at 0:09, caption 'location ... Pelican'); 0:20-0:28 captions 'vault code ... floor ... computer' with LOGON screen; 0:30-0:32 note 'SAFE CODE = DOUBLE SUCCESS' (grocery list); 0:59 map waypoint 'Destination 203 ft'; 1:04-1:06 weapon wheel 'CRABSHACK VF5 SMG'; 1:07-1:09 'STASH BAG' '$10,000'. Map point from terrain matching at 0:06 (Hamlet street loop, airstrip east of Pelican Valley, Key Lento highway entry; rms 1.5). Item name 'Crabshack VF5' read by OCR only.",
+"confidence":0.6}}

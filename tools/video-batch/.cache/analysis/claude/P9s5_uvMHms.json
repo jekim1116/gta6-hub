@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Buzzard"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["building lobby with a partly visible 'Welcome to ...onida Po...' sign and elevators","military area","airstrip"],
+  "location_desc":"A compilation of five helicopter spawn spots: one reached through a building lobby and its elevators (rooftop level select), one tied to a police call, a Buzzard equipped with a minigun, one at a southern military area, and one at an airstrip; no exact locations are readable.",
+  "map_position":"",
+  "how_to_get":"For the first helicopter, enter the lobby, take the elevators and select the floor/level to reach it; another is reached after the police are called; the others can simply be taken at the military area and airstrip.",
+  "location_ko":"헬리콥터 5대의 스폰 위치를 모은 영상입니다: 건물 lobby와 엘리베이터를 통해 가는 곳(층 선택), 경찰 호출과 관련된 곳, minigun이 장착된 Buzzard, 남쪽 military 구역, airstrip이 나오지만 정확한 위치는 읽을 수 없습니다.",
+  "how_to_get_ko":"첫 번째 헬리콥터는 lobby로 들어가 엘리베이터를 타고 층(level)을 선택해 올라가면 됩니다. 다른 하나는 경찰이 호출된 뒤 얻을 수 있고, 나머지는 military 구역과 airstrip에서 바로 탈 수 있습니다.",
+  "evidence":"No captions; word-by-word on-screen subtitles only (OCR). 00:01-00:02 'HELICOPTER LOCATIONS'; 00:11-00:14 'THE LOBBY', 'ELEVATORS', 'LEVEL SELECT FLOOR' with a 'Welcome to ...onida Po...' sign in the lobby (keyframe t011); 00:21-00:22 'POLICE', 'CALLED'; 00:31-00:37 GPS distance 0.38/0.36 mi and 'Destination' HUD; 00:34 'BUZZARD'; 00:39 'WITH A MINIGUN'; 00:43-00:44 'South', 'MILITARY'; 00:50 'THIS AIRSTRIP'; 00:45 keyframe shows a white/black helicopter over swampy terrain. No pause map shown.",
+  "confidence":0.3}}

@@ -1,0 +1,157 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   482,
+   485,
+   512,
+   505
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     30,
+     69,
+     58,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     30,
+     414,
+     58,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     30,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     29,
+     739,
+     59,
+     935
+    ]
+   },
+   {
+    "text": "NUV ET",
+    "box_2d": [
+     82,
+     11,
+     91,
+     88
+    ]
+   },
+   {
+    "text": "Gullet Marsh",
+    "box_2d": [
+     301,
+     253,
+     324,
+     475
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     485,
+     441,
+     519,
+     556
+    ]
+   },
+   {
+    "text": "0.26 mi",
+    "box_2d": [
+     528,
+     433,
+     554,
+     567
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     651,
+     513,
+     885
+    ]
+   },
+   {
+    "text": "to",
+    "box_2d": [
+     647,
+     433,
+     698,
+     567
+    ]
+   },
+   {
+    "text": "Cottonmouth Lake",
+    "box_2d": [
+     858,
+     421,
+     877,
+     755
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "southern sand beach NW corner",
+    "screen": [
+     952,
+     168
+    ],
+    "map": [
+     390.75,
+     669.25
+    ]
+   },
+   {
+    "name": "Hamlet grey town SW corner by channel",
+    "screen": [
+     225,
+     790
+    ],
+    "map": [
+     409.85,
+     627.5
+    ]
+   },
+   {
+    "name": "settlement on peninsula N of Cottonmouth Lake (building cluster)",
+    "screen": [
+     725,
+     535
+    ],
+    "map": [
+     405.1,
+     654.75
+    ]
+   }
+  ]
+ }
+}

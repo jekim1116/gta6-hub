@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Piccia Furia"],
+  "shows_map":true,
+  "map_scene_s":4,
+  "area":"Vice City (Downtown)",
+  "landmarks":["Nine1Nine","Valet Parking Only car park","Downtown","Rockridge","Panos Plaza"],
+  "location_desc":"The Piccia Furia has a high chance to spawn in the valet car park outside the Nine1Nine club in central Vice City, near Downtown.",
+  "map_position":"Central Vice City on the east coast of Leonida, map cursor just south-east of the 'Vice City' label near Downtown/Panos Plaza.",
+  "how_to_get":"High chance to spawn in the car park outside Nine1Nine; if it is not there, save, then reload the save until it is. Access requires the Key Cloner (or smash the window); security Alarmed, tracker Advanced. Sell value $9,850, cost to register $66,250. Video title ties it to Randy's Wish List.",
+  "location_ko":"Piccia Furia는 Vice City 중심부 Downtown 근처의 Nine1Nine 클럽 앞 발렛 주차장에 높은 확률로 스폰됩니다.",
+  "how_to_get_ko":"Nine1Nine 앞 주차장에 높은 확률로 스폰되며, 없으면 저장 후 세이브를 다시 불러오기를 반복하세요. 접근에는 Key Cloner가 필요하며(또는 창문 깨기), 보안은 Alarmed, 추적기는 Advanced입니다. 판매가 $9,850, 등록 비용 $66,250. 영상 제목상 Randy's Wish List 차량입니다.",
+  "evidence":"00:04-00:10 pause map zooms on central Vice City (Vice Beach, VCIA, Rockridge, Downtown, Panos Plaza labels) with cursor reticle on target; 00:16-00:28 on-screen text 'HIGH CHANCE TO SPAWN IN CAR PARK OUTSIDE NINE1NINE / IF NOT THERE, SAVE, THEN RELOAD SAVE, UNTIL IT IS'; 00:31-00:34 vehicle card 'PICCIA FURIA, ACCESS KEY CLONER, SECURITY ALARMED, TRACKER ADVANCED, SELL VALUE $9,850, COST TO REGISTER $66,250' in front of the 'NINE1NINE VICE CITY' sign; 00:38-00:43 'VALET PARKING ONLY' signs and 'CLONE KEY / SMASH WINDOW' prompts; title says Randy's Wish List.",
+  "confidence":0.85}}

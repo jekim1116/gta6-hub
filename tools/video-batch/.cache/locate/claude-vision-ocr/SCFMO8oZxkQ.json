@@ -1,0 +1,60 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   410,
+   490,
+   427,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Permit Keys",
+    "box_2d": [
+     342,
+     396,
+     351,
+     480
+    ]
+   },
+   {
+    "text": "Southwind",
+    "box_2d": [
+     365,
+     255,
+     373,
+     341
+    ]
+   },
+   {
+    "text": "Maroon Key",
+    "box_2d": [
+     422,
+     755,
+     430,
+     827
+    ]
+   },
+   {
+    "text": "Abismo Key",
+    "box_2d": [
+     495,
+     734,
+     503,
+     807
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

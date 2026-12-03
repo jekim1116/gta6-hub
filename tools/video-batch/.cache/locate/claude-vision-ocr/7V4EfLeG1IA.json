@@ -1,0 +1,154 @@
+{
+ "clip": [
+  12,
+  12
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   480,
+   505,
+   500,
+   527
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "WHERE TO FIND THE",
+    "box_2d": [
+     253,
+     257,
+     270,
+     741
+    ]
+   },
+   {
+    "text": "BENEFACTOR DUBSTA FOR RANDY",
+    "box_2d": [
+     286,
+     94,
+     304,
+     908
+    ]
+   },
+   {
+    "text": "INGTA6",
+    "box_2d": [
+     319,
+     401,
+     337,
+     601
+    ]
+   },
+   {
+    "text": "-' %+.arf i,s.h",
+    "box_2d": [
+     470,
+     501,
+     480,
+     594
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     711,
+     430,
+     726,
+     565
+    ]
+   },
+   {
+    "text": "STARFISH ISLAND",
+    "box_2d": [
+     740,
+     316,
+     755,
+     684
+    ]
+   },
+   {
+    "text": "and head to",
+    "box_2d": [
+     853,
+     313,
+     879,
+     687
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish bridge base on island south shore",
+    "screen": [
+     558,
+     500
+    ],
+    "map": [
+     534.4,
+     505.3
+    ]
+   },
+   {
+    "name": "Starfish Island west tip",
+    "screen": [
+     502,
+     413
+    ],
+    "map": [
+     530.3,
+     500.8
+    ]
+   },
+   {
+    "name": "Starfish Island north tip",
+    "screen": [
+     389,
+     648
+    ],
+    "map": [
+     541.1,
+     491.8
+    ]
+   },
+   {
+    "name": "Starfish Island east tip",
+    "screen": [
+     440,
+     764
+    ],
+    "map": [
+     545.9,
+     495.5
+    ]
+   },
+   {
+    "name": "west island beach east end",
+    "screen": [
+     448,
+     297
+    ],
+    "map": [
+     525.1,
+     496.7
+    ]
+   },
+   {
+    "name": "islet on causeway west tip",
+    "screen": [
+     615,
+     727
+    ],
+    "map": [
+     544.2,
+     510.4
+    ]
+   }
+  ]
+ }
+}

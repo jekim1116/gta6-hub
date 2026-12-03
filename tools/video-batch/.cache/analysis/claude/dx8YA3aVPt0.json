@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Swamp Bait Akulus Revol… (name cut off on screen; revolver)","Cruel Huntsman's SM-69 Sn… (name cut off on screen; narration: sniper)"],
+ "shows_map":true,
+ "map_scene_s":6,
+ "area":"Gullet Marsh",
+ "landmarks":["Gullet Marsh","Cottonmouth Lake","small swamp house on a wooden deck"],
+ "location_desc":"A small wooden house in the middle of Gullet Marsh, north of Cottonmouth Lake; both guns are picked up on its deck.",
+ "map_position":"Wetlands south-west of Hamlet, in Gullet Marsh just north of Cottonmouth Lake (map approx. 401.8, 642.7).",
+ "how_to_get":"Set a destination at the marked spot in Gullet Marsh, go to the small house in the middle of the swamp and pick up the revolver and, on the same deck, the sniper rifle.",
+ "location_ko":"Gullet Marsh 한가운데, Cottonmouth Lake 북쪽에 있는 작은 목조 오두막이며, 두 총 모두 오두막 데크에서 주울 수 있습니다.",
+ "how_to_get_ko":"지도에서 Gullet Marsh의 표시 지점에 목적지를 찍고, 늪 한가운데 있는 작은 집으로 가서 리볼버를 줍고, 같은 데크에서 저격총도 주우세요.",
+ "evidence":"0:06 pause map: waypoint 'Destination' 0.26 mi in Gullet Marsh, Cottonmouth Lake label to the south; burned-in subtitles 0:07-0:10 'location ... small ... house ... in the middle'; 0:10-0:11 pickup prompt 'SWAMP BAIT AKULUS REVOL…' + 'powerful'; 0:15-0:17 pickup prompt 'CRUEL HUNTSMAN'S SM-69 SN…' on the swamp-house deck + 'you will find a sniper'. Both names are cut off by the frame edge. No audio captions.",
+ "confidence":0.75}}

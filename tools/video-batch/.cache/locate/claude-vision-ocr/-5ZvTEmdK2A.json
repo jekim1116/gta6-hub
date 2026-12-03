@@ -1,0 +1,107 @@
+{
+ "clip": [
+  19,
+  19
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 19,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   262,
+   110,
+   287,
+   135
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "Gullet",
+    "box_2d": [
+     6,
+     496,
+     24,
+     611
+    ]
+   },
+   {
+    "text": "O\"/JORRAF> ,",
+    "box_2d": [
+     135,
+     6,
+     172,
+     356
+    ]
+   },
+   {
+    "text": "Cottionmout,h",
+    "box_2d": [
+     370,
+     579,
+     387,
+     845
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "long sandbar north tip",
+    "screen": [
+     336,
+     337
+    ],
+    "map": [
+     383.4,
+     659.4
+    ]
+   },
+   {
+    "name": "beach crescent southernmost point",
+    "screen": [
+     554,
+     656
+    ],
+    "map": [
+     398,
+     679.1
+    ]
+   },
+   {
+    "name": "east lobe south beach tip",
+    "screen": [
+     578,
+     872
+    ],
+    "map": [
+     409,
+     680.9
+    ]
+   },
+   {
+    "name": "big sand island east tip (below target)",
+    "screen": [
+     316,
+     239
+    ],
+    "map": [
+     378.5,
+     657.3
+    ]
+   },
+   {
+    "name": "big sand island west end",
+    "screen": [
+     322,
+     61
+    ],
+    "map": [
+     369.1,
+     658.5
+    ]
+   }
+  ]
+ }
+}

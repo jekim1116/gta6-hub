@@ -1,0 +1,121 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   450,
+   488,
+   476,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Capri",
+    "box_2d": [
+     355,
+     369,
+     368,
+     432
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     337,
+     452,
+     347,
+     551
+    ]
+   },
+   {
+    "text": "West",
+    "box_2d": [
+     382,
+     915,
+     395,
+     993
+    ]
+   },
+   {
+    "text": "Nehrling River",
+    "box_2d": [
+     448,
+     651,
+     456,
+     752
+    ]
+   },
+   {
+    "text": "Bobcat Bight",
+    "box_2d": [
+     548,
+     348,
+     558,
+     445
+    ]
+   },
+   {
+    "text": "North Maria",
+    "box_2d": [
+     507,
+     817,
+     520,
+     993
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     617,
+     567,
+     628,
+     636
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "oval track centre east of Capri",
+    "screen": [
+     428.7,
+     535.3
+    ],
+    "map": [
+     313.2,
+     521
+    ]
+   },
+   {
+    "name": "north tip of green island in Bobcat Bight",
+    "screen": [
+     540.5,
+     450
+    ],
+    "map": [
+     303.5,
+     544.5
+    ]
+   },
+   {
+    "name": "small green island in channel north of Tola Bay",
+    "screen": [
+     605,
+     576.7
+    ],
+    "map": [
+     317.7,
+     557.4
+    ]
+   }
+  ]
+ }
+}

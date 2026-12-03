@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Cockroach Xtreme 556 Assault Rifle (legendary M4 with red dot)","Body Armor","GLR40 Launcher (grenade launcher)","Kalinga .50 Pistol","Collectible Card","Stoner K17 MCD Pistol (Glock with switch)","Assassin Nipper Pistol (legendary silenced pistol)"],
+ "shows_map":true,
+ "map_scene_s":4,
+ "area":"Tequesta",
+ "landmarks":["garage with toilet paper outside","Tequesta","Ambrosia motel-like building room 115","Permit Keys island shipwreck"],
+ "location_desc":"An openable garage with toilet paper stacked outside, on a block just north of the Tequesta label in the downtown grid east of the main highway; knocking down the toilet paper inside reveals the M4.",
+ "map_position":"Downtown Tequesta, east side of the city near the coast, a few blocks north of the 'Tequesta' map label and south of the river.",
+ "how_to_get":"No guards. Open the garage, knock down the toilet paper to find the legendary M4 with red dot, body armor next to it, a grenade launcher on the ground, and a safe to break into holding a Kalinga .50 pistol and a collectible card. Second spot: Ambrosia motel room 115, Glock with switch (Stoner K17 MCD Pistol) on the nightstand; man in the shower says safe code 4242 (cash + collectible card). Third spot: by boat to an island near Permit Keys, abandoned shipwreck, remove a floorboard for a legendary silenced pistol.",
+ "location_ko":"Tequesta 다운타운, 지도상 'Tequesta' 라벨 바로 북쪽 블록에 있는 화장지가 바깥에 쌓인 차고로, 차고를 열고 안의 화장지를 쓰러뜨리면 M4가 나옵니다.",
+ "how_to_get_ko":"경비 없음. 차고를 열고 화장지를 쓰러뜨리면 레드닷이 달린 전설 M4, 바로 옆에 방탄복, 바닥에 유탄발사기가 있고, 금고를 부수면 Kalinga .50 권총과 수집 카드가 나옵니다. 두 번째 장소: Ambrosia 모텔식 건물 115호, 협탁 위에 Glock with switch(Stoner K17 MCD Pistol); 샤워실 남자가 금고 비밀번호 4242를 말함(현금 + 수집 카드). 세 번째 장소: 보트로 Permit Keys 부근 섬에 가서 난파선 안 바닥판을 떼면 전설 소음기 권총.",
+ "evidence":"0:04 pause map with waypoint just north of the 'Tequesta' label ('go to this location on the map'); 0:07-0:14 garage with toilet paper, 0:14 pickup card 'COCKROACH XTREME 556 ASSAULT RIFLE'; 0:16 body armor, 0:17 'GLR40 LAUNCHER', 0:23 'KALINGA .50 PISTOL', 0:25 collectible card; 0:31 map 'Destination' in Ambrosia, 0:35 room 115, 0:47 'STONER K17 MCD PISTOL', 0:54 safe code 42 42; 1:01 map near 'Permit Keys' island, 1:04 shipwreck, 1:07 'ASSASSIN NIPPER PISTOL' (OCR partly garbled).",
+ "confidence":0.75}}

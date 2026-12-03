@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,
+"category":"secret",
+"items":["Alien Abduction","The Hell Hole","Kyle's Strawberry","The Parkour Trip","The Final Flush"],
+"shows_map":true,
+"map_scene_s":5,
+"area":"East of Port Gellhorn",
+"landmarks":["Port Gellhorn","Gellhorn","Hell Hole","Starlet Motel","Lake Tallaloko","East Lummox County","Corsair Key","sewage plant"],
+"location_desc":"The Alien Abduction easter egg starts on a country road east of Port Gellhorn between 1 and 4 AM, where you find a flickering car and follow the UFO to a bunker.",
+"map_position":"Just east of the Port Gellhorn town label, on the open land beside the road running east out of town, north of the Gellhorn label.",
+"how_to_get":"Go at night (1-4 AM), find the flickering car on the country road, follow the UFO, then free the alien from the bunker; reward: all stats (max health, stamina, focus) increased.",
+"location_ko":"Alien Abduction 이스터에그는 새벽 1~4시 사이 Port Gellhorn 동쪽 시골길에서 시작되며, 깜빡이는 차를 찾아 UFO를 따라가 벙커로 가면 됩니다.",
+"how_to_get_ko":"밤(새벽 1~4시)에 시골길에서 깜빡이는 차를 찾고 UFO를 따라간 뒤 벙커에 갇힌 외계인을 풀어주세요. 보상: 모든 능력치(최대 체력, 스태미나, 포커스) 증가.",
+"evidence":"00:05-00:11 card 'ALIEN ABDUCTION - East of Port Gellhorn, 1-4 AM', map at 00:05 with 'STARTS HERE' and a waypoint pin (15 ft) east of the Port Gellhorn label; steps 'Flickering car + follow the UFO', 'Free the alien from the bunker'; reward all stats. Other eggs: 00:12-00:16 The Hell Hole (Gellhorn, open at night only; party with metalheads, beat the demon on his throne; max health), 00:17-00:20 Kyle's Strawberry (Pilot Wanted flyer, Starlet Motel; Kyle's crop-dusting job; max stamina), 00:21-00:25 The Parkour Trip (Lake Tallaloko, East Lummox County; eye box in the yellow crate + parkour; max stamina), 00:26-00:30 The Final Flush (Corsair Key toilets, reply TRUTH, follow the tracker to the sewage plant; max stamina). Short-form compilation, likely stylised/edited footage.",
+"confidence":0.6}}

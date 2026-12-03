@@ -1,0 +1,121 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   478,
+   485,
+   502,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     204,
+     226,
+     225,
+     402
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     205,
+     441,
+     222,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     207,
+     536,
+     222,
+     609
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     207,
+     648,
+     224,
+     774
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     207,
+     816,
+     222,
+     851
+    ]
+   },
+   {
+    "text": "SO",
+    "box_2d": [
+     261,
+     437,
+     306,
+     559
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     433,
+     96,
+     468,
+     525
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Hamlet oval street loop",
+    "screen": [
+     420,
+     661
+    ],
+    "map": [
+     417.2,
+     618.5
+    ]
+   },
+   {
+    "name": "airstrip/straight strip midpoint E of Pelican Valley",
+    "screen": [
+     524,
+     719
+    ],
+    "map": [
+     426.7,
+     651.8
+    ]
+   },
+   {
+    "name": "highway enters Key Lento town",
+    "screen": [
+     607,
+     852
+    ],
+    "map": [
+     446.7,
+     674
+    ]
+   }
+  ]
+ }
+}

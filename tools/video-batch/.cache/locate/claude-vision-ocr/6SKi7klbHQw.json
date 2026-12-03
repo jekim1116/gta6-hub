@@ -1,0 +1,269 @@
+{
+ "clip": [
+  12,
+  12
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   515,
+   486,
+   535,
+   506
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "IMPORTANT - Incase its Not There, IN & LUCIA",
+    "box_2d": [
+     13,
+     6,
+     67,
+     453
+    ]
+   },
+   {
+    "text": "Save and Load until it shows up",
+    "box_2d": [
+     69,
+     9,
+     107,
+     345
+    ]
+   },
+   {
+    "text": "A",
+    "box_2d": [
+     119,
+     17,
+     153,
+     37
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     115,
+     491,
+     161,
+     716
+    ]
+   },
+   {
+    "text": "er Bay",
+    "box_2d": [
+     440,
+     47,
+     464,
+     86
+    ]
+   },
+   {
+    "text": "Pcot Gellhorn",
+    "box_2d": [
+     509,
+     97,
+     552,
+     250
+    ]
+   },
+   {
+    "text": "HORIZON",
+    "box_2d": [
+     640,
+     65,
+     663,
+     123
+    ]
+   },
+   {
+    "text": "GAMING",
+    "box_2d": [
+     661,
+     62,
+     684,
+     123
+    ]
+   },
+   {
+    "text": "HG",
+    "box_2d": [
+     728,
+     78,
+     755,
+     103
+    ]
+   },
+   {
+    "text": "$297,832",
+    "box_2d": [
+     119,
+     892,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     157,
+     940,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     280,
+     838,
+     299,
+     922
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     903,
+     786,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     804,
+     916,
+     832,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     854,
+     890,
+     881,
+     978
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     896,
+     866,
+     927,
+     963
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     933,
+     977,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "race track west hook tip",
+    "screen": [
+     446,
+     484
+    ],
+    "map": [
+     371.9,
+     377.6
+    ]
+   },
+   {
+    "name": "river turns from south to ESE",
+    "screen": [
+     548,
+     391
+    ],
+    "map": [
+     350.5,
+     388.5
+    ]
+   },
+   {
+    "name": "river south-going reach",
+    "screen": [
+     459,
+     373
+    ],
+    "map": [
+     349.8,
+     378.5
+    ]
+   },
+   {
+    "name": "Ambrosia town NW corner",
+    "screen": [
+     467,
+     657
+    ],
+    "map": [
+     406.4,
+     381.5
+    ]
+   },
+   {
+    "name": "northern oval/loop road",
+    "screen": [
+     261,
+     586
+    ],
+    "map": [
+     393.2,
+     355.7
+    ]
+   }
+  ]
+ }
+}

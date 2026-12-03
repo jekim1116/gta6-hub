@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Invetero Coquette D10"],"shows_map":true,"map_scene_s":82,
+"area":"Bayside","landmarks":["Velo Fino Dr","Stockyard","La Perle","Rialto Islands","Starfish Island","Rockridge"],
+"location_desc":"The Invetero Coquette D10 is parked at the destination marker on Velo Fino Dr in Bayside, on the waterfront south of Stockyard and west of Rialto Islands.",
+"map_position":"Vice City area on the east coast of Leonida, Bayside waterfront between Stockyard (north) and La Perle (west), facing Rialto Islands across the bay.",
+"how_to_get":"Vehicle card shows access: Key Cloner, security: Alarmed, tracker: Advanced, cost to register $28,150; break in by cloning the key or smashing the window.",
+"location_ko":"Invetero Coquette D10은 Bayside의 Velo Fino Dr 목적지 마커 위치에 주차되어 있으며, Stockyard 남쪽, Rialto Islands 서쪽 해안가입니다.",
+"how_to_get_ko":"차량 정보 카드: 접근 방법 Key Cloner, 보안 Alarmed, 추적기 Advanced, 등록 비용 $28,150. 키를 복제(Clone)하거나 창문을 깨서(Smash Window) 탈 수 있습니다.",
+"evidence":"00:47-00:52 vehicle card 'INVETERO COQUETTE D10' (Key Cloner, Alarmed, Advanced tracker, register $28,150, Sport, 2020s); 00:33 'BREAK IN / CLONE KEY', 00:59 'CLONE | SMASH WINDOW'; 01:05-01:06 map 'Velo Fino Dr', 'Destination 45 ft'; 01:22 map crop shows waypoint at 'Bayside' south of Stockyard, west of Rialto Islands (solve fair). No captions.",
+"confidence":0.75}}

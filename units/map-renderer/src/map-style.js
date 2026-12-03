@@ -1,7 +1,8 @@
 import {palette} from './palette.js';
 // MapLibre style for the base map, and live theme switching (also used by the Canvas fallback).
 const KINDS=['highway','main','street','minor'];
-// Kinds in data/roads.json (poster pipeline): highway, main, street. 'minor' is kept for older data.
+// Kinds: data/roads.json holds highway and main, data/streets.json holds street (poster pipeline). 'minor' is kept
+// for older data.
 // Road width in px per zoom stop: [zoom, highway, main, street, minor]. Roads widen quickly when zooming in,
 // as on mainstream web maps. CASING is the total outline (both sides) added under each road.
 export const ROAD_WIDTH=[[1,.8,.5,.3,.3],[3,2,1.4,.7,.7],[4,3.2,2.4,1.6,1.6],[5,5,4,3,3],[6,7.5,6,4.5,4.5],[7,11,9,7,7],[8,15,12,10,10],[10,22,18,15,15]];
@@ -21,7 +22,14 @@ const roadOpacity=p=>['interpolate',['linear'],['zoom'],...MINOR_FADE.flatMap(([
 const roadWidth=['interpolate',['exponential',1.3],['zoom'],...ROAD_WIDTH.flatMap(([z,...w])=>[z,byKind(...w)])];
 const casingWidth=['interpolate',['exponential',1.3],['zoom'],...ROAD_WIDTH.flatMap(([z,...w])=>{const c=lerp(CASING,z,1);return[z,byKind(...w.map(v=>v+c))]})];
 const sortKey=byKind(4,3,2,1);
-export function mapStyle(light){const p=palette[light?'light':'dark'];const src=f=>({type:'geojson',data:new URL(`data/${f}.json`,location.href).href});return{version:8,sources:{land:src('land'),surface:src('surface'),roads:src('roads'),rails:src('rails')},layers:[
+// tools/build.py stamps a hash of the map files on <html data-map-v>; the URLs carry it, so they can be cached for a
+// long time and a rebuilt map still shows at once (a new hash is a new URL). Unbuilt pages keep the placeholder: no version.
+const mapV=()=>{const v=globalThis.document?.documentElement.dataset.mapV;return v&&!v.startsWith('%')?`?v=${v}`:''};
+export const dataUrl=f=>new URL(`data/${f}.json${mapV()}`,location.href).href;
+// The style's GeoJSON sources. With deferStreets the streets source starts empty: streets are transparent on the first
+// screen (below MINOR_FADE's first zoom), and leaving them out makes the map's first load about a third less work.
+// The caller then fills it with map.getSource('streets').setData(dataUrl('streets')).
+export function mapStyle(light,{deferStreets=false}={}){const p=palette[light?'light':'dark'];const src=f=>({type:'geojson',data:dataUrl(f)});return{version:8,sources:{land:src('land'),surface:src('surface'),roads:src('roads'),streets:deferStreets?{type:'geojson',data:{type:'FeatureCollection',features:[]}}:src('streets'),rails:src('rails')},layers:[
  {id:'ocean',type:'background',paint:{'background-color':p.ocean}},
  // 'shallow' is a sea-depth zone that also runs under the land, so it is drawn below land, not with the other surfaces.
  {id:'shallow',type:'fill',source:'surface',filter:['==',['get','layer'],'shallow'],paint:{'fill-color':p.shallow}},
@@ -31,10 +39,10 @@ export function mapStyle(light){const p=palette[light?'light':'dark'];const src=
  {id:'buildings-outline',type:'line',source:'surface',minzoom:4.5,filter:['==',['get','layer'],'building'],paint:{'line-color':p.buildingLine,'line-width':['interpolate',['linear'],['zoom'],4.5,.4,8,1]}},
  {id:'rails-casing',type:'line',source:'rails',paint:{'line-color':p.railCasing,'line-width':['interpolate',['linear'],['zoom'],2,1.2,8,3.2]}},
  {id:'rails',type:'line',source:'rails',paint:{'line-color':p.rail,'line-width':['interpolate',['linear'],['zoom'],2,.6,8,1.6],'line-dasharray':[3,3],'line-opacity':light?1:.6}},
- // Streets are fully transparent below MINOR_FADE's first zoom, so their layers start there: the first screen then
- // skips building line geometry for thousands of streets. Draw order is the same as one casing layer + one road layer.
- {id:'streets-casing',type:'line',source:'roads',minzoom:MINOR_FADE[0][0],filter:['==',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
- {id:'roads-casing',type:'line',source:'roads',filter:['!=',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
- {id:'streets',type:'line',source:'roads',minzoom:MINOR_FADE[0][0],filter:['==',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}},
- {id:'roads',type:'line',source:'roads',filter:['!=',['get','kind'],'street'],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}}]}}
+ // Streets are fully transparent below MINOR_FADE's first zoom, so their layers start there. Draw order is the same
+ // as one casing layer + one road layer.
+ {id:'streets-casing',type:'line',source:'streets',minzoom:MINOR_FADE[0][0],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
+ {id:'roads-casing',type:'line',source:'roads',layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
+ {id:'streets',type:'line',source:'streets',minzoom:MINOR_FADE[0][0],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}},
+ {id:'roads',type:'line',source:'roads',layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}}]}}
 export function applyTheme(map,light){const p=palette[light?'light':'dark'];map.setPaintProperty('ocean','background-color',p.ocean);map.setPaintProperty('shallow','fill-color',p.shallow);map.setPaintProperty('land','fill-color',p.land);map.setPaintProperty('coast','line-color',p.coast);map.setPaintProperty('coast','line-opacity',p.coastOpacity);map.setPaintProperty('surface','fill-color',surfaceColor(p));map.setPaintProperty('surface','fill-opacity',light?1:.9);map.setPaintProperty('buildings-outline','line-color',p.buildingLine);for(const id of ['roads-casing','streets-casing'])map.setPaintProperty(id,'line-color',casingColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));for(const id of ['roads','streets'])map.setPaintProperty(id,'line-color',roadColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));map.setPaintProperty('rails','line-color',p.rail);map.setPaintProperty('rails','line-opacity',light?1:.6);map.setPaintProperty('rails-casing','line-color',p.railCasing);map.setPaintProperty('clusters','circle-color',light?'#ffffff':'#c5e7a2')}

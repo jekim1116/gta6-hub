@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Ascot Queen Bee Paragon"],
+"shows_map":true,"map_scene_s":3,
+"area":"Leonard County (island east of Waning Sands / Belville)",
+"landmarks":["Waning Sands","Belville","Leith River","Leaf Links","Flamingo Pkwy","Flamingo Island","Atlantic Island","mansion with sunken tennis court"],
+"location_desc":"The car spawns at a beachfront mansion with a sunken tennis court on a narrow barrier island in the water east of Waning Sands and Belville, between Leith River to the north and Leaf Links to the south.",
+"map_position":"East coast of Leonida in Leonard County, on a small barrier island just offshore east of Waning Sands/Belville (solve point ~545,406, poor quality).",
+"how_to_get":"Text says the Ascot Paragon always spawns at this location; the player gets in with the Smash Window prompt (0:26).",
+"location_ko":"이 차는 Waning Sands와 Belville 동쪽 바다 위의 좁은 방파섬(barrier island)에 있는, 지하식 테니스 코트가 있는 해변 저택에서 스폰됩니다. 북쪽은 Leith River, 남쪽은 Leaf Links 사이입니다.",
+"how_to_get_ko":"화면 문구에 따르면 Ascot Paragon은 항상 이 위치에서 스폰되며, Smash Window(창문 깨기) 프롬프트로 탑승합니다(0:26).",
+"evidence":"0:00-0:09 on-screen text 'ASCOT PARAGON ALWAYS SPAWNS AT THIS LOCATION' over the pause map with the cursor/player arrow on the island (labels Waning Sands, Belville, Leith River, Leaf Links, Flamingo Pkwy, Leonard County at 0:00-0:06); 0:18 mansion grounds with sunken tennis court; 0:26 'SMASH WINDOW' prompt; 0:32-0:36 vehicle name 'ASCOT / QUEEN BEE PARAGON'.",
+"confidence":0.75}}

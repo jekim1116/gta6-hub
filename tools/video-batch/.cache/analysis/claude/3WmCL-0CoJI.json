@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["La Polilla Negra","SM-69 Sniper","Assassin Nipper .38"],
+ "shows_map":true,
+ "map_scene_s":11,
+ "area":"Watson Bay",
+ "landmarks":["Watson Bay","private villa (Robbery Opportunity: isolated house under guard)","Key Lento","Gambit Bay","Permit Keys","wrecked boat"],
+ "location_desc":"La Polilla Negra (a Special Carbine variant) is at a guarded private villa in Watson Bay, marked on the map as a Robbery Opportunity; the gun lies just outside a room upstairs.",
+ "map_position":"Watson Bay (named in narration); the in-game map is zoomed in on a villa at the tip of a wetland peninsula beside a wide channel, with a built-up area to the south-west",
+ "how_to_get":"Go to the Robbery Opportunity marker (isolated house under guard) at the Watson Bay villa, let the guards go upstairs first, take them out quietly and vault through the window; the gun is right outside the room.",
+ "location_ko":"La Polilla Negra(Special Carbine 변형)는 Watson Bay의 경비가 지키는 개인 빌라에 있으며, 지도에 Robbery Opportunity로 표시됩니다. 총은 위층 방 바로 밖에 놓여 있습니다.",
+ "how_to_get_ko":"Watson Bay 빌라의 Robbery Opportunity 마커(경비가 지키는 외딴 집)로 가서 경비들이 먼저 위층으로 올라가게 둔 뒤 조용히 처리하고 창문을 넘어 들어가세요. 총은 방 바로 밖에 있습니다.",
+ "evidence":"0:08-0:09 weapon screen 'LA POLILLA N...' / 'SPECIAL CARBINE'; 0:10-0:13 narration 'Watson Bay, private villa, robbery marker on your map' with pause map showing 'ROBBERY OPPORTUNITY - This isolated house is under guard' marker (99 ft); 0:14-0:18 'let the guards go upstairs first... vault the window, the gun's right outside the room', 'LA POLILLA NEG' on screen. Other items: 0:20-0:31 SM-69 Sniper on top of a massive tower (caption says 'Cayo Perico' but burned-in caption and map at 0:22 show 'Key Lento' with Gambit Bay), put it in your car trunk or lose it on death, 'SM-69 SNIPER' at 0:28; 0:31-0:42 Assassin Nipper .38 ('James Bond pistol'): boat to Permit Keys (map 0:36-0:37), scan with the Wank app, stashed under wooden planks inside a wrecked boat, 'ASSASSIN NIPPER .38' at 0:42.",
+ "confidence":0.75}}

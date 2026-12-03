@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Gold gun (name not shown; in a passcode safe)","La Polilla Negra KZ-59","Cockroach Xtreme 556 Assault Rifle"],
+ "shows_map":true,
+ "map_scene_s":1,
+ "area":"South Leonard County",
+ "landmarks":["South Leonard County (map label)","Titan keypad safe","'Wat...' map label near the second location (cut off)","'Tequ...' map label near the third location (cut off)"],
+ "location_desc":"The first gold gun is in a keypad safe inside a building marked on the pause map in South Leonard County, beside a small pond next to a highway interchange.",
+ "map_position":"South Leonard County, just north of a dense urban grid with canals; exact spot on the whole map not determined",
+ "how_to_get":"Enter the passcode 789987 shown on screen, then open the safe with code 031462; the safe also holds cash.",
+ "location_ko":"첫 번째 골드 건은 일시정지 지도의 South Leonard County에 표시된 건물 안 키패드 금고에 있으며, 고속도로 인터체인지 옆 작은 연못 근처입니다.",
+ "how_to_get_ko":"화면에 나온 패스코드 789987을 입력한 뒤 코드 031462로 금고를 엽니다. 금고에는 현금도 있습니다.",
+ "evidence":"0:01 pause map zoomed into South Leonard County with cursor reticle on target; 0:04 'BLACK' caption at a building window; 0:07 '789987 PASSCODE'; 0:10 '031462' entered on a Titan safe keypad; 0:13 open safe with CASH prompt. Second location: 0:15 map on a coastal beach spot near a cut-off 'Wat...' label, 0:18-0:20 'MAKE ... HOUSE, UPSTAIRS', 0:21-0:22 pickup 'LA POLILLA NEGRA KZ-59'. Third location: 0:26-0:27 map in an urban area near a cut-off 'Tequ...' label, 0:32 pickup 'COCKROACH XTREME 556 ASSAULT RIFLE' in a room with American Classic / Duke 556 / Girardi E59 Pistol posters. No captions or narration.",
+ "confidence":0.55}}

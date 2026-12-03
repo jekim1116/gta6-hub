@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"weapon",
+  "items":["Gold gun wrap (new material)"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"North of Vice City",
+  "landmarks":["Griffin Shooting Range","Port Gellhorn shooting range","Saloon Range","gun shop"],
+  "location_desc":"Griffin Shooting Range, just north of Vice City, followed by the near-identical shooting range in Port Gellhorn.",
+  "map_position":"",
+  "how_to_get":"Get gold on all levels (beginner to advanced) of all six firing ranges at Griffin Shooting Range north of Vice City, then gold on all six firing ranges at the Port Gellhorn shooting range; after all 12, a message says a new material is unlocked, which can be bought or applied at the shooting range store, and the gold wrap can be equipped on any gun at any gun shop.",
+  "location_ko":"Vice City 바로 북쪽의 Griffin Shooting Range, 그리고 거의 똑같은 Port Gellhorn의 사격장.",
+  "how_to_get_ko":"Vice City 북쪽 Griffin Shooting Range의 사격 코스 6곳 전 레벨(초급~고급)에서 골드를 달성한 뒤, Port Gellhorn 사격장의 6개 코스에서도 모두 골드를 달성합니다. 12개를 모두 마치면 새 재질이 해금되었다는 메시지가 뜨며(사격장 상점에서 구매/적용 가능), 아무 총포상에서나 원하는 총에 골드 랩을 장착할 수 있습니다.",
+  "evidence":"0:00-0:03 narration: exclusive gold wrap for all guns; 0:04 sign 'GRIFFIN SHOOTING RANGE 786-555-0190' with range blip, narration 'shooting range just north of Vice City'; 0:07-0:17 six firing ranges beginner to advanced, gold on all levels; 0:19-0:22 narration 'head to the shooting range in Port Gellhorn, almost identical'; 0:27 'SALOON RANGE' prompt at a western-themed range; 0:28-0:31 message 'You've unlocked a new material which can be bought or applied at the shooting range store'; 0:32-0:35 equip at any gun shop. No pause map shown.",
+  "confidence":0.8}}

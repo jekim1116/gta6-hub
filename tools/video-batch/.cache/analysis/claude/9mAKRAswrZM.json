@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Secret Underwater Base","Ancient Treasure Bracelet"],
+ "shows_map":true,
+ "map_scene_s":4,
+ "area":"Little Hardin Island",
+ "landmarks":["Little Hardin Island","Waning Sands","giant yellow buoy","underwater submarine lab"],
+ "location_desc":"In the open sea east of Little Hardin Island, under a giant yellow buoy; scuba dive straight down to a lit-up underwater submarine lab.",
+ "map_position":"Open water just east of Little Hardin Island on the east coast, north-east of Waning Sands.",
+ "how_to_get":"Sail east of Little Hardin Island to the giant yellow buoy and scuba dive straight underneath; swim inside the lit-up submarine lab to grab loot and check the secret laptop; a glowing ancient treasure bracelet is buried underneath.",
+ "location_ko":"Little Hardin Island 동쪽 바다의 거대한 노란 부표 아래로, 곧장 잠수하면 불이 켜진 수중 잠수함 연구소가 있습니다.",
+ "how_to_get_ko":"Little Hardin Island 동쪽으로 배를 타고 가서 거대한 노란 부표를 찾아 바로 아래로 스쿠버 다이빙하세요. 불이 켜진 잠수함 연구소 안으로 들어가 전리품을 챙기고 비밀 노트북을 확인할 수 있으며, 그 아래에는 빛나는 고대 보물 팔찌가 묻혀 있습니다.",
+ "evidence":"Narration 0:03-0:07 'Sail east of Little Harden Island to this giant yellow buoy and scuba dive straight underneath'; 0:04 pause map shows reticle in open water east of the 'Little Hardin Island' label (Waning Sands label partly visible bottom-left); 0:09-0:12 submarine lab, loot and secret laptop; 0:13-0:16 laptop messages about four facilities hunting meteors; 0:17-0:19 ancient treasure bracelet buried underneath.",
+ "confidence":0.7}}

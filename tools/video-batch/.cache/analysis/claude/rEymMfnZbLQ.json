@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Coquette D10"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["Apollo Aggregates Corp (truck livery)","fenced lot with gate"],
+  "location_desc":"The Coquette D10 sits inside a fenced, gated lot marked by a map mission called 'Steal the Coquette D10'; the exact area is not identifiable from the available footage.",
+  "map_position":"",
+  "how_to_get":"Start the 'Steal the Coquette D10' mission shown on the map among a character's missions (caption reads 'Ry's missions'); enter the lot stealthily, open the gate first so the car is not damaged, run to the car, key-clone it and drive it out.",
+  "location_ko":"Coquette D10은 지도에 'Steal the Coquette D10' 미션으로 표시되는 울타리와 게이트가 있는 부지 안에 있으며, 확보된 영상만으로는 정확한 지역을 알 수 없습니다.",
+  "how_to_get_ko":"지도의 캐릭터 미션 목록(자막상 'Ry's missions')에 있는 'Steal the Coquette D10' 미션을 시작합니다. 잠입으로 부지에 들어가 차량 손상을 막기 위해 먼저 게이트를 열고, 차로 달려가 키 클론을 한 뒤 몰고 나가면 됩니다.",
+  "evidence":"Local file is only 6s long (no map scene). Captions 00:00-01:37 name the Coquette D10 (auto-captioned 'cockad/cockat'), the map mission 'steal the Coquette D10' (00:17-00:26), stealth entry (00:34-00:47), open gate first (01:02-01:11), key clone (01:18) and drive away (01:26-01:32). Key frame t004 shows a masked player beside an Apollo Aggregates Corp truck at a fenced lot.",
+  "confidence":0.35}}

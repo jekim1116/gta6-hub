@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Turnt Nipper .38 Pistol","Swamp Bait Akulus Revolver","Cruel Huntsman's SM-69 Sniper","La Polilla Negra VF-GI Assault Rifle"],
+ "shows_map":true,"map_scene_s":21,
+ "area":"Capri",
+ "landmarks":["Capri","Capri Sound","Tola Bay","fan boat"],
+ "location_desc":"The golden Turnt Nipper .38 Pistol is picked up inside a wrecked fan boat among trees, at the map marker on the sandy coast south-west of Capri, west of Tola Bay.",
+ "map_position":"West coast of Leonida, on the sandbars just south-west of the Capri label, between Capri Sound and Tola Bay.",
+ "how_to_get":"Go to the fan boat at the marked spot; the pistol is inside it (pick-up prompt 'Turnt Nipper .38 Pistol').",
+ "location_ko":"황금색 Turnt Nipper .38 Pistol은 Capri 남서쪽 모래 해안의 지도 마커 지점, Tola Bay 서쪽 숲속에 있는 부서진 fan boat 안에서 얻을 수 있습니다.",
+ "how_to_get_ko":"표시된 지점의 fan boat로 가면 그 안에 권총이 있습니다(획득 프롬프트 'Turnt Nipper .38 Pistol').",
+ "evidence":"Vertical short covering 5 weapons (3 golden). 00:19-00:25 captions 'TURN... PISTOL ... THE FAN BOAT AND IT'S INSIDE'; 00:21 pause map with Capri Sound, Capri, Tola Bay labels and marker on coast SW of Capri (caption word at 00:21 OCR'd as 'IN MARIANA', unclear); 00:25 pick-up prompt 'TURNT NIPPER .38 PISTOL' next to a wrecked frame in woods, golden gun visible. Other items: 00:06-00:11 Swamp Bait Akulus Revolver ('in the swamplands ... county ... this boathouse', 00:09 zoomed swamp map without labels, not anchorable); 00:13-00:18 golden Cruel Huntsman's SM-69 Sniper (knife, 'outside of this', no map); 00:30-00:48 golden La Polilla Negra VF-GI Assault Rifle ('fishing ... a watch ... a safe ... to pry out', map 00:30/00:40 with caption 'in Watson Bay, Mariana', guards, rocket launcher and cash upstairs, grenades). The swamp revolver comes first in the video but its map has no labels; the pistol is the first locatable one.",
+ "confidence":0.7}}

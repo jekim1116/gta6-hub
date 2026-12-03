@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"secret",
+"items":["Domestobot","Crowex Submerge","$1,800 marked bills","$1,200 cocaine"],
+"shows_map":true,"map_scene_s":6,
+"area":"Little Haiti",
+"landmarks":["Salton","Rockridge","Little Cuba"],
+"location_desc":"A broken Domestobot robot sits in the corner of a fenced building in Little Haiti, reached by hopping the fence, climbing over the roof, breaking open the side door and going through the double doors.",
+"map_position":"Little Haiti, just north of the Salton label and south-west of Rockridge, west of the canal and Little Cuba (Vice City area)",
+"how_to_get":"Hop the fence, climb onto the roof and drop down the other side, break open the side door (snap gun prompt shown), go through the double doors; lock onto Domestobot (L2) and flip him off to open a hidden compartment with $1,800 marked bills, $1,200 cocaine and the one-of-one Crowex Submerge watch, which can be worn from any wardrobe.",
+"location_ko":"Little Haiti의 울타리로 둘러싸인 건물 구석에 고장 난 Domestobot 로봇이 있으며, 울타리를 넘고 지붕을 넘어 내려간 뒤 옆문을 부수고 이중문을 지나면 도달합니다.",
+"how_to_get_ko":"울타리를 넘어 지붕에 올라간 뒤 반대편으로 내려가고, 옆문을 부숴 열고(화면에 snap gun 안내 표시) 이중문을 통과합니다. Domestobot을 조준(L2)한 뒤 손가락 욕을 하면 숨겨진 칸이 열려 $1,800 marked bills, $1,200 상당의 cocaine, 그리고 세상에 하나뿐인 Crowex Submerge 시계를 얻으며, 시계는 아무 옷장에서나 착용할 수 있습니다.",
+"evidence":"00:03-00:08 narration 'talking robot hiding a one-of-one watch. Head to this spot in Little Haiti' with pause map at 00:05-00:07 (cursor reticle; map labels Salton, Rockridge, Little C... visible); 00:08-00:15 fence/roof/side door/double doors steps (on-screen 'USE SNAP GUN', 'BREAK OPEN SIDE DOOR'); 00:16 'DOMESTOBOT FROM VICE CITY STORIES'; 00:28 'L2 LOCK ON'; 00:35-00:40 on-screen '$1,800 MARKED BILLS', '$1,200 COCAINE', '1 OF 1 CROWEX SUBMERGE' (narration says 'Pro X Submerge'); 00:41 'put it on' at a wardrobe.",
+"confidence":0.75}}

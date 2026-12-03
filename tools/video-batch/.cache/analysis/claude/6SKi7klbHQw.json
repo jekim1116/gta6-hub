@@ -1,0 +1,27 @@
+{
+ "model": "claude-local-frames",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Lapwing Mammatus"
+  ],
+  "shows_map": true,
+  "map_scene_s": 12,
+  "area": "North Kelly County",
+  "landmarks": [
+   "Port Gellhorn",
+   "Lake Leonida",
+   "small airstrip",
+   "race track"
+  ],
+  "location_desc": "The Lapwing Mammatus light plane is parked at the west end of a small dirt airstrip in North Kelly County, south of the race track and east of Port Gellhorn, west of Lake Leonida.",
+  "map_position": "north-central interior, North Kelly County between Port Gellhorn (west coast) and Lake Leonida",
+  "how_to_get": "On-screen note: if it is not there, save and load until it shows up.",
+  "location_ko": "Lapwing Mammatus 경비행기는 North Kelly County의 작은 비포장 활주로 서쪽 끝에 주차되어 있으며, 레이스 트랙 남쪽, Port Gellhorn 동쪽, Lake Leonida 서쪽에 있습니다.",
+  "how_to_get_ko": "화면 안내: 차량이 없으면 세이브 후 다시 로드해서 나타날 때까지 반복하세요.",
+  "evidence": "00:00-00:15 pause map zooms from Leonida Keys to Kelly County; at 00:12 labels North Kelly County, Port Gellhorn, Lake Leonida with the map cursor on the player icon at the west end of a short airstrip; 00:13 closer zoom shows the airstrip; 00:16-00:20 player beside a red/white light plane on a dirt strip; 00:24 vehicle collection page reads LAPWING MAMMATUS. No captions; OCR anchors 0, solver 'poor'.",
+  "confidence": 0.75
+ }
+}

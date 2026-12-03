@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["La Polilla Negra VF-G1","Marabunta G... (name cut off on screen)"],
+ "shows_map":true,"map_scene_s":9,
+ "area":"Watson Bay",
+ "landmarks":["Watson Bay","Pelican River","Grassrivers"],
+ "location_desc":"Inside a house on the northern edge of the land just north-east of Watson Bay town, north of the main road, with Pelican River to the east; the gold rifle is in a gun case by a window.",
+ "map_position":"Northern Watson Bay area, just north-east of Watson Bay town and west of Pelican River, south of Grassrivers.",
+ "how_to_get":"Go to the waypoint north-east of Watson Bay, enter the house and take the gold rifle from the gun case.",
+ "location_ko":"Watson Bay 마을 바로 북동쪽 땅의 북쪽 끝, 큰 도로 북쪽에 있는 집 안이며 동쪽에 Pelican River가 있습니다. 금색 소총은 창가의 총기 케이스 안에 있습니다.",
+ "how_to_get_ko":"Watson Bay 북동쪽 웨이포인트로 가서 집 안으로 들어간 뒤 총기 케이스에서 금색 소총을 집으세요.",
+ "evidence":"0:01-0:06 title card 'UNIQUE RIFLE - LOCATION / LA POLILLA NEGRA VF-G1', '$2,963 in cash'; 0:07-0:09 pause map, inset full map shows Grassrivers/Watson Bay, zoomed map shows waypoint NE of the 'Watson Bay' label with 'Pelican River' to the east; 0:11-0:17 zoomed map 'Destination 395 ft'; 0:20 player inside a house holding the gold rifle; 0:23 pickup prompt 'LA POLILLA NEGRA VF-...' at a gun case by a window; 0:27 second pickup prompt 'MARABUNTA G...' (cut off). No captions.",
+ "confidence":0.75}}

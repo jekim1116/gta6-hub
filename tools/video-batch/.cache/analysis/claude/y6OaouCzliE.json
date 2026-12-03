@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Kingpin Heathen Assault Rifle","San Andreas KZ 59 Assault Rifle"],
+"shows_map":true,"map_scene_s":6,
+"area":"Rialto Islands",
+"landmarks":["Rialto Islands","Starfish Island","Salton Memorial Island","Rockridge"],
+"location_desc":"The Kingpin Heathen Assault Rifle is at a Robbery Op marker (masked-face icon, 'You were confronted by criminals here', Key Valuables) on the southern part of the Rialto Islands, just below the Rialto Islands label.",
+"map_position":"On the Rialto Islands, an island in the water between Catalan Island (west) and Salton Memorial Island (south-east), north of Starfish Island.",
+"how_to_get":"Go to the Robbery Op marker shown on the map (criminals confronted here, key valuables) to collect it.",
+"location_ko":"Kingpin Heathen Assault Rifle은 Rialto Islands 남쪽 부분, Rialto Islands 표기 바로 아래에 있는 Robbery Op 마커(복면 아이콘, 'You were confronted by criminals here', Key Valuables) 위치에 있습니다.",
+"how_to_get_ko":"지도에 표시된 Robbery Op 마커(범죄자들과 마주쳤던 장소, 귀중품)로 가서 획득합니다.",
+"evidence":"0:00-0:05 captions/title text name two legendary assault rifles, first the Kingpin Heathen; 0:06 pause map shows Robbery Op marker on Rialto Islands (labels Rialto Islands, Starfish Island, Salton Memorial Is), 124 ft away. Second item: 0:08-0:10 map shows a San4San-gang marker 2.91 mi away just north of Rockridge next to a stadium; 0:11-0:12 text 'San Andreas KZ59 Assault Rifle'.",
+"confidence":0.7}}

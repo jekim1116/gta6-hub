@@ -1,0 +1,87 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   360,
+   500,
+   385,
+   540
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     589,
+     199,
+     603,
+     381
+    ]
+   },
+   {
+    "text": "GRASSRIVERS",
+    "box_2d": [
+     729,
+     837,
+     740,
+     951
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "vertical road meets main E-W road east of town",
+    "screen": [
+     502,
+     528
+    ],
+    "map": [
+     371.7,
+     618
+    ]
+   },
+   {
+    "name": "vertical road meets northern E-W road",
+    "screen": [
+     425,
+     528
+    ],
+    "map": [
+     371.7,
+     610.1
+    ]
+   },
+   {
+    "name": "bottom of loop road around SW marina/lake",
+    "screen": [
+     562,
+     196
+    ],
+    "map": [
+     352.5,
+     624.1
+    ]
+   },
+   {
+    "name": "north tip of long sandy island south of town",
+    "screen": [
+     618,
+     190
+    ],
+    "map": [
+     351.4,
+     630.3
+    ]
+   }
+  ]
+ }
+}

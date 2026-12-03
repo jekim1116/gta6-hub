@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["BF '77 Bandito"],
+"shows_map":true,"map_scene_s":1,
+"area":"Buckskin Swamp",
+"landmarks":["Buckskin Swamp","Emerald River","Emerald Springs","Gellhorn","South Leonard County"],
+"location_desc":"The BF '77 Bandito is found inside the search circle on the road-covered islands of Buckskin Swamp, just east of the Emerald River, where a group of guys hang out and race; if they are not racing it is parked within the same circle.",
+"map_position":"Buckskin Swamp, south of Emerald Springs/Gellhorn and west of South Leonard County, beside the Emerald River",
+"how_to_get":"Part of the 'Steal Vehicles for Moses' task: search the area for the '77 Bandito, steal it (access locked, no security, no tracker, sell value $3,350) and take the vehicle to Moses; the video also shows a 'Block this bridge with a car' step while chasing it.",
+"location_ko":"BF '77 Bandito는 Emerald River 바로 동쪽, Buckskin Swamp의 도로가 깔린 섬들 위 수색 범위 안에 있으며, 이곳에서 한 무리의 남자들이 모여 레이스를 합니다. 레이스 중이 아닐 때는 같은 범위 안에 주차되어 있습니다.",
+"how_to_get_ko":"'Steal Vehicles for Moses' 임무의 일부입니다. 해당 구역에서 '77 Bandito를 찾아 훔친 뒤(잠김, 보안 없음, 추적기 없음, 판매가 $3,350) Moses에게 가져가면 됩니다. 영상에서는 추격 중 'Block this bridge with a car' 단계도 나옵니다.",
+"evidence":"00:00-00:13 pause map with 'Steal Vehicles for Moses - BF Bandito: A group of guys hang out and race at Buckskin Swamp' and labels Emerald River/Emerald Springs/Gellhorn/South Leonard County; 00:05 'Search the area for the '77 Bandito'; 00:16-00:28 'Block this bridge with a car'; 00:36-00:42 'BF '77 BANDITO - Take this vehicle to Moses'; 00:53-01:13 zoomed map 'If they aren't racing, you can find it parked here' with stats access locked/security none/tracker none/sell $3,350.",
+"confidence":0.85}}

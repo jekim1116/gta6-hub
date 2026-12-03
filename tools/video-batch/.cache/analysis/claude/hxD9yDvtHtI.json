@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Shrewsbury Drifter","Darknite Drifter","Kingfisher's W-22","Keen Longshot","Girardi ES9","Fortune & Son Moreland 850","Duke 1922 Pistol"],
+ "shows_map":false,"map_scene_s":null,
+ "area":"","landmarks":["Gellhorn Outfitters"],
+ "location_desc":"General overview of how weapons work; no specific location is shown, only the Gellhorn Outfitters gun shop menu and an Ill-Eagle Fireworks truck.",
+ "map_position":"",
+ "how_to_get":"Weapons can be bought at Gellhorn Outfitters (Shrewsbury Drifter shown at $2,420), stored in the vehicle trunk, painted, modified with attachments (magazines, muzzles & suppressors, modified choke), and legendary 'map weapons' can be found in the world.",
+ "location_ko":"무기 시스템 전반을 설명하는 영상으로 특정 위치는 나오지 않으며, Gellhorn Outfitters 총포상 메뉴와 Ill-Eagle Fireworks 트럭만 보입니다.",
+ "how_to_get_ko":"무기는 Gellhorn Outfitters에서 구매할 수 있고(Shrewsbury Drifter $2,420), 차량 트렁크에 보관하거나 도색하고, 부착물(탄창, 총구·소음기, Modified Choke)로 개조할 수 있으며, 전설 무기('map weapons')는 월드에서 찾을 수 있습니다.",
+ "evidence":"No captions. 0:04-0:10 weapon categories/grey tier text; 0:14-0:19 trunk weapons, blue paint, Duke 1922 Pistol in wheel; 0:21-0:26 'MAP WEAPONS'/'LEGENDARIES' title over interior gameplay (compass only, no pause map); 0:31-0:36 Gellhorn Outfitters / Shrewsbury Drifter $2,420, Darknite Drifter; 0:38-0:59 weapon wheel: Kingfisher's W-22, Keen Longshot, Girardi ES9 (sidearm), Fortune & Son Moreland 850 (longarm); 1:02-1:13 attachments menu (magazines, muzzles & suppressors, modified choke, suppressor) for Moreland 850; 1:16 Ill-Eagle Fireworks truck. No in-game map anywhere.",
+ "confidence":0.6}}

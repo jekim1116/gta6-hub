@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Gold Camo","Griffin Shooting Range","Rodgers Ranch & Shooting Range","Cops & Robbers Range"],
+ "shows_map":true,
+ "map_scene_s":32,
+ "area":"Vice City (northwest edge, below South Leonard County)",
+ "landmarks":["Griffin Shooting Range","Rodgers Ranch & Shooting Range","Cops & Robbers Range","South Leonard County","West Vice-Dale County","Draper Bay","Vice City"],
+ "location_desc":"Griffin Shooting Range sits on the northwest edge of Vice City, just south of the South Leonard County label and east of the wetlands, beside a highway interchange.",
+ "map_position":"Northwest outskirts of Vice City, between the Buckskin swamp wetlands to the west and downtown Vice City to the southeast.",
+ "how_to_get":"Visit a shooting range (Griffin Shooting Range shown; Rodgers Ranch & Shooting Range and Cops & Robbers Range also shown) and complete its range challenges (shoot the targets at the stations, bullseye and time bonuses); completing/mastering them unlocks the gold camo, which is then applied while customizing weapons at Griffin.",
+ "location_ko":"Griffin Shooting Range는 Vice City 북서쪽 가장자리, South Leonard County 표기 바로 남쪽이자 습지 동쪽의 고속도로 인터체인지 옆에 있습니다.",
+ "how_to_get_ko":"사격장(영상에서는 Griffin Shooting Range, 그 외 Rodgers Ranch & Shooting Range와 Cops & Robbers Range도 소개)에 가서 사격장 챌린지(스테이션별 표적 맞히기, 불스아이·시간 보너스)를 완료하면 골드 카모가 해금되고, Griffin에서 무기를 커스터마이즈할 때 적용합니다.",
+ "evidence":"No captions; on-screen text only. 00:01 'GOLD CAMO' title; 00:16-00:17 weapons menu (Fairview FF-5 longarm, sidearm); 00:29-00:43 pause map with cursor on 'GRIFFIN SHOOTING RANGE - Professional shooting range that also sells guns, mods, and essential equipment', Ranges available 6/6, 'South Leonard County', 'Vice City' and 'West Vice-Dale County' labels; 00:38 'Take out the targets at four stations'; 00:45-00:50 map near Draper Bay with 'RODGERS RANCH & SHOOTING RANGE'; 00:51 'COPS & ROBBERS RANGE - a range based on a gas station with robbery in progress'; 00:60 'GRIFFIN CUSTOMIZING'; 01:13-01:20 range gameplay 'Shoot the targets', BULLSEYE, TIME BONUS; 01:22-01:26 'UNLOCK ... MASTER ... COMPLETING'. Map point by terrain match (rail/highway corner, interchange loop, island beach east of Vice City), Vice City label agrees.",
+ "confidence":0.6}}

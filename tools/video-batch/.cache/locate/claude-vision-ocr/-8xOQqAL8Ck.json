@@ -1,0 +1,51 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   652,
+   488,
+   675,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     431,
+     425,
+     446,
+     565
+    ]
+   },
+   {
+    "text": "Little Cuba",
+    "box_2d": [
+     789,
+     440,
+     803,
+     615
+    ]
+   },
+   {
+    "text": "Salton",
+    "box_2d": [
+     851,
+     0,
+     865,
+     85
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

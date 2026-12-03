@@ -1,0 +1,123 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   460,
+   473,
+   478,
+   493
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "WHERE TO FIND THE BRAVADO",
+    "box_2d": [
+     253,
+     134,
+     270,
+     864
+    ]
+   },
+   {
+    "text": "BANSHEE FOR RANDY IN GTA 6",
+    "box_2d": [
+     286,
+     135,
+     304,
+     867
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     465,
+     573,
+     474,
+     688
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     710,
+     430,
+     727,
+     566
+    ]
+   },
+   {
+    "text": "SUNRISE AUTOS, SOUTHSIDE",
+    "box_2d": [
+     740,
+     199,
+     759,
+     801
+    ]
+   },
+   {
+    "text": "Southside.",
+    "box_2d": [
+     853,
+     319,
+     879,
+     680
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway NE branch split",
+    "screen": [
+     395,
+     567
+    ],
+    "map": [
+     466.5,
+     567
+    ]
+   },
+   {
+    "name": "park NE corner below pond",
+    "screen": [
+     499,
+     100
+    ],
+    "map": [
+     447,
+     576
+    ]
+   },
+   {
+    "name": "east road to Catalan Key at x950",
+    "screen": [
+     398,
+     950
+    ],
+    "map": [
+     483.4,
+     566.5
+    ]
+   },
+   {
+    "name": "park fountain/octagon",
+    "screen": [
+     633,
+     55
+    ],
+    "map": [
+     443.3,
+     584.1
+    ]
+   }
+  ]
+ }
+}

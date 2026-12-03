@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Gold Swamp Bait Akulus Revolver","Cruel Huntsman's SM-69 Sniper","Gold Black Eagle Import Kalinka .50 Caliber Pistol","Gold Kingfishers Laird 350 Sniper"],
+"shows_map":true,"map_scene_s":47,
+"area":"Pelican Valley",
+"landmarks":["Pelican Valley","Gullet Marsh","Cottonmouth Lake","Black Eagle (Ammu-Nation)","Manatee Motel","The Kingfishers"],
+"location_desc":"The gold Swamp Bait Akulus revolver and the Cruel Huntsman's SM-69 sniper are at a shack in the Pelican Valley swamp, south of Gullet Marsh near Cottonmouth Lake, best reached with a 4x4 flatbed truck found nearby.",
+"map_position":"Waypoint in the Pelican Valley marshland, just below the 'Pelican Valley' label and south of Gullet Marsh, with Cottonmouth Lake also labelled on the map.",
+"how_to_get":"Get one of the 4x4 flatbed trucks near the first map location, drive to the marked spot and examine the guns in the shack. Other guns: at the Black Eagle Ammu-Nation, read the office clipboard and the target numbers (789-987) to open the warehouse office keypad next door, then the computer note gives safe code 031462 for the gold Black Eagle Import Kalinka .50 pistol; the gold Kingfishers Laird 350 sniper is in the far-left room of the Manatee Motel.",
+"location_ko":"골드 Swamp Bait Akulus 리볼버와 Cruel Huntsman's SM-69 저격소총은 Pelican Valley 늪지대(Gullet Marsh 남쪽, Cottonmouth Lake 근처)의 오두막에 있으며, 근처에서 구한 4x4 플랫베드 트럭으로 가는 것이 가장 쉽습니다.",
+"how_to_get_ko":"첫 번째 지도 위치 근처에서 4x4 플랫베드 트럭을 구해 표시된 지점까지 몰고 가서 오두막 안의 총을 조사하세요. 다른 총: Black Eagle Ammu-Nation에서 사무실 클립보드와 과녁 숫자(789-987)를 확인해 옆 창고 사무실 키패드를 열고, 컴퓨터 메모의 금고 코드 031462로 골드 Black Eagle Import Kalinka .50 권총을 얻습니다. 골드 Kingfishers Laird 350 저격소총은 Manatee Motel 맨 왼쪽 방에 있습니다.",
+"evidence":"Title '4 Secret Gold Gun Locations'. 0:01 map tooltip 'BLACK EAGLE Ammu-Nation'; 0:05-0:16 office clipboard and target '789-987'; 0:29 computer note 'TOP SECRET 03114162', narration says safe code 031462; 0:36 'BLACK EAGLE IMPORT KALINKA .50 caliber'. 0:42-0:48 map with waypoint 0.96 mi labelled Pelican Valley, Gullet Marsh, Cottonmouth Lake; narration 4x4 flatbed then shack; 0:51 'SWAMP BAIT AKULUS REVOLVER', 0:53 'CRUEL HUNTSMAN'S SM-69 SNIPER'. 0:56 map tooltip 'MANATEE MO(tel)... The Kingfishers motel'; 1:01 'KINGFISHERS LAIRD 350 SNIPER' in far-left motel room. Map solve at t=47 was poor (only one anchor).",
+"confidence":0.7}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Piccia Furia"],
+  "shows_map":true,
+  "map_scene_s":34,
+  "area":"Peacock Estates (South Vice-Dale County)",
+  "landmarks":["Peacock Estates","Palladia Ln","Gable Dr","South Vice-Dale County","Hamlet","Catalan Key"],
+  "location_desc":"The Piccia Furia is parked at a mansion in Peacock Estates, South Vice-Dale County, around Palladia Ln near Gable Dr on the waterfront.",
+  "map_position":"South Vice-Dale County at Peacock Estates, on the waterfront next to the bay islands, with the Hamlet label nearby and Catalan Key in the wider view.",
+  "how_to_get":"Randy's Wish List robbery: 'Steal the Piccia Furia from a mansion in Peacock Estates' and search the area for it. The car shows Access: Cloner, Security: Alarmed, Tracker: Advanced, $20,950 to register, $66,250 value. A security guard is on site (defuse or provoke prompts); enter by cloning the key or smashing the window, then take the vehicle to Randy.",
+  "location_ko":"Piccia Furia는 South Vice-Dale County의 Peacock Estates에 있는 저택에 주차되어 있으며, 해안가 Palladia Ln 근처, Gable Dr 부근입니다.",
+  "how_to_get_ko":"Randy's Wish List 강도 임무: 'Peacock Estates의 저택에서 Piccia Furia 훔치기'를 진행하고 주변을 수색해 차량을 찾습니다. 차량 정보는 접근: Cloner, 보안: Alarmed, 추적기: Advanced, 등록비 $20,950, 가치 $66,250입니다. 현장에 경비원이 있으며(해제/도발 선택지), 키 복제(Clone Key) 또는 창문 깨기로 탑승한 뒤 차량을 Randy에게 가져가면 됩니다.",
+  "evidence":"00:00-00:13 Randy's Wish List menu lists Piccia Furia with Peacock Estates; 00:26-00:33 HUD area 'Peacock Estates', map shows Palladia Ln; 00:34 pause map with South Vice-Dale County/Hamlet and cursor at destination blip; 00:52-00:56 mission brief 'Steal the Piccia Furia from a mansion in Peacock Estates', 'Search the area for the Furia', Gable Dr; 01:11 car stats (Cloner, Alarmed, Advanced tracker, $20,950 to register, $66,250); 01:21-01:23 security guard defuse/provoke; 01:33 Clone Key / Smash Window; 01:43-01:50 'Take this vehicle to Randy'. Map solve poor (single anchor HAMLET).",
+  "confidence":0.8}}

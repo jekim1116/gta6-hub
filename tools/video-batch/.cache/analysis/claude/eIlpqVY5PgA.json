@@ -1,0 +1,29 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-03",
+ "result": {
+  "is_gta6": true,
+  "category": "weapon",
+  "items": [
+   "Comshot 12 Shotgun (gold)",
+   "Turnt Nipper .38 Pistol (gold)",
+   "Kingpin Heathen Assault Rifle",
+   "Soldier's Combat Knife",
+   "Buntosaurus Bat"
+  ],
+  "shows_map": true,
+  "map_scene_s": 1,
+  "area": "Key Lento",
+  "landmarks": [
+   "Key Lento",
+   "Gambit Bay"
+  ],
+  "location_desc": "The gold Comshot 12 Shotgun is inside a building on Key Lento, at the waypoint set on the island just south-west of the Key Lento label, south of Gambit Bay.",
+  "map_position": "Leonida Keys in the south of the map, on the Key Lento island, with Gambit Bay to the north.",
+  "how_to_get": "Go to the waypoint on Key Lento; fragmentary on-screen words ('break', 'then go', 'bedroom', 'the door', 'gold') indicate getting inside to a bedroom by the door where the gold shotgun is picked up.",
+  "location_ko": "황금 Comshot 12 Shotgun은 Key Lento 섬의 건물 안에 있으며, Key Lento 라벨 바로 남서쪽, Gambit Bay 남쪽에 찍힌 웨이포인트 위치입니다.",
+  "how_to_get_ko": "Key Lento의 웨이포인트로 이동합니다. 화면 자막 조각('break', 'then go', 'bedroom', 'the door', 'gold')으로 보아 안으로 들어가 문 옆 침실에서 황금 샷건을 줍는 것으로 보입니다.",
+  "evidence": "0:01 pause map with Gambit Bay and Key Lento labels and a green waypoint pin 0.67 mi away ('TO THIS'); 0:03-0:08 caption words 'BREAK', 'THEN GO', 'BEDROOM', 'THE DOOR', 'GOLD'; 0:07-0:09 pickup 'UNPACKED COMSHOT 12 SHOTGUN' with gold icon. Other weapons: 0:10-0:11 map near Capri Sound / Bobcat Bight, 0:17-0:18 'GOLD .38' and pickup 'TURNT NIPPER .38 PISTOL'; 0:22 Vespucci map, 0:33-0:35 'KINGPIN HEATHEN ASSAULT RIFLE'; 0:45 map 'MARIAN', 0:51-0:52 'SOLDIER'S COMBAT KNIFE'; 0:54 map Frogswater, 0:57 'BUNTOSAURUS BAT'. No captions/narration text.",
+  "confidence": 0.7
+ }
+}

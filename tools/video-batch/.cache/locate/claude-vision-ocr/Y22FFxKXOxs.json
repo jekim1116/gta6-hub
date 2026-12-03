@@ -1,0 +1,67 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   485,
+   515,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     393,
+     194,
+     430,
+     474
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "vertical strip top end SW",
+    "screen": [
+     810,
+     306
+    ],
+    "map": [
+     427,
+     645.9
+    ]
+   },
+   {
+    "name": "oval/figure-8 loop west of Hamlet",
+    "screen": [
+     485,
+     85
+    ],
+    "map": [
+     415,
+     621
+    ]
+   },
+   {
+    "name": "road crossing N-S highway S of Hamlet",
+    "screen": [
+     897,
+     525
+    ],
+    "map": [
+     436.7,
+     652.5
+    ]
+   }
+  ]
+ }
+}

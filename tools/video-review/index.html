@@ -15,6 +15,9 @@
     <div class="tabs" role="tablist">
       <button data-filter="new" class="on">대기</button><button data-filter="approved">승인</button><button data-filter="rejected">거절</button><button data-filter="all">전체</button>
     </div>
+    <div class="tabs qual" title="AI가 읽은 위치의 정확도">
+      <button data-qual="all" class="on">위치 전체</button><button data-qual="good">좋음</button><button data-qual="fair">보통</button><button data-qual="poor">못 읽음</button><button data-qual="impossible">불가능</button><button data-qual="none">지도 없음</button>
+    </div>
     <input id="q" type="search" placeholder="제목·차종·채널 검색">
   </header>
   <ol id="list"></ol>

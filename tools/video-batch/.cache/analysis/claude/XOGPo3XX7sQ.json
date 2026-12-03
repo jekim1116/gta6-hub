@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Bravado Gauntlet Hellfire"],
+  "shows_map":true,"map_scene_s":15,
+  "area":"Vice City (between La Perle and Bayside)",
+  "landmarks":["La Perle","Bayside","NE 5th Ave","NE 13th St","Auto Parts store"],
+  "location_desc":"The Bravado Gauntlet Hellfire spawns at a map marker in Vice City between La Perle and Bayside, parked by an Auto Parts store.",
+  "map_position":"Vice City on the east coast, map marker just west of Bayside and east of La Perle, north of Vice Beach",
+  "how_to_get":"Save and load until the car shows up; it is alarmed and needs a Key Cloner. The vehicle is wanted by Randy: deliver it to Randy in Balsero for $9,200 plus a $5,000 pristine condition bonus.",
+  "location_ko":"Bravado Gauntlet Hellfire는 Vice City의 La Perle와 Bayside 사이 지도 마커 위치, Auto Parts 가게 옆에 주차되어 나타납니다.",
+  "how_to_get_ko":"차가 나타날 때까지 저장 후 불러오기를 반복하세요. 경보 장치가 있어 Key Cloner가 필요합니다. Randy가 원하는 차량으로, Balsero의 Randy에게 넘기면 $9,200과 무손상 상태 보너스 $5,000을 받습니다.",
+  "evidence":"0:00-2:57 overlay 'IMPORTANT Save and Load until Car shows up'; 0:13-0:18 pause map marker 70 m near La Perle/Bayside, NE 5th Ave/NE 13th St; 0:24-0:29 vehicle card BRAVADO GAUNTLET HELLFIRE, access KEY CLONER, security ALARMED, sell value $9,200, 'This vehicle is wanted by Randy'; 0:34-0:55 car at AUTO PARTS store; 1:08 RydeMe destination Balsero; 2:47-2:56 Randy in Balsero pays $9,200 and 'Condition bonus + $5,000'.",
+  "confidence":0.8}}

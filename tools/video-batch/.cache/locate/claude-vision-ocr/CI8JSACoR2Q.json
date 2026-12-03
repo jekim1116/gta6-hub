@@ -1,0 +1,130 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   450,
+   470,
+   480,
+   500
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     74,
+     56,
+     925
+    ]
+   },
+   {
+    "text": "BLACK EAGLE",
+    "box_2d": [
+     406,
+     654,
+     430,
+     910
+    ]
+   },
+   {
+    "text": "Ammu-Nation dis",
+    "box_2d": [
+     451,
+     652,
+     469,
+     994
+    ]
+   },
+   {
+    "text": "guns, mods, am",
+    "box_2d": [
+     487,
+     653,
+     509,
+     961
+    ]
+   },
+   {
+    "text": "INVENTORY",
+    "box_2d": [
+     530,
+     653,
+     547,
+     814
+    ]
+   },
+   {
+    "text": "FEATURES",
+    "box_2d": [
+     574,
+     653,
+     592,
+     795
+    ]
+   },
+   {
+    "text": "AMMUNITION,",
+    "box_2d": [
+     614,
+     266,
+     644,
+     727
+    ]
+   },
+   {
+    "text": "Balsero",
+    "box_2d": [
+     729,
+     730,
+     748,
+     904
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "N-S highway crosses E-W road north of the shop",
+    "screen": [
+     415,
+     105
+    ],
+    "map": [
+     423.5,
+     467.5
+    ]
+   },
+   {
+    "name": "N-S road east of canal meets same E-W road",
+    "screen": [
+     410,
+     245
+    ],
+    "map": [
+     427.8,
+     467.5
+    ]
+   },
+   {
+    "name": "N-S highway meets E-W highway (interchange)",
+    "screen": [
+     755,
+     100
+    ],
+    "map": [
+     421,
+     481
+    ]
+   }
+  ]
+ }
+}

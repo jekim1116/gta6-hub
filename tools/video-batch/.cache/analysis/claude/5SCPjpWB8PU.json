@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Grotti Itali RSX"],
+  "shows_map":true,"map_scene_s":7,
+  "area":"Bayside / La Perle, Vice City",
+  "landmarks":["Auto Imports","La Perle","Bayside","Rialto Islands","Ron Services gas station","Leonida Auto World"],
+  "location_desc":"The Grotti Itali RSX sits inside the Auto Imports car showroom in Vice City, between La Perle and Bayside.",
+  "map_position":"Vice City, mainland area between La Perle (west) and Bayside (east), west of the Rialto Islands water",
+  "how_to_get":"Vehicle is wanted by Randy. If it is not there, save in front of the store and reload saves until it spawns. Access with Key Cloner (alarmed, advanced tracker) or smash the window; repair at a Ron gas station for the condition bonus, then deliver to Randy at Leonida Auto World ($16,080 plus $10,000 condition bonus).",
+  "location_ko":"Grotti Itali RSX는 Vice City의 La Perle와 Bayside 사이에 있는 Auto Imports 자동차 전시장 안에 있습니다.",
+  "how_to_get_ko":"Randy가 원하는 차량입니다. 차가 없으면 매장 앞에서 저장한 뒤 차가 나타날 때까지 세이브를 다시 불러오세요. Key Cloner로 열거나(경보, 고급 추적기 장착) 창문을 깨고 탈 수 있으며, 상태 보너스를 위해 Ron 주유소에서 수리한 뒤 Leonida Auto World의 Randy에게 넘기면 됩니다($16,080 + 상태 보너스 $10,000).",
+  "evidence":"00:07 pause map with cursor on player between La Perle and Bayside; 00:15-00:24 on-screen text 'If it is not there just save in front of store and reload saves until it spawns'; 00:16/00:28 'Auto Imports' sign; 00:38-00:46 showroom car card 'GROTTI ITALI RSX - This vehicle is wanted by Randy', Key Cloner/Alarmed/Advanced tracker, sell value $16,600; 00:47 Clone Key / Smash Window; 00:61-00:73 'Repair it here if needed for condition bonus' at Ron Services, Bayside; 00:91 Leonida Auto World; 01:45-01:52 Randy paid $16,080 + condition bonus $10,000.",
+  "confidence":0.8}}

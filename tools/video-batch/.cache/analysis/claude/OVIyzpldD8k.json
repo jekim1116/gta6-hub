@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Black Eagle Import M306 TMR"],
+ "shows_map":true,
+ "map_scene_s":4,
+ "area":"just outside Vice City",
+ "landmarks":["Black Eagle (Ammu-Nation distributor)","trailer with open gate at the back","basement storeroom with forklift and boxes"],
+ "location_desc":"Inside the Black Eagle Ammu-Nation distributor shop just outside Vice City: go round the back of the trailer through the open gate, down the stairs and through the door, then move the boxes with the forklift to find the rifle.",
+ "map_position":"Pause map marks the Black Eagle shop (gun-shop pin, 150 ft away) at the east edge of a large dark area carrying a big spaced 'LEONIDA' label, with an E-W highway with interchanges below it and a 'VICE-DA...' label cut off at the right; the exact spot could not be matched to our map.",
+ "how_to_get":"Go behind the trailer at Black Eagle and through the open gate; workers are present, so take them out silently. Walk down the stairs, go through the door, use the nearby forklift to move the boxes, and the M306 TMR is behind them. It has a built-in scope with adjustable zoom.",
+ "location_ko":"Vice City 바로 외곽에 있는 Black Eagle(Ammu-Nation 유통점) 내부입니다. 트레일러 뒤쪽의 열린 문으로 들어가 계단을 내려가 문을 지난 뒤, 지게차로 상자를 치우면 소총이 있습니다.",
+ "how_to_get_ko":"Black Eagle의 트레일러 뒤쪽으로 가서 열린 문으로 들어갑니다. 작업자들이 있으니 조용히 처리하세요. 계단을 내려가 문을 지나고, 근처 지게차로 상자를 치우면 M306 TMR이 있습니다. 줌 조절이 되는 스코프가 기본 장착되어 있습니다.",
+ "evidence":"Captions 0:04-0:07 'head over to the Black Eagle Ammunition shop right here, just outside Vice City' while the pause map (0:04-0:07) shows the Black Eagle panel 'Ammu-Nation distributor ... guns, mods, ammo' and a gun-shop pin at 150 ft; 0:08-0:14 trailer/gate and storefront signs 'HANDGUN SPECIALISTS', 'WHEN REASON FAILS FORCE PREVAILS'; 0:15-0:20 stairs, door, forklift moving boxes; 0:20-0:22 'Black Eagle Import M306 TMR' spoken and OCR 'BLACK EAGLE IMP' / 'T.MR'; 0:24 built-in scope with adjustable zoom.",
+ "confidence":0.8}}

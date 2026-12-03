@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Annis '95 Hellion"],"shows_map":true,"map_scene_s":13,
+"area":"Key Lento",
+"landmarks":["Key Lento","Peach Palm Dr","Gambit Bay"],
+"location_desc":"The Annis '95 Hellion is found on Peach Palm Dr on the northwest side of Key Lento, near Gambit Bay.",
+"map_position":"Northern part of the Key Lento island, west shore facing Gambit Bay, in Mariana County near the Leonida Straits.",
+"how_to_get":"",
+"location_ko":"Annis '95 Hellion은 Key Lento 북서쪽, Gambit Bay 근처의 Peach Palm Dr에서 찾을 수 있습니다.",
+"how_to_get_ko":"",
+"evidence":"00:00-00:08 and 00:34-00:41 vehicle card 'ANNIS '95 HELLION' (SUV, 1990s Classic, Off-Road specialist, locked/alarmed). 00:10-00:33 pause map with cursor on Peach Palm Dr; 00:13 shows Key Lento and Gambit Bay labels, cursor on NW part of Key Lento; 00:14/00:24/00:32 zoomed-out views show Mariana County and Leonida Straits. No narration/captions.",
+"confidence":0.75}}

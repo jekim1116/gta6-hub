@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Pegassi Vitello"],
+  "shows_map":true,
+  "map_scene_s":21,
+  "area":"Vice Beach",
+  "landmarks":["Vice Beach","Atlantic Ocean","Pay 'N' Spray - Ocean Beach","Chatfield Storage & Logistics","Leonida Auto World"],
+  "location_desc":"The Pegassi Vitello is parked in the northern part of Vice Beach near the beachfront, where a vehicle blip appears on the pause map; it is then delivered to Randy at Leonida Auto World about 2.85 mi away.",
+  "map_position":"East coast of the Vice City area, northern Vice Beach just inland from the Atlantic Ocean beach (teal vehicle blip at frame ~584,400 on the 21s map).",
+  "how_to_get":"Randy's wishlist vehicle (Randy wants this Pegassi Vitello). Vehicle card: Access Key Cloner, Security Alarmed, Tracker Advanced; clone the key or smash the window, then drive it to Randy's showroom at Leonida Auto World; sell value $17,150 and it is 'Marked off the list'.",
+  "location_ko":"Pegassi Vitello는 Vice Beach 북쪽 해변가 근처에 주차되어 있으며 일시정지 지도에 차량 아이콘으로 표시됩니다. 이후 약 2.85 mi 떨어진 Leonida Auto World의 Randy에게 가져갑니다.",
+  "how_to_get_ko":"Randy의 위시리스트 차량입니다(Randy가 이 Pegassi Vitello를 원함). 차량 정보: 접근 Key Cloner, 보안 Alarmed, 추적기 Advanced. 키를 복제하거나 창문을 깨고 탈취한 뒤 Leonida Auto World에 있는 Randy의 쇼룸으로 운전해 가면 판매가 $17,150에 'Marked off the list' 처리됩니다.",
+  "evidence":"00:01 and 00:28 vehicle card PEGASSI VITELLO with KEY CLONER / ALARMED / ADVANCED TRACKER; 00:09 CLONE KEY / SMASH WINDOW prompt; 00:20 RANDY 'Wants this Pegassi Vitello', 2.85 mi, sell value $17,150; 00:21 pause map labelled Vice Beach with teal vehicle blip near the north beachfront; 00:37 map cursor on Pay 'N' Spray - Ocean Beach nearby; 00:40 Chatfield Storage & Logistics sign; 01:01 Leonida Auto World; 01:09 'Vitello 4 Randy ... Marked off the list'. No captions. Map locate solve poor (single anchor).",
+  "confidence":0.6}}

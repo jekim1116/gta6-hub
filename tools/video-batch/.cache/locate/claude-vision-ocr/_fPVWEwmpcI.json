@@ -1,0 +1,114 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   472,
+   485,
+   500,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     124,
+     44,
+     135,
+     62
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     121,
+     142,
+     140,
+     857
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     125,
+     935,
+     136,
+     959
+    ]
+   },
+   {
+    "text": "AT MIDNIGHT",
+    "box_2d": [
+     581,
+     202,
+     630,
+     798
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     723,
+     289,
+     752,
+     650
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway leaves west interchange land (east shore)",
+    "screen": [
+     396,
+     96
+    ],
+    "map": [
+     519.5,
+     421.5
+    ]
+   },
+   {
+    "name": "west tip of green causeway strip",
+    "screen": [
+     381,
+     204
+    ],
+    "map": [
+     529.5,
+     419.5
+    ]
+   },
+   {
+    "name": "SE end of green causeway strip",
+    "screen": [
+     428,
+     396
+    ],
+    "map": [
+     546.7,
+     426.2
+    ]
+   },
+   {
+    "name": "west tip of land with loop road SW of marker",
+    "screen": [
+     513,
+     404
+    ],
+    "map": [
+     547.7,
+     439
+    ]
+   }
+  ]
+ }
+}

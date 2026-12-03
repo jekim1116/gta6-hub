@@ -1,0 +1,167 @@
+{
+ "clip": [
+  123,
+  123
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 123,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   434,
+   488,
+   456,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "7:15 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     65
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     364,
+     66,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     472,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     62,
+     638
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     61,
+     677
+    ]
+   },
+   {
+    "text": "$19",
+    "box_2d": [
+     188,
+     933,
+     222,
+     968
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     303,
+     894,
+     341,
+     996
+    ]
+   },
+   {
+    "text": "alan",
+    "box_2d": [
+     567,
+     970,
+     586,
+     998
+    ]
+   },
+   {
+    "text": "Tequesta Retreat",
+    "box_2d": [
+     613,
+     578,
+     640,
+     700
+    ]
+   },
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     627,
+     349,
+     656,
+     420
+    ]
+   },
+   {
+    "text": "RECENTER 3",
+    "box_2d": [
+     755,
+     901,
+     790,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     804,
+     914,
+     836,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     851,
+     890,
+     885,
+     983
+    ]
+   },
+   {
+    "text": "SET DESTINATIONKXha",
+    "box_2d": [
+     900,
+     869,
+     935,
+     998
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     950,
+     937,
+     973,
+     981
+    ]
+   }
+  ]
+ }
+}

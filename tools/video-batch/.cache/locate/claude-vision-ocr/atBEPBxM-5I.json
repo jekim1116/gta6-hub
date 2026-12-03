@@ -1,0 +1,98 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   652,
+   487,
+   677,
+   513
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "I l[fv,:.•",
+    "box_2d": [
+     14,
+     162,
+     95,
+     577
+    ]
+   },
+   {
+    "text": "Riiver",
+    "box_2d": [
+     394,
+     596,
+     406,
+     661
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "sand islet north tip",
+    "screen": [
+     677,
+     835
+    ],
+    "map": [
+     533.7,
+     406.1
+    ]
+   },
+   {
+    "name": "sand islet south tip",
+    "screen": [
+     742,
+     840
+    ],
+    "map": [
+     534.1,
+     411.2
+    ]
+   },
+   {
+    "name": "causeway landfall, west tip of green strip",
+    "screen": [
+     814,
+     783
+    ],
+    "map": [
+     530.7,
+     418.6
+    ]
+   },
+   {
+    "name": "causeway joins highway interchange",
+    "screen": [
+     854,
+     552
+    ],
+    "map": [
+     518.5,
+     422.2
+    ]
+   },
+   {
+    "name": "lagoon crossing road meets barrier island",
+    "screen": [
+     433,
+     689
+    ],
+    "map": [
+     525.3,
+     385.9
+    ]
+   }
+  ]
+ }
+}

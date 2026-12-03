@@ -1,0 +1,51 @@
+{
+ "clip": [
+  21,
+  21
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 21,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   665,
+   488,
+   688,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     436,
+     258,
+     451,
+     410
+    ]
+   },
+   {
+    "text": "Capri",
+    "box_2d": [
+     521,
+     574,
+     539,
+     660
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     790,
+     771,
+     803,
+     873
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

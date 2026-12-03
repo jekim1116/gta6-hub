@@ -1,0 +1,42 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   666,
+   488,
+   688,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     735,
+     468,
+     756,
+     609
+    ]
+   },
+   {
+    "text": "Tequesta Retreat",
+    "box_2d": [
+     727,
+     945,
+     744,
+     1000
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

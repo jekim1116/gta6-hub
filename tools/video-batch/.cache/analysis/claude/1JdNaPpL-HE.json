@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Benefactor Gilded Dubsta"],
+  "shows_map":true,
+  "map_scene_s":5,
+  "area":"Starfish Island",
+  "landmarks":["Starfish Island","Waxman Island","Downtown","Vice Beach"],
+  "location_desc":"The Benefactor Gilded Dubsta is parked at a gated mansion on Starfish Island; climb over the front gate to reach it.",
+  "map_position":"Starfish Island, a small island in the bay between Vice Beach and Downtown Vice City, just north of Waxman Island.",
+  "how_to_get":"Climb the mansion gate; steal the car (Clone Key or Smash Window prompts shown). If it is not there, save the game and reload the save.",
+  "location_ko":"Benefactor Gilded Dubsta는 Starfish Island의 대문이 있는 저택에 주차되어 있으며, 정문을 넘어 들어가면 됩니다.",
+  "how_to_get_ko":"저택 대문을 넘어 들어가 차량을 훔칩니다(Clone Key 또는 Smash Window 선택지 표시). 차량이 없으면 게임을 저장한 뒤 다시 불러오세요.",
+  "evidence":"00:04-00:05 pause map zooms in with cursor on Starfish Island (Waxman Island, Downtown, Vice Beach labels); 00:12-00:26 on-screen text 'IF NOT THERE, SAVE GAME, RELOAD SAVE' while player climbs a mansion gate (00:17); 00:44 'CLONE KEY / SMASH WINDOW' prompt; 00:52-00:56 vehicle name 'BENEFACTOR GILDED DUBSTA'; title says Randy's Wish List.",
+  "confidence":0.85}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"weapon",
+  "items":["Mercenary LMG","Mercenary Longarm"],
+  "shows_map":true,
+  "map_scene_s":8,
+  "area":"Port Vice City",
+  "landmarks":["Port Vice City","Waxman Island","Catalan Bay","stacked shipping containers PCNU 623405 and RTFU 562073","ladder","waterfront"],
+  "location_desc":"A gold Mercenary LMG sits inside an orange shipping container (PCNU 623405) stacked on top of a white container (RTFU 562073) at the waterfront docks of Port Vice City.",
+  "map_position":"Waypoint just north-east of the Port Vice City label, on the dock edge by the water south of the causeway to Waxman Island, north of Catalan Bay.",
+  "how_to_get":"Go to the waypoint at the Port Vice City docks, climb the ladder and get up onto the white RTFU 562073 container, cross onto the orange PCNU 623405 container on top, open its doors (R2) and pick up the gold Mercenary LMG (L1).",
+  "location_ko":"Port Vice City 부두 물가에 있는 흰색 컨테이너(RTFU 562073) 위에 쌓인 주황색 컨테이너(PCNU 623405) 안에 골드 Mercenary LMG가 있습니다.",
+  "how_to_get_ko":"Port Vice City 부두의 웨이포인트로 가서 사다리를 타고 흰색 RTFU 562073 컨테이너 위로 올라간 뒤, 위에 놓인 주황색 PCNU 623405 컨테이너로 건너가 문을 열고(R2) 골드 Mercenary LMG를 줍습니다(L1).",
+  "evidence":"00:05-00:10 pause map with Destination waypoint 1.30 mi between Waxman Island, Port Vice City and Catalan Bay labels; 00:12-00:15 on-screen subtitles 'drops / the river / over / ladder'; 00:25-00:32 climbing onto container RTFU 562073 next to orange PCNU 623405 ('onto that', 'container'); 00:33-00:37 R2 prompt and opening the orange container by the water ('open', 'gold'); 00:38-00:39 pickup prompt 'L1 Mercenary LMG'; 00:43-00:45 weapon wheel shows 'Mercenary Longarm'. No audio captions; narration known only from burned-in subtitle fragments.",
+  "confidence":0.75}}

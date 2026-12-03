@@ -31,7 +31,7 @@ async function openViaSearch(page,rec){
 async function ready(page,url='/'){
   await page.goto(url);
   await page.locator('#loading').waitFor({state:'hidden',timeout:20000});
-  await page.locator('#resultCount').filter({hasText:/개$/}).waitFor();
+  await page.locator('#resultCount').filter({hasText:/(개| places)$/}).waitFor();   // Korean or English count
 }
 const count=async page=>Number((await page.locator('#resultCount').innerText()).replace(/[^\d]/g,''));
 module.exports={test,expect,rows,verifiedFixture,pickUnique,byGroup,openViaSearch,ready,count,DEFAULT_GROUPS,DEFAULT_COUNT};

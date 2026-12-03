@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Emperor Sultan"],
+"shows_map":true,"map_scene_s":45,
+"area":"Port Gellhorn, Kelly County",
+"landmarks":["Bastion St","Port Gellhorn","Kelly County","Draper Bay","Borrachero Sound"],
+"location_desc":"The Emperor Sultan is found around Port Gellhorn in Kelly County, near Bastion St, where the map cursor rests next to a vehicle icon east of Draper Bay.",
+"map_position":"Kelly County on the mainland, in the Port Gellhorn area east of Draper Bay and north-east of Borrachero Sound",
+"how_to_get":"",
+"location_ko":"Emperor Sultan은 Kelly County의 Port Gellhorn 일대, Bastion St 근처에서 찾을 수 있으며, 지도 커서가 Draper Bay 동쪽의 차량 아이콘 옆을 가리키고 있습니다.",
+"how_to_get_ko":"",
+"evidence":"00:31-00:41 vehicle info card EMPEROR SULTAN (sell $850, register $5,400, 2000s Modern sport); 00:43-00:48 pause map with cursor next to a vehicle icon in a district labelled (partly hidden) Port Gellhorn, Kelly County, Draper Bay and Borrachero Sound labels, HUD street Bastion St; 00:56 vehicle log entry EMPEROR SULTAN. Earlier 00:00-00:24 show Vapid Stanier G2 and Bombora S23 CCS cards. No captions or narration.",
+"confidence":0.6}}

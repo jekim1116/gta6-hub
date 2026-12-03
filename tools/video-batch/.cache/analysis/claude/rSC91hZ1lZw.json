@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Turnt Nipper .38 Pistol","Swamp Bait Akulus Revolver"],
+ "shows_map":true,
+ "map_scene_s":5,
+ "area":"Mariana County Beach",
+ "landmarks":["Capri","Capri Sound","Gullet Marsh","Pelican Valley"],
+ "location_desc":"On a sandy beach islet at the northwest tip of a barrier-island chain in Mariana County, south of the Capri map label, where a vehicle is stuck in a tree.",
+ "map_position":"Beach islet off the coast south-southwest of Capri, near Capri Sound",
+ "how_to_get":"Go to Mariana County Beach, find the vehicle stuck in the tree and shoot it to get the legendary Turnt Nipper .38 Pistol.",
+ "location_ko":"Mariana County의 사주섬 줄기 북서쪽 끝 모래 해변 섬으로, 지도의 Capri 표기 남쪽에 있으며 나무에 차량이 걸려 있는 곳입니다.",
+ "how_to_get_ko":"Mariana County Beach로 가서 나무에 걸려 있는 차량을 찾아 총으로 쏘면 전설 무기 Turnt Nipper .38 Pistol을 얻습니다.",
+ "evidence":"0:02-0:09 narration: 'come to Mariana County Beach. Find the vehicle stuck in the tree and shoot it to get the legendary Turnt Nipper .38 pistol'; 0:05 pause map with waypoint pin on the NW tip of a beach islet, labels 'Capri' and 'Capri Sound' (the latter faded under the semi-transparent top menu bar but fully readable); 0:09-0:10 HUD shows 'TURNT NIPPER .38 PISTOL'. Second item: 0:11-0:15 narration 'inside a shack in Pelican Valley', map at 0:12 shows 'Gullet Marsh'; 0:16 HUD 'SWAMP BAIT AKULUS REVOLVER' with 'You've unlocked a unique weapon variant' (narrated as 'Swamp Bay Achilles').",
+ "confidence":0.75}}

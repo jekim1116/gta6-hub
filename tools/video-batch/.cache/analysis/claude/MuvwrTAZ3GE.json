@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Declasse Endurance Mamba GT"],
+ "shows_map":true,"map_scene_s":null,
+ "area":"",
+ "landmarks":["football stadium","oval lake/basin in the city","river/lagoon waterways"],
+ "location_desc":"The car icon sits in a wooded park area just east of a football stadium on the edge of a dense city grid, near a road junction beside a lagoon/waterway.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"차량 아이콘은 밀집된 시가지 가장자리의 football stadium 바로 동쪽, 석호/수로 옆 도로 교차로 근처의 숲이 있는 공원 지역에 표시되어 있다.",
+ "how_to_get_ko":"",
+ "evidence":"00:00-00:07 single static graphic: title 'Sports Car Locations', unlabelled zoomed map crop (not the pause-map HUD, no place names, so no locate solve) with a yellow car icon east of a stadium; name card 'DECLASSE ENDURANCE MAMBA GT' with stats (speed 7.8, accel 7.7, rating 198/723). No captions or narration.",
+ "confidence":0.5}}

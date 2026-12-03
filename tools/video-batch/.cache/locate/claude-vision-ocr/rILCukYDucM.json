@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "pause-map frames (0:10 gold AK, 0:21 mansion, 0:32 Ammu-Nation) zoomed to a few hundred feet; no place-name anchors besides Grassrivers and no convincing terrain match"
+ }
+}

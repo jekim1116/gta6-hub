@@ -1,0 +1,190 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   485,
+   488,
+   512,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Pelican River",
+    "box_2d": [
+     101,
+     257,
+     123,
+     479
+    ]
+   },
+   {
+    "text": "Gullet Marsh",
+    "box_2d": [
+     312,
+     609,
+     335,
+     832
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     485,
+     444,
+     515,
+     552
+    ]
+   },
+   {
+    "text": "3.74 mi",
+    "box_2d": [
+     528,
+     437,
+     554,
+     563
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "Wetman Bay",
+    "box_2d": [
+     708,
+     145,
+     732,
+     364
+    ]
+   },
+   {
+    "text": "Cottonmouth",
+    "box_2d": [
+     823,
+     759,
+     845,
+     996
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "long thin sand island N tip",
+    "screen": [
+     762,
+     325
+    ],
+    "map": [
+     383.4,
+     659.4
+    ]
+   },
+   {
+    "name": "long thin sand island S tip",
+    "screen": [
+     965,
+     421
+    ],
+    "map": [
+     386.5,
+     672.1
+    ]
+   },
+   {
+    "name": "small sand island W of it, N tip",
+    "screen": [
+     787,
+     291
+    ],
+    "map": [
+     382,
+     661.1
+    ]
+   },
+   {
+    "name": "sand beach crescent NW corner",
+    "screen": [
+     906,
+     550
+    ],
+    "map": [
+     391.6,
+     668.5
+    ]
+   },
+   {
+    "name": "marsh road S-to-W bend",
+    "screen": [
+     155,
+     628
+    ],
+    "map": [
+     394.5,
+     620.3
+    ]
+   },
+   {
+    "name": "marsh road west end",
+    "screen": [
+     206,
+     478
+    ],
+    "map": [
+     389,
+     623.5
+    ]
+   }
+  ]
+ }
+}

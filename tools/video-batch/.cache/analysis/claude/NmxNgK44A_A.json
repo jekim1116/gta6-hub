@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Max stamina increased","#NOFLUSHERS QR code"],
+ "shows_map":true,
+ "map_scene_s":4,
+ "area":"Corsair Key",
+ "landmarks":["Corsair Key","Peregrine Bay","T.H. Power Station","Frank's Waffles","The Stack"],
+ "location_desc":"The trail starts at a public restroom on Corsair Key (the long sandy key south-east of the T.H. Power Station, east of Peregrine Bay), where a #NOFLUSHERS poster with a QR code hangs on the stall wall.",
+ "map_position":"Waypoint on Corsair Key, the narrow island chain running north-east across open water east of Peregrine Bay and south-east of the T.H. Power Station",
+ "how_to_get":"Go to the restroom at the Corsair Key waypoint and scan the QR code on the 'STOP! DON'T FLUSH - SCAN TO LEARN THE TRUTH! #NOFLUSHERS' poster with the phone. An 'Automated Machine' message tells you to go to Frank's Waffles in Vice City and give the code 00-00-02 when asked. This leads to The Stack, then a drive with Otto and entering a sewage treatment facility with Dr. Merle; following Dr. Merle underground to 'the fluid' gives 'Max stamina increased' (stamina 201 -> 203).",
+ "location_ko":"Corsair Key(T.H. Power Station 남동쪽, Peregrine Bay 동쪽의 길쭉한 모래섬)에 있는 공중화장실에서 시작하며, 칸막이 벽에 QR 코드가 있는 #NOFLUSHERS 포스터가 붙어 있습니다.",
+ "how_to_get_ko":"Corsair Key 웨이포인트의 화장실로 가서 'STOP! DON'T FLUSH - SCAN TO LEARN THE TRUTH! #NOFLUSHERS' 포스터의 QR 코드를 휴대폰으로 스캔합니다. 'Automated Machine'에게서 Vice City의 Frank's Waffles로 가서 코드를 물으면 00-00-02라고 답하라는 메시지가 옵니다. 이후 The Stack, Otto와의 이동, Dr. Merle과 하수 처리 시설 진입으로 이어지며, Dr. Merle을 따라 지하의 'fluid'에 들어가면 'Max stamina increased'(스태미나 201 -> 203)가 표시됩니다.",
+ "evidence":"00:03 'stamina increased' 203; 00:04-00:07 pause map with Destination waypoint on Corsair Key label, T.H. Power Station and Peregrine Bay visible, 3.27 mi; 00:08 restroom 'WE OPERATE CAMERAS IN THIS AREA' sign; 00:11 '#NOFLUSHERS' QR poster scanned with phone; 00:14-00:20 Automated Machine message: Frank's Waffles in Vice City, code 00-00-02; 00:21-00:29 THE STACK; 00:31 OTTO; 00:33-00:37 'Enter the facility with Dr. Merle', sewage treatment employees; 00:44 'Follow Dr. Merle'; 00:45 'I'm in the fluid!'; 00:50-00:52 stamina 201 -> 203, 'Max stamina increased'. No captions; follow-up locations (Frank's Waffles, facility) not shown on a map.",
+ "confidence":0.75}}

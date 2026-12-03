@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Emperor Sultan"],"shows_map":true,"map_scene_s":39,
+"area":"Port Gellhorn",
+"landmarks":["Watkins Auto Parts","Wild Hog Point","Vice Auto Customs","Draper Island","Orchard Avenue","Grayson","Pay 'n' Spray"],
+"location_desc":"The free black Emperor Sultan is behind the big green shutter of Moses's garage at Watkins Auto Parts in Port Gellhorn, marked on the map as Moses's gift.",
+"map_position":"Port Gellhorn, near Wild Hog Point on the pause map; solved point (311.7, 415.3)",
+"how_to_get":"Complete Moses's 'Work for Moses' stolen-car requests (in the video a Karin Futo from a warehouse on Draper Island, an Annis Hellion on Orchard Avenue and a Declasse Vamos in a keypad garage in Grayson). After that a new 'The Gift' icon appears on his garage; lift the green shutter to get the Sultan. Register it with Moses (next door, $1,600) or at a Pay 'n' Spray or it can be lost; it can then be called with the Scooter Bros app.",
+"location_ko":"무료 블랙 Emperor Sultan은 Port Gellhorn의 Watkins Auto Parts에 있는 Moses 차고의 커다란 초록색 셔터 안에 있으며, 지도에 Moses의 선물로 표시됩니다.",
+"how_to_get_ko":"Moses의 'Work for Moses' 차량 절도 의뢰를 완료하세요(영상에서는 Draper Island 창고의 Karin Futo, Orchard Avenue의 Annis Hellion, Grayson의 키패드 차고 안 Declasse Vamos). 그 후 그의 차고에 'The Gift' 아이콘이 새로 생기며, 초록색 셔터를 직접 들어 올리면 Sultan을 얻을 수 있습니다. 바로 옆 Moses에게($1,600) 또는 Pay 'n' Spray에서 등록하지 않으면 잃을 수 있고, 등록 후에는 Scooter Bros 앱으로 호출할 수 있습니다.",
+"evidence":"Narration 00:12-00:16 'Moses ... runs Walkins Auto Parts in Port Gelhorn'; 00:13-00:17 WATKINS AUTO PARTS signage and '01 WORK FOR MOSES'; 00:35-00:39 pause map '02 THE GIFT' with 'Récupérer le cadeau de Moses ... un cadeau à son garage', labels Port Gellhorn and Wild Hog Point, cursor on the gift icon; 00:43-00:49 green shutter and 'EMPEROR SULTAN DE MOSES'; 00:49-00:59 lost-vehicle warning and register prompt at Watkins Auto Parts; 01:07 Scooter Bros app.",
+"confidence":0.8}}

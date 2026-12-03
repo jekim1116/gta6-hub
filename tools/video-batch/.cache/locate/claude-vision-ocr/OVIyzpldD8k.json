@@ -1,0 +1,33 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   462,
+   518,
+   488,
+   548
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     378,
+     112,
+     422,
+     677
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "clip": [
+  40,
+  40
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 40,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   641,
+   476,
+   661,
+   496
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "•CO",
+    "box_2d": [
+     150,
+     131,
+     161,
+     176
+    ]
+   },
+   {
+    "text": "ISLAND RIGHT",
+    "box_2d": [
+     306,
+     270,
+     334,
+     730
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     345,
+     129,
+     355,
+     144
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     343,
+     208,
+     358,
+     791
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     346,
+     854,
+     355,
+     874
+    ]
+   },
+   {
+    "text": "Litt,le",
+    "box_2d": [
+     440,
+     569,
+     453,
+     642
+    ]
+   },
+   {
+    "text": "Richard Barebone State Park",
+    "box_2d": [
+     517,
+     102,
+     529,
+     483
+    ]
+   },
+   {
+    "text": "oog",
+    "box_2d": [
+     640,
+     460,
+     662,
+     528
+    ]
+   },
+   {
+    "text": "Waning Sands",
+    "box_2d": [
+     882,
+     183,
+     901,
+     431
+    ]
+   },
+   {
+    "text": "Leith River",
+    "box_2d": [
+     961,
+     474,
+     972,
+     593
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "NE sand spit tip of south island",
+    "screen": [
+     692,
+     687
+    ],
+    "map": [
+     527.6,
+     352.9
+    ]
+   },
+   {
+    "name": "south tip of main island beach",
+    "screen": [
+     648,
+     603
+    ],
+    "map": [
+     524,
+     347.6
+    ]
+   },
+   {
+    "name": "north apex of small sand islet",
+    "screen": [
+     604,
+     537
+    ],
+    "map": [
+     520.5,
+     343.5
+    ]
+   },
+   {
+    "name": "east tip of sand islet under cursor",
+    "screen": [
+     662,
+     553
+    ],
+    "map": [
+     521.6,
+     349.2
+    ]
+   },
+   {
+    "name": "NW corner of south island",
+    "screen": [
+     706,
+     434
+    ],
+    "map": [
+     516.3,
+     352.9
+    ]
+   }
+  ]
+ }
+}

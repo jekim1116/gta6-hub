@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Finbuster"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["fishing boat VD 3170 64"],
+  "location_desc":"Out on open sea water, standing on the bow of a white yacht next to a blue-and-white fishing boat registered VD 3170 64, with a coastline faintly visible on the horizon.",
+  "map_position":"",
+  "how_to_get":"While fishing from a boat, an NPC on a fishing boat pulls up and hands over 'the Fin Buster'; the on-screen prompt then says 'Throw the Finbuster into the water'.",
+  "location_ko":"탁 트인 바다 위, 흰색 요트 뱃머리에 서 있고 옆에 등록번호 VD 3170 64인 파란색·흰색 낚싯배가 있으며 수평선에 해안선이 희미하게 보입니다.",
+  "how_to_get_ko":"보트에서 낚시하는 중에 낚싯배를 탄 NPC가 다가와 'the Fin Buster'를 건네주고, 화면에 'Throw the Finbuster into the water'(Finbuster를 물에 던지기) 안내가 뜹니다.",
+  "evidence":"60 s Short, creator reaction (thisiszolo / Dexie Gaming overlay), no captions. 00:00 text 'NPC PULLED UP WHILE FISHING'; 00:07-00:09 'FISHING LIKE A CAVEMAN'; 00:19 'THE FIN BUSTER'; 00:23-00:30 in-game subtitle 'Throw the Finbuster into the water' (keyframe t029); 00:40 fishing boat with hull number VD 3170 64 beside the player's yacht in open water (t040); 00:48 gameplay pane black. No pause map or minimap at any point, so no map location.",
+  "confidence":0.55}}

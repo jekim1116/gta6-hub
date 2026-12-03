@@ -1,0 +1,136 @@
+{
+ "clip": [
+  30,
+  30
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 30,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   488,
+   508,
+   508
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     76,
+     57,
+     923
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     328,
+     369,
+     353,
+     610
+    ]
+   },
+   {
+    "text": "TRAVEL",
+    "box_2d": [
+     560,
+     343,
+     592,
+     659
+    ]
+   },
+   {
+    "text": "XAKON GAMING",
+    "box_2d": [
+     817,
+     366,
+     832,
+     623
+    ]
+   },
+   {
+    "text": "Emera",
+    "box_2d": [
+     916,
+     820,
+     934,
+     940
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "west junction where curved road leaves E-W road",
+    "screen": [
+     290,
+     129
+    ],
+    "map": [
+     355,
+     376.5
+    ]
+   },
+   {
+    "name": "race track west hairpin tip",
+    "screen": [
+     308,
+     480
+    ],
+    "map": [
+     371.5,
+     378.3
+    ]
+   },
+   {
+    "name": "airstrip east end",
+    "screen": [
+     402,
+     815
+    ],
+    "map": [
+     388,
+     386.1
+    ]
+   },
+   {
+    "name": "N-S road / curved west road junction below cursor",
+    "screen": [
+     515,
+     488
+    ],
+    "map": [
+     372,
+     395.9
+    ]
+   },
+   {
+    "name": "N-S road meets highway",
+    "screen": [
+     609,
+     488
+    ],
+    "map": [
+     371.8,
+     404.4
+    ]
+   },
+   {
+    "name": "river bend east to south-east",
+    "screen": [
+     552,
+     672
+    ],
+    "map": [
+     380.9,
+     399.3
+    ]
+   }
+  ]
+ }
+}

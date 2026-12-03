@@ -1,0 +1,233 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   488,
+   490,
+   512,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "1:59 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     67
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     61,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     57,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     62,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "3114,326",
+    "box_2d": [
+     119,
+     892,
+     149,
+     963
+    ]
+   },
+   {
+    "text": "Sher",
+    "box_2d": [
+     165,
+     970,
+     188,
+     998
+    ]
+   },
+   {
+    "text": "10.",
+    "box_2d": [
+     487,
+     478,
+     521,
+     519
+    ]
+   },
+   {
+    "text": "SR-120",
+    "box_2d": [
+     946,
+     75,
+     966,
+     116
+    ]
+   },
+   {
+    "text": "RECENIER?",
+    "box_2d": [
+     755,
+     903,
+     785,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R",
+    "box_2d": [
+     801,
+     916,
+     835,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     851,
+     888,
+     881,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION (",
+    "box_2d": [
+     900,
+     871,
+     923,
+     966
+    ]
+   },
+   {
+    "text": "(A)",
+    "box_2d": [
+     900,
+     963,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     933,
+     977,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "cursor E-W road meets SSE highway (cloverleaf)",
+    "screen": [
+     495,
+     640
+    ],
+    "map": [
+     516.2,
+     383.6
+    ]
+   },
+   {
+    "name": "north causeway over channel, midpoint",
+    "screen": [
+     428,
+     755
+    ],
+    "map": [
+     520.5,
+     382.2
+    ]
+   },
+   {
+    "name": "south diagonal causeway over water, midpoint",
+    "screen": [
+     580,
+     830
+    ],
+    "map": [
+     523,
+     385.8
+    ]
+   },
+   {
+    "name": "barrier island beach west edge",
+    "screen": [
+     200,
+     930
+    ],
+    "map": [
+     527.5,
+     376.5
+    ]
+   },
+   {
+    "name": "mall complex centre west of highway",
+    "screen": [
+     720,
+     510
+    ],
+    "map": [
+     507.5,
+     391
+    ]
+   }
+  ]
+ }
+}

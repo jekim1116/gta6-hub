@@ -1,0 +1,105 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   556,
+   566,
+   574,
+   582
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     269,
+     324,
+     288,
+     565
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     386,
+     213,
+     404,
+     461
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     602,
+     298,
+     622,
+     555
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     746,
+     403,
+     765,
+     577
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island bridge south end at causeway",
+    "screen": [
+     409,
+     383
+    ],
+    "map": [
+     534.6,
+     509.6
+    ]
+   },
+   {
+    "name": "Port inner corner west of north lobe",
+    "screen": [
+     586,
+     450
+    ],
+    "map": [
+     538.8,
+     526.8
+    ]
+   },
+   {
+    "name": "Port east tip",
+    "screen": [
+     668,
+     898
+    ],
+    "map": [
+     562.2,
+     535.6
+    ]
+   },
+   {
+    "name": "Waxman Island east coast",
+    "screen": [
+     360,
+     262
+    ],
+    "map": [
+     529.4,
+     506.5
+    ]
+   }
+  ]
+ }
+}

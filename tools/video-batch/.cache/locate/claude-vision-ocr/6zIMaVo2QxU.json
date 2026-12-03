@@ -1,0 +1,42 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   485,
+   513,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     30,
+     70,
+     52,
+     929
+    ]
+   },
+   {
+    "text": "Bluegrass",
+    "box_2d": [
+     202,
+     255,
+     224,
+     465
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

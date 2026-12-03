@@ -1,0 +1,105 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   488,
+   510,
+   508
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     20,
+     40,
+     43,
+     959
+    ]
+   },
+   {
+    "text": "HAVE ,,,",
+    "box_2d": [
+     153,
+     474,
+     224,
+     963
+    ]
+   },
+   {
+    "text": "wind",
+    "box_2d": [
+     251,
+     706,
+     274,
+     828
+    ]
+   },
+   {
+    "text": "Z@FO Ihff",
+    "box_2d": [
+     295,
+     76,
+     335,
+     406
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway curve west-most point over channel",
+    "screen": [
+     409,
+     634
+    ],
+    "map": [
+     311.4,
+     727
+    ]
+   },
+   {
+    "name": "east tip of green island under highway",
+    "screen": [
+     455,
+     860
+    ],
+    "map": [
+     323.6,
+     731
+    ]
+   },
+   {
+    "name": "south end of water pocket east of base",
+    "screen": [
+     488,
+     636
+    ],
+    "map": [
+     310.4,
+     732.6
+    ]
+   },
+   {
+    "name": "south coast of base island (green to water)",
+    "screen": [
+     585,
+     300
+    ],
+    "map": [
+     293.4,
+     743.1
+    ]
+   }
+  ]
+ }
+}

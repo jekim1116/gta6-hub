@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "La Polilla Negra map (0:11-0:13) is zoomed to ~500 m across a Watson Bay wetland villa, no place labels; finer than our poster map, no convincing terrain match"
+ }
+}

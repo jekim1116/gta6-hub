@@ -1,0 +1,188 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   645,
+   575,
+   675,
+   600
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "X.",
+    "box_2d": [
+     138,
+     73,
+     153,
+     111
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     343,
+     211,
+     356,
+     245
+    ]
+   },
+   {
+    "text": "Come down here",
+    "box_2d": [
+     302,
+     241,
+     334,
+     762
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     340,
+     291,
+     360,
+     483
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     341,
+     525,
+     358,
+     586
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     341,
+     628,
+     358,
+     705
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     340,
+     747,
+     358,
+     885
+    ]
+   },
+   {
+    "text": "R",
+    "box_2d": [
+     588,
+     80,
+     603,
+     107
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     608,
+     444,
+     630,
+     690
+    ]
+   },
+   {
+    "text": "Vespuccilsland",
+    "box_2d": [
+     664,
+     84,
+     681,
+     330
+    ]
+   },
+   {
+    "text": "Salton Memorial Isiand",
+    "box_2d": [
+     866,
+     322,
+     880,
+     663
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     343,
+     935,
+     353,
+     969
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Vespucci Island north tip",
+    "screen": [
+     514,
+     180
+    ],
+    "map": [
+     529.3,
+     466
+    ]
+   },
+   {
+    "name": "Vespucci Island south tip",
+    "screen": [
+     831,
+     258
+    ],
+    "map": [
+     531.2,
+     482.6
+    ]
+   },
+   {
+    "name": "Casanova Island east tip",
+    "screen": [
+     609,
+     756
+    ],
+    "map": [
+     546,
+     472.5
+    ]
+   },
+   {
+    "name": "Casanova Island west tip",
+    "screen": [
+     635,
+     359
+    ],
+    "map": [
+     534.6,
+     473.6
+    ]
+   },
+   {
+    "name": "causeway meets Vespucci west coast",
+    "screen": [
+     691,
+     66
+    ],
+    "map": [
+     528,
+     475.2
+    ]
+   }
+  ]
+ }
+}

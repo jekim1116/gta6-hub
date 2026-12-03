@@ -1,0 +1,197 @@
+{
+ "clip": [
+  13,
+  13
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 13,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   490,
+   510,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "grand",
+    "box_2d": [
+     38,
+     358,
+     104,
+     622
+    ]
+   },
+   {
+    "text": "theft",
+    "box_2d": [
+     94,
+     410,
+     137,
+     659
+    ]
+   },
+   {
+    "text": "duco",
+    "box_2d": [
+     133,
+     398,
+     173,
+     598
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     265,
+     268,
+     278,
+     421
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     265,
+     452,
+     280,
+     502
+    ]
+   },
+   {
+    "text": "amer",
+    "box_2d": [
+     239,
+     789,
+     267,
+     943
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     265,
+     533,
+     278,
+     594
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     265,
+     624,
+     278,
+     728
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     263,
+     759,
+     280,
+     793
+    ]
+   },
+   {
+    "text": "th Vice-Dale County",
+    "box_2d": [
+     481,
+     0,
+     511,
+     368
+    ]
+   },
+   {
+    "text": "Corsair Key",
+    "box_2d": [
+     733,
+     479,
+     746,
+     598
+    ]
+   },
+   {
+    "text": "NEW HIDDEN LAMBORGHINI SUPERCAR",
+    "box_2d": [
+     778,
+     34,
+     815,
+     966
+    ]
+   },
+   {
+    "text": "(PEGASSI TEMPESTA)",
+    "box_2d": [
+     825,
+     238,
+     864,
+     759
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Peacock peninsula SE tip",
+    "screen": [
+     514,
+     565
+    ],
+    "map": [
+     483.5,
+     601.5
+    ]
+   },
+   {
+    "name": "causeway mainland landfall",
+    "screen": [
+     311,
+     589
+    ],
+    "map": [
+     487.9,
+     565.2
+    ]
+   },
+   {
+    "name": "Catalan island west sand tip",
+    "screen": [
+     326,
+     652
+    ],
+    "map": [
+     495,
+     567.8
+    ]
+   },
+   {
+    "name": "park east tip (water band)",
+    "screen": [
+     549,
+     456
+    ],
+    "map": [
+     476.5,
+     607.6
+    ]
+   },
+   {
+    "name": "head of inlet west of peninsula",
+    "screen": [
+     458,
+     383
+    ],
+    "map": [
+     469.6,
+     593.3
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Tallaloko Knife","Scuba Gear"],
+ "shows_map":true,
+ "map_scene_s":116,
+ "area":"Lake Tallaloko, East Lummox County (west of Millport)",
+ "landmarks":["Lake Tallaloko","East Lummox County","Millport","Millport Basin","Frampton Islands","Moreau","Bonanza","Little Hardin Island","Facility 1","cabin"],
+ "location_desc":"The waypoint is set on the east shore of Lake Tallaloko in East Lummox County, just north-west of Millport, where a guarded cabin holds the Tallaloko Knife upstairs behind a keypad door.",
+ "map_position":"North-east Leonida: inland lake a short way west of the Millport coast, south of Frampton Islands and east of Moreau.",
+ "how_to_get":"Easter-egg chain shown in the video: use scuba gear to reach an underwater facility, read the 'Facility 1' messages on its computer, then go to the guarded cabin at Lake Tallaloko; upstairs a keypad door leads to the Tallaloko Knife (melee) and a safe with jewelry/cash. The exact keypad code is not clearly readable from the frames.",
+ "location_ko":"웨이포인트는 East Lummox County의 Lake Tallaloko 동쪽 호숫가, Millport 바로 북서쪽에 찍혀 있으며, 경비가 지키는 오두막 2층 키패드 문 뒤에 Tallaloko Knife가 있습니다.",
+ "how_to_get_ko":"영상의 이스터에그 순서: 스쿠버 장비로 수중 시설에 들어가 컴퓨터의 'Facility 1' 메시지를 읽은 뒤, Lake Tallaloko의 경비가 많은 오두막으로 갑니다. 2층 키패드 문 안에 Tallaloko Knife(근접 무기)와 보석/현금이 든 금고가 있습니다. 키패드 정확한 코드는 화면에서 명확히 읽히지 않습니다.",
+ "evidence":"00:02-00:03 and 02:32-02:38 pickup prompt 'TALLALOKO KNIFE', weapon wheel 'TALLALOKO KNIFE / MELEE' at 00:08 and 02:37; 00:16-00:36 'SCUBA GEAR', underwater ('UNDERWATER', 'INDUSTRIES', 'ENTER'); 00:40-01:02 computer messages from 'Facility 1' (extraction, space rocks), 01:12 'METEORITE'; 01:54-01:58 pause map with waypoint on Lake Tallaloko in East Lummox County near Millport (place-name solve on 01:56 with Bonanza, Moreau, Frampton Islands, Millport, Little Hardin Island: good, rms 3.7); 02:01 'CABIN', 02:06-02:09 'TONS OF GUARDS', 02:23-02:27 'UPSTAIRS', 'KEYPAD', 'DOOR', 'REMEMBER', 'SEVEN'; 02:40-02:45 'SAFE', 'JEWELRY', 'SEVEN HUNDRED'. No captions; narration known only from on-screen subtitle words.",
+ "confidence":0.7}}

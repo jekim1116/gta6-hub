@@ -1,0 +1,123 @@
+{
+ "clip": [
+  38,
+  38
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 38,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   645,
+   475,
+   672,
+   500
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "COMPOUND",
+    "box_2d": [
+     306,
+     303,
+     338,
+     701
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     338,
+     203,
+     358,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     338,
+     437,
+     356,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     338,
+     540,
+     358,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     338,
+     659,
+     358,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     338,
+     843,
+     356,
+     885
+    ]
+   },
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     455,
+     383,
+     491,
+     671
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     651,
+     605,
+     664,
+     762
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     769,
+     257,
+     796,
+     494
+    ]
+   },
+   {
+    "text": "Pelican River",
+    "box_2d": [
+     786,
+     713,
+     802,
+     870
+    ]
+   },
+   {
+    "text": "chlayerr",
+    "box_2d": [
+     852,
+     417,
+     889,
+     698
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

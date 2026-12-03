@@ -1,0 +1,260 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 2560,
+  "frame_h": 1440,
+  "marker": [
+   478,
+   492,
+   500,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "15:23",
+    "box_2d": [
+     34,
+     15,
+     57,
+     50
+    ]
+   },
+   {
+    "text": "Cimbrosia",
+    "box_2d": [
+     133,
+     188,
+     215,
+     281
+    ]
+   },
+   {
+    "text": "Emerald Springs",
+    "box_2d": [
+     609,
+     9,
+     640,
+     112
+    ]
+   },
+   {
+    "text": "SUBSCRIBED",
+    "box_2d": [
+     720,
+     127,
+     751,
+     224
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     364,
+     61,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     57,
+     571
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     567,
+     62,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$557.095",
+    "box_2d": [
+     119,
+     892,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "S978",
+    "box_2d": [
+     157,
+     925,
+     180,
+     961
+    ]
+   },
+   {
+    "text": "BeN",
+    "box_2d": [
+     460,
+     494,
+     517,
+     541
+    ]
+   },
+   {
+    "text": "56 m o",
+    "box_2d": [
+     525,
+     487,
+     548,
+     524
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     490,
+     547,
+     513,
+     621
+    ]
+   },
+   {
+    "text": "onard County",
+    "box_2d": [
+     726,
+     353,
+     780,
+     509
+    ]
+   },
+   {
+    "text": "RECENTER C3",
+    "box_2d": [
+     755,
+     903,
+     785,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     801,
+     916,
+     835,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     851,
+     888,
+     881,
+     959
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION X",
+    "box_2d": [
+     900,
+     845,
+     927,
+     978
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     969,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "E-W highway east interchange by coast",
+    "screen": [
+     556,
+     746
+    ],
+    "map": [
+     511.2,
+     424.6
+    ]
+   },
+   {
+    "name": "sand spit south tip in lagoon",
+    "screen": [
+     417,
+     887
+    ],
+    "map": [
+     535,
+     411.4
+    ]
+   },
+   {
+    "name": "Ambrosia N-S highway x E-W road junction",
+    "screen": [
+     591,
+     233
+    ],
+    "map": [
+     424.8,
+     427.9
+    ]
+   },
+   {
+    "name": "Decor District interchange",
+    "screen": [
+     807,
+     664
+    ],
+    "map": [
+     497.4,
+     448.3
+    ]
+   },
+   {
+    "name": "river bend west of Ambrosia",
+    "screen": [
+     417,
+     78
+    ],
+    "map": [
+     398.7,
+     411.4
+    ]
+   }
+  ]
+ }
+}

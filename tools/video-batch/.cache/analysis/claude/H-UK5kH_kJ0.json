@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Duke 1922 Pistol","The Guardian ES18 Pistol"],
+ "shows_map":true,
+ "map_scene_s":2,
+ "area":"Watson Bay",
+ "landmarks":["La Polilla Negra house in Watson Bay","Vice City (second gun, robbery opportunity)"],
+ "location_desc":"A gold Duke 1922 Pistol lies in the dining room of the La Polilla Negra gang house in Watson Bay, a house on a small waterside point; a second gold gun, The Guardian ES18 Pistol, is in a drug stash house in Vice City marked as a robbery opportunity.",
+ "map_position":"Watson Bay: map zoomed in on a small green point by the water with wetland islands across a channel to the north and town streets to the south (exact spot not matched on our map)",
+ "how_to_get":"Watson Bay: go into the La Polilla Negra house (map marker 'La Polilla Negra use this house in Watson Bay ... and store valuables', KEY VALUABLES), up to the dining room where the gold Duke 1922 Pistol lies with a Duke Mustang Revolver, a carbine and a silencer; the safe there can be blown with an explosive or opened with a code (a note in the house gives code 1819; the narrator is unsure the code is the same for everybody) for $75,000 cash. Vice City: a robbery opportunity (Karim mentioned a place used to store drugs); inside, a table holds body armor and the gold The Guardian ES18 Pistol.",
+ "location_ko":"황금 Duke 1922 Pistol은 Watson Bay에 있는 La Polilla Negra 갱단 은신처(물가의 작은 곶에 있는 집) 식당에 놓여 있고, 두 번째 황금 총 The Guardian ES18 Pistol은 Vice City의 강도 기회(Robbery Opportunity)로 표시된 마약 보관 집에 있습니다.",
+ "how_to_get_ko":"Watson Bay: La Polilla Negra 집(지도 표시 'La Polilla Negra가 Watson Bay의 이 집을 쓰며 귀중품을 보관', KEY VALUABLES)에 들어가 식당으로 가면 황금 Duke 1922 Pistol이 Duke Mustang Revolver, 카빈, 소음기와 함께 놓여 있습니다. 같은 집 금고는 폭발물로 부수거나 코드로 열 수 있으며(집 안 쪽지에 코드 1819가 적혀 있지만, 사람마다 같은지는 모른다고 함) 현금 $75,000이 들어 있습니다. Vice City: Karim이 마약 보관 장소로 언급한 강도 기회 장소로, 안쪽 탁자에 방탄복과 황금 The Guardian ES18 Pistol이 있습니다.",
+ "evidence":"0:01-0:02 pause map with marker panel 'WATSON BAY / Gang temporary... La Polilla Negra use this house in Watson Bay and store valuables / KEY VALUABLES'; 0:13 pickup prompt 'DUKE MUSTANG REVOLVER' and text 'dining'; 0:14 text 'be a gold' with prompt 'DUKE 1922 PISTOL', gold gun held; 0:15-0:16 'carbine', 'silencer'; 0:18-0:19 safe prompts 'PLANT EXPLOSIVE / ENTER CODE'; 0:21-0:22 note on screen '... guardenla en la caja: codigo 1819'; 0:23-0:26 'the code is... mine was... I don't (know if it's the same) or not'; 0:27-0:28 '$75,000 cash'; 0:34 pause map over Vice City with 'ROBBERY OPPORTUNITY ... Karim mentioned ... store drugs at this' marker (3.04 mi); 0:50 'BODY ARMOR'; 0:51-0:53 pickup prompt 'THE GUARDIAN ES18 PISTOL' with 'powerful', 'burst'; 0:56 'of drugs'. No captions; narration known only from burned-in words.",
+ "confidence":0.75}}

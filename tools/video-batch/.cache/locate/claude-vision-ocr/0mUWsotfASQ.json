@@ -1,0 +1,105 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   677,
+   474,
+   701,
+   498
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": ".o",
+    "box_2d": [
+     159,
+     563,
+     169,
+     586
+    ]
+   },
+   {
+    "text": "v FIRST'.",
+    "box_2d": [
+     279,
+     248,
+     344,
+     717
+    ]
+   },
+   {
+    "text": "ooftth tL@Offtg]Fd (eoofjffi]ty",
+    "box_2d": [
+     458,
+     373,
+     484,
+     867
+    ]
+   },
+   {
+    "text": "ai",
+    "box_2d": [
+     730,
+     251,
+     758,
+     287
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "vertical road x E-W road junction NW of lake",
+    "screen": [
+     626,
+     323
+    ],
+    "map": [
+     423.8,
+     467.7
+    ]
+   },
+   {
+    "name": "railway crosses vertical road",
+    "screen": [
+     580,
+     325
+    ],
+    "map": [
+     424,
+     459.4
+    ]
+   },
+   {
+    "name": "N-S road meets ENE highway east of lake",
+    "screen": [
+     675,
+     612
+    ],
+    "map": [
+     450,
+     474.7
+    ]
+   },
+   {
+    "name": "west highway joins loop interchange",
+    "screen": [
+     760,
+     239
+    ],
+    "map": [
+     417.2,
+     488.2
+    ]
+   }
+  ]
+ }
+}

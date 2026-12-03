@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"secret",
+"items":["Alien stat boost (Max health / Max stamina / Max focus increased)"],
+"shows_map":true,"map_scene_s":7,
+"area":"South Vice-Dale County (south of Hamlet)",
+"landmarks":["Hamlet","Gambit Bay","South Vice-Dale County","restricted building with keypad door","basement command center"],
+"location_desc":"A restricted building in the green area just south of Hamlet and north of Gambit Bay in South Vice-Dale County, marked by the destination waypoint on the map.",
+"map_position":"South Vice-Dale County, just south of Hamlet and north of Gambit Bay, west of the main north-south road",
+"how_to_get":"Bring Lucia with you and drive to the waypoint; go to the right side of the building to a door with nobody inside, take the stairs to a restricted door and try the 24 four-digit access code permutations of 1-2-3-4 until one works; go down to the basement and follow the path to the command center, press the buttons and interact with the lever; take the left door all the way to find some milk, bring it back to the command center, take the door to the right and pour the milk in to get an alien; take the alien back outside and it increases max health, stamina and focus (stated as permanent; text also mentions three minutes).",
+"location_ko":"South Vice-Dale County의 Hamlet 바로 남쪽, Gambit Bay 북쪽 녹지에 있는 출입 제한 건물로, 지도의 목적지 웨이포인트로 표시됩니다.",
+"how_to_get_ko":"Lucia를 데리고 웨이포인트까지 차로 이동합니다. 건물 오른쪽의 아무도 없는 문으로 들어가 계단을 올라 제한 구역 문에서 1-2-3-4로 만든 24개의 네 자리 접근 코드를 하나씩 입력해 열리는 코드를 찾습니다. 지하로 내려가 길을 따라 커맨드 센터로 가서 버튼을 누르고 레버를 조작합니다. 왼쪽 문으로 끝까지 가서 우유를 찾고 커맨드 센터로 돌아와 오른쪽 문으로 들어가 우유를 부으면 외계인이 나옵니다. 외계인을 밖으로 데리고 나가면 최대 체력, 스태미나, 집중력이 증가합니다(영상은 영구적이라 하며 '3분'이라는 문구도 나옴).",
+"evidence":"No captions; on-screen text: 0:01-0:03 'Max focus/stamina/health increased' popups and '...THREE MINUTES'; 0:04-0:07 pause map with 'Destination 354 ft' waypoint south of Hamlet, above Gambit Bay, 'South Vice-Dale County', 'YOU BRING LUCIA WITH YOU'; 0:09-0:16 drive to right side of building, door, nobody inside, stairs; 0:17-0:19 ACCESS CODE grid of 24 codes (1234...4321); 0:22-0:29 basement, command center, buttons, lights, lever; 0:30-0:38 left door, milk, back to command center, right door, milk into; 0:40-0:42 alien carried back outside (keyframe t042); 0:47 stat-increase popups.",
+"confidence":0.7}}

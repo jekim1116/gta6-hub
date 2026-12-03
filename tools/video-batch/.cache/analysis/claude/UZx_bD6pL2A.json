@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Emperor Sultan"],"shows_map":true,"map_scene_s":10,
+"area":"North Kelly County (near Frogswater / Manifest Canyon)",
+"landmarks":["Frogswater","Manifest Canyon","Ambrosia","Lake Leonida"],
+"location_desc":"The Emperor Sultan spawns at a highlighted vehicle blip on a winding looped road just northeast of Frogswater, south of Manifest Canyon, in North Kelly County.",
+"map_position":"North-central Leonida, North Kelly County, just northeast of the Frogswater label and south of Manifest Canyon, west of Ambrosia.",
+"how_to_get":"If it is not there, save and load until it shows up.",
+"location_ko":"Emperor Sultan은 North Kelly County의 Manifest Canyon 남쪽, Frogswater 바로 북동쪽의 구불구불한 순환 도로 위 강조된 차량 아이콘 위치에 스폰됩니다.",
+"how_to_get_ko":"차량이 없으면 나타날 때까지 저장 후 다시 불러오세요.",
+"evidence":"No captions. 00:03-00:14 pause map zooms from Leonard County to North Kelly County; 00:10 map shows highlighted vehicle blip with cursor beside it near Frogswater/Manifest Canyon/Ambrosia labels. 00:24-00:29 vehicle card reads EMPEROR SULTAN, Sports Cars 9/12, 'Chunky sports sedan'. Persistent on-screen note 'IMPORTANT - If Its Not There, Save and Load until it shows up'.",
+"confidence":0.75}}

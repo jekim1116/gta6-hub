@@ -1,0 +1,185 @@
+{
+ "clip": [
+  45,
+  45
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 45,
+  "frame_w": 1920,
+  "frame_h": 1072,
+  "marker": [
+   487,
+   490,
+   507,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "4:43 pm",
+    "box_2d": [
+     35,
+     17,
+     62,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     451
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     35,
+     470,
+     66,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     35,
+     519,
+     58,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     63,
+     636
+    ]
+   },
+   {
+    "text": "North Kelly Coun",
+    "box_2d": [
+     81,
+     804,
+     126,
+     998
+    ]
+   },
+   {
+    "text": "$55",
+    "box_2d": [
+     120,
+     931,
+     151,
+     963
+    ]
+   },
+   {
+    "text": "$2,052",
+    "box_2d": [
+     153,
+     909,
+     187,
+     961
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     278,
+     19,
+     297,
+     39
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     359,
+     405,
+     387,
+     472
+    ]
+   },
+   {
+    "text": "KELLY COUNTYI",
+    "box_2d": [
+     506,
+     636,
+     564,
+     812
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     718,
+     297,
+     742,
+     412
+    ]
+   },
+   {
+    "text": "Bastion St",
+    "box_2d": [
+     946,
+     65,
+     969,
+     127
+    ]
+   },
+   {
+    "text": "RECENTER C3",
+    "box_2d": [
+     752,
+     903,
+     784,
+     979
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     802,
+     916,
+     827,
+     979
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     849,
+     890,
+     877,
+     979
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     899,
+     866,
+     931,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     979
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 2560,
+  "frame_h": 1440,
+  "marker": [
+   475,
+   488,
+   500,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "ASCOT PARAGON ALWAYS SPAWNS AT THIS LOCATION",
+    "box_2d": [
+     7,
+     250,
+     74,
+     746
+    ]
+   },
+   {
+    "text": "Lake Leonio",
+    "box_2d": [
+     138,
+     86,
+     157,
+     157
+    ]
+   },
+   {
+    "text": "$212,857",
+    "box_2d": [
+     118,
+     892,
+     154,
+     961
+    ]
+   },
+   {
+    "text": "Waning Sands",
+    "box_2d": [
+     210,
+     310,
+     242,
+     433
+    ]
+   },
+   {
+    "text": "44",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "elville",
+    "box_2d": [
+     590,
+     203,
+     613,
+     252
+    ]
+   },
+   {
+    "text": "outh Leonard County",
+    "box_2d": [
+     789,
+     0,
+     831,
+     235
+    ]
+   },
+   {
+    "text": "Flamingo Pkwy",
+    "box_2d": [
+     946,
+     47,
+     973,
+     144
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     801,
+     916,
+     828,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     851,
+     888,
+     881,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     871,
+     924,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     978
+    ]
+   }
+  ]
+ }
+}

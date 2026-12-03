@@ -1,0 +1,116 @@
+{
+ "clip": [
+  61,
+  61
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 61,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   490,
+   510,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     76,
+     57,
+     923
+    ]
+   },
+   {
+    "text": "MAR,IANA",
+    "box_2d": [
+     291,
+     170,
+     317,
+     511
+    ]
+   },
+   {
+    "text": "COUNTY",
+    "box_2d": [
+     290,
+     530,
+     318,
+     830
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     461,
+     67,
+     483,
+     223
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway junction where frontage loop branches NE",
+    "screen": [
+     385,
+     572
+    ],
+    "map": [
+     341,
+     559
+    ]
+   },
+   {
+    "name": "highway entering frame top-left",
+    "screen": [
+     200,
+     223
+    ],
+    "map": [
+     323.5,
+     542.2
+    ]
+   },
+   {
+    "name": "Bobcat Key sand/green east edge",
+    "screen": [
+     800,
+     102
+    ],
+    "map": [
+     319.5,
+     594
+    ]
+   },
+   {
+    "name": "NW end of channel between airstrip island and mainland",
+    "screen": [
+     600,
+     420
+    ],
+    "map": [
+     336,
+     579
+    ]
+   },
+   {
+    "name": "highway leaving frame right edge",
+    "screen": [
+     470,
+     1000
+    ],
+    "map": [
+     362,
+     564
+    ]
+   }
+  ]
+ }
+}

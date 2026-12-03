@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Copperheads W-14 rifle","Suppressor","Football","Frisbee"],
+ "shows_map":true,
+ "map_scene_s":29,
+ "area":"Millport",
+ "landmarks":["Millport","shipping container","M7"],
+ "location_desc":"Inside a shipping container on the coast just northeast of Millport, at the cursor shown on the pause map.",
+ "map_position":"East coast near Millport: the cursor sits on the shoreline northeast of the Millport label, just west of the open sea (likely the waterfront port area).",
+ "how_to_get":"Open the shipping container (the driver walks inside it); the rifle with a suppressor lies among crates, alongside a football and a frisbee that can also be picked up.",
+ "location_ko":"Millport 북동쪽 해안의 선적 컨테이너 안이며, 일시정지 지도의 커서 위치입니다.",
+ "how_to_get_ko":"선적 컨테이너를 열고 안으로 들어가면 상자들 사이에 소음기가 달린 소총이 있고, 함께 Football과 Frisbee도 주울 수 있습니다.",
+ "evidence":"00:01 on-screen 'COPPERHEADS W-14 RIFLE'; 00:02/00:10 'CONTAINER' with gameplay inside a shipping container (key frame 00:10); 00:06/00:21 'SUPPRESSOR'; 00:07-00:23 'FOOTBALL' prompt, 00:11 'FRISBEE', 00:13 'CLUB'; 00:20 'RIFLE' with the yellow rifle in hand; 00:25 'JETSAM' (narration word, meaning unclear); 00:26-00:29 pause map with cursor at frame (500,678) northeast of the 'Millport' label near the coast; 00:30-00:33 inventory weapons wheel showing 'COPPERHEADS W-14'. Name-based solve poor (only one label); in-game map too faint for a sure terrain match.",
+ "confidence":0.6}}

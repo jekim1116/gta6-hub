@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Kurt Cobain reference"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["convenience store counter","Runoff drink display","Coriolanus cigarette display","\"I.D. required on all credit purchases\" sign"],
+  "location_desc":"Inside a convenience store, a long-haired clerk in a red polo shirt (presented as a Kurt Cobain look-alike) handles a shotgun behind the counter while talking to a man in a tactical vest.",
+  "map_position":"",
+  "how_to_get":"",
+  "location_ko":"편의점 안에서, 빨간 폴로 셔츠를 입은 장발 점원(Kurt Cobain 닮은꼴로 소개됨)이 카운터 뒤에서 샷건을 들고 전술 조끼를 입은 남자와 대화한다.",
+  "how_to_get_ko":"",
+  "evidence":"0:00-0:19 title overlay 'Kurt Cobain reference in GTA VI'; 0:12 key frame shows the store interior with Runoff display, Coriolanus shelf and 'I.D. required on all credit purchases' sign, clerk holding a shotgun; captions 0:11-0:17 'Shh, listen... She's speaking to me, man... trigger discipline, bro'. No pause map, no place name shown or said.",
+  "confidence":0.5}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Pegassi Tempesta"],
+ "shows_map":true,"map_scene_s":14,
+ "area":"Rialto Islands",
+ "landmarks":["Rialto Islands","Status Auto Imports","Stockyard","Stockyard Speedshop Rentals","NE 5th Ave","Bayside","Vice Beach"],
+ "location_desc":"The Pegassi Tempesta has no fixed spawn; the narrator found it parked in a house driveway on the luxury Rialto Islands, with the Status Auto Imports dealership in Stockyard as a second place to check.",
+ "map_position":"Rialto Islands, the island chain in the bay between Bayside/Vice City and Vice Beach",
+ "how_to_get":"Search the driveways of the luxury houses on Rialto Islands (or Status Auto Imports in Stockyard if none); the car has a tracker, so drive off immediately after stealing it. Wanted for Randy.",
+ "location_ko":"Pegassi Tempesta는 고정 스폰 위치가 없으며, 영상 제작자는 고급 주택가인 Rialto Islands의 주택 진입로에서 발견했고, 두 번째 확인 장소로 Stockyard의 Status Auto Imports 대리점을 제시합니다.",
+ "how_to_get_ko":"Rialto Islands의 고급 주택 진입로를 둘러보고, 없으면 Stockyard의 Status Auto Imports를 확인하세요. 추적기가 달려 있으니 훔친 즉시 빠르게 벗어나야 합니다. Randy 의뢰용 차량입니다.",
+ "evidence":"Captions 00:14 'doesn't have a single guaranteed spawn location'; 00:23 'the first is the Rialto Islands ... driveways outside the houses ... exactly where I managed to find the Pegassi Tempesta'; 00:40 'Status Auto Imports car dealership and stockyard'. 00:00-00:34 pause map centred on Rialto Islands (cursor on the islands at 00:14 with Decor District, Bayside, Washington Beach, Starfish Island labels); 00:35-00:55 blue supercar in a house driveway; 00:40-00:49 map of Stockyard area ('NE 5th Ave', 'Stockyard Speedshop Rentals'). Map point marks the islands in general, not an exact driveway.",
+ "confidence":0.7}}

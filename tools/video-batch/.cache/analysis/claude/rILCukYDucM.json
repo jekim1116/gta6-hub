@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["La Polilla Negra KZ-59 (gold AK)","Special Carbine (gold AR, La Polilla Negra)","Black Eagle Import M3"],
+ "shows_map":true,
+ "map_scene_s":10,
+ "area":"Port side, Palmer Fishing warehouse near the bay",
+ "landmarks":["Palmer Fishing warehouse","La Polilla Negra","mansion south of Grassrivers","Ammu-Nation","Griffin Range"],
+ "location_desc":"The gold AK sits next to the safe on the top floor of the Palmer Fishing warehouse (a La Polilla Negra cocaine warehouse) on a small island by a marina on the port side near the bay; the gold AR is in an isolated mansion south of Grassrivers along the water, and the third gun is in the warehouse next to the Ammu-Nation by the Griffin Range.",
+ "map_position":"Pause map zoomed in to a few hundred feet: a small sandy island with the Palmer Fishing heist marker beside a large pier/marina area, no place labels visible.",
+ "how_to_get":"Gold AK: swim the last stretch to the Palmer Fishing warehouse, clear the top floor, use the computer to get the safe code, grab the watch; the AK is next to the safe. Gold AR: in the mansion south of Grassrivers (left side along the water), go upstairs to the back corner behind the sticky bomb box; free suppressor, code 1819. Third gun: at the warehouse next to the Ammu-Nation by the Griffin Range, wear a mask, make the three workers kneel, use the forklift to move the three pallets and a room opens.",
+ "location_ko":"골드 AK는 베이 근처 항구 쪽, 마리나 옆 작은 섬에 있는 Palmer Fishing 창고(La Polilla Negra의 코카인 창고) 꼭대기 층 금고 옆에 있습니다. 골드 AR은 Grassrivers 남쪽 물가의 외딴 맨션에 있고, 세 번째 총은 Griffin Range 근처 Ammu-Nation 옆 창고에 있습니다.",
+ "how_to_get_ko":"골드 AK: Palmer Fishing 창고까지 마지막 구간은 헤엄쳐 가서 꼭대기 층을 정리하고, 컴퓨터에서 금고 코드를 확인한 뒤 시계를 챙기면 금고 옆에 AK가 있습니다. 골드 AR: Grassrivers 남쪽 맨션(물가 왼쪽)에서 위층으로 올라가 Sticky Bomb 상자 뒤 구석에 있으며, 소음기가 무료이고 코드는 1819입니다. 세 번째 총: Griffin Range 근처 Ammu-Nation 옆 창고에서 마스크를 쓰고 작업자 세 명을 무릎 꿇린 뒤 지게차로 팔레트 세 개를 옮기면 방이 열립니다.",
+ "evidence":"Captions 0:06-0:17 (gold AK at the Palmer Fishing warehouse, safe code, watch); 0:09-0:10 pause map shows the PALMER FISHING heist panel ('La Polilla Negra use the... warehouse to distribute cocaine') and marker at 259 ft; 0:14 computer note about the safe code; 0:17 weapon card 'LA POLILLA NEGRA KZ-59'; 0:18-0:19 'SPECIAL CAR...' stats card while the gold AR is introduced; 0:20-0:21 map with 'Grassrivers' label and a ROBBERY OP marker ('This isolated house...'); 0:25-0:27 sticky bomb box, suppressor, code 1819; 0:29 'BLACK EAGLE IMPORT M3'; 0:32 map with Ammu-Nation marker (2.86 mi) and Griffin label; 0:33-0:41 warehouse, mask, forklift, pallets, suppressed scoped gun. All map frames are zoomed in to a few hundred feet with no usable place-name anchors; terrain matching was tried (t10 against Port Vice City / southern bays, t21 against Watson Bay) but no convincing match.",
+ "confidence":0.6}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Ocelot Bloodless Jugular"],
+  "shows_map":true,"map_scene_s":7,
+  "area":"Belville, Leonard County",
+  "landmarks":["Belville","Private Road"],
+  "location_desc":"The white Ocelot Jugular is parked inside an open residential garage in Belville, Leonard County, reached via a private road.",
+  "map_position":"Leonard County, centred on the Belville map label (cursor placed on it in the zoomed pause map)",
+  "how_to_get":"Walk up to the car in the garage and choose Clone Key or Smash Window to take it.",
+  "location_ko":"흰색 Ocelot Jugular는 Leonard County의 Belville에 있는 열린 주택 차고 안에 주차되어 있으며, Private Road를 통해 접근합니다.",
+  "how_to_get_ko":"차고 안의 차량에 다가가 Clone Key 또는 Smash Window를 선택해 차량을 획득합니다.",
+  "evidence":"Title 'Ocelot Jugular Location Guide (Randy's Wish List)'; 00:00 pause map shows LEONARD COUNTY; 00:06-00:07 map zooms with cursor on 'Belville' label; 00:17 'PRIVATE ROAD' sign; 00:42-00:45 car in open garage with CLONE KEY / SMASH WINDOW prompts; 00:51-00:55 name card 'OCELOT BLOODLESS JUGULAR'. No captions.",
+  "confidence":0.7}}

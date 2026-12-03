@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Tough NPC car-owner encounter"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["Key Lento Police car (intro shot)"],
+  "location_desc":"A random street encounter: after the player steals the wrong NPC's car, the owner keeps fighting back, so no fixed map location is shown.",
+  "map_position":"",
+  "how_to_get":"Steal an NPC's car; the owner keeps attacking even after being hit repeatedly, only stops when badly beaten, and lands one last punch as you try to steal his car and drive away.",
+  "location_ko":"특정 장소가 아닌 무작위 거리 이벤트로, 엉뚱한 NPC의 차를 훔치면 차 주인이 계속 반격해 오며 지도 위치는 나오지 않습니다.",
+  "how_to_get_ko":"NPC의 차를 훔치면 차 주인이 여러 번 맞아도 계속 공격해 오고, 심하게 맞은 뒤에야 멈추며, 다시 그의 차를 훔쳐 떠나려 할 때 마지막 한 방을 날립니다.",
+  "evidence":"No captions; on-screen subtitles 00:01-00:05 'Grand theft... stealing the wrong car could be the biggest mistake that you ever make', 00:39-00:58 'still I carried on hitting him hoping he'd eventually give up but he never did... stop trying to attack me only when his face looked like this... tried to steal his car... only for him to get one last punch in as I drove away', 00:59-01:04 'be very careful whose car you steal'. 00:00 shows a Key Lento Police car livery (intro shot only), 00:49 a street with a red car. No pause map or location named.",
+  "confidence":0.6}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Mammoth Dodo"],
+"shows_map":true,"map_scene_s":0,
+"area":"Lake Leonida",
+"landmarks":["Lake Leonida","wooden pier","East Lake Leonida Dock"],
+"location_desc":"A red-and-white Mammoth Dodo seaplane spawns at a wooden pier on the eastern shore of Lake Leonida, ready for a water takeoff.",
+"map_position":"inland, at the eastern edge of a large lake (the creator's own unlabeled recoloured map, not the in-game pause map)",
+"how_to_get":"Can be taken with zero wanted stars; take off straight from the lake.",
+"location_ko":"빨간색과 흰색의 Mammoth Dodo 수상비행기가 Lake Leonida 동쪽 호숫가의 나무 부두에 스폰되며, 바로 물 위에서 이륙할 수 있습니다.",
+"how_to_get_ko":"수배 레벨 0으로 가져갈 수 있으며, 호수에서 바로 이륙하면 됩니다.",
+"evidence":"0:00-0:14 overlay 'WOODEN PIER ON EAST LAKE LEONIDA!' / 'EAST LAKE LEONIDA DOCK' and captions 0:02-0:11 'head to this wooden pier on the eastern shore of Lake Leonida... red and white Mammoth Dodo seaplane spawns right at the dock'; plane shown at the pier 0:00-0:14. Lower half is a recoloured website-style map (vicecitykey) with a yellow pin at the east shore of a lake and an overlay 'X: 2391 Y: 2629'; no place labels, OCR found 0 anchors, solve quality poor.",
+"confidence":0.7}}

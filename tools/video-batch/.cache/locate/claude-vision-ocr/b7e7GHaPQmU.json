@@ -1,0 +1,51 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   490,
+   510,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     341,
+     367,
+     355,
+     503
+    ]
+   },
+   {
+    "text": "Little Cuba",
+    "box_2d": [
+     549,
+     372,
+     563,
+     535
+    ]
+   },
+   {
+    "text": "Crosstown",
+    "box_2d": [
+     330,
+     638,
+     342,
+     786
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

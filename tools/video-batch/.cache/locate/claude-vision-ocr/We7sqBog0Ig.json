@@ -1,0 +1,87 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   490,
+   510,
+   516
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     230,
+     306,
+     248,
+     552
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     364,
+     191,
+     380,
+     434
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island south shore where bridge road leaves",
+    "screen": [
+     325,
+     356
+    ],
+    "map": [
+     534.4,
+     505.5
+    ]
+   },
+   {
+    "name": "Waxman strip west tip (south of highway)",
+    "screen": [
+     417,
+     367
+    ],
+    "map": [
+     534.7,
+     514.4
+    ]
+   },
+   {
+    "name": "Waxman strip south-east corner",
+    "screen": [
+     449,
+     578
+    ],
+    "map": [
+     544.8,
+     516.4
+    ]
+   },
+   {
+    "name": "Port east block north-west corner",
+    "screen": [
+     497,
+     455
+    ],
+    "map": [
+     538.8,
+     520.1
+    ]
+   }
+  ]
+ }
+}

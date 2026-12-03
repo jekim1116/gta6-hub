@@ -1,0 +1,206 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   490,
+   490,
+   510,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "10:05 am",
+    "box_2d": [
+     38,
+     18,
+     56,
+     72
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     40,
+     329,
+     53,
+     336
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     366,
+     57,
+     634
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     41,
+     663,
+     54,
+     672
+    ]
+   },
+   {
+    "text": "Iiii\"",
+    "box_2d": [
+     117,
+     54,
+     413,
+     238
+    ]
+   },
+   {
+    "text": "Jiii",
+    "box_2d": [
+     306,
+     8,
+     631,
+     188
+    ]
+   },
+   {
+    "text": "29a",
+    "box_2d": [
+     124,
+     935,
+     143,
+     960
+    ]
+   },
+   {
+    "text": ". C QbJFsffltk",
+    "box_2d": [
+     481,
+     470,
+     522,
+     579
+    ]
+   },
+   {
+    "text": ")Belvil",
+    "box_2d": [
+     486,
+     512,
+     520,
+     562
+    ]
+   },
+   {
+    "text": "wi",
+    "box_2d": [
+     533,
+     23,
+     560,
+     35
+    ]
+   },
+   {
+    "text": "RECE-NTER",
+    "box_2d": [
+     759,
+     908,
+     776,
+     958
+    ]
+   },
+   {
+    "text": "LS",
+    "box_2d": [
+     762,
+     967,
+     774,
+     977
+    ]
+   },
+   {
+    "text": "MARKIER",
+    "box_2d": [
+     856,
+     918,
+     872,
+     958
+    ]
+   },
+   {
+    "text": "HarryNin8t Fou '",
+    "box_2d": [
+     936,
+     20,
+     996,
+     212
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "east N-S road x highway",
+    "screen": [
+     656,
+     753
+    ],
+    "map": [
+     490.7,
+     424.3
+    ]
+   },
+   {
+    "name": "east N-S road x north town road (NE step)",
+    "screen": [
+     439,
+     753
+    ],
+    "map": [
+     490.7,
+     415.5
+    ]
+   },
+   {
+    "name": "north town boundary road (flat top)",
+    "screen": [
+     409,
+     560
+    ],
+    "map": [
+     476.8,
+     413.3
+    ]
+   },
+   {
+    "name": "highway near west frame edge",
+    "screen": [
+     735,
+     100
+    ],
+    "map": [
+     443.6,
+     427.7
+    ]
+   },
+   {
+    "name": "highway rise west of Belville",
+    "screen": [
+     693,
+     450
+    ],
+    "map": [
+     468.8,
+     425.8
+    ]
+   }
+  ]
+ }
+}

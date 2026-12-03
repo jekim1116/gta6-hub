@@ -1,0 +1,257 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   478,
+   486,
+   502,
+   506
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "7:15 pm",
+    "box_2d": [
+     38,
+     15,
+     77,
+     80
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     356,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     69,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     65,
+     558
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     575,
+     65,
+     642
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     664,
+     65,
+     683
+    ]
+   },
+   {
+    "text": "$13,582",
+    "box_2d": [
+     119,
+     899,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "$7,663",
+    "box_2d": [
+     157,
+     907,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     214,
+     431,
+     246,
+     528
+    ]
+   },
+   {
+    "text": "Catalan Key",
+    "box_2d": [
+     237,
+     636,
+     265,
+     720
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     299,
+     39
+    ]
+   },
+   {
+    "text": "Southside",
+    "box_2d": [
+     280,
+     308,
+     299,
+     379
+    ]
+   },
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     471,
+     142,
+     518,
+     414
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "10",
+    "box_2d": [
+     471,
+     472,
+     521,
+     517
+    ]
+   },
+   {
+    "text": "113-ft",
+    "box_2d": [
+     544,
+     468,
+     594,
+     530
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     486,
+     547,
+     518,
+     644
+    ]
+   },
+   {
+    "text": "E Hamletl",
+    "box_2d": [
+     644,
+     106,
+     694,
+     209
+    ]
+   },
+   {
+    "text": "TSUNAMI ZORRUSSO REQUIRES A KEY CLONER",
+    "box_2d": [
+     874,
+     275,
+     911,
+     729
+    ]
+   },
+   {
+    "text": "UNLOCKS IN CHAPTER 3 CLONIN' KEYS, MAKIN' GS MISSION",
+    "box_2d": [
+     923,
+     244,
+     958,
+     756
+    ]
+   },
+   {
+    "text": "corsalr Key",
+    "box_2d": [
+     962,
+     481,
+     981,
+     554
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     709,
+     881,
+     736,
+     953
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     766,
+     896,
+     794,
+     953
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     824,
+     864,
+     855,
+     953
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION",
+    "box_2d": [
+     885,
+     806,
+     916,
+     953
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     943,
+     920,
+     973,
+     953
+    ]
+   }
+  ]
+ }
+}

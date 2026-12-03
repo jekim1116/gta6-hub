@@ -1,0 +1,258 @@
+{
+ "clip": [
+  59,
+  59
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 59,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   566,
+   695,
+   608,
+   716
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "6:22 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     69
+    ]
+   },
+   {
+    "text": "ard County",
+    "box_2d": [
+     84,
+     0,
+     123,
+     121
+    ]
+   },
+   {
+    "text": "A",
+    "box_2d": [
+     119,
+     17,
+     153,
+     37
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     598,
+     131,
+     640,
+     235
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     38,
+     325,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     571,
+     61,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "908ds",
+    "box_2d": [
+     367,
+     601,
+     411,
+     696
+    ]
+   },
+   {
+    "text": "Vice Beach®",
+    "box_2d": [
+     402,
+     511,
+     444,
+     664
+    ]
+   },
+   {
+    "text": "000",
+    "box_2d": [
+     724,
+     295,
+     801,
+     308
+    ]
+   },
+   {
+    "text": "$370,819",
+    "box_2d": [
+     119,
+     892,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "S236",
+    "box_2d": [
+     153,
+     922,
+     184,
+     961
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     441,
+     866,
+     464,
+     963
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     805,
+     916,
+     828,
+     966
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     850,
+     890,
+     878,
+     963
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     963
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     969,
+     961
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island west tip",
+    "screen": [
+     681,
+     450
+    ],
+    "map": [
+     530.2,
+     500.5
+    ]
+   },
+   {
+    "name": "south causeway lands on Vice Beach west shore",
+    "screen": [
+     757,
+     604
+    ],
+    "map": [
+     557.6,
+     508.9
+    ]
+   },
+   {
+    "name": "NW Venetian island north tip",
+    "screen": [
+     361,
+     436
+    ],
+    "map": [
+     527.9,
+     466.4
+    ]
+   },
+   {
+    "name": "Vice Beach west shore south of bulge",
+    "screen": [
+     680,
+     569
+    ],
+    "map": [
+     551.5,
+     498.5
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Low Point Nipper .38 Pistol","Unpacked Comshot 12 Shotgun","Soldier's Combat Knife","Stoner K17 MCD Pistol"],
+ "shows_map":true,"map_scene_s":8,
+ "area":"Little Cuba",
+ "landmarks":["Little Cuba","Rockridge","Salton","Key Lento","Bobcat Bight","Marinara County","Ambrosia","Florence & Co."],
+ "location_desc":"The Low Point Nipper .38 Pistol, where Lucia stashed her pistol, is at the top (north edge) of Little Cuba, south of Rockridge.",
+ "map_position":"Vice City mainland, north part of Little Cuba just south of Rockridge (solved map point ~[476,502]).",
+ "how_to_get":"",
+ "location_ko":"Lucia가 권총을 숨겨둔 곳으로, Low Point Nipper .38 Pistol은 Little Cuba의 위쪽(북쪽 끝), Rockridge 남쪽에 있습니다.",
+ "how_to_get_ko":"",
+ "evidence":"00:02-00:05 text 'If you go to ... Lucia stashed her pistol away'; 00:06-00:09 pause map with cursor between Rockridge and Little Cuba, text 'located here at the top of Little Cuba'; 00:12-00:15 pickup 'Low Point Nipper .38 Pistol'. Others: 00:19-00:28 house in Key Lento, up the stairs, bathroom behind door -> 'Unpacked Comshot 12 Shotgun'; 00:31-00:39 beach above Bobcat Bight / Marinara County, inside a tank -> 'Soldier's Combat Knife'; 00:43-00:55 map near Florence & Co. in Ambrosia, motel room number 115 -> 'Stoner K17 MCD Pistol'; 00:59-01:08 enter code 4242 for cash.",
+ "confidence":0.8}}

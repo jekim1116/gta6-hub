@@ -1,0 +1,123 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   489,
+   490,
+   507,
+   510
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     122,
+     153,
+     147,
+     379
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     123,
+     429,
+     147,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     123,
+     552,
+     147,
+     644
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     123,
+     690,
+     147,
+     851
+    ]
+   },
+   {
+    "text": "Okchiloha Bay",
+    "box_2d": [
+     394,
+     134,
+     414,
+     364
+    ]
+   },
+   {
+    "text": "Saint Attaway Islands",
+    "box_2d": [
+     411,
+     655,
+     433,
+     989
+    ]
+   },
+   {
+    "text": "Bonanza",
+    "box_2d": [
+     461,
+     368,
+     485,
+     563
+    ]
+   },
+   {
+    "text": "Jason",
+    "box_2d": [
+     493,
+     617,
+     511,
+     717
+    ]
+   },
+   {
+    "text": "Moreau",
+    "box_2d": [
+     614,
+     617,
+     636,
+     740
+    ]
+   },
+   {
+    "text": "WE'RE GONNA BE MAKING OUR WAY TO THE VERY",
+    "box_2d": [
+     657,
+     77,
+     688,
+     927
+    ]
+   },
+   {
+    "text": "TOP OF THE MAP",
+    "box_2d": [
+     690,
+     349,
+     720,
+     648
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

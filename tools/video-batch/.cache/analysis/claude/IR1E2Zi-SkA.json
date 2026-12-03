@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Golden Suppressed AR","Watch","Narcotics","Untracked car"],
+ "shows_map":true,"map_scene_s":4,
+ "area":"Watson Bay, Mariana County",
+ "landmarks":["Watson Bay","Mariana County"],
+ "location_desc":"A house in Watson Bay, Mariana County; the golden suppressed AR, a watch, narcotics and a computer with the safe code are upstairs, and an untracked car is downstairs.",
+ "map_position":"Mariana County in the south-west of the Vice City area, on the island/marsh west of the city, marked by the map cursor just north of the MARIANA COUNTY label.",
+ "how_to_get":"Enter the house from the front (loud) or the back (stealthy). Upstairs take the watch, use the computer to get the safe code, take the narcotics and the golden suppressed AR; then go downstairs and take the untracked car to sell for about 17K.",
+ "location_ko":"Mariana County의 Watson Bay에 있는 주택입니다. 위층에 골든 소음기 AR, 시계, 마약, 금고 비밀번호가 있는 컴퓨터가 있고 아래층에는 추적되지 않는 차량이 있습니다.",
+ "how_to_get_ko":"정면으로 들어가 총격전을 벌이거나 뒤쪽으로 몰래 들어갈 수 있습니다. 위층에서 시계를 챙기고 컴퓨터에서 금고 비밀번호를 확인한 뒤 마약과 골든 소음기 AR을 가져가세요. 그다음 아래층으로 내려가 추적되지 않는 차량을 가져가 약 17K에 판매하면 됩니다.",
+ "evidence":"00:00-00:03 narration: golden suppressed AR and 30K+ cash; 00:03-00:06 'Go to this house in Mariana County, Watson Bay' with pause map showing MARIANA COUNTY label and cursor reticle (t=4s); 00:07-00:10 front/back entry; 00:12-00:16 upstairs watch, computer with safe code, narcotics, golden suppressed AR; 00:18-00:21 untracked car sold for 17K.",
+ "confidence":0.8}}

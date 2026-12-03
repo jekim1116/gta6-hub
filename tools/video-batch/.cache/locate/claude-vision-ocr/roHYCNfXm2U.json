@@ -1,0 +1,33 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   466,
+   484,
+   492,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     971,
+     105,
+     989,
+     360
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

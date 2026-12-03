@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Easter egg (striped egg in a bird's nest at the top of a tower)"],
+ "shows_map":false,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":["tall communications tower with antennas","bird's nest on the tower top"],
+ "location_desc":"A bird's nest holding a purple-and-yellow striped egg sits on the antenna platform at the top of a very tall communications tower, described as the highest point in the game; the exact tower is not named or shown on a map.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"게임에서 가장 높은 곳으로 소개되는 매우 높은 통신탑 꼭대기 안테나 플랫폼에 보라색-노란색 줄무늬 알이 든 새 둥지가 있다. 어느 탑인지 이름이나 지도는 나오지 않는다.",
+ "how_to_get_ko":"",
+ "evidence":"Title 'Easter Egg at the Highest Point in GTA 6'; 0:00-0:04 captions/text 'Rockstar actually added a literal Easter egg to GTA VI' while Lucia stands on a tower-top platform next to a bird's nest with eggs (0:04); 0:19 a purple/yellow striped egg falls through the sky; 0:23-0:31 trailer-style car scene ('history of flooding is assumed', 'What the fuck was that?') implying the egg lands near the car. No pause map, street or place name shown.",
+ "confidence":0.55}}

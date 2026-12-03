@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Assassin Nipper .38","Smuggler Gorse 425","Turnt Nipper .38","Crabshack VF5","Kingfishers W-22","Conspiracist Type 9","H-AT Launcher","La Polilla Negra","Marabunta Grande KZ-59","Donnie's H&L .38","Kingfishers Laird 350"],
+ "shows_map":true,
+ "map_scene_s":8,
+ "area":"Permit Keys",
+ "landmarks":["Permit Keys","Southwind","Maroon Key","Abismo Key","Mile Zero Air Station","wrecked boat"],
+ "location_desc":"The Assassin Nipper .38 is inside a compartment of a wrecked boat on a small island on the southeast side of Permit Keys, reachable only by boat.",
+ "map_position":"Far south of Leonida in the keys chain: southeast part of the Permit Keys island group, east of Mile Zero Air Station and Southwind and west of Maroon Key.",
+ "how_to_get":"Take a boat to the small island, climb inside the wrecked boat, open the compartment and take the suppressed pistol.",
+ "location_ko":"Assassin Nipper .38은 Permit Keys 남동쪽의 작은 섬에 있는 난파선 안 수납칸에 있으며, 보트로만 갈 수 있습니다.",
+ "how_to_get_ko":"보트를 타고 작은 섬으로 가서 난파선 안으로 올라가 수납칸을 열고 소음기 권총을 챙기세요.",
+ "evidence":"00:03 title card ASSASSIN NIPPER .38; 00:06-00:10 narration 'Head down to Permit Keys and mark this small island on the southeast side... need a boat... wrecked boat... open the compartment and grab the suppressed pistol' over the pause map with the cursor on a small island in the SE of the highlighted Permit Keys zone (labels Permit Keys, Southwind, Maroon Key, Abismo Key, Mile Zero Air Station); solved at t=8 (good, rms 2.8). Other items in the video: Smuggler Gorse 425 shotgun beside a boat slightly north of it (00:19-00:28); Turnt Nipper .38 in a car hanging in a tree in a sandy area north along the highway (00:29-00:39, map shows Mariana County); Crabshack VF5 SMG behind a keypad door at a shack in Pelican Valley, codes 0072 (safe) and 0212 (keypad) via the Pelican Valley Outpost side activity (00:40-01:25); Kingfishers W-22 rifle at a robbery opportunity needing Chapter 1 progress (01:27-01:41, Grassrivers / Vice-Dale County visible); Conspiracist Type 9 and H-AT Launcher in an underground hatch behind a satellite-dish trailer in an industrial area under the D of the LEONIDA map label (01:41-02:02); La Polilla Negra assault rifle upstairs in a compound in Watson Bay (02:03-02:15); Marabunta Grande KZ-59 on a table in a compound in Hamlet (02:16-02:23); Donnie's H&L .38 in the trunk of Donnie's car in the final Chapter 1 mission (02:24-02:32); Kingfishers Laird 350 sniper at an estate just south of Hamlet (02:33-02:52).",
+ "confidence":0.85}}

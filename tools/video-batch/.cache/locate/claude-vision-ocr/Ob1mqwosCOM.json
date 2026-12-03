@@ -1,0 +1,78 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   452,
+   508,
+   476,
+   536
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Sou,th",
+    "box_2d": [
+     286,
+     202,
+     312,
+     383
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "port east dock protrusion",
+    "screen": [
+     384,
+     537
+    ],
+    "map": [
+     318,
+     716.4
+    ]
+   },
+   {
+    "name": "SE branch road end at east shore of south island",
+    "screen": [
+     760,
+     750
+    ],
+    "map": [
+     323.2,
+     732.5
+    ]
+   },
+   {
+    "name": "highway curve westmost point",
+    "screen": [
+     615,
+     229
+    ],
+    "map": [
+     311.3,
+     726.7
+    ]
+   },
+   {
+    "name": "south island north tip",
+    "screen": [
+     602,
+     527
+    ],
+    "map": [
+     317.3,
+     725.3
+    ]
+   }
+  ]
+ }
+}

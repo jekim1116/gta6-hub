@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Internal Affairs FF-SR"],
+ "shows_map":true,
+ "map_scene_s":16,
+ "area":"Washington Beach",
+ "landmarks":["Washington Beach","Washington Island","Penmarch Isle","Vice Beach","building with rooftop helipad"],
+ "location_desc":"A tall building with a helipad on its roof on the Vice Beach barrier island, just north of the causeway highway and east of Washington Island, north-west of the Washington Beach label.",
+ "map_position":"East side of the map on the Vice Beach barrier island, near where the causeway highway from the mainland reaches it, east of Washington Island and Penmarch Isle, north-west of Washington Beach.",
+ "how_to_get":"The on-screen narration words suggest: sleep until nighttime, go to the specific building in Washington Beach and get to its roof; the alien easter egg then gives the Internal Affairs FF-SR suppressed rifle for free.",
+ "location_ko":"Vice Beach 섬의 옥상에 헬리패드가 있는 높은 건물로, 본토에서 오는 고가 고속도로 바로 북쪽, Washington Island 동쪽, Washington Beach 표기의 북서쪽에 있습니다.",
+ "how_to_get_ko":"화면 내레이션 단어로 보면: 밤까지 잠을 잔 뒤 Washington Beach의 특정 건물로 가서 옥상에 올라가면, 외계인 이스터에그를 통해 Internal Affairs FF-SR 소음기 라이플을 무료로 얻습니다.",
+ "evidence":"Title: 'Alien Easter Egg Gives You a FREE Legendary Sniper'. Burned-in narration words 0:01-0:04 'ANOTHER ALIEN EASTER EGG', 0:11-0:18 'NIGHTTIME / SLEEP / BEACH / TO / SPECIFIC', 1:02-1:11 'BUILDING / WITH / ROOF / AHEAD'. Pause map 0:11-0:19 shows the cursor reticle on a building with labels Washington Island, Penmarch Isle and Washington Beach (0:15-0:16), Vice Beach (0:12-0:13); 1:06-1:12 zooms in 3D on the same building with a rooftop helipad and a waypoint pin. 1:37-1:39 weapon prompt 'INTERNAL AFFAIRS FF-SR S...' (name cut off at the frame edge) with narration 'SUPPRESSED RIFLE', later 'FREE'. No spoken captions.",
+ "confidence":0.6}}

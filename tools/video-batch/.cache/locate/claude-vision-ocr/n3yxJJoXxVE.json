@@ -1,0 +1,116 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   626,
+   673,
+   649,
+   707
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     134,
+     166,
+     152,
+     833
+    ]
+   },
+   {
+    "text": "MARIAN",
+    "box_2d": [
+     514,
+     319,
+     548,
+     540
+    ]
+   },
+   {
+    "text": "GTA VI I WEAPON LOCATION",
+    "box_2d": [
+     724,
+     109,
+     735,
+     623
+    ]
+   },
+   {
+    "text": "GOLDEN AK47 7",
+    "box_2d": [
+     732,
+     59,
+     790,
+     948
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "C-shaped islet centre S of Watson Bay",
+    "screen": [
+     614,
+     625
+    ],
+    "map": [
+     370.5,
+     651.5
+    ]
+   },
+   {
+    "name": "islet pair W of target (centroid)",
+    "screen": [
+     567,
+     545
+    ],
+    "map": [
+     360.5,
+     643.5
+    ]
+   },
+   {
+    "name": "Y-shaped islet next to target",
+    "screen": [
+     628,
+     663
+    ],
+    "map": [
+     374,
+     652.5
+    ]
+   },
+   {
+    "name": "SE tip of Bobcat Key beach spit",
+    "screen": [
+     452,
+     463
+    ],
+    "map": [
+     347.8,
+     614.6
+    ]
+   },
+   {
+    "name": "Bobcat Key beach wide part (NW)",
+    "screen": [
+     296,
+     207
+    ],
+    "map": [
+     317,
+     583
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 3840,
+  "frame_h": 2160,
+  "marker": [
+   463,
+   528,
+   486,
+   550
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "IMPORTANT - If Its Not There,",
+    "box_2d": [
+     16,
+     6,
+     62,
+     330
+    ]
+   },
+   {
+    "text": "Save and Load until it shows up",
+    "box_2d": [
+     69,
+     9,
+     107,
+     347
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     364,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     66,
+     636
+    ]
+   },
+   {
+    "text": "North Laenal",
+    "box_2d": [
+     115,
+     813,
+     161,
+     968
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     157,
+     940,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     203,
+     509,
+     249,
+     724
+    ]
+   },
+   {
+    "text": "Manifest Canyon",
+    "box_2d": [
+     299,
+     213,
+     322,
+     317
+    ]
+   },
+   {
+    "text": "Lake Lec",
+    "box_2d": [
+     418,
+     944,
+     441,
+     998
+    ]
+   },
+   {
+    "text": "HORIZON",
+    "box_2d": [
+     640,
+     60,
+     667,
+     123
+    ]
+   },
+   {
+    "text": "GAMING",
+    "box_2d": [
+     659,
+     60,
+     690,
+     123
+    ]
+   },
+   {
+    "text": "HG",
+    "box_2d": [
+     728,
+     80,
+     755,
+     103
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     655,
+     409,
+     686,
+     491
+    ]
+   },
+   {
+    "text": "Ambresia",
+    "box_2d": [
+     739,
+     750,
+     789,
+     836
+    ]
+   },
+   {
+    "text": "RECENTER L3)",
+    "box_2d": [
+     755,
+     905,
+     778,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     805,
+     916,
+     831,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     849,
+     890,
+     883,
+     979
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     869,
+     927,
+     959
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     950,
+     935,
+     973,
+     978
+    ]
+   }
+  ]
+ }
+}

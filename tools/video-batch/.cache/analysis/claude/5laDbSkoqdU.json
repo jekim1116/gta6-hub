@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Ascot Paragon"],
+  "shows_map":true,
+  "map_scene_s":null,
+  "area":"Vice Beach (north end, just south of Washington Beach)",
+  "landmarks":["Vice Beach","Washington Beach","big hotel block with helipad icon next to the sand","Fitzgerald entrance","hotel driveway","Randy's garage"],
+  "location_desc":"The Ascot Paragon, a white Bentley Continental lookalike wanted by Randy, is parked in the driveway at the Fitzgerald entrance of the big beachfront hotel block with a helipad icon at the north end of Vice Beach, just below Washington Beach.",
+  "map_position":"",
+  "how_to_get":"Check the card key cloner, alarm and advanced tracker; don't drive it off: clone the key, get in with your partner, tell them to wait and step out, order a ride on your phone to Randy's garage and skip the trip, then call your partner, who drives the car straight to you with no chase or wanted level; roll it into Randy's garage.",
+  "location_ko":"Randy가 원하는 흰색 Bentley Continental 닮은 차량 Ascot Paragon은 Vice Beach 북쪽 끝, Washington Beach 바로 아래에 있는 헬리패드 아이콘이 있는 해변가 대형 호텔 블록의 Fitzgerald 입구 진입로에 주차되어 있습니다.",
+  "how_to_get_ko":"카드 키 복제기, 경보장치, 고급 추적기를 확인하세요. 그냥 몰고 가지 말고, 키를 복제하고 파트너와 함께 탄 뒤 파트너에게 기다리라고 하고 내리세요. 휴대폰으로 Randy's garage까지 차량을 호출하고 이동을 건너뛴 다음, 도착하면 파트너에게 전화하세요. 파트너가 추격이나 수배 레벨 없이 차를 바로 가져다주니 Randy's garage에 넣으면 됩니다.",
+  "evidence":"Title card 00:00-00:02 'BENTLEY LOCATION / ASCOT PARAGON'; narration 00:02-00:13 names Ascot Paragon, north end of Vice Beach below Washington Beach, hotel block with helipad icon, Fitzgerald entrance, driveway; pause map 00:06-00:10 shows a zoomed beachfront hotel with helipad (H) icon and player marker at its driveway next to the sand, but no place-name labels, so no global locate; OCR 00:11-00:15 'The Fit...', '...nted by Randy', 'PARAGON'; 00:14-00:29 narration of key-clone/partner/ride method, phone app 'RydeMe' at 00:23.",
+  "confidence":0.8}}

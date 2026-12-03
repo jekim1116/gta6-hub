@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Mercenary LMG","Frag Grenade (Full)","Body Armor"],
+ "shows_map":true,"map_scene_s":7,
+ "area":"Port Vice City",
+ "landmarks":["Port Vice City","Starfish Island","Waxman Island","Catalan Bay","shipping container stacks"],
+ "location_desc":"A weapon stash inside a stacked shipping container in the northern part of the Port Vice City container docks, reached by swimming to the dock and climbing the containers.",
+ "map_position":"Port Vice City docks, the northern lobe of the port island south of Starfish Island and Waxman Island, north of Catalan Bay (Vice City east side)",
+ "how_to_get":"Swim to the Port Vice City dock, climb up the stacked shipping containers and enter the container holding the stash; pick up the Mercenary LMG, Frag Grenades (Full) and Body Armor.",
+ "location_ko":"Port Vice City 컨테이너 부두 북쪽, 쌓여 있는 선적 컨테이너 안에 있는 무기 보관함으로, 부두까지 헤엄쳐 가서 컨테이너를 타고 올라가면 닿습니다.",
+ "how_to_get_ko":"Port Vice City 부두까지 헤엄쳐 간 뒤 쌓인 선적 컨테이너를 올라가 보관함이 있는 컨테이너 안으로 들어가 Mercenary LMG, Frag Grenade (Full), Body Armor를 줍습니다.",
+ "evidence":"0:00-0:01 title 'Most Broken Weapon Hidden Here in GTA 6' with FRAG GRENADE (FULL) prompt; 0:06-0:11 pause map with waypoint in Port Vice City north lobe, labels Starfish Island, Waxman Island, Port Vice City, Catalan Bay; 0:14 swimming toward dock with containers; 0:19 climbing shipping containers; 0:21 BODY ARMOR, 0:22 FRAG GRENADE, 0:23 MERCENARY LMG pickup prompts inside container; 0:25-0:30 FRAG GRENADE (FULL). No narration/captions; which item is the 'broken weapon' is not stated.",
+ "confidence":0.7}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Assassin Nipper .38 Pistol","Smuggler Gorse 425 Shotgun","La Polilla Negra VF-G1 Assault Rifle","H-AT Launcher","pricey watch","legendary car"],
+ "shows_map":true,"map_scene_s":2,
+ "area":"Permit Keys",
+ "landmarks":["Permit Key island","Southwind","Watson Bay Safehouse (La Polilla Negra)"],
+ "location_desc":"The legendary Assassin Nipper silenced pistol is on a boat at the southern tip of a small green island in the Permit Keys, east of Southwind.",
+ "map_position":"Southern keys: the small southern island of the Permit Keys cluster, just north of the island highway, east of Southwind.",
+ "how_to_get":"Go to the Permit Key island and take the pistol (with silencer) from the boat at the island's south end.",
+ "location_ko":"전설 무기 Assassin Nipper 소음 권총은 Southwind 동쪽 Permit Keys의 작은 초록 섬 남쪽 끝에 있는 보트에 있습니다.",
+ "how_to_get_ko":"Permit Key 섬으로 가서 섬 남쪽 끝 보트에서 소음기 달린 권총을 획득합니다.",
+ "evidence":"Captions 0:03-0:08 'come to Perrok [Permit] Key Island and grab the legendary Assassin Nipper pistol with a silencer from this boat'; subtitle OCR 0:03 'PERMIT'; pickup card 0:06-0:08 'ASSASSIN NIPPER .38 PISTOL'. Pause map 0:02-0:05 cursor on the south tip of a green islet with a boat blip beside it; partial 'Southwind' label at left at 0:02. Others: 0:09-0:12 nearby island, 'SMUGGLER GORSE 425 SHOTGUN' card; 0:13 map panel 'WATSON BAY SAFEHOUSE - La Polilla Negra use this secluded house in Watson Bay', 0:15-0:18 'LA POLILLA NEGRA VF-G1 ASSAULT RIFLE' card; 0:19-0:21 pricey watch and H-AT Launcher; 0:21-0:23 legendary car in the garage.",
+ "confidence":0.8}}

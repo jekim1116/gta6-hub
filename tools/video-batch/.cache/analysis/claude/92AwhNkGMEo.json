@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Western Nightblade"],
+  "shows_map":true,
+  "map_scene_s":4,
+  "area":"Ambrosia",
+  "landmarks":["...rons Building Supply (warehouse)","Lake Leonida","Belville"],
+  "location_desc":"The Western Nightblade motorcycle is held by The Final Chapter motorcycle club at a restricted-area warehouse compound (a building supply yard) in Ambrosia.",
+  "map_position":"On the pause map the mission marker sits at the 'Ambrosia' label in a town between dark lake areas, with Lake Leonida and Belville labels visible nearby.",
+  "how_to_get":"Part of the 'Steal Vehicles for Moses' job: The Final Chapter motorcycle club has a Western Nightblade in Ambrosia. Enter the restricted warehouse compound, take the bike and deliver it to Moses. Drugs and a unique weapon can optionally be grabbed inside the warehouse. At the drop-off, get off the bike and the gate will usually open; if not, press the button.",
+  "location_ko":"Western Nightblade 오토바이는 Ambrosia에 있는 제한 구역 창고 단지(건축 자재 야적장)에서 The Final Chapter 모터사이클 클럽이 보관하고 있습니다.",
+  "how_to_get_ko":"'Steal Vehicles for Moses' 작업의 일부입니다. The Final Chapter 모터사이클 클럽이 Ambrosia에 Western Nightblade를 가지고 있습니다. 제한 구역 창고 단지에 들어가 오토바이를 훔쳐 Moses에게 가져다주세요. 원하면 창고 안에서 마약과 고유 무기를 챙길 수 있습니다. 도착 지점에서 오토바이에서 내리면 대개 게이트가 열리고, 열리지 않으면 버튼을 누르세요.",
+  "evidence":"00:02-00:06 pause map with job card 'STEAL VEHICLES FOR MOSES / WESTERN NIGHTBLADE - The Final Chapter motorcycle club has a Western Nightblade in Ambrosia', marker at 'Amb...' label (t=4, Lake Leonida and Belville labels visible); 00:13 'RESTRICTED AREA AUTHORIZED PERSONS ONLY' sign; 00:26 '...rons Building Supply' sign; 00:27-00:43 caption about drugs and unique weapon in the warehouse, +$1,200 pickup; 00:44-00:48 'WESTERN NIGHTBLADE' vehicle name and 'Take this vehicle to Moses'; 00:51-00:53 'Ambrosia' area name on HUD; 00:56 gate tip; 01:12 'I see you got the bike. Cool.'",
+  "confidence":0.85}}

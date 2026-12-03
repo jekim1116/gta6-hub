@@ -1,0 +1,42 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   432,
+   812,
+   462,
+   840
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "PORT GELLHORN",
+    "box_2d": [
+     312,
+     20,
+     344,
+     497
+    ]
+   },
+   {
+    "text": "GELLHORN",
+    "box_2d": [
+     958,
+     563,
+     980,
+     744
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

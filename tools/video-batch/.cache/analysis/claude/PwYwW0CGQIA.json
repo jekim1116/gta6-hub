@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"secret",
+  "items":["Scarface Easter Egg","Little Friend W-10 SMG","Half Brick Cocaine"],
+  "shows_map":true,
+  "map_scene_s":10,
+  "area":"Vice Beach, Vice-Dale County",
+  "landmarks":["Sunlite Motel","Vice Beach","Atlantic Ocean"],
+  "location_desc":"The Sunlite Motel in Vice Beach, Vice-Dale County, reached through the back alleys toward the beach; the scene is in an upstairs apartment of the motel.",
+  "map_position":"East side of the Vice City area: the pause-map cursor sits on the Vice Beach barrier strip at the east end of the causeway from the mainland across the bay, just inland from the Atlantic beach.",
+  "how_to_get":"Only between 12:00 and 1:00 PM in-game time. Leave none of your own vehicles nearby, cut through the back alleys toward the beach and find the Sunlite Motel; a red convertible drives away as you arrive. Pulling out a weapon autosaves. Take the stairs up to the apartment: inside are bodies, the unique Little Friend W-10 SMG and a Half Brick Cocaine (+$240). Cops are already on the scene, so leave fast.",
+  "location_ko":"Vice-Dale County의 Vice Beach에 있는 Sunlite Motel이며, 해변 쪽 뒷골목을 지나 도착합니다. 장면은 모텔 위층 아파트 안에 있습니다.",
+  "how_to_get_ko":"게임 내 시간 오후 12시~1시 사이에만 발생합니다. 근처에 내 차량을 두지 말고, 뒷골목을 지나 해변 쪽으로 가서 Sunlite Motel을 찾으세요. 도착하면 빨간 컨버터블이 떠납니다. 무기를 꺼내면 자동 저장됩니다. 계단으로 위층 아파트에 올라가면 시체들과 고유 무기 Little Friend W-10 SMG, Half Brick Cocaine(+$240)이 있습니다. 경찰이 이미 와 있으니 빨리 빠져나가세요.",
+  "evidence":"0:00 title 'Scarface Easter Egg'; 0:04 card 'In-game time 12:00-1:00 PM only'; 0:09-0:11 card 'Vice-Dale County / Vice Beach' over the pause map (Vice-Dale County label, Atlantic Ocean, cursor on the beach end of the causeway); 0:13 'No vehicles of yours nearby'; 0:17 route through the alleys; 0:22 'The spot: Sunlite Motel' (caption 'Sunlight Motel'); 0:25 red convertible leaves; 0:30 weapon out = autosave; 0:33 upstairs apartment; 0:40-0:44 'Unique weapon Little Friend W-10' pickup with '+ SMG Ammo'; 0:45 'Half Brick Cocaine +$240'; 0:50 cops on the scene; 0:53 bathroom nods to the chainsaw scene.",
+  "confidence":0.8}}

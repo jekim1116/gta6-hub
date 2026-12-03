@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Killer Karen"],
+ "shows_map":true,
+ "map_scene_s":39,
+ "area":"Waning Sands, Leonard County",
+ "landmarks":["Waning Sands","Leonard County","cul-de-sac","oval residential loop road around a pond","canal","Homeowners Association notices"],
+ "location_desc":"A serial-killer easter egg (Killer Karen, an HOA board member) found at night in a residential neighbourhood of Waning Sands, Leonard County, where several victims are hidden in houses, a garage, gardens/backyards and a container at a cul-de-sac around an oval loop road beside a pond and a canal.",
+ "map_position":"Pause map is zoomed into one subdivision (oval loop road around an elongated pond, a NW-SE canal, a kart-style track to the north, a large curving highway to the east); the area HUD names Waning Sands, Leonard County.",
+ "how_to_get":"Go to Waning Sands (Leonard County) at night; use the snap gun to break open doors/garages and examine the victims' bodies and the painted wall messages and HOA violation notices; after finding them Killer Karen can be stopped and her knife picked up.",
+ "location_ko":"킬러 캐런(Killer Karen, HOA 이사) 연쇄살인마 이스터에그로, 밤에 Leonard County의 Waning Sands 주택가에서 찾을 수 있으며 연못을 둘러싼 타원형 순환도로와 운하 근처의 집, 차고, 정원/뒷마당, cul-de-sac의 컨테이너에 희생자들이 숨겨져 있습니다.",
+ "how_to_get_ko":"밤에 Waning Sands(Leonard County)로 가서 snap gun으로 문/차고를 열고 희생자 시신, 벽에 칠해진 메시지와 HOA 위반 통지서를 조사합니다. 모두 찾으면 Killer Karen을 막을 수 있고 그녀의 칼(knife)을 주울 수 있습니다.",
+ "evidence":"On-screen text 0:00-0:05 'DID YOU KNOW IN GTA VI SERIAL KILLER CALLED ... HERE'S HOW TO FIND HER', HOA-board-member dialogue and 'Trespassing is a violation' subtitles; 0:06-0:08 area HUD 'LEONARD COUNTY / WANING SANDS' with 'EASTER EGG ... AT NIGHT TIME'; 0:14-0:21 victim with words painted on the wall ('VIOLATION', white fences); 0:26-0:28 'USE SNAP GUN TO BREAK OPEN ... INTO A GARAGE'; 0:32-0:37 victims in their garden/backyard, 'KILLER KAREN'; 0:42-0:46 'CUL-DE-SAC ... OPENING THIS CONTAINER WE'LL FIND VICTIM'; 0:53-0:57 break-and-enter side door, HOA 'FINAL NOTICE'/'NOTICE OF VIOLATION' papers; 1:09-1:15 'ONCE YOU ... KILLER KAREN NO LONGER ... TO WREAK HAVOC ... KNIFE ... PICK UP'. Pause map at 0:09, 0:22, 0:33, 0:38-0:40 shows pins on houses in one oval-loop subdivision; zoomed in, no labels. OCR is garbled, so some wording is partial.",
+ "confidence":0.6}}

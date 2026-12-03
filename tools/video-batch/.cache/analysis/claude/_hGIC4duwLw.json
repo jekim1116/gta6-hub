@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Lapwing Mammatus"],
+  "shows_map":true,
+  "map_scene_s":13,
+  "area":"Wild Hog Point / Port Gellhorn",
+  "landmarks":["Port Gellhorn","Wild Hog Point","Draper Bay","Borrachero Sound","Sandbars","Crude Islands"],
+  "location_desc":"The Lapwing Mammatus plane is marked on the pause map on the land just north-east of Wild Hog Point, west of Port Gellhorn in Kelly County.",
+  "map_position":"Western Gulf coast of Leonida (Kelly County), just west of Port Gellhorn near Wild Hog Point, north of Borrachero Sound.",
+  "how_to_get":"The vehicle card shows Access: Unlocked, Security: None, Tracker: None; it is a 1960s restored plane.",
+  "location_ko":"Lapwing Mammatus 비행기는 일시정지 지도에서 Kelly County의 Port Gellhorn 서쪽, Wild Hog Point 바로 북동쪽 육지에 표시되어 있습니다.",
+  "how_to_get_ko":"차량 정보 카드에 Access: Unlocked, Security: None, Tracker: None으로 표시되며, 1960년대 복원(1960s Restored) 비행기입니다.",
+  "evidence":"Title names Lapwing Mammatus; 00:08-00:27 pause map with waypoint reticle west of Port Gellhorn above the Wild Hog Point label (Kelly County, Gulf of Leonida at 00:11-00:12); 00:38-00:43 vehicle card LAPWING MAMMATUS, Type Plane, Era 1960s Restored, Access Unlocked, Security None, Tracker None.",
+  "confidence":0.85}}

@@ -1,0 +1,276 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   482,
+   488,
+   506,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "10:53 am",
+    "box_2d": [
+     34,
+     15,
+     57,
+     73
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     451
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     169,
+     668,
+     188,
+     752
+    ]
+   },
+   {
+    "text": "$34,674",
+    "box_2d": [
+     119,
+     901,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "SO",
+    "box_2d": [
+     157,
+     940,
+     184,
+     961
+    ]
+   },
+   {
+    "text": "b)",
+    "box_2d": [
+     119,
+     968,
+     149,
+     985
+    ]
+   },
+   {
+    "text": "Wa",
+    "box_2d": [
+     272,
+     976,
+     299,
+     998
+    ]
+   },
+   {
+    "text": "117 ft",
+    "box_2d": [
+     525,
+     487,
+     548,
+     513
+    ]
+   },
+   {
+    "text": "STEAL VEHICLES FOR MOSES",
+    "box_2d": [
+     418,
+     545,
+     441,
+     677
+    ]
+   },
+   {
+    "text": "WESTERN NIGHTBLADE",
+    "box_2d": [
+     475,
+     573,
+     506,
+     718
+    ]
+   },
+   {
+    "text": "The Final Chapter motorcycle club has",
+    "box_2d": [
+     521,
+     547,
+     544,
+     797
+    ]
+   },
+   {
+    "text": "a Western Nightblade in Ambrosia.",
+    "box_2d": [
+     556,
+     545,
+     582,
+     767
+    ]
+   },
+   {
+    "text": "Belville",
+    "box_2d": [
+     770,
+     806,
+     801,
+     866
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     979
+    ]
+   },
+   {
+    "text": "2D VIEW (",
+    "box_2d": [
+     805,
+     918,
+     828,
+     966
+    ]
+   },
+   {
+    "text": "R3",
+    "box_2d": [
+     805,
+     961,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER-",
+    "box_2d": [
+     854,
+     892,
+     874,
+     966
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     869,
+     927,
+     978
+    ]
+   },
+   {
+    "text": "TROPHY TOM",
+    "box_2d": [
+     938,
+     832,
+     989,
+     989
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway bend W of Ambrosia",
+    "screen": [
+     785,
+     380
+    ],
+    "map": [
+     399,
+     417
+    ]
+   },
+   {
+    "name": "N-S highway x E-W highway interchange S of Ambrosia",
+    "screen": [
+     908,
+     530
+    ],
+    "map": [
+     424.8,
+     427.2
+    ]
+   },
+   {
+    "name": "race track S-curve centre",
+    "screen": [
+     319,
+     262
+    ],
+    "map": [
+     378.9,
+     373.8
+    ]
+   },
+   {
+    "name": "lake west shore by Ambrosia",
+    "screen": [
+     300,
+     598
+    ],
+    "map": [
+     432.2,
+     372.5
+    ]
+   }
+  ]
+ }
+}

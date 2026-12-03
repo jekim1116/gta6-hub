@@ -1,0 +1,42 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   652,
+   490,
+   678,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     666,
+     84,
+     683,
+     234
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     709,
+     245,
+     754,
+     610
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

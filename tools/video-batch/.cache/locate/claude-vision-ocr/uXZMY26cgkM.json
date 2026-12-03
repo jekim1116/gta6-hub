@@ -1,0 +1,211 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   478,
+   478,
+   502
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     59,
+     931
+    ]
+   },
+   {
+    "text": "North Leonard Co",
+    "box_2d": [
+     209,
+     356,
+     248,
+     996
+    ]
+   },
+   {
+    "text": "Kelly County",
+    "box_2d": [
+     257,
+     0,
+     303,
+     460
+    ]
+   },
+   {
+    "text": "0.15 mi",
+    "box_2d": [
+     498,
+     437,
+     522,
+     544
+    ]
+   },
+   {
+    "text": "TO THIS",
+    "box_2d": [
+     606,
+     352,
+     651,
+     625
+    ]
+   },
+   {
+    "text": "FLORENCE & CO.",
+    "box_2d": [
+     350,
+     647,
+     387,
+     985
+    ]
+   },
+   {
+    "text": "$ $11,440 - Colle",
+    "box_2d": [
+     405,
+     663,
+     431,
+     996
+    ]
+   },
+   {
+    "text": "Pawn shop that b",
+    "box_2d": [
+     450,
+     648,
+     476,
+     996
+    ]
+   },
+   {
+    "text": "cards",
+    "box_2d": [
+     487,
+     648,
+     509,
+     774
+    ]
+   },
+   {
+    "text": "doublo",
+    "box_2d": [
+     487,
+     839,
+     509,
+     996
+    ]
+   },
+   {
+    "text": "meteorites (",
+    "box_2d": [
+     521,
+     651,
+     545,
+     923
+    ]
+   },
+   {
+    "text": "SECURITY",
+    "box_2d": [
+     561,
+     647,
+     588,
+     798
+    ]
+   },
+   {
+    "text": "TAKE VALUE",
+    "box_2d": [
+     610,
+     647,
+     632,
+     828
+    ]
+   },
+   {
+    "text": "INVITE LUCIA",
+    "box_2d": [
+     674,
+     705,
+     699,
+     927
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Ambrosia town NW corner (west grid lobe)",
+    "screen": [
+     562,
+     247
+    ],
+    "map": [
+     406.2,
+     380
+    ]
+   },
+   {
+    "name": "Ambrosia town south end at river/road",
+    "screen": [
+     862,
+     427
+    ],
+    "map": [
+     418.7,
+     421.7
+    ]
+   },
+   {
+    "name": "highway junction north of town",
+    "screen": [
+     266,
+     487
+    ],
+    "map": [
+     425.1,
+     335.6
+    ]
+   }
+  ]
+ }
+}

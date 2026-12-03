@@ -1,0 +1,78 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   665,
+   488,
+   688,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JAs",
+    "box_2d": [
+     378,
+     226,
+     392,
+     267
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     380,
+     832,
+     389,
+     852
+    ]
+   },
+   {
+    "text": "L'EONARD\" \"",
+    "box_2d": [
+     370,
+     270,
+     407,
+     857
+    ]
+   },
+   {
+    "text": "Ambrosia",
+    "box_2d": [
+     479,
+     37,
+     494,
+     194
+    ]
+   },
+   {
+    "text": "Belviille",
+    "box_2d": [
+     636,
+     544,
+     652,
+     668
+    ]
+   },
+   {
+    "text": "South Leonard County",
+    "box_2d": [
+     775,
+     98,
+     800,
+     614
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

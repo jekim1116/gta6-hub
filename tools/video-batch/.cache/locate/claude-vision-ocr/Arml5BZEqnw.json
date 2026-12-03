@@ -1,0 +1,23 @@
+{
+ "clip": [
+  31,
+  31
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 31,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   478,
+   458,
+   520,
+   538
+  ],
+  "marker_kind": "cursor",
+  "labels": [],
+  "ctrl": []
+ }
+}

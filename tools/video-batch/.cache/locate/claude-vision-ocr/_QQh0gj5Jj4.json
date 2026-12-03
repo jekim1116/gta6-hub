@@ -1,0 +1,85 @@
+{
+ "clip": [
+  17,
+  17
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 17,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   487,
+   512,
+   513
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     74,
+     56,
+     925
+    ]
+   },
+   {
+    "text": "BUILDING",
+    "box_2d": [
+     616,
+     354,
+     639,
+     648
+    ]
+   },
+   {
+    "text": "Vice Bea•P\"\"",
+    "box_2d": [
+     793,
+     126,
+     828,
+     594
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "north end of Vice Beach sand strip (peninsula tip)",
+    "screen": [
+     396,
+     446
+    ],
+    "map": [
+     558.5,
+     423.5
+    ]
+   },
+   {
+    "name": "SE sand hook where beach turns south",
+    "screen": [
+     593,
+     757
+    ],
+    "map": [
+     581.7,
+     446.8
+    ]
+   },
+   {
+    "name": "east-most point of Leaf Links golf green",
+    "screen": [
+     475,
+     235
+    ],
+    "map": [
+     545,
+     433
+    ]
+   }
+  ]
+ }
+}

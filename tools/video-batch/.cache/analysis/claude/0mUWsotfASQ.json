@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Conspiracist Type 9 SMG","H-AT Launcher","Stoner K17 MCD Pistol","GLR40 Launcher","Cockroach Assault Rifle"],
+ "shows_map":true,"map_scene_s":4,
+ "area":"",
+ "landmarks":["trailer covered in satellite dishes","motel (second location, map near Ambrosia)"],
+ "location_desc":"A secret space underneath a trailer covered in satellite dishes, at a spot beside a canal crossed by highway bridges shown on the map; inside are an H-AT Launcher and a unique Conspiracist Type 9 SMG in a case.",
+ "map_position":"zoomed pause map with no place names: player marker on open ground next to a curving canal crossed by two highway bridges, buildings to the north-west",
+ "how_to_get":"Go to the trailer covered in satellite dishes and enter the secret area underneath it to find the H-AT Launcher and the Conspiracist Type 9 SMG.",
+ "location_ko":"위성 안테나로 뒤덮인 트레일러 아래의 비밀 공간으로, 지도상 고속도로 다리 두 개가 가로지르는 운하 옆에 있습니다. 안에 H-AT Launcher와 케이스에 든 유니크 Conspiracist Type 9 SMG가 있습니다.",
+ "how_to_get_ko":"위성 안테나로 뒤덮인 트레일러로 가서 그 아래 비밀 공간에 들어가면 H-AT Launcher와 Conspiracist Type 9 SMG를 얻을 수 있습니다.",
+ "evidence":"0:05 'Head to this location' with pause map (no place names, player marker by canal/highway bridges); 0:06-0:09 trailer covered in satellite dishes, secret area underneath; 0:10 'H-AT Launcher' pickup prompt; 0:11 'Conspiracist Type 9 SMG' in case. Other items: 0:13 motel on map near Ambrosia -> 0:15 Stoner K17 MCD Pistol; 0:20 last location (city blocks map) -> 0:23 Cockroach assault rifle, 0:24 GLR40 Launcher. No captions; text from on-screen subtitles.",
+ "confidence":0.6}}

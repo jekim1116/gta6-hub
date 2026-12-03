@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Pegassi Vitello"],
+  "shows_map":true,
+  "map_scene_s":3,
+  "area":"Waning Sands, Leonard County",
+  "landmarks":["Waning Sands","Flamingo Pkwy","Atlantic Ocean","Lake Leonida","Grace Ave"],
+  "location_desc":"The Pegassi Vitello is parked at a villa in Waning Sands, Leonard County, on the Atlantic coast near Flamingo Pkwy.",
+  "map_position":"East coast of Leonard County by the Atlantic Ocean, at Waning Sands, northeast of Lake Leonida",
+  "how_to_get":"Randy's Wish List job: steal the Pegassi Vitello from the villa in Waning Sands (break in by cloning the key or smashing the window), then deliver it to Randy to complete the job; sell value $17,150.",
+  "location_ko":"Pegassi Vitello는 Leonard County의 Waning Sands에 있는 빌라에 주차되어 있으며, Flamingo Pkwy 근처 Atlantic Ocean 해안가입니다.",
+  "how_to_get_ko":"Randy's Wish List 의뢰: Waning Sands의 빌라에서 Pegassi Vitello를 훔친 뒤(키 복제 또는 창문 깨기로 침입) Randy에게 배달하면 의뢰가 완료됩니다. 판매 가격은 $17,150입니다.",
+  "evidence":"00:03 pause map shows RANDY'S WISH LIST / PEGASSI VITELLO 'Steal the Pegassi Vitello from the villa in Waning Sands', car blip near Flamingo Pkwy by Atlantic Ocean in Leonard County; 00:16 zoomed map same objective; 01:26-01:31 prompts BREAK IN / CLONE KEY / SMASH WINDOW; 01:38-01:50 'Supercars PEGASSI VITELLO', 'Take this vehicle to Randy'; 02:04 map 'Deliver the vehicle to Randy', SELL VALUE $17,150.",
+  "confidence":0.85}}

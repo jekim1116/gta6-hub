@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["La Polilla Negra VF-G1 (golden VF-G1)"],
+"shows_map":true,"map_scene_s":5,
+"area":"Watson Bay / Grassrivers",
+"landmarks":["Grassrivers","Watson Bay","house with fenced back yard"],
+"location_desc":"A house on the northern edge of Watson Bay, just south of the main road along the river and south of Grassrivers; go behind the house, jump the fence, clear the enemies and find the weapon case inside.",
+"map_position":"South-west Leonida mainland, between the Grassrivers marsh (north) and Watson Bay town (south), on the waterway just below the east-west road.",
+"how_to_get":"Go behind the house and jump over the fence, kill all the enemies in the house, then open the weapon case inside; the golden VF-G1 comes with five weapon mods including a foregrip, suppressor and extended magazine.",
+"location_ko":"Grassrivers 남쪽, Watson Bay 북쪽 가장자리의 강변 도로 바로 아래에 있는 집입니다. 집 뒤로 돌아가 울타리를 넘은 뒤 적을 처치하고 집 안의 무기 상자를 찾으세요.",
+"how_to_get_ko":"집 뒤로 가서 울타리를 넘고, 집 안의 적을 모두 처치한 뒤 안에 있는 무기 상자를 열면 황금 VF-G1을 얻습니다. 포어그립, 소음기, 확장 탄창을 포함한 무기 개조 5개가 함께 제공됩니다.",
+"evidence":"00:00-00:03 golden VF-G1 shown in weapon menu; 00:04-00:05 pause map with cursor reticle between Grassrivers and Watson Bay (caption 'go to this location on your map'); 00:06-00:11 jumping the fence behind the house; 00:16-00:20 weapon wheel text 'LA POLILLA NEGRA VF-G1'; 00:15-00:24 caption: weapon case inside house, five mods incl. foregrip, suppressor, extended magazine.",
+"confidence":0.8}}

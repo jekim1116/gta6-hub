@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Buckingham Valkyrie"],
+  "shows_map":true,"map_scene_s":121,
+  "area":"Mile Zero Air Station",
+  "landmarks":["Mile Zero Air Station","Southwind","Goose Key","Sunbelt Hwy","Gambit Bay","Key Lento"],
+  "location_desc":"The military base is Mile Zero Air Station in the Keys, beside Southwind and near Goose Key; the map cursor sits on the base's east side.",
+  "map_position":"Southern Keys of Leonida, at Mile Zero Air Station next to Southwind (solved point 314.5,730)",
+  "how_to_get":"A police wanted level appears during the visit (0:39 prompt: lose the cops by hiding or escaping their search area).",
+  "location_ko":"군사 기지는 Keys 지역의 Mile Zero Air Station으로, Southwind 옆이자 Goose Key 근처에 있으며 지도 커서는 기지 동쪽을 가리킵니다.",
+  "how_to_get_ko":"방문 중 경찰 수배가 걸리며(0:39 안내), 숨거나 수색 범위를 벗어나 수배를 풀어야 합니다.",
+  "evidence":"00:06-00:17 and 01:50-02:01 pause map centred on Mile Zero Air Station / Southwind / Goose Key with cursor at 02:01; 00:39-00:44 'Lose the cops' prompt; 01:25-01:29 vehicle name 'BUCKINGHAM VALKYRIE' on screen; no captions.",
+  "confidence":0.7}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["'74 Declasse Vamos"],
+ "shows_map":true,"map_scene_s":40,
+ "area":"Hamlet, South Vice-Dale County",
+ "landmarks":["police impound lot","Hamlet","Gullet Marsh","Pelican River"],
+ "location_desc":"The '74 Declasse Vamos is parked among tow trucks inside the fenced police impound lot in Hamlet, South Vice-Dale County, reached during the Chapter 1 mission 'Unwanted Attention'.",
+ "map_position":"Hamlet, South Vice-Dale County: east of Leonida Bay, north of Gambit Bay, west of Corsair Key",
+ "how_to_get":"Found during the Chapter 1 mission 'Unwanted Attention' (objective: search the impound for the Phoenix); sneak through the impound lot and scan the car with the phone.",
+ "location_ko":"'74 Declasse Vamos는 South Vice-Dale County의 Hamlet에 있는 울타리 쳐진 경찰 차량 보관소(impound lot) 안, 견인 트럭들 사이에 주차되어 있으며 Chapter 1 미션 'Unwanted Attention' 중에 들어갈 수 있습니다.",
+ "how_to_get_ko":"Chapter 1 미션 'Unwanted Attention'(목표: 보관소에서 Phoenix 찾기) 진행 중에 발견됩니다. 보관소에 몰래 들어가 휴대폰으로 차량을 스캔하세요.",
+ "evidence":"No captions. 00:00-00:33 player sneaks through a fenced lot with police car, tow trucks and containers, finds a blue/white muscle car and scans it (00:27). 00:36-00:41 pause map: mission 'Unwanted Attention - Work with Cal to recover a car from a police impound lot for Brian', objective 'Search the impound for the Phoenix', cursor on blue mission circle in Hamlet, South Vice-Dale County. 00:45-00:51 collection screen shows Vehicles / Muscle Cars entry '74 Declasse Vamos'. Location is the mission area rather than an explicit vehicle marker.",
+ "confidence":0.75}}

@@ -1,0 +1,212 @@
+{
+ "clip": [
+  40,
+  40
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 40,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   482,
+   462,
+   505,
+   485
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "3:48 pm",
+    "box_2d": [
+     38,
+     18,
+     61,
+     68
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     40,
+     329,
+     53,
+     336
+    ]
+   },
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     366,
+     57,
+     634
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     41,
+     663,
+     54,
+     672
+    ]
+   },
+   {
+    "text": "tI DECLASSE YOSEMITE1500",
+    "box_2d": [
+     114,
+     92,
+     157,
+     277
+    ]
+   },
+   {
+    "text": "raper Island",
+    "box_2d": [
+     104,
+     344,
+     131,
+     440
+    ]
+   },
+   {
+    "text": "$2fj687 li",
+    "box_2d": [
+     119,
+     914,
+     145,
+     978
+    ]
+   },
+   {
+    "text": "There's a Yosemite 1500 on Bastion St.",
+    "box_2d": [
+     172,
+     93,
+     190,
+     330
+    ]
+   },
+   {
+    "text": "Draper B?y",
+    "box_2d": [
+     314,
+     378,
+     337,
+     444
+    ]
+   },
+   {
+    "text": "swat,er",
+    "box_2d": [
+     331,
+     904,
+     347,
+     944
+    ]
+   },
+   {
+    "text": "wi",
+    "box_2d": [
+     533,
+     23,
+     560,
+     35
+    ]
+   },
+   {
+    "text": "Sandbars",
+    "box_2d": [
+     715,
+     65,
+     732,
+     121
+    ]
+   },
+   {
+    "text": "RECENIT,ER",
+    "box_2d": [
+     759,
+     908,
+     776,
+     958
+    ]
+   },
+   {
+    "text": "LS",
+    "box_2d": [
+     762,
+     967,
+     774,
+     977
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     799,
+     239,
+     818,
+     348
+    ]
+   },
+   {
+    "text": "MA'RK,ER",
+    "box_2d": [
+     855,
+     918,
+     872,
+     958
+    ]
+   },
+   {
+    "text": ".ESTINA",
+    "box_2d": [
+     904,
+     897,
+     920,
+     935
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "box_2d": [
+     923,
+     184,
+     941,
+     267
+    ]
+   },
+   {
+    "text": "Bastion St",
+    "box_2d": [
+     947,
+     67,
+     964,
+     124
+    ]
+   },
+   {
+    "text": "Search the area for the Yosemite",
+    "box_2d": [
+     934,
+     371,
+     953,
+     594
+    ]
+   },
+   {
+    "text": "Gellho'rn",
+    "box_2d": [
+     969,
+     641,
+     986,
+     692
+    ]
+   }
+  ]
+ }
+}

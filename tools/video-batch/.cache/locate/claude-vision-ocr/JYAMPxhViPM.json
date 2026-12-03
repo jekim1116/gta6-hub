@@ -1,0 +1,175 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   452,
+   478,
+   478,
+   506
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "WHERE TO FIND THE PEGASSI",
+    "box_2d": [
+     253,
+     147,
+     270,
+     849
+    ]
+   },
+   {
+    "text": "INFERNUS FOR RANDY IN GTA 6",
+    "box_2d": [
+     286,
+     128,
+     304,
+     874
+    ]
+   },
+   {
+    "text": "RANDY'S WISH LIST",
+    "box_2d": [
+     430,
+     571,
+     439,
+     712
+    ]
+   },
+   {
+    "text": "oc.kiridge",
+    "box_2d": [
+     448,
+     262,
+     460,
+     357
+    ]
+   },
+   {
+    "text": "PEGASSI INFERNUS",
+    "box_2d": [
+     457,
+     619,
+     470,
+     807
+    ]
+   },
+   {
+    "text": "Q Kept in police parking",
+    "box_2d": [
+     483,
+     574,
+     497,
+     830
+    ]
+   },
+   {
+    "text": "Steal the Pegassi Infernus f,rom the",
+    "box_2d": [
+     507,
+     572,
+     519,
+     936
+    ]
+   },
+   {
+    "text": "Crosstown Police Station parking lot.",
+    "box_2d": [
+     526,
+     572,
+     538,
+     952
+    ]
+   },
+   {
+    "text": "Yl I",
+    "box_2d": [
+     650,
+     405,
+     667,
+     444
+    ]
+   },
+   {
+    "text": "Downtow,\"'",
+    "box_2d": [
+     658,
+     582,
+     667,
+     694
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     711,
+     430,
+     726,
+     565
+    ]
+   },
+   {
+    "text": "CROSSTOWN POLICE STATION",
+    "box_2d": [
+     740,
+     189,
+     755,
+     810
+    ]
+   },
+   {
+    "text": "Crosstown Police",
+    "box_2d": [
+     853,
+     278,
+     879,
+     845
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "N-S highway / E-W highway interchange",
+    "screen": [
+     535,
+     465
+    ],
+    "map": [
+     482,
+     497.8
+    ]
+   },
+   {
+    "name": "N-S highway SSW branch east of Little Cuba",
+    "screen": [
+     600,
+     435
+    ],
+    "map": [
+     479.3,
+     506
+    ]
+   },
+   {
+    "name": "E-W highway west of interchange (river crossing)",
+    "screen": [
+     570,
+     200
+    ],
+    "map": [
+     463,
+     502
+    ]
+   }
+  ]
+ }
+}

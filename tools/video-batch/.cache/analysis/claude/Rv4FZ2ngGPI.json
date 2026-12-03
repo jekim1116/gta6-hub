@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"weapon",
+  "items":["Marabunta Grande KZ-59 Assault Rifle","Cockroach Xtreme 556 Assault Rifle","GLR40 Launcher"],
+  "shows_map":true,
+  "map_scene_s":2,
+  "area":"Hamlet",
+  "landmarks":["Hamlet","Tequesta","Vice-Dale County"],
+  "location_desc":"The Marabunta Grande KZ-59 Assault Rifle is in a compound in Hamlet, just west of the large north-south highway on the east side of town near the coast; a second locked storage in Tequesta, Vice-Dale County holds the Cockroach Xtreme 556 Assault Rifle and the GLR40 grenade launcher.",
+  "map_position":"Hamlet district, east part beside the big north-south highway, with water to the east and south-east; second spot in Tequesta on the Vice-Dale peninsula",
+  "how_to_get":"Go to the compound in Hamlet to pick up the Marabunta Grande KZ-59; for the other two, open the locked storage in Tequesta (Vice-Dale County).",
+  "location_ko":"Marabunta Grande KZ-59 Assault Rifle은 Hamlet 동쪽, 해안 근처의 큰 남북 고속도로 바로 서쪽에 있는 컴파운드 안에 있습니다. 두 번째 장소인 Vice-Dale County의 Tequesta에 있는 잠긴 창고에는 Cockroach Xtreme 556 Assault Rifle과 GLR40 유탄발사기가 있습니다.",
+  "how_to_get_ko":"Hamlet의 컴파운드로 가서 Marabunta Grande KZ-59를 획득하세요. 나머지 두 무기는 Vice-Dale County Tequesta의 잠긴 창고를 열면 얻을 수 있습니다.",
+  "evidence":"Captions 0:03-0:09 'come to Hamlet... compound... legendary Marabunta Grande KZ-59 assault rifle'; pause map 0:02-0:05 shows the 'Hamlet' label (cut by frame edge), cursor on a highlighted compound with a gold weapon icon west of the N-S highway; HUD pickup 0:06-0:09 'MARABUNTA GRANDE KZ-59 ASSAULT RIFLE'. Captions 0:11-0:19 'second location is in Tequesta by Vice Dale County... locked storage... Cockroach Extreme 556 assault rifle and the GLR 40 grenade launcher'; map 0:10-0:13 shows 'VICE-DALE' and 'Tequesta' labels; HUD 0:16 'COCKROACH XTREME 556 ASSAULT RIFLE', 0:20 'GLR40 LAUNCH...'.",
+  "confidence":0.8}}

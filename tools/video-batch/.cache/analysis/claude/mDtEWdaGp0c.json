@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Cockroach Xtreme 556 AS (gold)","San4San KZ-59 Assault Rifle (gold)","Girardi ES18 Pistol (gold)","Guardia Brothers VF5 SMG (gold)","GLR40 Launcher","Kai IMGA.50 Pistol","Anthony Herndon Los Santos Corkers collectible card"],
+ "shows_map":true,
+ "map_scene_s":55,
+ "area":"Tequesta, Vice-Dale County",
+ "landmarks":["Janjak's Garage","Tequesta","Vice-Dale County","Little Cuba","Peacock Bay","American Classic poster"],
+ "location_desc":"The gold Cockroach Xtreme 556 AS lies on crates in a back-alley storage room reached through a garage on the southwest side of a block marked by a waypoint just north of the Tequesta label in Vice-Dale County; the other gold guns are inside Janjak's Garage (San4San safe) and inside a robbery-op building in Vice-Dale.",
+ "map_position":"Vice-Dale County on the east coast, waypoint just above the Tequesta district label, south of Little Cuba and north of Peacock Bay",
+ "how_to_get":"Gold KZ-59: break into Janjak's Garage (San4San gang hideout) and open the safe. Girardi ES18: during the Robbery Op (Karim mentioned stored drugs), clear the enemies and open the safe with the code shown on screen. VF5 SMG: in the office of the same area. Cockroach Xtreme 556 AS: go to the garage on the southwest side of the marked location; a GLR40 Launcher and Kai IMGA.50 pistol are there as well.",
+ "location_ko":"골드 Cockroach Xtreme 556 AS는 Vice-Dale County의 Tequesta 라벨 바로 북쪽 웨이포인트 블록, 남서쪽 차고를 통해 들어가는 뒷골목 창고의 상자 위에 있습니다. 다른 골드 총은 Janjak's Garage(San4San 금고)와 Vice-Dale의 Robbery Op 건물 안에 있습니다.",
+ "how_to_get_ko":"골드 KZ-59: San4San 갱 아지트인 Janjak's Garage에 침입해 금고를 엽니다. Girardi ES18: Robbery Op(Karim이 말한 마약 보관 장소)에서 적을 처치하고 화면에 나오는 코드로 금고를 엽니다. VF5 SMG: 같은 곳의 사무실에 있습니다. Cockroach Xtreme 556 AS: 표시된 위치의 남서쪽 차고로 가면 있으며, GLR40 Launcher와 Kai IMGA.50 권총도 함께 있습니다.",
+ "evidence":"00:01 pause map with Janjak's Garage card (San4San) near Vice-Dale County; 00:09-00:11 gold San4San KZ-59 Assault Rifle pickup; 00:21 map Robbery Op card (Karim, stored drugs); 00:31-00:39 Girardi ES9/ES18 pistol pickups, safe code on screen (OCR unclear, ~01121/01016); 00:43-00:46 Guardia Brothers VF5 SMG in an office ('a gold'); 00:54-00:55 pause map Vice-Dale County with Destination waypoint 1.16 mi above the Tequesta label (Little Cuba, Peacock Bay visible); 00:56-00:58 'garage', 'southwest', 'straight'; 01:00-01:02 American Classic poster room, 'gold' Cockroach Xtreme 556 AS; 01:03 GLR40 Launcher; 01:05 Kai IMGA.50 pistol; 01:06 Anthony Herndon Los Santos Corkers rare collectible card. No captions; narration only from on-screen subtitles.",
+ "confidence":0.6}}

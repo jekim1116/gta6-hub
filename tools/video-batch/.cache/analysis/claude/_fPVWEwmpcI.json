@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Internal Affairs FF-SR Sniper","Willard '90 Lasso","Cash","Cocaine","Gold Lamborghini"],
+ "shows_map":true,
+ "map_scene_s":3,
+ "area":"Vice Beach",
+ "landmarks":["rooftop parking garage","red skyscraper with rooftop helipad by the beach","Washington Island","elevators","rooftop pool / lobby elevator"],
+ "location_desc":"At midnight, drive to the top of a parking garage at the north-west end of Vice Beach beside the causeway highway; a man in a blue car gets sniped and a UFO appears over the nearby red beachfront skyscraper, whose rooftop holds the sniper rifle.",
+ "map_position":"North end of the Vice Beach barrier island, just north-east of where the elevated highway causeway from the mainland (via the green causeway strip) lands, a short way inland from the beach.",
+ "how_to_get":"Go to the parking garage at midnight and drive to the top level; a man in a blue car (Willard '90 Lasso) is sniped and a UFO appears near the red skyscraper. The car's trunk holds cash and cocaine. Escape the cops through the elevators, go to the red skyscraper (shown on the map), go up its left side past a gold Lamborghini, take the elevator to the rooftop, and on the front side of the roof find a phone and a photo of the victim plus the fully suppressed Internal Affairs FF-SR Sniper to pick up and keep.",
+ "location_ko":"자정에 Vice Beach 북서쪽 끝, 고가 도로(causeway) 옆 주차 빌딩 꼭대기로 차를 몰고 가면 파란 차 안의 남자가 저격당하고 근처 해변의 빨간 고층 빌딩 위로 UFO가 나타나며, 그 빌딩 옥상에 저격소총이 있습니다.",
+ "how_to_get_ko":"자정에 주차 빌딩으로 가서 꼭대기 층까지 운전하면 파란 차(Willard '90 Lasso)에 탄 남자가 저격당하고 빨간 고층 빌딩 근처에 UFO가 나타납니다. 차 트렁크에는 현금과 코카인이 있습니다. 엘리베이터로 경찰을 피해 빠져나간 뒤 지도에 표시된 빨간 고층 빌딩으로 가서 건물 왼쪽으로 올라가면 금색 Lamborghini가 있고, 건물 안 엘리베이터로 옥상에 올라가 옥상 앞쪽에서 사건 영상이 담긴 휴대폰, 피해자 사진, 그리고 완전 소음 처리된 Internal Affairs FF-SR Sniper를 주워 가질 수 있습니다.",
+ "evidence":"0:00-0:03 captions 'come to this exact location at midnight' with pause map cursor (0:02 zoomed, 0:03 zoomed out with 'Vice Beach' map label); 0:04-0:16 parking lot top, blue car, man sniped, UFO by red skyscraper; 0:18-0:20 trunk 'CASH | COKE'; 0:23-0:24 vehicle card 'WILLARD '90 LASSO'; 0:26-0:28 escape via elevators; 0:30-0:31 map of red skyscraper (helipad by diagonal beach, 'Washington Island' label to its SW); 0:35 gold Lamborghini; 0:38-0:39 elevator menu ROOF/POOL/LOBBY; 0:43-0:48 phone and photo on roof; 0:49-0:51 pickup prompt 'INTERNAL AFFAIRS FF-SR SNIPER'; 0:55-0:58 'fully suppressed'. Map point from terrain match of the t=3 frame (causeway green strip, interchange shore, loop-road land; rms 0.6).",
+ "confidence":0.8}}

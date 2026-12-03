@@ -1,0 +1,305 @@
+{
+ "clip": [
+  34,
+  34
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 34,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   478,
+   496,
+   500,
+   516
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "4:18 pm",
+    "box_2d": [
+     38,
+     17,
+     62,
+     67
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     61,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$8,720",
+    "box_2d": [
+     119,
+     909,
+     149,
+     961
+    ]
+   },
+   {
+    "text": "S155",
+    "box_2d": [
+     157,
+     925,
+     180,
+     961
+    ]
+   },
+   {
+    "text": "$1,580",
+    "box_2d": [
+     188,
+     909,
+     222,
+     961
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     303,
+     39
+    ]
+   },
+   {
+    "text": "ers",
+    "box_2d": [
+     398,
+     45,
+     429,
+     82
+    ]
+   },
+   {
+    "text": "South Vice-Dale County,",
+    "box_2d": [
+     441,
+     216,
+     494,
+     496
+    ]
+   },
+   {
+    "text": "Y1",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "Bay",
+    "box_2d": [
+     602,
+     0,
+     636,
+     34
+    ]
+   },
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     571,
+     228,
+     609,
+     312
+    ]
+   },
+   {
+    "text": "Cors",
+    "box_2d": [
+     797,
+     491,
+     816,
+     524
+    ]
+   },
+   {
+    "text": "air Key",
+    "box_2d": [
+     793,
+     522,
+     816,
+     563
+    ]
+   },
+   {
+    "text": "arine bay",
+    "box_2d": [
+     839,
+     448,
+     851,
+     500
+    ]
+   },
+   {
+    "text": "49",
+    "box_2d": [
+     916,
+     151,
+     943,
+     175
+    ]
+   },
+   {
+    "text": "Palladia Ln",
+    "box_2d": [
+     946,
+     63,
+     966,
+     127
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     916,
+     828,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     850,
+     890,
+     878,
+     979
+    ]
+   },
+   {
+    "text": "SET DESTINATION (X)",
+    "box_2d": [
+     900,
+     871,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Catalan Key island west beach",
+    "screen": [
+     248,
+     577
+    ],
+    "map": [
+     494.7,
+     570.6
+    ]
+   },
+   {
+    "name": "NE tip of sand spit east of Peacock peninsula",
+    "screen": [
+     517,
+     575
+    ],
+    "map": [
+     494.7,
+     603.6
+    ]
+   },
+   {
+    "name": "north end of Corsair causeway line",
+    "screen": [
+     536,
+     597
+    ],
+    "map": [
+     500.2,
+     604
+    ]
+   },
+   {
+    "name": "north tip of upper Corsair sand island",
+    "screen": [
+     655,
+     562
+    ],
+    "map": [
+     492,
+     619.2
+    ]
+   },
+   {
+    "name": "SW corner of marina island",
+    "screen": [
+     800,
+     407
+    ],
+    "map": [
+     458.3,
+     636.5
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Gliding Man","Watch Guard Logbook"],
+ "shows_map":true,
+ "map_scene_s":49,
+ "area":"Moreau / MacAlister Gold Mine (Mount Kalaga National Park)",
+ "landmarks":["MacAlister Gold Mine","Moreau","Mount Kalaga National Park","Kalaga Reservoir","fire lookout (watch guard) tower"],
+ "location_desc":"A fire-lookout watch tower near MacAlister Gold Mine, west of Moreau, holds a Watch Guard Logbook whose entries describe sightings of a 'gliding man'; the player waits there at night with the tower radio.",
+ "map_position":"Pause map at 0:49 shows the player inside a dashed circle just east of the MacAlister Gold Mine label and west of the Moreau label, north of a diagonal highway; earlier map shots (0:05-0:06) show other dashed circles in Mount Kalaga National Park near Kalaga Reservoir.",
+ "how_to_get":"Go to the lookout tower, interact with the Watch Guard Logbook (prompt shown) and read the entries (one at 23:59 reads '... the gliding man'); the video then waits at the tower at night and uses the tower radio. The mystery is presented as unsolved.",
+ "location_ko":"MacAlister Gold Mine 근처, Moreau 서쪽에 있는 산불 감시탑에 Watch Guard Logbook이 있으며, 일지에는 '활공하는 남자(gliding man)' 목격 기록이 적혀 있습니다. 밤에 감시탑에서 무전기를 사용하며 기다립니다.",
+ "how_to_get_ko":"감시탑으로 가서 Watch Guard Logbook과 상호작용해 일지를 읽습니다(23:59 항목에 '... the gliding man'이라고 적혀 있음). 영상에서는 이후 밤에 감시탑에서 기다리며 무전기를 사용합니다. 아직 풀리지 않은 미스터리로 소개됩니다.",
+ "evidence":"Title 'Unsolved Gliding Man mystery in GTA 6' (no captions). 0:02-0:34 handwritten logbook pages with a gliding figure drawing, smoke/weather entries, 'Radio call from Moreau', '2359 ... the gliding man'. 0:05-0:06 pause map with Mount Kalaga National Park, Kalaga Reservoir and dashed circles. 0:07 and 0:38-0:41 'Watch Guard Logbook' prompt inside a lookout cabin. 0:45-0:47 lookout interior (Sunglasses prompt). 0:49 pause map: player in dashed circle between MacAlister Gold Mine and Moreau labels. 0:57-0:81 tower at dusk/night, 0:83 'Radio' prompt. Map point not solved: only one known map label (Moreau) and terrain match uncertain.",
+ "confidence":0.6}}

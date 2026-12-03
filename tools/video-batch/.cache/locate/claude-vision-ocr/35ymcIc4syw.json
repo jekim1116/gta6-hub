@@ -1,0 +1,87 @@
+{
+ "clip": [
+  13,
+  13
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 13,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   660,
+   488,
+   680,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     367,
+     141,
+     376,
+     156
+    ]
+   },
+   {
+    "text": "STEP I: GO TO LOCATION",
+    "box_2d": [
+     359,
+     221,
+     378,
+     762
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     367,
+     842,
+     376,
+     861
+    ]
+   },
+   {
+    "text": "12pM - IpM",
+    "box_2d": [
+     407,
+     370,
+     427,
+     626
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     508,
+     150,
+     530,
+     433
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     531,
+     783,
+     543,
+     974
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     900,
+     89,
+     915,
+     238
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

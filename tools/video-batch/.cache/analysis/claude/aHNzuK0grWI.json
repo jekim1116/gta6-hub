@@ -1,0 +1,11 @@
+{"model":"claude-local-frames","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Ascot Paragon"],"shows_map":true,"map_scene_s":6,
+ "area":"Starfish Island","landmarks":["Starfish Island","Salton Memorial Island","Waxman Island","Rialto Islands"],
+ "location_desc":"A free Ascot Paragon sits inside a garage at a house on the east tip of Starfish Island.",
+ "map_position":"Vice City bay islands, east side of the city",
+ "how_to_get":"Needs the key cloner (access: key cloner, security: alarmed, tracker: advanced); sell value $15,050, cost to register $31,400.",
+ "location_ko":"무료 Ascot Paragon이 Starfish Island 동쪽 끝에 있는 집의 차고 안에 있습니다.",
+ "how_to_get_ko":"키 복제기(key cloner)가 필요합니다(접근: key cloner, 보안: 경보, 추적기: 고급). 판매가 $15,050, 등록 비용 $31,400.",
+ "evidence":"0:00-0:02 on-screen text 'Free Ascot Paragon just sat in a garage', car in garage; 0:03-0:05 vehicle card (Ascot Paragon, key cloner, alarmed, advanced, $15,050); 0:06-0:10 pause map zoomed on Starfish Island with player reticle on east end and caption 'Starfish Island' / 'Garage right on the east tip'; 0:11-0:16 'You'll need the key cloner for this one'.",
+ "confidence":0.8}}

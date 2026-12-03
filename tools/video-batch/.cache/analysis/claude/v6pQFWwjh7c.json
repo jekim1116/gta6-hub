@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Declasse Yosemite 1500"],
+  "shows_map":true,
+  "map_scene_s":40,
+  "area":"Port Gellhorn",
+  "landmarks":["Bastion St","Port Gellhorn","Draper Bay","Wild Hog Point","Borrachero Sound","Watkins","Genoa Cargo"],
+  "location_desc":"The Declasse Yosemite 1500 is parked on Bastion St in Port Gellhorn, in a search area near the beach on the west side of town facing Draper Bay.",
+  "map_position":"Port Gellhorn on the Draper Bay shore, north of Wild Hog Point and west of the main north-south highway",
+  "how_to_get":"Part of the 'Steal Vehicles for Moses' job: after a 'For Sale' listing for the Declasse Yosemite 1500 'Nutbusta' appears in the phone gallery, search the marked area on Bastion St, break in (slim jim or smash window), then deliver the truck to Moses for $1,850.",
+  "location_ko":"Declasse Yosemite 1500은 Port Gellhorn의 Bastion St에 주차되어 있으며, 마을 서쪽 Draper Bay를 마주한 해변 근처의 수색 구역 안에 있습니다.",
+  "how_to_get_ko":"'Steal Vehicles for Moses' 작업의 일부입니다. 휴대폰 갤러리에 Declasse Yosemite 1500 'Nutbusta' 판매 게시물이 뜨면 Bastion St의 표시된 구역을 수색하고, 차량에 침입(slim jim 또는 창문 깨기)한 뒤 Moses에게 배달하면 $1,850을 받습니다.",
+  "evidence":"00:05 map objective 'STEAL VEHICLES FOR MOSES / DECLASSE YOSEMITE 1500 - There's a Yosemite 1500 on Bastion St.'; 00:35 phone gallery 'FOR SALE DECLASSE YOSEMITE 1500 \"NUTBUSTA\"'; 00:39 zoomed map shows 'Search the area for the Yosemite 1500' with purple search area by the cursor, street label Bastion St; 00:40 zoomed-out map with Port Gellhorn, Draper Bay, Wild Hog Point; 00:58 SLIM JIM / SMASH WINDOW prompts; 01:04 vehicle name DECLASSE YOSEMITE 1500; 01:14 'Take this vehicle to Moses'; 01:49 'Moses Bucked You $1,850' at Genoa Cargo.",
+  "confidence":0.85}}

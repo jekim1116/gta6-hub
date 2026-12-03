@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Shotgun","Gun Nut SMS-01 Sniper","Assassin Nipper .38 Pistol","AK-47","GLR40 Launcher","VF5 SMG"],
+"shows_map":true,"map_scene_s":16,
+"area":"Permit Keys",
+"landmarks":["Permit Keys","Southwind","crashed boat","La Polilla Negra warehouse","Saber Cargo & Shipping Inc"],
+"location_desc":"The shotgun lies in a crashed boat on the shore of a small island marked on the map north of Permit Keys and east of Southwind.",
+"map_position":"In the keys, on a small island between Southwind (west) and Permit Keys (south-east), marked by the map cursor.",
+"how_to_get":"Go to the marked island and pick up the shotgun from the crashed boat; the other weapons come from a military-style house (SMS-01 sniper), another island (.38 pistol), the La Polilla Negra warehouse at Saber Cargo & Shipping (AK-47, GLR40 launcher, safe code shown) and an armory (VF5 SMG).",
+"location_ko":"샷건은 지도에서 Permit Keys 북쪽, Southwind 동쪽에 표시된 작은 섬 해안의 난파된 보트 안에 있습니다.",
+"how_to_get_ko":"표시된 섬으로 가서 난파된 보트에서 샷건을 줍습니다. 나머지 무기는 군용품이 있는 집(SMS-01 저격소총), 다른 섬(.38 권총), Saber Cargo & Shipping의 La Polilla Negra 창고(AK-47, GLR40 런처, 금고 코드 표시), 무기고(VF5 SMG)에서 얻습니다.",
+"evidence":"00:05-00:11 sniper caption and pickup prompt 'Gun Nut SMS-01 Sn...' in a house ('military'); 00:14-00:16 'a bonus second' then pause map with cursor marker between labels 'Southwind' and 'Permit Keys'; 00:19-00:22 'a crashed (boat)' scene and 'shotgun'; 00:26 map 'an island' with Destination 0.59 mi near Permit Keys; 00:28 pickup 'Assassin Nipper .38 Pis...'; 00:31-00:43 La Polilla Negra warehouse job, Saber Cargo & Shipping, AK-47 at 00:40, GLR40 Launcher at 00:42; 00:46 map Destination 494 ft; 00:53 armory 'VF5 SMG'. Shotgun's exact in-game name not readable.",
+"confidence":0.6}}

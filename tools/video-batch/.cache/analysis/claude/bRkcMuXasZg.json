@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Karin '85 Futo"],
+  "shows_map":true,
+  "map_scene_s":87,
+  "area":"Draper Island Docks",
+  "landmarks":["Draper Island","Draper Island Docks","Draper Bay","Port Gellhorn","Manifest Canyon","Wild Hog Point","Borrachero Sound","Leonida Customs","Watkins Auto Parts"],
+  "location_desc":"The Karin '85 Futo is stored in a lockup at the Draper Island Docks on the south side of Draper Island, inside the port security area; enter through the door on the right side of the building after climbing the wall reached via the train tracks.",
+  "map_position":"South edge of Draper Island, on the dock front facing Draper Bay, northwest of Port Gellhorn",
+  "how_to_get":"Part of the 'Steal Vehicles for Moses' job: the whole port is a security area so sneak in or be fast; drive along the train tracks to the wall, climb over it, enter the door on the right side of the building, take out the one guy inside and steal the car (smash window / slim jim), then deliver it to Moses (sell value $1,500).",
+  "location_ko":"Karin '85 Futo는 Draper Island 남쪽의 Draper Island Docks 항만 보안 구역 안 창고(lockup)에 보관되어 있으며, 기차 선로를 따라 벽까지 간 뒤 벽을 넘어 건물 오른쪽 문으로 들어가면 됩니다.",
+  "how_to_get_ko":"'Steal Vehicles for Moses' 의뢰의 일부입니다. 항만 전체가 보안 구역이므로 몰래 잠입하거나 아주 빠르게 움직여야 합니다. 기차 선로를 따라 벽까지 운전해 벽을 넘고, 건물 오른쪽 문으로 들어가 안에 있는 한 명을 처리한 뒤 차를 훔쳐(창문 깨기/슬림짐) Moses에게 배달하세요(판매가 $1,500).",
+  "evidence":"00:08 and 00:43 map card 'There's a Karin Futo stored in a lockup in the Draper Island Docks' under STEAL VEHICLES FOR MOSES; 00:02-00:13 caption 'whole port is a security area'; 00:14-00:29 'drive on the train tracks to reach this wall'; 00:30-00:44 'climb over the wall and enter the door on the right side'; 00:45-01:21 'one guy inside, take him out and steal the car', vehicle name KARIN '85 FUTO at 01:14; 01:24-01:31 pause map with player arrow at the lockup on south Draper Island, 'Deliver the vehicle to Moses', sell value $1,500; solve at t=87 good (rms 3.5).",
+  "confidence":0.9}}

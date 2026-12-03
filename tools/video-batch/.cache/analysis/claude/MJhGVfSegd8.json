@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Type 9 SMG (legendary)","Klose K17 Pistol","H-AT Launcher","Adrenaline (Full)","Trauma kit","Frag grenade"],
+ "shows_map":true,"map_scene_s":9,
+ "area":"Vice City (Griffin Shooting Range)",
+ "landmarks":["Griffin Shooting Range","junkyard across the street","trailer","bunker hatch","GOODWIN sign"],
+ "location_desc":"A hidden bunker under a trailer in the junkyard straight across the street from the Griffin Shooting Range in Vice City.",
+ "map_position":"At the Griffin Shooting Range blip, just south of the large LEONIDA map label and north-west of the VICE-DALE county label, at the north edge of an urban area.",
+ "how_to_get":"Go to the Griffin Shooting Range in Vice City, cross the street, hop the fence into the junkyard and keep going straight to a trailer; a hatch there leads down into a bunker. Inside are a headless man with a cellphone telling his story, a legendary Type 9 SMG, a Klose K17 pistol, adrenaline shots, a trauma kit and an H-AT rocket launcher against the wall.",
+ "location_ko":"Vice City의 Griffin Shooting Range 바로 길 건너편 고물상(junkyard) 안 트레일러 밑에 숨겨진 벙커.",
+ "how_to_get_ko":"Vice City의 Griffin Shooting Range로 가서 길을 건너 울타리를 넘어 고물상으로 들어간 뒤 트레일러가 나올 때까지 직진합니다. 트레일러에 벙커로 내려가는 해치가 있습니다. 안에는 휴대폰을 가진 머리 없는 남자(사연을 알려줌), 전설 등급 Type 9 SMG, Klose K17 Pistol, 아드레날린 주사, 트라우마 키트, 벽에 기대 놓인 H-AT 로켓 런처가 있습니다.",
+ "evidence":"0:09-0:12 pause map with cursor on the Griffin Shooting Range blip ('Professional shooting range, sells guns, mods, and equipment'), caption 'you're gonna need to come up to Vice City and go to the Griffin Shooting Range'; 0:14-0:23 'go straight across the street and hop this fence into the junkyard ... until you reach this trailer ... there is a hatch that goes down into a bunker'; 0:25-0:27 headless man with a cellphone; 0:36-0:38 'legendary Type 9 SMG' with Adrenaline (Full) pickup; 0:39 Klose K17 Pistol prompt; 0:41-0:48 frag grenade, H-AT launcher, adrenaline shots, trauma kit, rocket launcher; 0:50 'this little TEC 9 absolutely rips'.",
+ "confidence":0.8}}

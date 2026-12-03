@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Dexter Morgan kill room (Harbor Butcher)","Autonomous car theft security system (THEFT DETECTED / SECURITY ACTIVATED)","Fast-food drive-thru order (Taco Classico, Empanada, Slushie, Soda)"],
+ "shows_map":true,
+ "map_scene_s":31,
+ "area":"South Key Lento",
+ "landmarks":["beachfront buildings","coastal highway","offshore islet"],
+ "location_desc":"A Dexter Morgan-style kill room inside one of two beachfront buildings in South Key Lento; the building on the right has a garage that opens into the room.",
+ "map_position":"Southeast (beach) shore of the Key Lento island strip in the southern Keys, south of the highway, opposite a small offshore islet.",
+ "how_to_get":"Go to the two beachfront buildings marked on the map in South Key Lento; open the garage of the right-hand building to enter the kill room.",
+ "location_ko":"South Key Lento 해변가의 두 건물 중 하나에 있는 덱스터 모건 스타일의 킬룸으로, 오른쪽 건물의 차고 문을 열면 들어갈 수 있다.",
+ "how_to_get_ko":"South Key Lento 해변의 지도에 표시된 두 건물로 가서, 오른쪽 건물의 차고를 열고 들어가면 킬룸이 나온다.",
+ "evidence":"Burned-in captions only (no audio captions): 0:27-0:29 'stumble into a Dexter Morgan ... South Key Lento'; 0:30-0:31 pause map (zoomed in, no place labels) with the cursor on the beach front: 'map at these two buildings'; 0:32-0:35 'the right ... a garage ... on it ... open will'; 0:36-0:39 'Harbor Butcher', 'kill room', inventory 'Cigarettes (Full)', 'Plastic Wrap', 'and Dexter's' with a steel table, blades and plastic sheeting. Other eggs: 0:04-0:23 stealing a car triggers 'THEFT DETECTED'/'SECURITY ACTIVATED', doors lock and the autonomous car drives you to the police department (in-car GPS shows Mariner's Hwy, Port VC, Waning Sands, Capri, '397 EAST'); 0:40-0:48 order at any fast-food drive-thru from a truck or van (menu Taco Classico $9, Empanada $5, Slushie $4, Soda $3).",
+ "confidence":0.6}}

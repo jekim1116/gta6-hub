@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["Chromium W-10 SMG","Black Eagle Import M306 TMR","Assassin Nipper .38 Pistol"],
+ "shows_map":true,"map_scene_s":1,
+ "area":"La Perle, Vice City",
+ "landmarks":["La Perle","Vice City","Belville","Black Eagle Ammu-Nation","South Leonard County","VCIA","Permit Keys"],
+ "location_desc":"The gold Chromium W-10 SMG with silencer is in a gun case on the bed in the bedroom of a house guarded by two men (cocaine in the kitchen) at the waypoint in La Perle, Vice City.",
+ "map_position":"Central Vice City, at the waypoint just north-east of the La Perle label, south of Belville on the mainland east side of Leonida",
+ "how_to_get":"Sneak into the house, deal with the two guys inside, go to the bedroom and take the gold SMG from the gun case on the bed.",
+ "location_ko":"금색 Chromium W-10 SMG(소음기 장착)는 Vice City La Perle의 웨이포인트 위치, 두 명이 지키는 집(주방에 코카인)의 침실 침대 위 총기 케이스 안에 있습니다.",
+ "how_to_get_ko":"집에 몰래 들어가 안에 있는 두 명을 처리한 뒤 침실로 가서 침대 위 총기 케이스에서 금색 SMG를 챙기면 됩니다.",
+ "evidence":"0:01-0:02 pause map with waypoint (1.83 mi) near La Perle label, Belville and Vice City labels; 0:04-0:16 sneaking into a house, 'two guys', bedroom; 0:17-0:18 pickup prompt 'CHROMIUM W-10 SMG' gold gun in case on bed, 'SMG with silencer'; 0:19 cocaine in kitchen. Other items: 0:25-0:47 Black Eagle Ammu-Nation (South Leonard County, near VCIA, 5.40 mi) - 'Firepower is the higher power' warehouse, go downstairs, past gate, use forklift to lift pallets/boxes, gold 'BLACK EAGLE IMPORT M306 TMR' sniper; 0:52-0:59 Permit Keys waypoint, shipwreck, open it for silenced gold 'ASSASSIN NIPPER .38 PISTOL'.",
+ "confidence":0.7}}

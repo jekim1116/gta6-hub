@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Chronic Vatra SMG","H-AT Launcher","FF-SR Sniper","$30,000 cash","Vapid Cultivator Sandking"],
+ "shows_map":true,
+ "map_scene_s":13,
+ "area":"Tola Bay / Nehrling River area",
+ "landmarks":["Tola Bay","Nehrling River","North Mariana Co(...) (label cut by frame edge)","Bobcat Key","Big Pine","highway running NW-SE past the site"],
+ "location_desc":"A guarded camp at a facility on the land north of a highway, east of Tola Bay and southeast of the Nehrling River, where the Chronic Vatra SMG lies caged on a table along with a launcher, a sniper rifle, a safe with cash and a Vapid Cultivator Sandking dually truck.",
+ "map_position":"West-southwest part of the mainland: just east of the Tola Bay label and southeast of the Nehrling River, with the North Mariana water to the north and Bobcat Key to the southwest; waypoint 229 ft from the player.",
+ "how_to_get":"Go to the waypoint, deal with the guards (a suppressed approach is shown), take the caged Chronic Vatra SMG from the table, then grab the H-AT Launcher and FF-SR Sniper, break open the safe for cash, and drive off in the Vapid Cultivator Sandking (unlocked, sell value $14,645, cost to register $6,300).",
+ "location_ko":"Tola Bay 동쪽, Nehrling River 남동쪽의 고속도로 북쪽 땅에 있는 시설의 경비가 지키는 캠프로, 테이블 위 케이지 안에 Chronic Vatra SMG가 있고 런처, 저격총, 현금 금고, Vapid Cultivator Sandking 듀얼리 트럭도 있습니다.",
+ "how_to_get_ko":"웨이포인트로 가서 경비들을 처리하고(소음기 접근이 나옴) 테이블의 케이지 안 Chronic Vatra SMG를 챙긴 뒤 H-AT Launcher와 FF-SR Sniper를 줍고, 금고를 부숴 현금을 얻고 Vapid Cultivator Sandking(잠금 해제, 판매가 $14,645, 등록비 $6,300)을 타고 떠나면 됩니다.",
+ "evidence":"0:00/0:05/0:28 pickup prompt 'CHRONIC VATRA SMG' (read off frame at 0:28, caged on a table); 0:09 '$30,000 CASH'; 0:10-0:13 pause map with 'Destination' waypoint 229 ft, labels Tola Bay, Nehrling Riv(er), North Mariana Co, Bobcat Key, Big Pine; 0:17 'suppressed', 0:22 'guards'; 0:40 'H_AT LAUNCHER' prompt; 0:43 'FF-SR SNIPER' prompt; 0:47 'BREAK OPEN' (safe), 0:50 'cash'; 0:60-0:62 vehicle card VAPID CULTIVATOR SANDKING, unlocked, sell value $14,645, register $6,300. No captions; narration known only from burned-in single words. Locate: t=13 solve with Tola Bay (full) + Nehrling River (partly hidden by caption overlay), fair, point (346,554.5).",
+ "confidence":0.7}}

@@ -1,0 +1,132 @@
+{
+ "clip": [
+  20,
+  20
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 20,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   642,
+   495,
+   672,
+   520
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "HUFTORTO",
+    "box_2d": [
+     265,
+     586,
+     287,
+     678
+    ]
+   },
+   {
+    "text": "LOCATION IS ALL",
+    "box_2d": [
+     302,
+     218,
+     334,
+     785
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     341,
+     203,
+     360,
+     395
+    ]
+   },
+   {
+    "text": "МAP",
+    "box_2d": [
+     338,
+     441,
+     358,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     340,
+     540,
+     358,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     340,
+     659,
+     360,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     341,
+     843,
+     358,
+     881
+    ]
+   },
+   {
+    "text": "Shoeless Keys",
+    "box_2d": [
+     472,
+     198,
+     502,
+     399
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     597,
+     69,
+     617,
+     230
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     653,
+     605,
+     668,
+     763
+    ]
+   },
+   {
+    "text": "105 ft",
+    "box_2d": [
+     677,
+     475,
+     694,
+     536
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     827,
+     92,
+     860,
+     307
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

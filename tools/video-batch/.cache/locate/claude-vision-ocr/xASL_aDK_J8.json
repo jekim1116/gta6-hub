@@ -1,0 +1,177 @@
+{
+ "clip": [
+  42,
+  42
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 42,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   648,
+   460,
+   670,
+   490
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "1 Bay",
+    "box_2d": [
+     849,
+     0,
+     866,
+     61
+    ]
+   },
+   {
+    "text": "YOU'LL HAVE TO",
+    "box_2d": [
+     306,
+     234,
+     336,
+     770
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     340,
+     203,
+     360,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     341,
+     437,
+     360,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     341,
+     540,
+     360,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     341,
+     659,
+     360,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     343,
+     843,
+     358,
+     877
+    ]
+   },
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     519,
+     153,
+     550,
+     468
+    ]
+   },
+   {
+    "text": "South Vice-Dale",
+    "box_2d": [
+     549,
+     586,
+     576,
+     996
+    ]
+   },
+   {
+    "text": "Kk",
+    "box_2d": [
+     651,
+     456,
+     668,
+     487
+    ]
+   },
+   {
+    "text": "3.56 mi",
+    "box_2d": [
+     674,
+     433,
+     692,
+     513
+    ]
+   },
+   {
+    "text": "2 SEARCH FOR THE SKUNK",
+    "box_2d": [
+     612,
+     601,
+     645,
+     997
+    ]
+   },
+   {
+    "text": "A flyer from a man named Ki",
+    "box_2d": [
+     649,
+     605,
+     664,
+     996
+    ]
+   },
+   {
+    "text": "for information about somet",
+    "box_2d": [
+     672,
+     602,
+     688,
+     996
+    ]
+   },
+   {
+    "text": "a skunk ape. Find him near P",
+    "box_2d": [
+     698,
+     602,
+     716,
+     996
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     911,
+     697,
+     929,
+     854
+    ]
+   },
+   {
+    "text": "Set a destination",
+    "box_2d": [
+     957,
+     375,
+     974,
+     625
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

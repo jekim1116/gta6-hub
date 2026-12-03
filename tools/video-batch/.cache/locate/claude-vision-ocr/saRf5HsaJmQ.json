@@ -1,0 +1,42 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   416,
+   402,
+   437,
+   436
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     630,
+     109,
+     658,
+     444
+    ]
+   },
+   {
+    "text": "Pelican River",
+    "box_2d": [
+     655,
+     804,
+     674,
+     1000
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"weapon",
+ "items":["KZ-59 Assault Rifle","Black Moth Kamacho","Body Armor","Cigarettes (Full)","Silencer"],
+ "shows_map":true,"map_scene_s":17,
+ "area":"Watson Bay",
+ "landmarks":["La Polilla Negra house","Watson Bay","Grassrivers"],
+ "location_desc":"Inside the La Polilla Negra house in Watson Bay, on the north-east edge of the town just south of the Grassrivers label on the map.",
+ "map_position":"Watson Bay, directly south of Grassrivers; the La Polilla Negra blip sits just north-east of the Watson Bay label.",
+ "how_to_get":"Go to the La Polilla Negra house in Watson Bay (cops are active in the area); the KZ-59 Assault Rifle is picked up inside, and a safe-style container prompts Plant Explosive or Enter Code and then Open, giving cash and a silencer.",
+ "location_ko":"Watson Bay에 있는 La Polilla Negra 집 내부로, 지도에서 Grassrivers 표기 바로 남쪽, Watson Bay 마을 북동쪽 끝에 있습니다.",
+ "how_to_get_ko":"Watson Bay의 La Polilla Negra 집으로 가면(해당 지역은 경찰이 활동 중) 내부에서 KZ-59 Assault Rifle을 주울 수 있고, 금고형 보관함에서 Plant Explosive 또는 Enter Code 후 Open하면 현금과 소음기(Silencer)를 얻을 수 있습니다.",
+ "evidence":"Title 'INSANE LEGENDARY AR Early Loot Location'. 00:00 and 01:13 HUD shows 'LA POLILLA NEGRA'; 00:07-00:08 'BLACK MOTH KAMACHO' vehicle unlocked screen; 00:13-00:17 pause map with 'The cops are active in this area', WATSON BAY info panel 'La Polilla Negra ... house in Watson Bay ... store valuables', blip at the house between Grassrivers and Watson Bay labels (0.61 mi); 00:36 Body Armor pickup; 00:38 'KZ-59 ASSAULT RIFLE' pickup; 00:49-00:52 Cigarettes (Full); 00:57 'Plant Explosive / Enter Code' prompt; 01:06 cash; 01:21-01:23 'Silencer' and 'Open' prompts. No captions; item-to-container mapping partly inferred from prompt order.",
+ "confidence":0.7}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"secret",
+ "items":["Satan boss fight","Max health increased","Shotgun","Tattoos for Lucia"],
+ "shows_map":true,"map_scene_s":14,
+ "area":"Port Gellhorn",
+ "landmarks":["Port Gellhorn","Draper Bay","house garage"],
+ "location_desc":"A house with a garage in Port Gellhorn, just north of the Port Gellhorn map label and east of Draper Bay, marked as the destination on the pause map.",
+ "map_position":"Port Gellhorn, on the north-west side of the town near Draper Bay",
+ "how_to_get":"Go to the marked house at midnight (12:00 am); two guys in the garage talk to you, a van pulls up, get in the van to join their ritual, gaze into the campfire when prompted to be teleported to the boss area, kill the waves of enemies moving forward, then shoot Satan (not the animals) until his health bar turns red and he dies. Reward: permanent max health increase, plus a shotgun and new tattoos for Lucia.",
+ "location_ko":"Port Gellhorn에 있는 차고가 딸린 집으로, 일시정지 지도에서 Port Gellhorn 지명 바로 북쪽, Draper Bay 동쪽에 목적지로 표시된 곳입니다.",
+ "how_to_get_ko":"자정(오전 12:00)에 표시된 집으로 가면 차고에 있는 두 남자가 말을 겁니다. 밴이 오면 타서 그들의 의식에 참여하고, 모닥불을 응시하라는 프롬프트가 뜨면 응시해 보스 지역으로 순간이동합니다. 앞으로 나아가며 적 웨이브를 모두 처치한 뒤, 동물이 아닌 Satan을 쏴서 체력 바가 빨갛게 변하며 쓰러질 때까지 공격합니다. 보상: 영구 최대 체력 증가, 샷건, Lucia용 새 타투.",
+ "evidence":"0:01-0:04 on-screen text 'permanent health increase by killing Satan in this boss fight' with 'Max health increased' HUD; 0:06-0:08 'shotgun and new tattoos for Lucia'; 0:13-0:17 pause map titled Port Gellhorn with Destination waypoint (0.11 mi) between Draper Bay and Port Gellhorn labels; 0:18 clock 12:00 am 'midnight'; 0:19-0:28 house, 2 dudes in garage, van pulls up, hop in; 0:29-0:35 ritual campfire, gaze into fire, teleport; 0:37-0:41 waves of enemies; 0:42-0:59 Satan boss, shoot him until health bar turns red; 0:60-0:62 permanent increase, tattoos.",
+ "confidence":0.6}}

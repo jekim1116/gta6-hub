@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Assassin Nipper .38 Pistol","Black Eagle Import Kalinga .50 Pistol","Chromium W-10 SMG"],
+"shows_map":true,"map_scene_s":51,
+"area":"Permit Keys",
+"landmarks":["Permit Keys","Southwind","Black Eagle (Ammu-Nation distributor)","American Classic"],
+"location_desc":"The Assassin Nipper .38 Pistol is in a compartment of a wrecked wooden boat on a small beach island in Permit Keys, marked by the map waypoint just southeast of the Permit Keys label and north of the long causeway bridge.",
+"map_position":"Lower Keys chain in the south of Leonida, at a small island in Permit Keys next to Southwind, just north of the overseas causeway.",
+"how_to_get":"Assassin Nipper .38: go to the waypoint and search the compartment of the beached shipwreck. Kalinga .50 Pistol: at the Black Eagle gun store sneak through the Staff Only door, read the clipboard, open the keypad door with code 789987 and the safe with code 031462. Chromium W-10 SMG: found in a room near a couch where an NPC (Zombix) sits.",
+"location_ko":"Assassin Nipper .38 Pistol은 Permit Keys의 작은 해변 섬에 좌초된 목조 난파선의 수납칸 안에 있으며, 지도상 Permit Keys 라벨 바로 남동쪽, 긴 해상 다리 북쪽의 목적지 표시 지점입니다.",
+"how_to_get_ko":"Assassin Nipper .38: 목적지로 가서 해변의 난파선 수납칸을 뒤지면 됩니다. Kalinga .50 Pistol: Black Eagle 총포상에서 Staff Only 문으로 몰래 들어가 클립보드를 확인한 뒤, 키패드 문은 789987, 금고는 031462 코드로 엽니다. Chromium W-10 SMG: NPC(Zombix)가 앉아 있는 소파 근처 방에서 찾을 수 있습니다.",
+"evidence":"00:00-00:01 Black Eagle Ammu-Nation distributor store info; 00:02-00:03 Staff Only door; 00:07 clipboard 'code'; 00:13-00:14 American Classic sign in shop; 00:24 keypad code 789987 on door; 00:32 safe code 031462; 00:33-00:35 pickup 'Black Eagle Import Kalinga .50 Pistol'; 00:43-00:44 couch with Zombix NPC; 00:47-00:48 pickup 'Chromium W-10 SMG'; 00:51 pause map with Permit Keys label, cut 'Southwind' district label at left, waypoint 'Destination 36 ft'; 00:55 beached shipwreck; 00:57 'compartment'; 00:58-00:59 pickup 'Assassin Nipper .38 Pistol' (gold). Map location solved from 2 place names (Southwind label partly off-frame, extrapolated). No captions.",
+"confidence":0.65}}

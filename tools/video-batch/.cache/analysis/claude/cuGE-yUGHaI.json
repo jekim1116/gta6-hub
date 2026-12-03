@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Tank","Russo's 1922 Pistol","Cold War 556 Assault Rifle"],
+  "shows_map":true,
+  "map_scene_s":61,
+  "area":"Little Cuba, Vice City (start); tank bunker in Mariana County",
+  "landmarks":["Little Cuba","Downtown","Sharktooth Island","Mariana County","Tola Bay","apartment with Cuban flag","bunker"],
+  "location_desc":"A multi-step Easter egg: meet Jose in Vice City, visit an apartment with a Cuban flag in Little Cuba, swim to a bunker on Sharktooth Island, then go to a second bunker with a trap door on the other side of the map in Mariana County where the tank is kept.",
+  "map_position":"Little Cuba apartment marked by the map cursor next to Downtown Vice City near the waterfront; the final tank bunker is on the other side of the map in Mariana County (near Tola Bay label).",
+  "how_to_get":"Talk to Jose in Vice City to get the apartment address; in the Little Cuba apartment (Cuban flag on top) play the recording on the back wall for the first clue. Swim to Sharktooth Island, enter code 010317 at the bunker, turn the power on (right), sit at the president's desk, take the cigar from the drawer, answer the phone, follow the beeping and play the recording; enter 2975 in the safe to get Russo's 1922 Pistol and a photo of the next bunker. In Mariana County find the trap door with a keypad on the tree, enter 085355, open the hatch, turn the power on at the back left, play the last recording, crouch under the doorway and press the big red button to open the bunker; take the tank and the Cold War 556 Assault Rifle in the right corner.",
+  "location_ko":"여러 단계로 된 이스터에그: Vice City에서 Jose를 만나고, Little Cuba의 쿠바 국기가 걸린 아파트를 방문한 뒤, 헤엄쳐서 Sharktooth Island의 벙커로 가고, 마지막으로 지도 반대편 Mariana County의 트랩도어가 있는 두 번째 벙커에서 탱크를 얻습니다.",
+  "how_to_get_ko":"Vice City에서 Jose와 대화해 아파트 주소를 받고, Little Cuba 아파트(위에 쿠바 국기)에서 뒷벽의 녹음을 재생해 첫 단서를 얻습니다. Sharktooth Island로 헤엄쳐 가서 벙커에 코드 010317을 입력하고, 오른쪽에서 전원을 켠 뒤 대통령 책상에 앉아 서랍에서 시가를 꺼내고 전화를 받습니다. 삐 소리를 따라가 녹음을 재생하고 금고에 2975를 입력하면 Russo's 1922 Pistol과 다음 벙커 사진을 얻습니다. Mariana County에서 나무의 키패드가 있는 트랩도어를 찾아 085355를 입력하고 해치를 연 뒤, 안쪽 왼쪽 끝에서 전원을 켜고 마지막 녹음을 재생합니다. 문 아래로 웅크려 들어가 큰 빨간 버튼을 누르면 벙커가 열리고 탱크를 가질 수 있으며, 오른쪽 구석의 Cold War 556 Assault Rifle도 챙기세요.",
+  "evidence":"Captions 00:00-00:09 tank/Cold War AR/president's pistol; 00:11-00:13 map 'MEET JOSE'; 00:16-00:19 map 'LITTLE CUBA' with cursor next to Downtown (solved t=16, poor, anchors Tequesta/Tequesta Retreat); 00:21 'CUBAN FLAG'; 00:29-00:30 map 'SHARKTOOTH ISLAND'; 00:32-00:36 'CODE: 010317'; 00:50 'CODE: 2975'; 00:55 item 'RUSSO'S 1922 PISTOL'; 00:59-01:02 map 'OTHER SIDE OF THE MAP / MARIANA COUNTY', 'Tola Bay'; 01:06 'CODE: 085355'; 01:21 'BIG RED BUTTON'; 01:27 item 'COLD WAR 556 ASSAULT RIFLE'.",
+  "confidence":0.6}}

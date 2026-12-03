@@ -1,0 +1,285 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   440,
+   490,
+   465,
+   512
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "1:40 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     67
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     69,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     22,
+     299,
+     37
+    ]
+   },
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     364,
+     237,
+     421,
+     457
+    ]
+   },
+   {
+    "text": "1.28 mi",
+    "box_2d": [
+     498,
+     476,
+     529,
+     528
+    ]
+   },
+   {
+    "text": "RANDY'S WISH LIST",
+    "box_2d": [
+     421,
+     545,
+     441,
+     638
+    ]
+   },
+   {
+    "text": "PEGASSI VITELLO",
+    "box_2d": [
+     475,
+     573,
+     506,
+     683
+    ]
+   },
+   {
+    "text": "Steal the Pegassi Vitello from the villa in",
+    "box_2d": [
+     521,
+     547,
+     544,
+     806
+    ]
+   },
+   {
+    "text": "Waning Sands.",
+    "box_2d": [
+     556,
+     547,
+     582,
+     640
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     724,
+     15,
+     793,
+     276
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     900,
+     690,
+     927,
+     784
+    ]
+   },
+   {
+    "text": "Flamingo Pkwy",
+    "box_2d": [
+     946,
+     52,
+     969,
+     140
+    ]
+   },
+   {
+    "text": "$224,702",
+    "box_2d": [
+     119,
+     892,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "512,668",
+    "box_2d": [
+     157,
+     903,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     805,
+     918,
+     828,
+     963
+    ]
+   },
+   {
+    "text": "R3",
+    "box_2d": [
+     805,
+     961,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     878,
+     963
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     963
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     933,
+     977,
+     961
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "barrier island beach north tip",
+    "screen": [
+     632,
+     580
+    ],
+    "map": [
+     562,
+     421
+    ]
+   },
+   {
+    "name": "Waning Sands peninsula beach south tip",
+    "screen": [
+     553,
+     531
+    ],
+    "map": [
+     545,
+     408
+    ]
+   },
+   {
+    "name": "barrier beach kink where coast turns south",
+    "screen": [
+     762,
+     642
+    ],
+    "map": [
+     582,
+     449
+    ]
+   },
+   {
+    "name": "Leaf Links island centre",
+    "screen": [
+     696,
+     490
+    ],
+    "map": [
+     533,
+     436
+    ]
+   }
+  ]
+ }
+}

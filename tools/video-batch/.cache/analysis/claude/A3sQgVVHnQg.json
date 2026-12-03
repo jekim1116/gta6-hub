@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"weapon",
+ "items":["Cockroach Xtreme 556 Assault Rifle","GLR40 Launcher","Body Armor","Assault Rifle Ammo"],
+ "shows_map":true,
+ "map_scene_s":11,
+ "area":"Tequesta, Vice City",
+ "landmarks":["Sunrise Motel","SW 3rd St","Tequesta Retreat"],
+ "location_desc":"At the Sunrise Motel on SW 3rd St in Tequesta, Vice City: lift the roller shutter beside the 'Danger High Voltage' sign, go through the storeroom to a back room, and the Cockroach Xtreme 556 Assault Rifle is in the weapon stash there.",
+ "map_position":"Southern Vice City on the east coast, in Tequesta just west of Tequesta Retreat and the bay, south of downtown Vice City.",
+ "how_to_get":"Open the roller shutter door at the motel's side (next to the High Voltage sign), walk through the storage room into the back room and pick up the rifle; GLR40 Launcher, Body Armor and Assault Rifle Ammo are picked up in the same room.",
+ "location_ko":"Vice City Tequesta 지역 SW 3rd St의 Sunrise Motel: 'Danger High Voltage' 표지판 옆 셔터를 올리고 창고를 지나 안쪽 방으로 가면 무기 보관 더미에 Cockroach Xtreme 556 Assault Rifle이 있습니다.",
+ "how_to_get_ko":"모텔 옆쪽(High Voltage 표지판 옆) 롤러 셔터를 열고 창고를 지나 안쪽 방에서 소총을 줍습니다. 같은 방에서 GLR40 Launcher, Body Armor, Assault Rifle Ammo도 획득합니다.",
+ "evidence":"00:03-00:12 pause map zooms on a cursor in Tequesta, bottom-left street readout 'SW 3rd St', labels Tequesta / Tequesta Retreat / Waxman Island / Salton (solve at 00:11, good). 00:18-00:22 motel courtyard, 'Got inside' narration at 00:22. 00:28-00:32 'DANGER HIGH VOLTAGE' sign by shutter, player lifts it. 00:34-00:36 location HUD 'Sunrise Motel' in storeroom. 00:42-00:44 pickup prompts 'GLR40 LAUNCHER', 'COCKROACH XTREME 556 ASSAULT RIFLE', 'BODY ARMOR'; 00:46-00:52 weapon wheel shows Cockroach Xtreme 556 (Carbine Rifle class) + Assault Rifle Ammo.",
+ "confidence":0.85}}

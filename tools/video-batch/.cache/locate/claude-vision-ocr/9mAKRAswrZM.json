@@ -1,0 +1,42 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   495,
+   470,
+   515,
+   492
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Little Hardin Island",
+    "box_2d": [
+     399,
+     231,
+     412,
+     437
+    ]
+   },
+   {
+    "text": "Waning Sands",
+    "box_2d": [
+     745,
+     0,
+     760,
+     129
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

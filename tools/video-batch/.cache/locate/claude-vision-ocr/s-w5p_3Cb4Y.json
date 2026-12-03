@@ -1,0 +1,42 @@
+{
+ "clip": [
+  18,
+  18
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 18,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   648,
+   480,
+   670,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     444,
+     831,
+     459,
+     989
+    ]
+   },
+   {
+    "text": "Gellhorn",
+    "box_2d": [
+     921,
+     269,
+     935,
+     395
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

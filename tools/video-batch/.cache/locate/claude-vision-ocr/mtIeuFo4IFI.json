@@ -1,0 +1,67 @@
+{
+ "clip": [
+  32,
+  32
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 32,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   385,
+   490,
+   405,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "VICE CITY",
+    "box_2d": [
+     455,
+     674,
+     470,
+     807
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "rail crosses N-S highway (NW corner of range block)",
+    "screen": [
+     340,
+     402
+    ],
+    "map": [
+     424,
+     459
+    ]
+   },
+   {
+    "name": "highway interchange loop west of range",
+    "screen": [
+     436,
+     372
+    ],
+    "map": [
+     419.5,
+     484.5
+    ]
+   },
+   {
+    "name": "sand beach at north end of island east of Vice City",
+    "screen": [
+     469,
+     940
+    ],
+    "map": [
+     520,
+     495.5
+    ]
+   }
+  ]
+ }
+}

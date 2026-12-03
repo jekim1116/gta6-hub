@@ -1,0 +1,42 @@
+{
+ "clip": [
+  51,
+  51
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 51,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   492,
+   483,
+   520,
+   505
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Permit Keys",
+    "box_2d": [
+     314,
+     256,
+     335,
+     422
+    ]
+   },
+   {
+    "text": "SOUTHWIND",
+    "box_2d": [
+     371,
+     -95,
+     390,
+     77
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

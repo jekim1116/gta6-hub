@@ -1,0 +1,265 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   465,
+   480,
+   492,
+   500
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "TO UNLOCK THIS MISSION YOU NEED TO GET A CALL FROM RANDY. TO TRIGGER IT, DO THESE STEPS/MISSIONS:",
+    "box_2d": [
+     11,
+     13,
+     57,
+     983
+    ]
+   },
+   {
+    "text": "- MEET BRIAN & LORI AT THE ROOFTOP BAR AND COMPLETE THE MISSION.",
+    "box_2d": [
+     61,
+     11,
+     107,
+     640
+    ]
+   },
+   {
+    "text": "- AFTER SOME TIME GET AN UNKNOWN CALL ASKING TO STEAL A SCHAFTER V12",
+    "box_2d": [
+     104,
+     17,
+     148,
+     679
+    ]
+   },
+   {
+    "text": "- STEAL THE SCHAFTER V12 (LUCIA ONLY) > MEET RANDY e",
+    "box_2d": [
+     161,
+     11,
+     203,
+     519
+    ]
+   },
+   {
+    "text": "$26,720",
+    "box_2d": [
+     119,
+     901,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "$2,832",
+    "box_2d": [
+     157,
+     909,
+     188,
+     966
+    ]
+   },
+   {
+    "text": "- PLAY SOME TIME WITH LUCIA IN FREE ROAM. YOU NEED TO PLAY HER TO GET THE CALL FROM RANDY!",
+    "box_2d": [
+     211,
+     11,
+     253,
+     869
+    ]
+   },
+   {
+    "text": "(IF NOTHING HAPPENS EVEN AFTER MULTIPLE DAYS AND MISSIONS IT MIGHT WORTH TO DO ALL MOSES MISSIONS)",
+    "box_2d": [
+     252,
+     17,
+     296,
+     954
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     37
+    ]
+   },
+   {
+    "text": "xman Island",
+    "box_2d": [
+     479,
+     50,
+     502,
+     136
+    ]
+   },
+   {
+    "text": "96 ft",
+    "box_2d": [
+     506,
+     483,
+     533,
+     515
+    ]
+   },
+   {
+    "text": "STEAL THE ZORRUSSO FOR RANDY",
+    "box_2d": [
+     398,
+     575,
+     433,
+     789
+    ]
+   },
+   {
+    "text": "Randy wants a Granforma Zorrusso for",
+    "box_2d": [
+     444,
+     547,
+     471,
+     795
+    ]
+   },
+   {
+    "text": "his export list. There's often one parked",
+    "box_2d": [
+     482,
+     545,
+     510,
+     804
+    ]
+   },
+   {
+    "text": "at Hathaway Apartments in Ocean",
+    "box_2d": [
+     517,
+     545,
+     544,
+     767
+    ]
+   },
+   {
+    "text": "Beach. Randy will give you access to a",
+    "box_2d": [
+     552,
+     545,
+     582,
+     791
+    ]
+   },
+   {
+    "text": "key cloner once you're there.",
+    "box_2d": [
+     590,
+     545,
+     617,
+     735
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     839,
+     80,
+     862,
+     179
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     754,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     850,
+     892,
+     878,
+     981
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION X",
+    "box_2d": [
+     896,
+     845,
+     931,
+     981
+    ]
+   },
+   {
+    "text": "TROPHY TOM",
+    "box_2d": [
+     937,
+     832,
+     990,
+     989
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "small island south of causeway (centre)",
+    "screen": [
+     560,
+     230
+    ],
+    "map": [
+     548,
+     514.5
+    ]
+   },
+   {
+    "name": "causeway meets island west coast",
+    "screen": [
+     480,
+     298
+    ],
+    "map": [
+     557.3,
+     510.7
+    ]
+   },
+   {
+    "name": "beach west edge at marker latitude",
+    "screen": [
+     540,
+     520
+    ],
+    "map": [
+     575.5,
+     514
+    ]
+   }
+  ]
+ }
+}

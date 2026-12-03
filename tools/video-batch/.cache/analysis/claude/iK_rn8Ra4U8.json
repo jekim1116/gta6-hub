@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+"is_gta6":true,"category":"secret",
+"items":["Scarface movie easter egg","Little Friend W-10 SMG","Scarface car","Scarface shirt"],
+"shows_map":true,"map_scene_s":5,
+"area":"Ocean Beach",
+"landmarks":["Ocean Beach","beachfront park strip","gym icon next to the marker"],
+"location_desc":"A building on the inland edge of the beachfront park strip in Ocean Beach, just west of the beach, with an exterior stairway leading to the second-floor door where the easter egg starts.",
+"map_position":"East (ocean) coast of the island east of Starfish Island, at the west edge of the long green park strip behind the beach in Ocean Beach, about midway down the park.",
+"how_to_get":"Come to the location between 12 and 1 p.m., take the stairway and try the second door; it won't open, so follow the path downstairs to the front of the building, where a cutscene shows criminals escaping in a car. Go back up the same stairway: the door is now open and inside are dead bodies, their weapons (Little Friend W-10 SMG), money and loot. The car is then parked near a boat at a second marked location (around Catalan Bay on the map), with the shirt in its trunk.",
+"location_ko":"Ocean Beach의 해변 공원 띠 안쪽(서쪽) 가장자리에 있는 건물로, 해변 바로 서쪽에 있으며 이스터에그가 시작되는 2층 문으로 이어지는 바깥 계단이 있습니다.",
+"how_to_get_ko":"낮 12시~1시 사이에 이 위치로 가서 계단을 올라 두 번째 문을 열어 보세요. 열리지 않으면 아래층으로 난 길을 따라 건물 앞으로 가면 범죄자들이 차를 타고 도망치는 컷신이 나옵니다. 같은 계단으로 다시 올라가면 문이 열려 있고, 안에 시체와 그들의 무기(Little Friend W-10 SMG), 돈, 기타 전리품이 있습니다. 이후 두 번째로 표시된 위치(지도상 Catalan Bay 부근)의 보트 근처에 차가 주차되어 있고, 셔츠는 차 트렁크에 있습니다.",
+"evidence":"46s short by FATEH2R GAMING. Captions 00:00-00:05 'Scarface movie car, shirt, and little friend W10 SMG'; on-screen 'LITTLE FRIEND W-10 SMG' (00:03, 00:33). 00:05-00:06 pause map with Destination waypoint (2.10 mi) beside 'Ocean Beach' label, gym icon, park strip and beach; captions 00:07-00:37 give the 12-1 p.m. window, stairway/second door, cutscene and loot. 00:38-00:41 second map ('Marker', 0.91 mi, OCR 'Catalan Bav', 'sland') for the car and shirt (car near the boat, shirt in trunk, 00:40-00:45); that second location was not solved.",
+"confidence":0.75}}

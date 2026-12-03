@@ -1,0 +1,51 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   151,
+   484,
+   169,
+   514
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     106,
+     428,
+     119,
+     566
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     148,
+     172,
+     160,
+     276
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     258,
+     410,
+     267,
+     483
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

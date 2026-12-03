@@ -1,0 +1,248 @@
+{
+ "clip": [
+  39,
+  39
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 39,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   445,
+   480,
+   470,
+   500
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "15:08",
+    "box_2d": [
+     38,
+     15,
+     57,
+     52
+    ]
+   },
+   {
+    "text": "JASON ET LUCIA",
+    "box_2d": [
+     34,
+     343,
+     65,
+     437
+    ]
+   },
+   {
+    "text": "CARTE",
+    "box_2d": [
+     34,
+     457,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "INFOS",
+    "box_2d": [
+     34,
+     515,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESSION",
+    "box_2d": [
+     34,
+     571,
+     65,
+     655
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     679,
+     57,
+     694
+    ]
+   },
+   {
+    "text": "02 • THE GIFT",
+    "box_2d": [
+     126,
+     60,
+     154,
+     194
+    ]
+   },
+   {
+    "text": "Boft Gellhorn",
+    "box_2d": [
+     133,
+     390,
+     196,
+     558
+    ]
+   },
+   {
+    "text": "587 859",
+    "box_2d": [
+     161,
+     903,
+     192,
+     963
+    ]
+   },
+   {
+    "text": "S1.217",
+    "box_2d": [
+     195,
+     909,
+     226,
+     961
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     467,
+     192,
+     498,
+     287
+    ]
+   },
+   {
+    "text": "2,53 km",
+    "box_2d": [
+     487,
+     478,
+     525,
+     524
+    ]
+   },
+   {
+    "text": "RÉCUPÉRER LE CADEAU DE MOSES",
+    "box_2d": [
+     429,
+     575,
+     468,
+     789
+    ]
+   },
+   {
+    "text": "Pour vous remercier des véhicules que",
+    "box_2d": [
+     482,
+     545,
+     506,
+     795
+    ]
+   },
+   {
+    "text": "vous lui fournissez, Moses vous a laissé",
+    "box_2d": [
+     517,
+     545,
+     540,
+     793
+    ]
+   },
+   {
+    "text": "un cadeau à son garage.",
+    "box_2d": [
+     552,
+     545,
+     579,
+     703
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     705,
+     60,
+     728,
+     175
+    ]
+   },
+   {
+    "text": "ide Islands",
+    "box_2d": [
+     877,
+     0,
+     901,
+     67
+    ]
+   },
+   {
+    "text": "Gellhorn",
+    "box_2d": [
+     937,
+     603,
+     963,
+     655
+    ]
+   },
+   {
+    "text": "RECENTRER T",
+    "box_2d": [
+     754,
+     896,
+     787,
+     981
+    ]
+   },
+   {
+    "text": "VUE 2DR",
+    "box_2d": [
+     801,
+     920,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "AJOUTER UN REPÈRE",
+    "box_2d": [
+     851,
+     853,
+     878,
+     963
+    ]
+   },
+   {
+    "text": "DÉFINIR UNE DESTINATION",
+    "box_2d": [
+     896,
+     825,
+     923,
+     961
+    ]
+   },
+   {
+    "text": "QUITTER",
+    "box_2d": [
+     950,
+     916,
+     973,
+     961
+    ]
+   }
+  ]
+ }
+}

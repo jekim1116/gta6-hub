@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Pegassi Lustrous Toros (gold)"],
+  "shows_map":true,"map_scene_s":1,
+  "area":"Casanova Island",
+  "landmarks":["Casanova Island","Vespucci Island","Rialto Islands","Salton Memorial Island"],
+  "location_desc":"A gold Pegassi Lustrous Toros is inside a garage you break into on Casanova Island, with two collectible cars around the back of the property.",
+  "map_position":"Casanova Island, the small oval island east of Vespucci Island and the Rialto Islands, north of Salton Memorial Island in the Vice City bay islands; marker at the south-centre of the island.",
+  "how_to_get":"Break into the garage at the marked house; two collectible cars are also at the back.",
+  "location_ko":"Casanova Island에서 침입할 수 있는 차고 안에 금색 Pegassi Lustrous Toros가 있으며, 집 뒤편에는 수집용 차량 두 대가 있습니다.",
+  "how_to_get_ko":"표시된 집의 차고에 침입하면 됩니다. 뒤편에 수집용 차량 두 대도 있습니다.",
+  "evidence":"00:01 pause map shows cursor/car icon on south-centre of Casanova Island (labels Vespucci Island, Rialto Islands, Salton Memorial Island); 00:03 on-screen caption 'In Casanova Island' (auto-captions mis-hear it as 'Cayo Perico'); 00:05-00:09 says break into the garage to find the gold 'Urus'; title names Pegassi Lustrous Toros; 00:10-00:14 two collectible cars at the back. Solver found no poster anchors (poor).",
+  "confidence":0.7}}

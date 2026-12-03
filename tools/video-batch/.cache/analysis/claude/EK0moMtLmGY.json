@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,"category":"vehicle",
+ "items":["Ocelot Bloodless Jugular"],
+ "shows_map":true,"map_scene_s":14,
+ "area":"Belleville",
+ "landmarks":["Belleville","Emerald Springs","Ambrosia","South Leonard County","dark blue house with enterable garage"],
+ "location_desc":"Inside the enterable garage of a dark blue house in the Belleville neighbourhood, just north of Vice City, at the waypoint the video sets on the map.",
+ "map_position":"Pause map shows the Destination waypoint at the Belleville label, with Emerald Springs to the west/left, Ambrosia to the north and South Leonard County labelled just south; narration places it just north of Vice City.",
+ "how_to_get":"Go to the marked house in Belleville; the dark blue (enterable) garage can be broken into by finding the sweet spot to open it. The Ocelot Bloodless Jugular is inside (access: Key Cloner, security: Alarmed, tracker: Standard). It respawns; register it to keep it or sell it to Randy for his wish list.",
+ "location_ko":"Vice City 바로 북쪽 Belleville 동네에 있는 짙은 파란색 집의 진입 가능한 차고 안이며, 영상에서 지도에 목적지 마커를 찍은 위치입니다.",
+ "how_to_get_ko":"Belleville의 표시된 집으로 가서 짙은 파란색(진입 가능) 차고 문의 스위트 스폿을 찾아 따고 들어가면 Ocelot Bloodless Jugular가 있습니다(접근: Key Cloner, 보안: Alarmed, 추적기: Standard). 리스폰되며, 등록해서 소유하거나 Randy의 위시리스트용으로 팔 수 있습니다.",
+ "evidence":"00:05 says 'Ocelot Jugular car for Randy's wish list'; 00:10-00:12 narration 'area called Belleville, just north of Vice City'; 00:14 pause map shows Destination pin at 'Bel..' label with Emerald Springs, Ambrosia and '...onard County' (00:15 'South Leonard County'); 00:18-00:34 dark blue garage enterable, break in at sweet point; 00:37-00:39 card 'OCELOT BLOODLESS JUGULAR, ACCESS KEY CLONER, SECURITY ALARMED, TRACKER STANDARD'; 00:40 says it respawns; 00:52 register or sell to Randy.",
+ "confidence":0.8}}

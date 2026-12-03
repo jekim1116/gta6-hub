@@ -1,0 +1,204 @@
+{
+ "clip": [
+  21,
+  21
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 21,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   390,
+   574,
+   410,
+   594
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "10:24 am",
+    "box_2d": [
+     34,
+     15,
+     58,
+     73
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     571,
+     62,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$343,399",
+    "box_2d": [
+     118,
+     892,
+     154,
+     961
+    ]
+   },
+   {
+    "text": "$236",
+    "box_2d": [
+     153,
+     925,
+     180,
+     961
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     336,
+     384,
+     380,
+     526
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     375,
+     776,
+     398,
+     871
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     916,
+     828,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     850,
+     890,
+     878,
+     963
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     963
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     969,
+     961
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island centre",
+    "screen": [
+     620,
+     363
+    ],
+    "map": [
+     537.2,
+     499.2
+    ]
+   },
+   {
+    "name": "beach-side park strip north end",
+    "screen": [
+     438,
+     597
+    ],
+    "map": [
+     577.8,
+     485
+    ]
+   },
+   {
+    "name": "Vice Beach west bulge tip",
+    "screen": [
+     484,
+     432
+    ],
+    "map": [
+     548.3,
+     485.5
+    ]
+   },
+   {
+    "name": "beach-side park strip south end",
+    "screen": [
+     722,
+     597
+    ],
+    "map": [
+     577,
+     509
+    ]
+   }
+  ]
+ }
+}

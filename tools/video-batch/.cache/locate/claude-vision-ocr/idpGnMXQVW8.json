@@ -1,0 +1,159 @@
+{
+ "clip": [
+  37,
+  37
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-03",
+ "result": {
+  "map_visible": true,
+  "t": 37,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   441,
+   501,
+   461,
+   521
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "How to steal a Fighter Jet",
+    "box_2d": [
+     168,
+     156,
+     212,
+     852
+    ]
+   },
+   {
+    "text": "early in GTA 6",
+    "box_2d": [
+     212,
+     314,
+     251,
+     690
+    ]
+   },
+   {
+    "text": "JASUN & LUGIA",
+    "box_2d": [
+     254,
+     326,
+     265,
+     448
+    ]
+   },
+   {
+    "text": "bKIEr",
+    "box_2d": [
+     254,
+     536,
+     265,
+     582
+    ]
+   },
+   {
+    "text": "YKUGKESS",
+    "box_2d": [
+     254,
+     605,
+     265,
+     693
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     252,
+     720,
+     265,
+     755
+    ]
+   },
+   {
+    "text": "Southwind",
+    "box_2d": [
+     384,
+     670,
+     394,
+     789
+    ]
+   },
+   {
+    "text": "Mile Zero Air",
+    "box_2d": [
+     433,
+     203,
+     451,
+     402
+    ]
+   },
+   {
+    "text": "Goose Key",
+    "box_2d": [
+     470,
+     318,
+     483,
+     418
+    ]
+   },
+   {
+    "text": "right at this location",
+    "box_2d": [
+     677,
+     291,
+     711,
+     709
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway hook westmost bend",
+    "screen": [
+     504,
+     675
+    ],
+    "map": [
+     311.4,
+     726.6
+    ]
+   },
+   {
+    "name": "base-to-Southwind road west end at base perimeter",
+    "screen": [
+     444,
+     620
+    ],
+    "map": [
+     307.8,
+     719.8
+    ]
+   },
+   {
+    "name": "Southwind road east end at piers",
+    "screen": [
+     438,
+     795
+    ],
+    "map": [
+     317.6,
+     716.6
+    ]
+   },
+   {
+    "name": "base SE road loop by buildings",
+    "screen": [
+     544,
+     600
+    ],
+    "map": [
+     306.9,
+     729.7
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,"category":"vehicle",
+  "items":["Pegassi Vitello"],
+  "shows_map":true,"map_scene_s":6,
+  "area":"Vice City",
+  "landmarks":["Nine1nine","Panos Plaza"],
+  "location_desc":"The Pegassi Vitello spawns parked outside the Nine1nine building in Vice City, just south of the Vice City map label.",
+  "map_position":"Central Vice City on the southeast coast of Leonida, slightly inland from the bay, north of Vice Beach and VCIA area labels.",
+  "how_to_get":"Spawns outside Nine1nine; if it is not there, save the game and reload the save. Steal it with Clone Key or Smash Window. Listed for Randy's Wish List (video title).",
+  "location_ko":"Pegassi Vitello는 Vice City의 Nine1nine 건물 앞에 주차된 상태로 스폰되며, 지도에서 Vice City 표시 바로 남쪽에 있습니다.",
+  "how_to_get_ko":"Nine1nine 앞에 스폰됩니다. 없으면 게임을 저장한 뒤 그 저장을 다시 불러오세요. Clone Key 또는 Smash Window로 훔칠 수 있습니다. 영상 제목상 Randy's Wish List 대상 차량입니다.",
+  "evidence":"0:00-0:14 pause map zoomed to Vice City with cursor just south of the 'Vice City' label (Panos Plaza label at 0:09); 0:16-0:23 on-screen text 'SPAWNS OUTSIDE NINE1NINE / IF IT'S NOT THERE, SAVE GAME, RELOAD THE SAVE' with Nine1nine Vice City sign visible; 0:25-0:27 vehicle card 'PEGASSI VITELLO' with Access: Cloner, Security: Alarmed/Tracker; 0:33 prompts 'CLONE KEY' / 'SMASH WINDOW'; 0:40-0:44 'PEGASSI VITELLO' name shown when driving.",
+  "confidence":0.85}}

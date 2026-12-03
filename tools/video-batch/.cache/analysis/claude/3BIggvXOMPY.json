@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+  "is_gta6":true,
+  "category":"vehicle",
+  "items":["Lapwing Pussycat Mammatus"],
+  "shows_map":true,
+  "map_scene_s":56,
+  "area":"Mariana County",
+  "landmarks":["Grassrivers","South Vice-Dale County","Gambit Bay","Leonida Bay","Boundary Rd"],
+  "location_desc":"The Lapwing Pussycat Mammatus plane sits inside an old hangar opening onto a cracked concrete apron, at the east edge of Mariana County's swampy islands just north-west of Gambit Bay, south of Grassrivers and South Vice-Dale County.",
+  "map_position":"South-central Leonida: eastern edge of Mariana County, north-west shore of Gambit Bay, below Grassrivers / South Vice-Dale County and west of the long southern island chain (map cursor at about x500 y497 of the t56 frame).",
+  "how_to_get":"",
+  "location_ko":"Lapwing Pussycat Mammatus 비행기는 균열된 콘크리트 계류장으로 열린 낡은 격납고 안에 있으며, Mariana County 늪지대 섬들의 동쪽 끝, Gambit Bay 바로 북서쪽, Grassrivers와 South Vice-Dale County 남쪽에 위치합니다.",
+  "how_to_get_ko":"",
+  "evidence":"00:05-00:17 vehicle card 'LAPWING / PUSSYCAT MAMMATUS', type PLANE, era 1960s restored, access unlocked, tracker none; 00:34 plane in a hangar facing a concrete apron; 00:47-00:56 pause map with player/cursor at Mariana County east edge by Gambit Bay, labels Grassrivers, South Vice-Dale County, Mariana County, Leonida Bay; 00:52 'Boundary Rd' seen on map.",
+  "confidence":0.7}}

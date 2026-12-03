@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-03","result":{
+ "is_gta6":true,
+ "category":"secret",
+ "items":["Easter eggs basket on cell tower","Michael's boat (GTA 5)","Dexter's apartment","Wind Chimes ringtone","Pineapple at bus stop","Cops agitated when filmed"],
+ "shows_map":true,
+ "map_scene_s":2,
+ "area":"South Vice-Dale",
+ "landmarks":["cell tower","Bluegrass","South Vice-Dale","Hamlet","Jason's house","bus stop"],
+ "location_desc":"A climbable cell tower in a large park area labelled South Vice-Dale, south of the Bluegrass label and north-east of Hamlet; a basket of Easter eggs sits at the top.",
+ "map_position":"In-game pause map shows the player in a big green park labelled South Vice-Dale, with Bluegrass to the north and Hamlet's urban area to the south-west across a water channel.",
+ "how_to_get":"Go to the marked location, climb the cell tower to the top and pick up an egg from the basket; it can be thrown.",
+ "location_ko":"South Vice-Dale로 표시된 넓은 공원 지역의 올라갈 수 있는 기지국 철탑으로, Bluegrass 표시 남쪽·Hamlet 북동쪽에 있으며 꼭대기에 부활절 달걀 바구니가 있습니다.",
+ "how_to_get_ko":"표시된 위치로 가서 기지국 철탑 꼭대기까지 올라가 바구니의 달걀을 집으면 되고, 던질 수도 있습니다.",
+ "evidence":"00:02-00:03 pause map (#1) shows the player cursor in a park with 'Bluegrass' above and, zoomed out, 'South Vice-Dale' and 'Hamlet'; narration 00:02-00:11 describes the cell tower and egg basket. Other items: 00:11-00:22 Michael's boat outside Jason's house (GPS shows Los Angeles); 00:22-00:31 Dexter's apartment by the bay with rope, shirt, knife on the roof (on-screen KNIFE prompt 00:30); 00:33-00:40 phone settings Ringtone list shows 'Wind Chimes' (said to be Michael's GTA 5 ringtone); 00:40 map (#5) near South Vice-Dale/Hamlet for the bus stop pineapple; 00:46-00:53 filming cops gives a one-star wanted level.",
+ "confidence":0.55}}
