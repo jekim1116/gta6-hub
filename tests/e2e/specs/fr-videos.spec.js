@@ -39,6 +39,26 @@ const embed=(i,start)=>`https://www.youtube-nocookie.com/embed/${ID(i)}?start=${
 
 test.describe('영상 패널: 피드',()=>{
   test.use({viewport:{width:1440,height:900}});
+  test('데스크톱: 영상 패널은 탐험 사이드바 자리에 열리고, 같은 손잡이와 탭으로 접고 편다',async({page})=>{
+    await setup(page);
+    await ready(page);
+    const mapW=async()=>(await page.locator('#map').boundingBox()).width;
+    const w0=await mapW();
+    await openPanel(page);
+    await expect(page.locator('#sidebar')).toBeHidden();                      // 지도 위에 겹치지 않고 사이드바를 대신한다
+    await expect(page.locator('#videoPanelClose')).toBeHidden();
+    const p=await page.locator('#videoPanel').boundingBox(),m=await page.locator('#map').boundingBox();
+    expect(p.x+p.width).toBeLessThanOrEqual(m.x+1);
+    await expect.poll(mapW).toBeLessThan(w0+5);
+    await page.locator('#videosBtn').click();                                 // 활성 탭을 다시 누르면 접힌다
+    await expect(page.locator('#videoPanel')).toBeHidden();
+    await expect.poll(mapW).toBeGreaterThan(w0+300);
+    await page.locator('#sidebarToggle').click();                             // 손잡이로 다시 편다
+    await expect(page.locator('#videoPanel')).toBeVisible();
+    await page.locator('[data-nav=explore]').click();
+    await expect(page.locator('#videoPanel')).toBeHidden();
+    await expect(page.locator('#sidebar')).toBeVisible();
+  });
   test('카드가 한 줄씩 쌓이고 4개 이상 보이며, 항목·지역·가격이 보이고 재생 전에는 iframe이 없다',async({page})=>{
     const yt=await setup(page);
     await ready(page);
@@ -123,8 +143,9 @@ test.describe('영상 패널: 피드',()=>{
     await page.locator('#videoPage').getByRole('button',{name:'지도에서 위치 보기'}).click();
     await expect(page.locator('#detail h2')).toHaveText(veh.name);
     await expect(page.locator('#videoPage iframe')).toHaveCount(1);
-    // 목록 행에 영상 수 표시
-    await page.locator('#videoPanelClose').click();
+    // 목록 행에 영상 수 표시(탐험 탭으로 돌아간다)
+    await page.locator('[data-nav=explore]').click();
+    await expect(page.locator('#videoPanel')).toBeHidden();
     await page.locator('#search').fill(veh.name);
     await expect(page.locator(`.results-list [data-place="${veh.id}"] .result-video`)).toHaveText('영상 1');
   });
