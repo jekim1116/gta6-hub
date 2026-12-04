@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watches (34/34)","Crowex Octane \"Plutus\"","Novak Laurent Argonaut","Crowex Octane \"Midas\"","Crowex Octane \"Elite\"","Crowex Submerge","Crowex Ambassador","Novak Laurent Haute Grandeur","B&G Ark Royal","B&G Ark Royal Ashore","B&G Ark Royal Quantum","Crowex Octane \"Orca\"","Takio Digital Sports Watch","Crowex Octane \"Bobby Ambrose\"","Crowex Submerge \"Ratface\"","Crowex Ambassador \"Sprunk\""],
+ "shows_map":false,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":[],
+ "location_desc":"The video only shows the completed Luxury Watches collection (34/34) and scrolls through every watch in the wardrobe's Accessories > Watches menu; no locations are shown or said.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"영상은 완료된 Luxury Watches 컬렉션(34/34)을 보여 주고 옷장의 Accessories > Watches 메뉴에서 모든 시계를 넘겨 볼 뿐, 위치는 보여 주거나 말하지 않습니다.",
+ "how_to_get_ko":"",
+ "evidence":"00:00-00:03 pause menu Progress / Collections > Discovered Styles: 'LUXURY WATCHES 34 / 34', 'Find unique hairstyles, tattoos, makeup, and luxury watches.'; 00:08-01:53 wardrobe Accessories > Watches list showing each watch name and variant (e.g. Crowex Octane 'Plutus' Platinum & Icy Blue 00:10, Novak Laurent Argonaut 00:11, B&G Ark Royal Ashore 00:51, Takio Digital Sports Watch 01:08, Crowex Submerge 'Ratface' 01:25, Crowex Ambassador 'Sprunk' 01:31, B&G Ark Royal Quantum 01:39). No captions, no narration, no map: the only 'MAP' OCR hit (00:04) is the pause-menu tab header over the collections background.",
+ "confidence":0.9}}

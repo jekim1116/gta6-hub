@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Gold Watch","Cuban Link Chain"],
+"shows_map":true,
+"map_scene_s":31,
+"area":"Ocean Beach, Vice City",
+"landmarks":["Nola - Ocean Beach","De'Luge Swimwear"],
+"location_desc":"Gold watches are sold at the Nola fashion store in Ocean Beach, Vice City, and Cuban link chains in the jewelry section of De'Luge Swimwear, also in Ocean Beach.",
+"map_position":"Zoomed-in pause map of Ocean Beach, Vice City; the Nola store icon is marked with the waypoint ring (40 ft) left of centre, with canals to the north.",
+"how_to_get":"Go to the Nola clothing store in Ocean Beach and browse its watches; for chains, go to De'Luge Swimwear in Ocean Beach and open the jewelry section. Both stores are available early in the game.",
+"location_ko":"골드 시계는 Vice City Ocean Beach의 패션 매장 Nola에서, Cuban link 체인은 같은 Ocean Beach에 있는 De'Luge Swimwear의 주얼리 코너에서 판매합니다.",
+"how_to_get_ko":"Ocean Beach의 Nola 의류 매장에 가서 시계를 살펴보고, 체인은 Ocean Beach의 De'Luge Swimwear에서 주얼리 코너를 열면 됩니다. 두 매장 모두 게임 초반부터 이용할 수 있습니다.",
+"evidence":"Narration 0:27-0:44: 'get ourselves a gold watch... head over to Nola, located in Ocean Beach... different watches to complete your outfit'; pause map 0:29-0:32 shows 'NOLA - OCEAN BEACH' panel ('Fashion retailer selling vibrant ... footwear, and accessories') with the store icon ringed by the waypoint at 40 ft. Chains: narration 0:10-0:24 ('Didier Sachs Swimwear' as spoken, the map panel at 0:11-0:14 and 0:50-0:53 reads 'DE'LUGE SWIMWEAR - High-end clothing store selling ... wear and swimwear'), jewelry section with Cuban links. No in-game watch model name is shown or said.",
+"confidence":0.75}}

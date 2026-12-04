@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Watch"],
+"shows_map":true,
+"map_scene_s":49,
+"area":"Leaf Links, Vice-Dale County",
+"landmarks":["Leaf Links","Penmarch Isle","Vice Beach","Vice-Dale County"],
+"location_desc":"Location 3: a waypoint on the east shore of the Leaf Links island facing Penmarch Isle; the watch sits on a red cabinet inside a garage reached by lifting the garage door.",
+"map_position":"Vice-Dale County, on the east edge of the Leaf Links golf island just north of Penmarch Isle, with Vice Beach nearby",
+"how_to_get":"Go to the map destination, lift the garage door and pick up the Watch from the cabinet. (Location 1 in the same video uses a keypad code 731997.)",
+"location_ko":"위치 3: Leaf Links 섬 동쪽 해안, Penmarch Isle 맞은편의 웨이포인트 지점으로, 차고 문을 들어 올려 들어간 차고 안 빨간 수납장 위에 시계(Watch)가 놓여 있습니다.",
+"how_to_get_ko":"지도 목적지로 가서 차고 문을 들어 올린 뒤 수납장 위의 Watch를 획득하세요. (같은 영상의 위치 1은 키패드 코드 731997을 사용합니다.)",
+"evidence":"Title/0:02 caption: 'three locations to find nice watches'. 0:04-0:08 LOCATION 1 map (zoomed, no readable place names), 0:19 keypad 'CODE 731997', 0:03/0:29 'CASH' prompts. 0:30-0:37 LOCATION 2 map (no usable names), 0:38 'WATCH' prompt on a living-room side table. 0:41-0:49 LOCATION 3 map: 'Leaf Links', 'Penmarch Isle', 'Vice Be(ach)', 'Vice-Dale County', Destination 236 ft; 0:51 lifting a garage door; 0:54 'WATCH' prompt on a red cabinet. Locations 1 and 2 not located (no map names).",
+"confidence":0.6}}

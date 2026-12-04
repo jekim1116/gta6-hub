@@ -1,0 +1,96 @@
+{
+ "clip": [
+  18,
+  18
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 18,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   590,
+   466,
+   614,
+   496
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "OLLMS",
+    "box_2d": [
+     296,
+     137,
+     333,
+     338
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     351,
+     180,
+     364,
+     211
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     351,
+     245,
+     366,
+     402
+    ]
+   },
+   {
+    "text": "HERE",
+    "box_2d": [
+     336,
+     425,
+     379,
+     579
+    ]
+   },
+   {
+    "text": "OLLMS",
+    "box_2d": [
+     123,
+     720,
+     190,
+     962
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     351,
+     613,
+     364,
+     716
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     351,
+     751,
+     366,
+     785
+    ]
+   },
+   {
+    "text": "Catalan Bay",
+    "box_2d": [
+     719,
+     689,
+     736,
+     816
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

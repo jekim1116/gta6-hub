@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Novak Laurent Argonaut","B&G Ark Royal Ashore Chrono","Crowex Ambassador"],
+ "shows_map":true,
+ "map_scene_s":8,
+ "area":"Catalan Key",
+ "landmarks":["Catalan Key","lighthouse","mansion","Vespucci Island"],
+ "location_desc":"The first watch (Novak Laurent Argonaut) is in the mansion by the lighthouse at the south-western tip of Catalan Key, on the couch on the balcony; the other two are in houses on the south side and north tip of Vespucci Island.",
+ "map_position":"South-western tip of the narrow southern strip of Catalan Key, south of Courtland Park.",
+ "how_to_get":"Watch 1: jump the fence, go around the back, climb onto the roof and drop to the balcony; it is on the couch. Watch 2 (Vespucci Island, south side): climb the wall, use the snap gun on the front door; upstairs on the table by the blue chair. Watch 3 (Vespucci Island, north tip): climb the gate, use the snap gun on the door, go upstairs; on the little table by the bedroom door. Collecting 10 of the 34 luxury watches unlocks a time cheat.",
+ "location_ko":"첫 번째 시계(Novak Laurent Argonaut)는 Catalan Key 남서쪽 끝 등대 옆 저택 발코니의 소파 위에 있고, 나머지 두 개는 Vespucci Island 남쪽과 북쪽 끝의 집에 있습니다.",
+ "how_to_get_ko":"시계 1: 울타리를 넘어 뒤쪽으로 돌아가 지붕에 올라간 뒤 발코니로 내려가면 소파 위에 있습니다. 시계 2(Vespucci Island 남쪽): 담을 넘어 스냅 건으로 현관문을 열고 위층 파란 의자 옆 테이블 위에 있습니다. 시계 3(Vespucci Island 북쪽 끝): 문을 넘어 같은 스냅 건으로 문을 열고 위층으로 가면 침실 문 옆 작은 테이블 위에 있습니다. 럭셔리 시계 34개 중 10개를 모으면 시간 치트가 해금됩니다.",
+ "evidence":"0:06-0:08 pause map labelled 'Catalan Key' with a waypoint on the SW tip of the southern strip, caption 'ON CATALAN KEY' (auto-captions mishear it as 'Cayo Perico'); 0:07-0:15 narration: mansion by the lighthouse, jump the fence, climb the roof, drop to the balcony, on the couch; 0:16 pickup 'LUXURY WATCHES 3/34 + NOVAK LAURENT ARGONAUT' (compared to a diamond Patek Philippe, $400,000); 0:22 map of Vespucci Island with watch markers on the south side and the north tip (marker '3'); 0:23-0:29 watch 2 route (wall, snap gun, upstairs, blue chair); 0:32 'LUXURY WATCHES 4/34 + B&G ARK ROYAL ASHORE CHRONO' (compared to Audemars Piguet, $93,000); 0:35-0:41 watch 3 route (north tip, gate, snap gun, bedroom door); 0:42 'LUXURY WATCHES 5/34 + CROWEX AMBASSADOR' (compared to a diamond Rolex, $69,000); 0:46-0:50 '5 of 34', find 10 to unlock a time cheat.",
+ "confidence":0.85}}

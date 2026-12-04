@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watches","Crowex Octane 'Orca'"],
+ "shows_map":true,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":["Marbelle Hotel"],
+ "location_desc":"Luxury watches are hidden all over the map (about 34), many locked in safes; the Marbelle Hotel watch's safe code is on a note on the hotel roof. No specific watch location is marked on the map.",
+ "map_position":"",
+ "how_to_get":"Collect Luxury Watches (about 34); ones found during the story still count. Finding 10 unlocks the Move Time Forward cheat and finding 20 unlocks the Pause Time of Day cheat (cheats unlock after the story). Many watches are in safes: the code is usually somewhere in the same building, or blow the safe open with sticky bombs. At the Marbelle Hotel the code is not inside but on a note on the roof.",
+ "location_ko":"럭셔리 시계는 맵 전역에 약 34개 숨겨져 있으며 상당수가 금고 안에 있습니다. Marbelle Hotel 시계의 금고 비밀번호는 호텔 옥상의 메모에 적혀 있습니다. 맵에 특정 시계 위치가 표시되지는 않습니다.",
+ "how_to_get_ko":"Luxury Watches(약 34개)를 모으세요. 스토리 중에 찾은 시계도 집계됩니다. 10개를 찾으면 Move Time Forward(시간 빨리 감기) 치트, 20개를 찾으면 Pause Time of Day(시간 정지) 치트가 해금됩니다(치트는 스토리 이후 해금). 많은 시계가 금고 안에 있으며, 비밀번호는 보통 같은 건물 어딘가에 있거나 스티키 밤으로 금고를 폭파해 열 수 있습니다. Marbelle Hotel은 비밀번호가 건물 안이 아니라 옥상의 메모에 있습니다.",
+ "evidence":"0:03-0:05 in-game pickup notice 'Luxury Watches 1/34' and '+ Crowex Octane 'Orca''; 0:09-0:12 pause map (Crosstown, Panos Plaza, Downtown labels) shows only the player arrow under the caption 'ACROSS THE MAP / Guides count around 34', no watch marker; 0:17-0:22 captions/text: find 10 -> Move Time Forward, find 20 -> Pause Time of Day; 0:23-0:29 'Locked in safes', 'Codes or sticky bombs'; 0:30-0:35 'MARBELLE HOTEL - The code is on a note on the roof' with a handwritten note shown (code not legible).",
+ "confidence":0.6}}

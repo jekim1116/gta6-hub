@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"other",
+"items":["Novak Laurent Argonaut"],
+"shows_map":true,"map_scene_s":7,
+"area":"Catalan Key",
+"landmarks":["Catalan Key","Peacock Bay","waterfront mansion","black front gate","arched garage doors","pool","balcony","blue corner sofa","white French door"],
+"location_desc":"At the big waterfront mansion on the very southern tip of Catalan Key; the watch is in a tiny black box on the blue corner sofa on the back balcony, right by the white French door.",
+"map_position":"Southern tip of Catalan Key, the island east of Peacock Bay; waypoint set just south of the Catalan Key label on the pause map.",
+"how_to_get":"Play as Lucia. Hop the black gate in front of the mansion (skip the front door), climb onto the car by the arched garage doors, jump onto the low roof, run over the house toward the pool at the back and drop onto the balcony. The watch is in a small black box on the blue corner sofa by the white French door (not inside the house); cash is also on the table.",
+"location_ko":"Catalan Key 최남단에 있는 대형 해안가 저택으로, 시계는 뒤쪽 발코니의 흰색 프렌치 도어 바로 옆 파란색 코너 소파 위 작은 검은 상자 안에 있습니다.",
+"how_to_get_ko":"Lucia로 플레이합니다. 저택 앞 검은 게이트를 넘고(정문은 시도하지 마세요), 아치형 차고 문 옆 차량 위로 올라가 낮은 지붕으로 점프한 뒤, 집 지붕을 넘어 뒤쪽 수영장 방향으로 달려 발코니로 내려갑니다. 시계는 집 안이 아니라 흰색 프렌치 도어 옆 파란색 코너 소파 위 작은 검은 상자 안에 있으며, 테이블 위 현금도 챙길 수 있습니다.",
+"evidence":"Captions 0:02-0:05 name the 'Novik Laurent Argonaut', one of 34 luxury watches (on-screen text 0:04-0:05 reads 'Novak Laurent Argonaut', 'Luxury Watches'); title calls it a Diamond Argonaut and the most expensive watch. 0:07 pause map circles the Catalan Key label with a waypoint and player arrow at the island's southern end (Peacock Bay label also visible); captions 0:07-0:09 'very southern tip of Catalan Key ... big waterfront mansion'. Route 0:10-0:20, sofa/black box 0:25-0:28, cash on table 0:29-0:31.",
+"confidence":0.85}}

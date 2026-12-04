@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"other",
+"items":["Crowex Octane \"Orca\"","Crowex Ambassador \"Breakfast\"","Crowex Octane \"Bobby Ambrose\"","B&G Ark Royal Ashore","Novak Laurent Argonaut","Crowex Octane Elite","Crowex Ambassador","Gold Crowex"],
+"shows_map":false,"map_scene_s":null,
+"area":"Port Gellhorn",
+"landmarks":["Kingpin Bowling","Port Gellhorn","Marbelle Hotel","Crosstown","Saber Shipping Facility","Balsero","Kamar Devon Community Center","Southside","Palmer Fishing Warehouse","Watson Bay","Casa Guardia","Little Cuba"],
+"location_desc":"A static infographic lists the Crowex Octane \"Orca\" watch (marked confirmed) at Kingpin Bowling, Port Gellhorn.",
+"map_position":"",
+"how_to_get":"",
+"location_ko":"정적인 인포그래픽에 따르면 Crowex Octane \"Orca\" 시계(확인됨 표시)는 Port Gellhorn의 Kingpin Bowling에 있습니다.",
+"how_to_get_ko":"",
+"evidence":"15s vertical short from FPSHALE: one static creator graphic '8 notable watches we've found so far' for 00:00-00:15, music only, no gameplay and no in-game map. Entries: 01 Crowex Octane 'Orca' - confirmed - Kingpin Bowling, Port Gellhorn; 02 Crowex Ambassador 'Breakfast' - confirmed, safe code 955214 - Marbelle Hotel, Crosstown; 03 Crowex Octane 'Bobby Ambrose' - story reward (Dubious Provenance); 04 B&G Ark Royal Ashore - reported - Saber Shipping Facility, Balsero; 05 Novak Laurent Argonaut - reported - Kamar Devon Community Center, Southside; 06 Crowex Octane Elite - reported - Palmer Fishing Warehouse, west of Watson Bay; 07 Crowex Ambassador - reported - Casa Guardia, Little Cuba; 08 Gold Crowex - confirmed from Rockstar screenshots, location not yet confirmed. Locations are text claims only, never shown in game; watch artwork looks illustrated rather than in-game.",
+"confidence":0.35}}

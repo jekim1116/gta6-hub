@@ -1,0 +1,16 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+  "is_gta6": true,
+  "category": "other",
+  "items": ["Luxury Watch", "Crowex Octane 'Kaleidoscope'", "Crowex Octane 'Orca'", "Crowex Octane 'Bobby Ambrose'", "Crowex Octane 'Midas'", "Crowex Octane 'Plutus'", "Crowex Octane 'Elite'", "Crowex Submerge 'Ratface'", "Crowex Ambassador", "Crowex Ambassador 'Sprunk'", "Crowex Ambassador 'Breakfast'", "Novak Laurent Argonaut", "Novak Laurent Haute Grandeur", "B&G Ark Royal Quantum", "B&G Ark Royal Ashore", "B&G Ark Royal Ashore Chrono", "Takio Digital Sports Watch", "Eraso Analog Watch"],
+  "shows_map": false,
+  "map_scene_s": null,
+  "area": "",
+  "landmarks": [],
+  "location_desc": "The video only scrolls through the collected watches in the wardrobe Accessories > Watches menu of both protagonists inside a home; it never shows where any watch is found.",
+  "map_position": "",
+  "how_to_get": "",
+  "location_ko": "영상은 집 안 옷장(Wardrobe)의 Accessories > Watches 메뉴에서 두 주인공이 모은 시계를 넘겨 보여줄 뿐, 각 시계를 어디서 얻는지는 보여주지 않습니다.",
+  "how_to_get_ko": "",
+  "evidence": "No captions or narration. 0:00 Progress > Collections > Exploration > Discovered Styles: 'Find unique hairstyles, tattoos, makeup, and luxury watches.' 0:08-0:53 first character's Wardrobe > Accessories > Watches list: Crowex Octane 'Kaleidoscope' (Gold & Sapphire), Takio Digital Sports Watch, Novak Laurent Argonaut (Platinum & Sapphire, Rose Gold & Blue, Steel & Gray), Crowex Octane 'Orca', 'Bobby Ambrose', Crowex Submerge 'Ratface' (0:29, name read on a crop), Crowex Ambassador (Platinum & Diamond), Crowex Ambassador 'Sprunk', Novak Laurent Haute Grandeur, B&G Ark Royal Quantum, B&G Ark Royal Ashore. 0:57 scene change to the female protagonist walking in a home; 1:05-1:41 her wardrobe Watches list: Crowex Ambassador 'Breakfast' (worn), Eraso Analog Watch, Novak Laurent Argonaut (Platinum & Diamond), Crowex Octane 'Midas', 'Plutus', 'Elite', Crowex Ambassador variants, Novak Laurent Haute Grandeur, B&G Ark Royal Quantum, B&G Ark Royal Ashore Chrono, B&G Ark Royal Ashore variants. Title: 'Most of the Luxury Watches, 32 out of 34'. No pause map in any of the 104 OCR seconds or key frames.",
+  "confidence": 0.85
+}}

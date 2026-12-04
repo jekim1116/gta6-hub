@@ -1,0 +1,78 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   487,
+   512,
+   511
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     711,
+     100,
+     739,
+     433
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "N-S road crossing main E-W road east of town",
+    "screen": [
+     549,
+     527
+    ],
+    "map": [
+     371.4,
+     610.1
+    ]
+   },
+   {
+    "name": "N-S road meets southern E-W road",
+    "screen": [
+     747,
+     532
+    ],
+    "map": [
+     371.4,
+     618.2
+    ]
+   },
+   {
+    "name": "north dead end of short road near marker",
+    "screen": [
+     471,
+     513
+    ],
+    "map": [
+     371.1,
+     606.9
+    ]
+   },
+   {
+    "name": "corner where western side road turns west",
+    "screen": [
+     617,
+     419
+    ],
+    "map": [
+     369,
+     612.8
+    ]
+   }
+  ]
+ }
+}

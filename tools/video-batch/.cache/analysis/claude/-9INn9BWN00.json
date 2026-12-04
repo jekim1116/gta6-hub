@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Luxury Watch"],
+"shows_map":true,
+"map_scene_s":14,
+"area":"Key Lento, Mariana County",
+"landmarks":["Key Lento","Shoeless Keys","Gambit Bay"],
+"location_desc":"Inside a cluttered house on Key Lento (Mariana County): the watch lies on top of a dresser under a shuttered window in a messy tiled-floor bedroom.",
+"map_position":"Southern Keys of Leonida: the northern part of the Key Lento district, just north-east of the Key Lento town label and south-east of Shoeless Keys, near the highway causeway.",
+"how_to_get":"Walk into the house, go to the dresser under the window and use the 'WATCH' interaction prompt to pick it up.",
+"location_ko":"Key Lento(Mariana County)의 어질러진 주택 안, 타일 바닥 침실의 덧창 아래 서랍장 위에 시계가 놓여 있습니다.",
+"how_to_get_ko":"집 안으로 들어가 창문 아래 서랍장으로 가서 'WATCH' 상호작용 프롬프트로 집으면 됩니다.",
+"evidence":"Title/overlay 'Luxury Watch Location #03' and 'Key Lento - Mariana County' throughout; 00:01-00:04 Jason walks through a messy room to a dresser under a shuttered window; 00:05 interaction prompt 'WATCH' at the dresser; 00:14-00:16 pause map with the player reticle north-east of the 'Key Lento' label and south-east of 'Shoeless Keys' ('...ambit Bay' also partly visible), inside a highlighted district; 00:17-00:19 interior 3D building view. No in-game brand name shown; no captions.",
+"confidence":0.75}}

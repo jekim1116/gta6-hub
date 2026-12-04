@@ -1,0 +1,43 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "other",
+  "items": [
+   "Luxury Watch",
+   "Marked Bills",
+   "Cocaine",
+   "Meteorite",
+   "Pistol",
+   "Rocket Launcher",
+   "Scuba Gear",
+   "Molotovs",
+   "Carl Camp collectible card",
+   "Tattoo magazine",
+   "Adrenaline",
+   "Mona Lisa collectible card"
+  ],
+  "shows_map": true,
+  "map_scene_s": 3,
+  "area": "Salton, Vice City (south side of Balsero)",
+  "landmarks": [
+   "Balsero",
+   "Rockridge",
+   "Little Cuba",
+   "Salton",
+   "highway overpass",
+   "Domestobot",
+   "Gellhorn racetrack",
+   "Featherstone Islands",
+   "Beached Cargo"
+  ],
+  "location_desc": "Behind a breakable door underneath the highway on the south side of Balsero in Vice City (map cursor between Balsero and Salton), through double doors to a room with the Domestobot robot, whose hidden compartment holds the watch.",
+  "map_position": "Vice City, just north of the Salton label and south-east of Balsero, west of Little Cuba and south-west of Rockridge, where a highway curves around a block.",
+  "how_to_get": "Break down the door under the highway, go through the double doors, and at the Domestobot hold L2 and press R1 to flip it off; it opens a hidden compartment with the watch, marked bills and cocaine.",
+  "location_ko": "Vice City의 Balsero 남쪽, 고속도로 아래에 있는 부술 수 있는 문 뒤(지도 커서는 Balsero와 Salton 사이)로 들어가 이중문을 지나면 Domestobot 로봇이 있는 방이 나오며, 로봇의 숨겨진 칸에 시계가 있습니다.",
+  "how_to_get_ko": "고속도로 아래의 문을 부수고 이중문을 통과한 뒤, Domestobot 앞에서 L2를 누른 채 R1을 눌러 손가락 욕(flip off)을 하면 숨겨진 칸이 열리고 안에 시계, Marked Bills, 코카인이 있습니다.",
+  "evidence": "69s short with captions. 00:01-00:05 narration 'south side of Balsero and Vice City... door underneath the highway', pause map at 00:03 with cursor at centre, labels Balsero/Rockridge/Little Cuba/Salton (name solve good, 4 anchors, rms 2.6). 00:09-00:14 'Domestobot' dialogue, 'User-defined hand signal confirmed. Hidden compartment: activated.'; 00:18 caption 'Rolex', 00:19 pickup prompt 'WATCH' and 'marked bills'. Other spots in the video (not located): 00:21-00:29 beached whale southwest of Gellhorn racetrack (cocaine, rare meteorite, pistol; map at 00:22 shows Borrachero Sound/Capri Sound/Capri); 00:30-01:02 Featherstone Islands beach (map 00:31 with Okchiloha Bay/San Malo Bay/Grayson): coke-filled flamingos, containers with rocket launcher, scuba gear, Molotovs, shipping container with Carl Camp card and tattoo magazine ('BEACHED CARGO'), adrenaline, and on the ship the Mona Lisa card. The creator calls it a Rolex.",
+  "confidence": 0.8
+ }
+}

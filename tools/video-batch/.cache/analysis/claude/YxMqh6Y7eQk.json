@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Diamond Luxury Watch","Cash","Clutch Bag"],
+ "shows_map":true,
+ "map_scene_s":7,
+ "area":"Catalan Key",
+ "landmarks":["Catalan Key","guarded house with gate","garage roof"],
+ "location_desc":"A guarded house on Catalan, in Vice-Dale County; the watch lies on a couch inside the house, reached by jumping the gate, slipping past the guards and climbing onto the garage roof via a car.",
+ "map_position":"Southeast Vice City: the small island/spit just south of Catalan Key and Gloriana Key, east of Tequesta and Peacock Bay, in Vice-Dale County.",
+ "how_to_get":"Head to the house on Catalan, jump over the gate, get past the guards, climb onto the car and then the garage roof and follow the route inside; the watch sits on a couch, and cash and a clutch bag can also be taken there.",
+ "location_ko":"Vice-Dale County의 Catalan에 있는 경비가 지키는 저택으로, 시계는 집 안 소파 위에 있으며 대문을 넘고 경비를 피해 차량을 밟고 Garage 지붕으로 올라가 들어갈 수 있습니다.",
+ "how_to_get_ko":"Catalan에 있는 저택으로 가서 대문을 뛰어넘고 경비를 피한 뒤, 차 위로 올라가 Garage 지붕을 통해 경로를 따라 안으로 들어가면 소파 위에 시계가 있습니다. 현금과 클러치 백도 함께 챙길 수 있습니다.",
+ "evidence":"Captions 00:00-00:06 'THIS HOUSE IN GTA ... $1.2 MILLION ... PATEK ... JUST ... WATCH ... A COUCH' (creator compares it to a diamond Patek Philippe worth $1.2 million; no in-game name shown or said). 00:07-00:08 pause map (header VICE-DALE COUNTY) with cursor on a small island south of Catalan Key, caption 'HEAD TO ... ON CATALAN'. 00:09-00:16 'JUMP OVER ... GATE ... THE GUARDS ... INSIDE THIS CAR ... ONTO THE GARAGE ROOF ... THIS ROUTE'. 00:18-00:22 'SOME CASH ON THIS ... CLUTCH BAG ... AND ONLY THERE'. 00:23-00:24 'THE DIAMOND PATEK'. Map position by terrain match (Tequesta Retreat, Catalan Key, Gloriana Key, Corsair Key strip).",
+ "confidence":0.7}}

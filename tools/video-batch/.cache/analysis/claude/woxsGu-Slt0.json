@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex","Covgari","Digital Watch"],
+ "shows_map":false,
+ "map_scene_s":null,
+ "area":"",
+ "landmarks":[],
+ "location_desc":"The video only compares GTA 6 luxury watches with their real-world counterparts and does not show or say where to find them.",
+ "map_position":"",
+ "how_to_get":"",
+ "location_ko":"이 영상은 GTA 6 명품 시계를 실제 시계와 비교할 뿐, 어디서 얻는지는 보여주거나 말하지 않습니다.",
+ "how_to_get_ko":"",
+ "evidence":"00:06-00:11 on-screen card 'CROWEX = ROLEX' over a gold fluted-bezel watch on a wrist, narration calls it a gold Datejust, real one about $50,000 (00:12-00:14); 00:15-00:19 card 'COVGARI = AUDEMARS PIGUET' (narration 'Kovgari'), eight-sided bezel with screws, on a bank robber's wrist; 00:22-00:29 Jason wears a digital watch copied from a Casio Pro Trek hiking watch (card 'CASIO PRO TREK'), no in-game name given; 00:30-00:40 the digital watch shows the in-game time (9:54 in the bar). No pause map in captions, OCR timeline or key frames; no location or acquisition method given.",
+ "confidence":0.6}}

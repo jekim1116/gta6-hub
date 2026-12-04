@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Novak Laurent Argonaut"],
+"shows_map":true,
+"map_scene_s":23,
+"area":"Vice-Dale County",
+"landmarks":["Community Center"],
+"location_desc":"Inside a run-down community center in Vice-Dale County: the watch sits on the counter next to the computer screen, beside a 'Purple Drank' pickup.",
+"map_position":"South-east of Vice City proper in Vice-Dale County: just west of the north end of Peacock Bay, north of the Southside area, between the airport (to the north-west) and the Courtland Park island (to the east).",
+"how_to_get":"Step 1: go into the community center. Step 2: the watch is on the counter by the screen; pick it up (it is one of 34 watches; finding 10 unlocks a time cheat).",
+"location_ko":"Vice-Dale County의 낡은 커뮤니티 센터(Community Center) 안, 컴퓨터 화면 옆 카운터 위에 'Purple Drank' 아이템과 함께 시계가 놓여 있습니다.",
+"how_to_get_ko":"1단계: 커뮤니티 센터 안으로 들어갑니다. 2단계: 화면 옆 카운터 위의 시계를 집습니다(시계 34개 중 하나이며, 10개를 찾으면 시간 치트가 해금됩니다).",
+"evidence":"00:00-00:01 overlay 'ONE OF 34 WATCHES / FIND 10 TO UNLOCK A TIME CHEAT'; 00:02-00:11 title 'NOVAK LAURENT ARGONAUT WATCH - VICE-DALE COUNTY' with 'STEP 1: GO INTO THE COMMUNITY CENTER', 00:08 Jason at a counter with a monitor, a watch icon on the counter and a 'PURPLE DRANK' pickup prompt; 00:12 'STEP 2: THE WATCH IS ON THE COUNTER BY THE SCREEN'; 00:15-00:16 pickup card 'NOVAK LAURENT ARGONAUT / LUXURY WATCH 2134'; 00:17-00:24 pause map with 'VICE-DALE COUNTY' and part of 'MARIANA COUNTY' labels, highlighted target blip just west of a bay south-east of the airport ('PAUSE HERE IF YOU NEED THE MAP'). Map position from terrain matching (speedway oval, Courtland Park island, barrier sand strip), since only county labels were readable. Captions are unrelated chatter.",
+"confidence":0.75}}

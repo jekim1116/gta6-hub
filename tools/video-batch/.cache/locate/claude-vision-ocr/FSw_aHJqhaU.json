@@ -1,0 +1,96 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   490,
+   510,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "ASONE L OE AL TV",
+    "box_2d": [
+     146,
+     172,
+     211,
+     682
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     151,
+     544,
+     172,
+     824
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     153,
+     874,
+     170,
+     923
+    ]
+   },
+   {
+    "text": "Balsero",
+    "box_2d": [
+     246,
+     69,
+     265,
+     207
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     293,
+     690,
+     313,
+     858
+    ]
+   },
+   {
+    "text": "Little Cuba",
+    "box_2d": [
+     554,
+     701,
+     571,
+     889
+    ]
+   },
+   {
+    "text": "Salton",
+    "box_2d": [
+     599,
+     387,
+     616,
+     498
+    ]
+   },
+   {
+    "text": "on the south",
+    "box_2d": [
+     634,
+     280,
+     670,
+     720
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

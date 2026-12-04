@@ -1,0 +1,42 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   650,
+   505,
+   668,
+   522
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     681,
+     473,
+     694,
+     699
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     747,
+     13,
+     760,
+     232
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

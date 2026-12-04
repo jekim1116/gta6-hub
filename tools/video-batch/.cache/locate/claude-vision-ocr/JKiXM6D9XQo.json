@@ -1,0 +1,51 @@
+{
+ "clip": [
+  32,
+  32
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 32,
+  "frame_w": 1080,
+  "frame_h": 1080,
+  "marker": [
+   709,
+   481,
+   729,
+   501
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     720,
+     502,
+     742,
+     629
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     818,
+     177,
+     839,
+     274
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     741,
+     800,
+     752,
+     891
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

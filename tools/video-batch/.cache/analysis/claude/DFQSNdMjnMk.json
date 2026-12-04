@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,"category":"other",
+ "items":["Luxury Watch"],
+ "shows_map":true,"map_scene_s":6,
+ "area":"Casanova Island",
+ "landmarks":["Casanova Island","Salton Memorial Island","Vespucci Island","Vice Beach"],
+ "location_desc":"A mansion on the north side of Casanova Island, west of Vice Beach; the watch sits on a round table inside the house.",
+ "map_position":"Small residential island in the Vice City bay islands, just north of Salton Memorial Island and east of Vespucci Island",
+ "how_to_get":"Set a waypoint on the north side of Casanova Island, go along the narrow side passage beside the mansion into the house and pick up the watch from the round table (Triangle - Watch prompt); it then appears under Accessories.",
+ "location_ko":"Casanova Island 북쪽에 있는 저택으로, Vice Beach 서쪽입니다. 시계는 집 안의 원형 테이블 위에 놓여 있습니다.",
+ "how_to_get_ko":"Casanova Island 북쪽에 웨이포인트를 찍고, 저택 옆 좁은 통로를 따라 집 안으로 들어가 원형 테이블 위의 시계를 집으세요(세모 - Watch 프롬프트). 획득 후 Accessories 메뉴에 표시됩니다.",
+ "evidence":"No captions. 0:05-0:07 pause map: cursor centred on the north edge of Casanova Island (labels Casanova Island, Salton Memorial Island, partial ...cci Island, Vice B... visible); 0:07-0:12 zoom in on the same spot, waypoint set, 'Destination 0.71 mi'. 0:08-0:11 creator overlay of a real-world Rolex Daytona Yellow Gold Rainbow (126598RBOW, $597,256.50) as the comparison, title claims a free $500,000 watch. 0:13 Lucia arrives at a mansion gate by car, 0:16 squeezes along the side wall, 0:21 inside, 0:27 'Watch' pickup prompt at a round table, 0:29 Accessories menu. Name solve fair (2 anchors) at (540.8,469.1).",
+ "confidence":0.6}}

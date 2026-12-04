@@ -1,0 +1,42 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   520,
+   485,
+   548,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Shoeless Keys",
+    "box_2d": [
+     339,
+     121,
+     361,
+     375
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     770,
+     3,
+     796,
+     265
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

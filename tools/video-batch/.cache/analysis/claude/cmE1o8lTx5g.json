@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Crowex Octane 'Kaleidoscope'","Gold Collectible Card","Anabolics"],
+"shows_map":true,
+"map_scene_s":7,
+"area":"Casanova Island",
+"landmarks":["Casanova Island","Rialto Islands","Starfish Island","Vice Beach","Vice City","big white house with a balcony"],
+"location_desc":"A big white house with a balcony on Casanova Island, between Vice City and Vice Beach; the watch is on the table by the window in the upstairs bedroom.",
+"map_position":"Casanova Island, the small island just east of the Rialto Islands and north of Starfish Island, in the bay between Vice City and Vice Beach.",
+"how_to_get":"Go to the big white house with a balcony (a Pfister Growler, Pfister Comet and an SUV are parked out front), hop the wall behind the cars, go down the side of the house and kick in the back door. Move quietly, go upstairs, take the first door on the right into the gym and knock out the woman there (the gym has anabolics and a gold collectible card). Then cross the landing into the bedroom: the watch is on the table by the window.",
+"location_ko":"Vice City와 Vice Beach 사이 Casanova Island에 있는 발코니가 있는 큰 흰색 저택이며, 시계는 위층 침실 창가 테이블 위에 있습니다.",
+"how_to_get_ko":"발코니가 있는 큰 흰색 저택으로 갑니다(앞에 Pfister Growler, Pfister Comet, SUV가 주차되어 있음). 차 뒤의 담을 넘어 집 옆으로 돌아 뒤쪽으로 가서 뒷문을 발로 차 엽니다. 조용히 이동해 위층으로 올라가 오른쪽 첫 번째 문(헬스장)으로 들어가 그곳의 여성을 기절시킵니다(헬스장에는 아나볼릭과 골드 수집 카드가 있음). 이후 복도를 건너 침실로 가면 창가 테이블 위에 시계가 있습니다.",
+"evidence":"On-screen step 'HEAD TO CASANOVA ISLAND' with pause map 0:04-0:09; at 0:07 the waypoint (111 ft) sits on the island just east of the Rialto Islands label and north of Starfish Island. Narration says 'Cayo Perico Island between Vice City and Vice Beach' (the on-screen text says Casanova Island) and names the parked cars as Pfister Growler, Pfister 811 Comet and a 'G-Wagon' (real-world name). Steps 2-6 (0:19-0:49) cover the wall, back door, gym (anabolics, $3,000 gold collectible card, 0:33-0:39) and bedroom. At 0:50 the pickup notification reads \"+ Crowex Octane 'Kaleidoscope'\" with 'Luxury Watches 4 / 34'; captions mishear it as 'Coil Octane Collider'. Title calls it a 'Gold Rainbow Rolex' (real-world comparison).",
+"confidence":0.85}}

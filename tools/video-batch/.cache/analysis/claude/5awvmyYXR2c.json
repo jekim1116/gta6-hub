@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Rainbow Luxury Watch"],
+"shows_map":true,
+"map_scene_s":5,
+"area":"Casanova Island",
+"landmarks":["Casanova Island","Vespucci Island","Rialto Islands","Salton Memorial Island"],
+"location_desc":"The watch is in the upstairs bedroom (turn left at the top of the stairs) of a house on Casanova Island, the small island east of Vespucci Island and Rialto Islands, north of Salton Memorial Island.",
+"map_position":"Map cursor sits on the west-centre of Casanova Island, just above its label; Vespucci Island and Rialto Islands lie to the west and Salton Memorial Island to the south.",
+"how_to_get":"Go to the house, go inside, go up the stairs and turn left into the bedroom; pick up the watch (Triangle 'WATCH' prompt). To wear it, go to your home wardrobe and find it under Watches.",
+"location_ko":"시계는 Casanova Island에 있는 집 2층 침실(계단을 올라가 왼쪽)에 있습니다. Casanova Island는 Vespucci Island와 Rialto Islands 동쪽, Salton Memorial Island 북쪽의 작은 섬입니다.",
+"how_to_get_ko":"집으로 가서 안으로 들어간 뒤 계단을 올라가 왼쪽 침실로 들어가 시계를 줍습니다(세모 'WATCH' 버튼). 착용하려면 집 옷장으로 가서 Watches 항목에서 찾으면 됩니다.",
+"evidence":"00:01-00:06 narration: 'how to get this rainbow Rolex Daytona... go to this house on Cayo Perico Island right here on the map' (creator's real-world comparison; caption likely misheard/misnamed, the pause map at 00:05 shows the cursor on the 'Casanova Island' label with Vespucci Island, Rialto Islands and Salton Memorial Island also visible). 00:06-00:11: 'head inside, go up the stairs and turn left into the bedroom. The Rolex is right there'; 00:10 frame shows Jason in a bedroom with a Triangle 'WATCH' pickup prompt (no in-game item name shown). 00:13-00:17: equip at home wardrobe under watches.",
+"confidence":0.75}}

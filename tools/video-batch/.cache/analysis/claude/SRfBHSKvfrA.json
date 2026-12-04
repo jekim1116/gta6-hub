@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Rose Gold Watch","Ichiro Yamada Liberty City Swingers silver collectible card","Kozlov Hind Assault Rifle","Jewelry","Cash"],
+ "shows_map":true,
+ "map_scene_s":18,
+ "area":"Port Vice City",
+ "landmarks":["Port Vice City","Catalan Bay","garage"],
+ "location_desc":"Inside a guarded garage at Port Vice City, reached by climbing stairs and a ladder to a building roof, crossing a metal bridge and a curved roof, then sliding down ladders to the ground where the garage is.",
+ "map_position":"On the western part of the Port Vice City port island, north of Catalan Bay, east of downtown Vice City in Vice-Dale County.",
+ "how_to_get":"Follow the exact route (stairs, turn right, jump, turn right, climb the ladder to the roof, jump down, cross the metal bridge, jump onto the curved roof, drop down, slide down the ladders) or you get a six-star police chase. Open the garage quietly and take out the three workers stealthily so they do not alert the guards. Loot the cash on the table, break open the safe, take the silver collectible card and the rifle behind it, break open the shipping box in the next room for jewelry, then take the watch back in the first room.",
+ "location_ko":"Port Vice City에 있는 경비가 지키는 차고 안. 계단과 사다리로 건물 옥상에 올라가 금속 다리와 곡선 지붕을 건넌 뒤 사다리를 미끄러져 내려가면 차고가 있다.",
+ "how_to_get_ko":"정해진 경로(계단, 우회전, 점프, 우회전, 사다리로 옥상, 뛰어내리기, 금속 다리, 곡선 지붕, 내려가기, 사다리 미끄러져 내려가기)를 정확히 따라가지 않으면 6성 경찰 추격이 붙는다. 차고를 조용히 열고 작업자 3명을 은밀하게 처치해 경비에게 들키지 않게 한다. 테이블의 현금, 금고를 부숴 돈, 뒤쪽의 실버 수집 카드와 소총을 챙기고, 옆방 운송 상자를 부숴 보석을 얻은 뒤 첫 번째 방으로 돌아와 시계를 가져간다.",
+ "evidence":"Narration 0:01-0:05 calls it the rarest 'rose gold Rolex' (real-world brand; no in-game watch name shown, only a 'WATCH' pickup prompt at 1:03). 0:07 shows the silver card 'ICHIRO YAMADA / LIBERTY CITY SWINGERS' ($10,000). 0:12 the 'AK-74U' is shown with the in-game name 'KOZLOV HIND ASSAULT RIFLE'. 0:17-0:18 pause map: cursor on the port island (VICE-DALE COUNTY region, Catalan Bay label to the SE); 0:18 narration 'this specific location right here at Port Vice City'. 0:20-0:40 route; 0:40-1:05 garage, three workers, cash, safe, card, rifle, jewelry box, watch. Also $1,500 cash and expensive jewelry mentioned 0:09-0:12.",
+ "confidence":0.75}}

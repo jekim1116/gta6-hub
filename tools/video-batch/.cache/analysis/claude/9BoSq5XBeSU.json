@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Watch"],
+ "shows_map":true,
+ "map_scene_s":8,
+ "area":"Casanova Island",
+ "landmarks":["Casanova Island","Salton Memorial Island","Penmarch Isle","Vice Beach"],
+ "location_desc":"A house on the north side of Casanova Island, off Vice Beach; the watch sits on a side table in the first room on the left upstairs, in front of the terrace.",
+ "map_position":"Casanova Island, a small island in the bay off Vice Beach, just north of Salton Memorial Island and south of Penmarch Isle; the property is on the island's north shore, west of centre.",
+ "how_to_get":"Jump over the front gate, break in or use the snap gun to force the front door, go up the stairs to the first room on the left and pick up the watch from the side table in front of the terrace. Free.",
+ "location_ko":"Vice Beach 앞바다의 Casanova Island 북쪽에 있는 저택입니다. 시계는 2층 왼쪽 첫 번째 방, 테라스 앞 사이드 테이블 위에 있습니다.",
+ "how_to_get_ko":"정문을 뛰어넘은 뒤 현관문을 부수거나 스냅 건(snap gun)으로 강제로 열고 들어갑니다. 계단을 올라가 왼쪽 첫 번째 방에 들어가면 테라스 앞 사이드 테이블에 있는 시계를 집으면 됩니다. 무료입니다.",
+ "evidence":"Narration 0:00-0:10: 'head over to Vice Beach on the map... zoom in to Cayo Perico Island and select this property exactly' (the pause map at 0:08 actually shows the label 'Casanova Island', with Salton Memorial Island and Penmarch Isle nearby; 'Cayo Perico' is a misspeak/mis-caption). Map zoomed in at 0:10-0:11 with the cursor on a house on the island's north shore. 0:13-0:27: jump the gate, break in or snap gun, upstairs first room on the left, watch on side table by the terrace. 0:29 on-screen prompt '△ WATCH' on a side table; 0:30 narration 'get yourself the rarest Crowex inside of GTA 6'. Location solved from t=8 labels (Casanova Island, Salton Memorial Island); the t=11 cursor was carried back to the t=8 frame by matching the zoom frames (approx.).",
+ "confidence":0.75}}

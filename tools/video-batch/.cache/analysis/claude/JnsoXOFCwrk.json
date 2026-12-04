@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["B&G Ark Royal Quantum","Crowex Octane Orca","Novak Laurent Argonaut","B&G Ark Royal Ashore","Platinum Triple Chronograph"],
+ "shows_map":true,
+ "map_scene_s":null,
+ "area":"Watson Bay",
+ "landmarks":["Watson Bay","Casa Guardia","Saber Shipping Yard","Palmer Fishing Warehouse","Little Cuba"],
+ "location_desc":"The B&G Ark Royal Quantum watch sits on a table in the boss's office of the cartel's hideout (an Illegal Operations site) in Watson Bay; other luxury watches are hidden in gang hideouts across the map.",
+ "map_position":"",
+ "how_to_get":"Luxury watches are stolen, not bought: they are hidden in Illegal Operations (gang hideouts) all over the map. Sneak in from the side, search everything and find the boss's office, then loot the watch. Not every hideout has one; when the map entry says 'All key valuables found' you are done there. The Platinum Triple Chronograph cannot be stolen; it comes with the Ultimate Edition. There are more than 30 watches (counter shows Luxury Watches 7/34).",
+ "location_ko":"B&G Ark Royal Quantum 시계는 Watson Bay에 있는 카르텔 은신처(Illegal Operations 장소)의 보스 사무실 테이블 위에 있습니다. 다른 고급 시계들도 지도 곳곳의 갱단 은신처에 숨겨져 있습니다.",
+ "how_to_get_ko":"고급 시계는 살 수 없고 훔쳐야 합니다. 지도 곳곳의 Illegal Operations(갱단 은신처)에 숨겨져 있으니, 옆쪽으로 몰래 들어가 모든 곳을 뒤지고 보스 사무실을 찾아 시계를 챙기세요. 모든 은신처에 시계가 있는 것은 아니며, 지도 항목에 'All key valuables found'가 뜨면 그곳은 끝난 것입니다. Platinum Triple Chronograph는 훔칠 수 없고 Ultimate Edition에 포함됩니다. 시계는 30개가 넘습니다(화면 카운터 Luxury Watches 7/34).",
+ "evidence":"00:00-00:20 captions: watches are stolen, hidden in illegal operations / gang hideouts; sneak in from the side, find the boss's office; 'All key valuables found' on the map. 00:07-00:09 and 00:18-00:20 pause-map info panels for Palmer Fishing Warehouse (La Polilla Negra), Casa Guardia (Guardia Brothers, 'old Little Cuba landmark') and Saber Shipping Yard (Guardia Brothers, security HIGH, take value $18,000-$31,000), each with 'All key valuables found'; maps are zoomed into 3D buildings with no place labels. 00:21-00:47 watch names on screen: Crowex Octane Orca, Novak Laurent Argonaut, B&G Ark Royal Ashore, B&G Ark Royal Quantum; the creator compares them to a Rolex Daytona (~$17,000), Patek Philippe Nautilus ($80,000+) and Audemars Piguet Royal Oak Offshore (from ~$39,100-40,000). 00:48-00:50 gameplay inside the hideout, editor caption 'WATSON BAY', HUD 'Luxury Watches 7/34' and '+ B&G Ark Royal Quantum', LOOT prompt; narration 'sitting on a table in the cartel's hideout in Watson Bay'. 00:51-00:55 Platinum Triple Chronograph comes with the Ultimate Edition. 00:56 'more than 30 of them hidden'.",
+ "confidence":0.6}}

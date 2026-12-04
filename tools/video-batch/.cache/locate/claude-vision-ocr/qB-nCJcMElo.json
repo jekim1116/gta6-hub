@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "pause map (0:09-0:12) only shows the player arrow in Crosstown/Downtown as filler for 'watches across the map'; no watch location is marked"
+ }
+}

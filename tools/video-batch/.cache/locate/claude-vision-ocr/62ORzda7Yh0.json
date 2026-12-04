@@ -1,0 +1,51 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   624,
+   490,
+   642,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     624,
+     202,
+     636,
+     355
+    ]
+   },
+   {
+    "text": "Vice Beach",
+    "box_2d": [
+     659,
+     488,
+     680,
+     716
+    ]
+   },
+   {
+    "text": "Washington Beach",
+    "box_2d": [
+     471,
+     708,
+     484,
+     917
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

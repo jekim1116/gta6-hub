@@ -1,0 +1,60 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   480,
+   512,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     515,
+     436,
+     527,
+     693
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     576,
+     26,
+     588,
+     271
+    ]
+   },
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     488,
+     21,
+     500,
+     243
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     806,
+     321,
+     820,
+     656
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

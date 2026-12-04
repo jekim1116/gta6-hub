@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watch"],
+ "shows_map":true,
+ "map_scene_s":10,
+ "area":"Casanova Island",
+ "landmarks":["Casanova Island","Vespucci Island"],
+ "location_desc":"Inside a luxury mansion on Casanova Island; the watch sits on a small round side table in a bedroom with a glass wall.",
+ "map_position":"Casanova Island, the small oval island just east of Vespucci Island, linked to it by a bridge; the marker is on the western part of the island near the Casanova Island label.",
+ "how_to_get":"Go to the luxury mansion on Casanova Island, go in at the front (breaking/forcing your way in if necessary), get past the lady inside, then find the watch on a side table in a bedroom and pick it up with the WATCH prompt; the creator says it is worth about $800,000 and is a collectible.",
+ "location_ko":"Casanova Island에 있는 고급 맨션 내부로, 유리벽이 있는 침실의 작은 원형 사이드 테이블 위에 시계가 놓여 있습니다.",
+ "how_to_get_ko":"Casanova Island의 고급 맨션으로 가서 정문 쪽으로 들어갑니다(필요하면 강제로 열고 진입). 안에 있는 여성을 지나 침실 사이드 테이블 위의 시계를 WATCH 프롬프트로 획득합니다. 제작자에 따르면 약 $800,000 가치의 수집품입니다.",
+ "evidence":"No captions; burned-in subtitles via OCR. 00:00-00:03 'This is the easiest way to get an $800,000 watch in GTA6'; 00:04-00:06 creator compares it to a Rolex Cosmograph Daytona (real-world brand, not the in-game name); 00:08-00:09 'mansion on Casanova'; 00:10 pause map shows Casanova Island and Vespucci Island labels with a green pin and map cursor on western Casanova Island; 00:12 'luxury'; 00:13-00:16 'in the front', 'break open', 'way in by', 'necessary' over gameplay of entering the house; 00:17 'the lady' (woman on stairs); 00:19 bedroom; 00:22 interaction prompt reads only 'WATCH' on a side table, 'Sessanta Novi' shopping bags nearby; 00:24 'collectible'. Location solved from names (Casanova Island + Vespucci Island), quality fair.",
+ "confidence":0.75}}

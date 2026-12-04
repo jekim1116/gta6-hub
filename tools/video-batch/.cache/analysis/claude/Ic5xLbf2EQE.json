@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watch","Crowex Ambassador 'Breakfast'","Crowex Octane"],
+ "shows_map":true,
+ "map_scene_s":33,
+ "area":"Port Gellhorn",
+ "landmarks":["Kingpin Bowling","Port Gellhorn","Frogswater","Emerald River","haunted hotel south of Crosstown","Crosstown"],
+ "location_desc":"A luxury watch sits in the southeast office of the abandoned Kingpin Bowling alley in Port Gellhorn, a Kolt & Associates pill-operation hideout on the eastern edge of town.",
+ "map_position":"Port Gellhorn, on the east side of town just south of the Port Gellhorn label; Frogswater lies to the north-east and Emerald River to the south-east, well west-northwest of Vice City.",
+ "how_to_get":"Clear out the Kolt & Associates hideout at Kingpin Bowling; the watch is in the southeast office. Grabbing the shotgun and opening the safe with code 0300 unlocks the trophy 'Let's Go Bowling'. A second watch (Crowex Ambassador 'Breakfast') is in the safe downstairs at the haunted hotel south of Crosstown, code 955214. Collecting 10 watches unlocks the Skip Time cheat and 20 unlocks Freeze Time (cheats only after the story; using one disables trophies and saving).",
+ "location_ko":"Port Gellhorn 동쪽 가장자리에 있는 버려진 Kingpin Bowling 볼링장(Kolt & Associates의 약물 제조 아지트)의 남동쪽 사무실에 고급 시계가 있습니다.",
+ "how_to_get_ko":"Kingpin Bowling의 Kolt & Associates 아지트를 소탕하면 남동쪽 사무실에서 시계를 얻을 수 있습니다. 샷건을 챙기고 금고를 코드 0300으로 열면 트로피 'Let's Go Bowling'이 해금됩니다. 두 번째 시계(Crowex Ambassador 'Breakfast')는 Crosstown 남쪽 유령 호텔 아래층 금고(코드 955214)에 있습니다. 시계 10개를 모으면 시간 건너뛰기(Skip Time) 치트, 20개를 모으면 시간 정지(Freeze Time) 치트가 해금됩니다(치트는 스토리 완료 후에만 사용 가능하며 사용 시 트로피와 저장이 꺼집니다).",
+ "evidence":"00:02 HUD 'Luxury Watches 1/34 + Crowex Octane'; 00:13-00:18 narration and cards '10 WATCHES CHEAT: SKIP TIME', '20 WATCHES CHEAT: FREEZE TIME'; 00:21 pause map with cursor on the Vice City label while narration says the first is in a haunted hotel south of Crosstown (single label, not locatable); 00:24-00:31 safe code 955214 downstairs, HUD 'Luxury Watches 3/34 + Crowex Ambassador 'Breakfast'' (creator compares it to a Rolex); 00:32-00:33 pause map in Port Gellhorn with Kingpin Bowling blip selected, panel 'KINGPIN BOWLING - Safe code: 0300 - Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley', labels Port Gellhorn, Frogswater, Emerald River; 00:34-00:41 narration: watch in southeast office, shotgun and safe 0300; 00:42 'Let's Go Bowling Trophy earned!'; 00:45-00:49 25/34 needed for 100%. The Kingpin watch's in-game name is not shown.",
+ "confidence":0.7}}

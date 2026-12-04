@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Octane 'Kaleidoscope'","Superiors Gold Collectible Card"],
+ "shows_map":true,
+ "map_scene_s":14,
+ "area":"Casanova Island, near Vice Beach",
+ "landmarks":["Vice Beach","Casanova Island","Rialto Islands","Washington Beach"],
+ "location_desc":"A specific house on Casanova Island near Vice Beach, at the eastern end of the island next to Rialto Islands; the watch sits on a small table by the window in an upstairs room and the gold card is in the first room on the right upstairs.",
+ "map_position":"Vice City barrier-island area: the island just east of Rialto Islands, west of the Vice Beach strip, on the causeway toward Vice Beach.",
+ "how_to_get":"Go to the house on Casanova Island, jump over the gate (three expensive cars parked there can be sold), go past the two cars on the left, jump the wall, go round the side of the house and in through the back door. Sneak quietly upstairs so you don't alert anyone. Turn right into the first room to find the gold collectible card (sellable for about $3,000); cross the hallway into the other room and take the Crowex Octane 'Kaleidoscope' watch from the little table by the window. To keep the watch, go back to your current house, open the closet and save the watch.",
+ "location_ko":"Vice Beach 근처 Casanova Island의 특정 저택으로, Rialto Islands 옆 섬의 동쪽 끝에 있습니다. 시계는 2층 방 창가의 작은 테이블 위에, 골드 카드는 2층 오른쪽 첫 번째 방에 있습니다.",
+ "how_to_get_ko":"Casanova Island의 저택으로 가서 정문을 넘어갑니다(세워진 고급차 3대는 팔 수 있음). 왼쪽의 차 두 대를 지나 담을 넘고, 집 옆으로 돌아 뒷문으로 들어갑니다. 들키지 않게 조용히 2층으로 올라가 오른쪽 첫 번째 방에서 골드 수집 카드(약 $3,000에 판매 가능)를 얻고, 복도 건너편 방 창가의 작은 테이블에서 Crowex Octane 'Kaleidoscope' 시계를 챙깁니다. 시계를 계속 가지려면 현재 집으로 돌아가 옷장에서 이 시계를 저장해야 합니다.",
+ "evidence":"00:00-00:12 narration: 'rarest gold rainbow Rolex watch' (Rolex is the creator's real-world comparison) and a rare gold collectible card worth $3,000-$10,000. 00:12-00:19 narration 'Near Vice Beach... head over to Casanova Island and to this specific house which I'm pinging', on-screen 'NEAR VICE BEACH'; pause map at 00:14 shows Rialto Islands, Vice Beach and Washington Beach labels with the cursor reticle on the east end of the island beside Rialto Islands, then zooms on it at 00:16. 00:20-00:37 route (gate, three expensive cars, wall, back door, upstairs). 00:42 gold 'SUPERIORS' Primo card (#74, Los Santos Pounders) shown, '$3,000'. 00:50-00:52 pickup text '+ Crowex Octane 'Kaleidoscope'' on screen; narration calls it 'Crox Octane Kaleidoscope'. 00:55-01:00 save in your house's closet to keep it.",
+ "confidence":0.8}}

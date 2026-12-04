@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "Watson Bay hideout (main watch) only named in an editor caption over gameplay; the pause-map frames (0:07-0:09, 0:18-0:20) show other hideouts zoomed into 3D buildings with no labels"
+ }
+}

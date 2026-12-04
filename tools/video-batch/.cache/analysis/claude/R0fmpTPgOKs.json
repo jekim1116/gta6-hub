@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watch","Cash"],
+ "shows_map":true,
+ "map_scene_s":9,
+ "area":"Salton, Vice City",
+ "landmarks":["Salton","Little Cuba","Rockridge","Balsero"],
+ "location_desc":"A back-alley storeroom in Vice City, just north of the Salton label on the pause map, between Balsero to the west and Little Cuba/Rockridge to the east; the watch is hidden inside a machine in a cluttered storeroom.",
+ "map_position":"Vice City, west of the canal: the player marker sits just north of the Salton label, below Rockridge and west of Little Cuba, with the Balsero waterfront to the north-west.",
+ "how_to_get":"Arrive at the marked spot, get over the fence, go down from the roof into the alley until the white door, go inside, and interact (Triangle: Watch) with the machine in the storeroom to take the hidden watch; marked cash bills are also found, which on-screen text says can cause trouble and should be sold at a fence.",
+ "location_ko":"Vice City의 뒷골목 창고로, 일시정지 지도에서 Salton 라벨 바로 북쪽, 서쪽의 Balsero와 동쪽의 Little Cuba/Rockridge 사이에 있습니다. 시계는 어수선한 창고 안 기계 속에 숨겨져 있습니다.",
+ "how_to_get_ko":"표시된 지점에 도착해 울타리를 넘고, 지붕에서 골목으로 내려가 흰 문까지 간 뒤 안으로 들어가 창고의 기계와 상호작용(세모: Watch)해 숨겨진 시계를 얻습니다. 표시된 지폐(marked bills) 현금도 나오는데, 화면 텍스트에 따르면 문제가 될 수 있으니 장물아비(fence)에게 팔아야 합니다.",
+ "evidence":"No captions; on-screen word captions only. Title calls it a 'RARE 100k Rolex Watch + CASH' (Rolex is the creator's real-world comparison; no in-game watch name is shown). 00:09 pause map (JASON & LUCIA / MAP tab) with the player marker just north of the Salton label, Balsero, Rockridge, Little Cuba and Vice City visible; 00:11-00:12 'ARRIVE', 'FENCE'; 00:14 'FROM' over the character walking on a rooftop above an alley; 00:15-00:18 'DOWN', 'UNTIL', 'WHITE', 'INSIDE'; 00:22-00:24 interaction prompt 'Triangle WATCH' at a machine in a cluttered storeroom (L1 HAMMER equipped), 'GESTURE'; 00:25-00:28 'HIDDEN INSIDE', 'RARE'; 00:30-00:34 'CASH', 'MARKED BILLS', 'TROUBLES', 'FENCE', 'GOODS'. Map location solved from 4 labels (Balsero, Rockridge, Little Cuba, Salton), quality good, rms 2.5.",
+ "confidence":0.75}}

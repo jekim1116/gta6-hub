@@ -1,0 +1,51 @@
+{
+ "clip": [
+  33,
+  33
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 33,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   496,
+   290,
+   520,
+   322
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     349,
+     84,
+     370,
+     416
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     312,
+     826,
+     328,
+     967
+    ]
+   },
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     734,
+     848,
+     745,
+     998
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

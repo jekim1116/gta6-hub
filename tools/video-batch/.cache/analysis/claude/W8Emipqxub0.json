@@ -1,0 +1,29 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "other",
+  "items": [
+   "Luxury Watch",
+   "Crowex Ambassador (Rolex Day-Date)",
+   "Crowex Octane \"Kaleidoscope\" (Rolex Rainbow Daytona)",
+   "B&G Ark Royal Ashore Chrono (AP Royal Oak)"
+  ],
+  "shows_map": false,
+  "map_scene_s": null,
+  "area": "Waterfront Cul-de-sac",
+  "landmarks": [
+   "Waterfront Cul-de-sac",
+   "Vespucci Island",
+   "Catalan Island"
+  ],
+  "location_desc": "A static creator infographic lists four luxury watches: the Iced-out Nautilus at a waterfront cul-de-sac, the Crowex Ambassador in south-east Vespucci Island, and the Crowex Octane \"Kaleidoscope\" and B&G Ark Royal Ashore Chrono in north-west Vespucci Island.",
+  "map_position": "",
+  "how_to_get": "",
+  "location_ko": "정적인 제작자 인포그래픽에 고급 시계 4개가 나열됨: Iced-out Nautilus는 waterfront cul-de-sac(해안가 막다른 길), Crowex Ambassador는 Vespucci Island 남동쪽, Crowex Octane \"Kaleidoscope\"와 B&G Ark Royal Ashore Chrono는 Vespucci Island 북서쪽.",
+  "how_to_get_ko": "",
+  "evidence": "0:00-0:09 a single static title card 'Luxury Watches & Locations - 4 exclusive watches to find in GTA 6' (no gameplay, no captions, no narration): 01 Patek Philippe Iced-out Nautilus - Waterfront Cul-de-sac (unlabelled stylised map inset); 02 Rolex Day-Date Crowex Ambassador - SE Vespucci Island; 03 Rolex Rainbow Daytona Crowex Octane 'Kaleidoscope' - NW Vespucci Island; 04 AP Royal Oak B&G Ark Royal Ashore Chrono - NW Vespucci Island (insets labelled Vespucci Island / Catalan Island). The insets are the creator's own stylised drawings, not the in-game pause map; the graphic looks possibly AI-made and nothing in it is verified by gameplay. The creator calls the first one an iced-out Patek Philippe Nautilus.",
+  "confidence": 0.3
+ }
+}

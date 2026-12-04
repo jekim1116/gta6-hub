@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Novak Laurent Argonaut"],
+ "shows_map":true,
+ "map_scene_s":4,
+ "area":"Capri",
+ "landmarks":["Capri","Capri Sound","Tortoise Lake","Bobcat Bight"],
+ "location_desc":"The Novak Laurent Argonaut luxury watch (#4 of 32) is in the northwest part of Capri, just northwest of the Capri map label near the residential canals, west of Tortoise Lake.",
+ "map_position":"Capri, the island district between Capri Sound (west) and Tortoise Lake (east), north of Bobcat Bight",
+ "how_to_get":"",
+ "location_ko":"Novak Laurent Argonaut 고급 시계(32개 중 4번)는 Capri 북서쪽, Capri 지도 라벨 바로 북서쪽 주거 운하 지역 근처에 있으며 Tortoise Lake 서쪽입니다.",
+ "how_to_get_ko":"",
+ "evidence":"0:00-0:02 title text 'Luxury Watch #4 of 32 (Novak Laurent Argonaut)'; 0:04 pause map with cursor reticle just NW of the 'Capri' label, with Capri Sound, Tortoise Lake and Bobcat Bight labels visible; 0:09 'WATCH' pickup text. No captions/narration.",
+ "confidence":0.8}}

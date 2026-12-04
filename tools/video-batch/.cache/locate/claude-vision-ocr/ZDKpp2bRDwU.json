@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "pause map (6-8s) is zoomed right in on one unlabelled oval island under a perspective tilt; no names, too few terrain points for a fit (possibly Casanova Island, unconfirmed)"
+ }
+}

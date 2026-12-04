@@ -1,0 +1,60 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   488,
+   488,
+   512,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     408,
+     63,
+     422,
+     241
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     508,
+     630,
+     522,
+     802
+    ]
+   },
+   {
+    "text": "Capri",
+    "box_2d": [
+     530,
+     509,
+     552,
+     624
+    ]
+   },
+   {
+    "text": "Bobcat Bight",
+    "box_2d": [
+     822,
+     478,
+     837,
+     644
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

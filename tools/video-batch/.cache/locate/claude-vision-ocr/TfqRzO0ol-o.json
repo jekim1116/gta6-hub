@@ -1,0 +1,88 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   570,
+   670,
+   598,
+   700
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "LUMMOX COUNTY",
+    "box_2d": [
+     25,
+     434,
+     43,
+     658
+    ]
+   },
+   {
+    "text": "MT. KALAGA NATIONAL PARK",
+    "box_2d": [
+     127,
+     312,
+     139,
+     608
+    ]
+   },
+   {
+    "text": "AMBROSIA",
+    "box_2d": [
+     260,
+     532,
+     274,
+     624
+    ]
+   },
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     271,
+     753,
+     292,
+     992
+    ]
+   },
+   {
+    "text": "KELLY COUNTY",
+    "box_2d": [
+     329,
+     164,
+     344,
+     362
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     935,
+     178,
+     950,
+     409
+    ]
+   },
+   {
+    "text": "GRASSRIVERS",
+    "box_2d": [
+     977,
+     393,
+     987,
+     531
+    ]
+   }
+  ],
+  "ctrl": [],
+  "unlocatable": "only an overview map of all 34 watch pins; cursor sweeps pins #11 and #12 and the dog watch's pin is never identified (narration: Ocean View Beach)"
+ }
+}

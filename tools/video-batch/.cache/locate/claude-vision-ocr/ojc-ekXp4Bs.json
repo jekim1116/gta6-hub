@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "Pause maps (0:11-0:14, 0:29-0:32, 0:50-0:53) are zoomed into a few Ocean Beach city blocks with no place labels, coastline or big roads; Nola store waypoint at 0:31 cannot be matched to the poster map"
+ }
+}

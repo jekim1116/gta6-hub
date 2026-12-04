@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watch"],
+ "shows_map":true,
+ "map_scene_s":52,
+ "area":"Catalan Key",
+ "landmarks":["Catalan Key","Corsair Key","gated waterfront mansion with pool and boat dock"],
+ "location_desc":"Inside a gated waterfront mansion with a pool and boat dock on the southern strip of Catalan Key, north-east of Corsair Key; the watch is in a shopping bag beside a teal sofa in an upstairs room.",
+ "map_position":"South-east coast islands of the Vice City area: the waypoint sits at the south-west end of the long Catalan Key strip, where the causeway heads south-west toward Corsair Key.",
+ "how_to_get":"Walk through the mansion's front gate, climb up onto the roof, get inside to the room with the teal sofa and press Triangle at the WATCH prompt on the shopping bag; the watch then appears on Lucia's wrist.",
+ "location_ko":"Catalan Key 남쪽 길게 뻗은 섬 끝, Corsair Key 북동쪽에 있는 수영장과 보트 선착장이 딸린 대문 있는 해안 저택 안입니다. 시계는 위층 방의 청록색 소파 옆 쇼핑백에 들어 있습니다.",
+ "how_to_get_ko":"저택 정문으로 들어가 지붕 위로 올라간 뒤 청록색 소파가 있는 방으로 들어가 쇼핑백의 WATCH 표시에서 세모(Triangle) 버튼을 누르면 됩니다. 이후 시계가 Lucia의 손목에 채워집니다.",
+ "evidence":"Title 'HOW TO GET LUXURY WATCH FOR LUCIA'. 0:00-0:03 player at the gate of a mansion with a waypoint 113 ft ahead; 0:21 climbing the roof, subtitle 'Jason: Think we're here.'; 0:32 roof edge above pool and dock; 0:38 '(Triangle) WATCH' prompt at a shopping bag next to a teal sofa; 0:42 diamond-set watch on a tattooed wrist; 0:48-0:58 pause map with 'Destination 180 ft' waypoint, labels Catalan Key (0:53) and Corsair Key (0:52). No in-game watch name shown or spoken (captions are only music). Located by terrain matching at 0:52 (4 control points, rms 0.5), Corsair Key label agrees.",
+ "confidence":0.75}}

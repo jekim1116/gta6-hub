@@ -1,0 +1,25 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "other",
+  "items": [
+   "Luxury Watch"
+  ],
+  "shows_map": true,
+  "map_scene_s": 5,
+  "area": "Catalan Key",
+  "landmarks": [
+   "Peacock Bay",
+   "Catalan Key"
+  ],
+  "location_desc": "The $1M Patek Philippe watch is on the sofa of a waterfront mansion at the western tip of a small island reached by a causeway, south-east of Peacock Bay below the Catalan Key label.",
+  "map_position": "Small causeway-linked island south-east of Peacock Bay, just south-west of the Catalan Key label; the destination waypoint is at the island's western tip.",
+  "how_to_get": "Go to the house marked on the map, ignore the man chilling on the balcony and walk in silently; the watch lies on the sofa (prompt 'WATCH').",
+  "location_ko": "$1M Patek Philippe 시계는 Peacock Bay 남동쪽, Catalan Key 라벨 아래에 있는 둑길로 연결된 작은 섬의 서쪽 끝 해안 저택 소파 위에 있습니다.",
+  "how_to_get_ko": "지도에 표시된 집으로 가서 발코니에서 쉬고 있는 남자는 무시하고 조용히 들어가면, 소파 위에 시계가 있습니다('WATCH' 프롬프트).",
+  "evidence": "Title says '$1M PATEK PHILLIPE Location'. 00:04-00:05 pause map with 'Peacock Bay' and 'Catalan Key' labels and the player on a small island linked by a causeway; 00:07 zoomed map shows 'Destination' waypoint (260 ft) at the island's western tip, caption 'house'. Word-by-word captions 00:10-00:31 mention 'protecting', 'ignore', 'house', 'balcony', 'chilling', 'silently', 'sofa'; 00:25 man on the balcony over a dock with a yacht; 00:32 triangle prompt 'WATCH' at a sofa inside the house. No narration audio captions. The creator calls it a Patek Philippe watch.",
+  "confidence": 0.75
+ }
+}

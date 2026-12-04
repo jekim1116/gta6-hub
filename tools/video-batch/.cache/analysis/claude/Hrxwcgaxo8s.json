@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Octane \"Orca\"","Ambassador \"Breakfast\"","Crowex Octane \"Kaleidoscope\"","Ark Royal","Argonaut","Takio Digital"],
+ "shows_map":true,
+ "map_scene_s":24,
+ "area":"Port Gellhorn",
+ "landmarks":["Kingpin Bowling","Port Gellhorn","Marbelle Hotel","Crosstown","Sunrise RV Park","Pelican Valley"],
+ "location_desc":"The Crowex Octane \"Orca\" is in the south-east office of Kingpin Bowling in Port Gellhorn, taken as a key valuable while robbing the compound.",
+ "map_position":"Not readable from the map: the 00:23-00:24 map is zoomed into the building's floor plan (restricted compound zone, 'Rob the compound'); the card names Port Gellhorn.",
+ "how_to_get":"Most watches are key valuables in gang operations: hover them on the pause map and look for the gold icon. Rob the Kingpin Bowling compound and take the watch from the south-east office. Collecting 10 watches unlocks the Move Time Forward cheat and 20 unlocks Pause Time of Day (both work after the story).",
+ "location_ko":"Crowex Octane \"Orca\"는 Port Gellhorn의 Kingpin Bowling 남동쪽 사무실에 있으며, 이 구역(compound)을 털 때 핵심 귀중품으로 챙길 수 있습니다.",
+ "how_to_get_ko":"대부분의 시계는 갱 작전(gang operation)의 핵심 귀중품입니다. 일시정지 지도에서 작전 아이콘에 커서를 올려 금색 아이콘을 찾으세요. Kingpin Bowling 구역을 털고 남동쪽 사무실에서 시계를 챙기면 됩니다. 시계 10개를 모으면 Move Time Forward 치트, 20개를 모으면 Pause Time of Day 치트가 풀리며 둘 다 스토리 이후에 작동합니다.",
+ "evidence":"00:00-00:04 card and narration: 34 hidden luxury watches. 00:05-00:12 creator cards compare in-game brands to real ones (Crowex = Rolex, Ark Royal = Royal Oak, Argonaut = Patek Nautilus, Takio digital = Casio). 00:13-00:17 card '10 = MOVE TIME, 20 = PAUSE TIME, cheats after the story'. 00:18-00:22 pause map (Pelican Valley, Sunrise RV Park gang operation tooltip with 'KEY VALUABLES ???') as the generic example of hovering operations for the gold icon. 00:23-00:27 card 'WATCH 1 CROWEX \"ORCA\" / KINGPIN BOWLING / Port Gellhorn · south-east office', narration 'The Crolex Octane Orca is in the southeast office of King Pin Bowling in Port Gellhorn'; 00:23-00:24 map is a zoomed indoor floor plan in a pink restricted zone with 'Rob the compound' objective; 00:26 gameplay in a dim office picking up 'WATCH'. Other watches: 00:28-00:38 'WATCH 2 \"BREAKFAST\" / MARBELLE HOTEL / Crosstown · ground-floor safe' (narration 'The Ambassador Breakfast is in the safe of the Marbel Hotel in Crosstown'), go upstairs, walls turn red and code 955214 appears, then open the safe downstairs. 00:39-00:44 'WATCH 3 FREE RAINBOW \"KALEIDOSCOPE\" / mansion bedroom · at night', minimap of an island mansion with Destination, HUD 'Luxury Watches 3/34, Crowex Octane 'Kaleidoscope'', then wear it at any clothing store.",
+ "confidence":0.75}}

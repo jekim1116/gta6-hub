@@ -1,0 +1,114 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   540,
+   492,
+   562
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     168,
+     184,
+     187,
+     391
+    ]
+   },
+   {
+    "text": "grand",
+    "box_2d": [
+     123,
+     405,
+     170,
+     591
+    ]
+   },
+   {
+    "text": "theft",
+    "box_2d": [
+     162,
+     444,
+     192,
+     625
+    ]
+   },
+   {
+    "text": "auGo",
+    "box_2d": [
+     189,
+     436,
+     221,
+     583
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     168,
+     666,
+     188,
+     805
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     168,
+     858,
+     185,
+     897
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     341,
+     747,
+     360,
+     996
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     396,
+     249,
+     416,
+     502
+    ]
+   },
+   {
+    "text": "BUT IF YOU",
+    "box_2d": [
+     560,
+     337,
+     593,
+     667
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     627,
+     617,
+     642,
+     969
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

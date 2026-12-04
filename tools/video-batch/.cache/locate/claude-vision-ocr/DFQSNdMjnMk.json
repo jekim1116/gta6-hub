@@ -1,0 +1,42 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   480,
+   457,
+   520,
+   543
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     537,
+     344,
+     558,
+     696
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     870,
+     162,
+     892,
+     653
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

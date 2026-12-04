@@ -1,0 +1,60 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   489,
+   490,
+   506,
+   510
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "Balsero",
+    "box_2d": [
+     266,
+     125,
+     281,
+     237
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     308,
+     684,
+     323,
+     831
+    ]
+   },
+   {
+    "text": "Little Cuba",
+    "box_2d": [
+     545,
+     699,
+     561,
+     859
+    ]
+   },
+   {
+    "text": "Salton",
+    "box_2d": [
+     584,
+     412,
+     600,
+     504
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

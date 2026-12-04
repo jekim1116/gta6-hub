@@ -1,0 +1,15 @@
+{
+ "clip": null,
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": false,
+  "t": null,
+  "frame_w": null,
+  "frame_h": null,
+  "marker": null,
+  "marker_kind": "",
+  "labels": [],
+  "unlocatable": "Only map for the Orca watch (00:23-00:24) is zoomed into Kingpin Bowling's indoor floor plan in a restricted zone: no labels or terrain; the 00:18-00:22 pause map shows Sunrise RV Park as a generic example, not the watch"
+ }
+}

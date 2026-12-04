@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Rainbow Dial Luxury Watch","Antibiotics","Primo Superiors Pounders Card (Laki Maivia)"],
+"shows_map":true,
+"map_scene_s":8,
+"area":"Casanova Island",
+"landmarks":["Casanova Island","Rialto Islands","Vespucci Island","Salton Memorial Island","Starfish Island","Waxman Island"],
+"location_desc":"The watch is in an upstairs room of a house on Casanova Island, the small island just east of Rialto Islands near Vice City.",
+"map_position":"Map cursor on the west part of Casanova Island, immediately east of the Rialto Islands label, with Starfish Island and Waxman Island to the south.",
+"how_to_get":"Go into the house's walled grounds and use R2 on the door lock, head up the stairs, go left into the room; the watch is inside (Triangle 'WATCH' prompt). The room by the stairs also has antibiotics to sell and a rare Primo Pounders card.",
+"location_ko":"시계는 Vice City 근처, Rialto Islands 바로 동쪽의 작은 섬인 Casanova Island에 있는 집 2층 방에 있습니다.",
+"how_to_get_ko":"집 담장 안으로 들어가 문 자물쇠에 R2를 사용하고, 계단을 올라가 왼쪽 방으로 들어가면 시계가 있습니다(세모 'WATCH' 버튼). 계단 옆 방에는 팔 수 있는 항생제(Antibiotics)와 희귀한 Primo Pounders 카드도 있습니다.",
+"evidence":"Word-by-word on-screen captions (no audio captions): 00:00 '$500,000' over the rainbow-bezel watch on the wrist in a wardrobe (5/8); 00:02-00:05 '...DIAL ROLEX DAYTONA IS ... WATCH INSIDE ... IN GTA6' (creator compares it to a Rolex Daytona rainbow dial; no in-game brand name shown, pickup prompt just reads 'WATCH'); 00:07 pause map 'LOCATION' with Casanova Island, Vespucci Island, Salton Memorial Island labels; 00:08 'ON CASANOVA' with map cursor reticle on the island east of the Rialto Islands label (solved with Rialto Islands, Starfish Island, Waxman Island); 00:09 '...ISLAND NEAR VICE...'; 00:10-00:15 'GO INSIDE THE HOUSE ... THE WALLS AND USE R2 ON THE LOCK SO NO ONE'; 00:16-00:25 'HEAD ... GO LEFT TAKE THE (stairs shown) ... AND YOU'LL ... ROOM ... INSIDE ON ... IS A ROLEX WATCH DAYTONA DIAL' with Triangle 'WATCH' prompt at 00:24; 00:26-00:32 'BEFORE YOU ... CHECK THE ROOM ... THE STAIRS ... ANTIBIOTICS TO SELL AND A RARE PRIMO POUNDERS CARD' showing a gold 'SUPERIORS' PRIMO card, back reading 'LAKI MAIVIA, LOS SANTOS POUNDERS'; 00:33-00:38 'HEAD BACK ... CHECK OUT THE WATCH ... LIKE THE REAL THING'.",
+"confidence":0.85}}

@@ -1,0 +1,68 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   648,
+   489,
+   668,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [],
+  "ctrl": [
+   {
+    "name": "west tip of island",
+    "screen": [
+     655,
+     397
+    ],
+    "map": [
+     498.3,
+     599.9
+    ]
+   },
+   {
+    "name": "south sand tip by highway",
+    "screen": [
+     740,
+     589
+    ],
+    "map": [
+     501.6,
+     604
+    ]
+   },
+   {
+    "name": "NE tip of sand islet on highway",
+    "screen": [
+     773,
+     473
+    ],
+    "map": [
+     500,
+     605.8
+    ]
+   },
+   {
+    "name": "SW end of sand islet",
+    "screen": [
+     884,
+     193
+    ],
+    "map": [
+     495.3,
+     610.5
+    ]
+   }
+  ]
+ }
+}

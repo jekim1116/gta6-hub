@@ -1,0 +1,76 @@
+{
+ "clip": [
+  23,
+  23
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 23,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   488,
+   492,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     333,
+     553,
+     357,
+     850
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     584,
+     0,
+     608,
+     218
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Boone Speedway oval loop centre",
+    "screen": [
+     577,
+     327
+    ],
+    "map": [
+     417,
+     619
+    ]
+   },
+   {
+    "name": "Courtland Park island west sand tip",
+    "screen": [
+     458,
+     649
+    ],
+    "map": [
+     495.4,
+     568
+    ]
+   },
+   {
+    "name": "NE start of barrier sand strip below Catalan Key",
+    "screen": [
+     546,
+     649
+    ],
+    "map": [
+     495,
+     604
+    ]
+   }
+  ]
+ }
+}

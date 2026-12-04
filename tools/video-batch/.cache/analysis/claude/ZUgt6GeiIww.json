@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"vehicle",
+"items":["Rare Sports Car","Luxury Watch","Lionel Taber Card","Cash Bricks"],
+"shows_map":true,
+"map_scene_s":16,
+"area":"Key Lento",
+"landmarks":["Key Lento","Shoeless Keys","Gambit Bay"],
+"location_desc":"A house on Key Lento: the cash bricks, the watch and the card are inside the upstairs home (entered by the back stairs), and the rare car is in the house's garage behind a keypad door at the back.",
+"map_position":"Leonida Keys in the south: northeast end of the Key Lento island, on a green patch by the water east of Gambit Bay and south of Shoeless Keys.",
+"how_to_get":"Go up the stairs at the back of the house and through the door. Loot cash bricks at the kitchen sink, on the kitchen counter, beside the bath and in the bedroom; the watch is in the second bedroom and the Lionel Taber card is on the main bathroom toilet lid. Inspect the three car photos on the living-room walls (one shows 09/23/19), go back down, use the keypad at the back of the house and enter 092319 to open the garage. The car is not tracked, so you can drive it away and register it at a paint and spray shop.",
+"location_ko":"Key Lento의 한 주택: 뒤쪽 계단으로 올라가는 위층 집 안에 현금 뭉치, 시계, 카드가 있고, 희귀 차량은 집 뒤쪽 키패드 문이 달린 차고에 있습니다.",
+"how_to_get_ko":"집 뒤쪽 계단을 올라가 문으로 들어갑니다. 부엌 싱크대, 부엌 조리대, 욕조 옆, 침실에서 현금 뭉치를 챙기고, 두 번째 침실에서 시계, 메인 욕실 변기 뚜껑 위에서 Lionel Taber 카드를 얻습니다. 거실 벽의 차량 사진 세 장을 살펴본 뒤(한 장에 09/23/19 표시) 내려가서 집 뒤쪽 키패드에 092319를 입력하면 차고가 열립니다. 추적 장치가 없어 그대로 몰고 나가 paint and spray 상점에서 본인 명의로 등록할 수 있습니다.",
+"evidence":"Title and narration call the car 'Spider-Man's Ferrari GT' (creator's real-brand nickname; no in-game name shown) and the rarest car in the game (0:01, 0:41-1:03). 0:16 pause map with 'Set a destination' cursor reticle on the NE end of the Key Lento island, labels Shoeless Keys, Gambit Bay, Key Lento visible; narration 0:16-0:20 'this exact location at Key Lento'. Cash bricks 0:26-0:34 (narration says $20,000 of loot, title says $10,000). In-game prompt 'WATCH' at the second-bedroom dresser 0:35 (no brand/model name shown). 0:40 card reads 'LIONEL TABER, Los Santos Pounders, DT 66, Primo'. Photo date 09/23/19 at 0:47; keypad code 092319 said at 0:55. Name-anchor solve at t=16: fair, rms 5, 3 anchors.",
+"confidence":0.75}}

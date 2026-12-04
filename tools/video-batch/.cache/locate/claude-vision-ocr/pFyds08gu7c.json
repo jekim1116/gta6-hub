@@ -1,0 +1,87 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   510,
+   454,
+   528,
+   474
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "'Ca.t-,a'la.n/Key",
+    "box_2d": [
+     123,
+     528,
+     154,
+     863
+    ]
+   },
+   {
+    "text": "ONCATALAN KEY T",
+    "box_2d": [
+     664,
+     109,
+     710,
+     870
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Courtland Park octagon centre",
+    "screen": [
+     76,
+     583
+    ],
+    "map": [
+     503.4,
+     572.6
+    ]
+   },
+   {
+    "name": "NW corner of the south strip where coast turns east",
+    "screen": [
+     352,
+     650
+    ],
+    "map": [
+     505.5,
+     590.6
+    ]
+   },
+   {
+    "name": "highway leaves land at SW end of strip",
+    "screen": [
+     580,
+     475
+    ],
+    "map": [
+     500.3,
+     604.8
+    ]
+   },
+   {
+    "name": "easternmost point of highway curve on Catalan Key",
+    "screen": [
+     262,
+     856
+    ],
+    "map": [
+     514,
+     584.9
+    ]
+   }
+  ]
+ }
+}

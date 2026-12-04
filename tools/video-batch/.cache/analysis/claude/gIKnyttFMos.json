@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Diamond Watch","Cash ($199)"],
+ "shows_map":true,
+ "map_scene_s":14,
+ "area":"Catalan Key",
+ "landmarks":[],
+ "location_desc":"A waterfront house at the bottom (south-west) side of Catalan Key, on the island's western tip next to the highway; the watch is on a little couch on the house's balcony overlooking the water.",
+ "map_position":"South-west tip of the narrow island south of Catalan Key, just west of the highway that runs along its south-east shore toward a small sand islet",
+ "how_to_get":"Go to the house at the bottom side of Catalan Key (you can get in even without access). Go in, follow the path around the back so the man there does not see you, hop onto the ledge, jump onto the roof of the house and climb all the way over to the other side. People are around, so stay quiet. The watch is on a little couch; grab it. A bag nearby also gives $199 cash.",
+ "location_ko":"Catalan Key 남서쪽(아래쪽) 끝, 고속도로 옆 섬 서쪽 끝에 있는 해안가 주택이며, 시계는 바다가 보이는 이 집 발코니의 작은 소파 위에 있습니다.",
+ "how_to_get_ko":"Catalan Key 아래쪽에 있는 집으로 갑니다(출입 권한이 없어도 들어갈 수 있음). 안으로 들어가 집 뒤쪽으로 돌아가며 그곳 남자에게 들키지 않게 하고, 난간 위로 올라간 뒤 집 지붕으로 점프해 반대편까지 넘어갑니다. 주변에 사람이 있으니 조용히 움직이세요. 시계는 작은 소파 위에 있으니 집으면 됩니다. 근처 가방에서 현금 $199도 얻을 수 있습니다.",
+ "evidence":"Vertical short with no spoken captions; on-screen subtitles: 0:00-0:03 'You can get a fully iced out diamond watch for Lucia'; 0:11-0:17 pause map (Jason & Lucia MAP tab) with subtitles 'come to this map ... towards the bottom side of Catalan Key ... to this house', cursor on the western tip of a narrow island with a highway and a sand islet to the SW (the 'CATALAN KEY' text at 0:14 is a subtitle, not a map label); 0:19 'even though you [don't have] access'; 0:23-0:44 'go in through this... follow around to the... he doesn't see us... hop on top of this ledge... jump on top of the house... climb all the way over to this side'; 0:46-0:50 people here, stay quiet; 0:51-0:57 'the location is gonna be right [on the] little couch, we'll grab it, have it' (balcony over water, bag on a table); 0:58-0:59 'grab some cash right here' +$199. No in-game watch name shown or said.",
+ "confidence":0.8}}

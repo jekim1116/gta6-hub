@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Octane 'Kaleidoscope'"],
+ "shows_map":true,
+ "map_scene_s":32,
+ "area":"Vice Beach",
+ "landmarks":["Vice Beach","Vice City","Atlantic Ocean","Rialto Cswy","Vice-Dale County"],
+ "location_desc":"The watch is picked up inside a modern apartment bedroom; the pause map shows the player on the small islands in the bay just west of the Vice Beach label, between Vice City and Vice Beach.",
+ "map_position":"East coast of Vice-Dale County: the bay islands between mainland Vice City and the Vice Beach barrier island, facing the Atlantic Ocean.",
+ "how_to_get":"Enter the apartment, go to the bedroom and interact with the watch prompt to pick it up; it is added to Luxury Watches (shown as 4/134) and can then be worn from the wardrobe (Accessories > Watches, Gold & Sapphire variant).",
+ "location_ko":"시계는 모던한 아파트 침실 안에서 획득하며, 일시정지 지도에서 플레이어는 Vice City와 Vice Beach 사이 만(灣)에 있는 작은 섬들, Vice Beach 라벨 바로 서쪽에 위치합니다.",
+ "how_to_get_ko":"아파트에 들어가 침실로 이동한 뒤 시계 상호작용 프롬프트로 획득합니다. Luxury Watches 컬렉션에 추가되며(4/134로 표시), 이후 옷장(Accessories > Watches, Gold & Sapphire 버전)에서 착용할 수 있습니다.",
+ "evidence":"No captions. 00:00-00:29 wardrobe menu Accessories > Watches showing 'CROWEX OCTANE 'KALEIDOSCOPE'' Gold & Sapphire; overlay title 'RAINBOW ROLEX' (creator compares it to a Rolex). 00:30-00:33 pause map: player reticle on the bay islands west of 'Vice Beach', 'Vice City' to the SW, 'Atlantic Ocean' to the E, 'Rialto Cswy' road tag; 00:33 zoomed out shows 'VICE-DALE COUNTY'. 00:48 player walking into an apartment bedroom; 00:51-01:07 'WATCH' interaction prompts; 01:11-01:13 pickup notice 'Luxury Watches 4/134 Crowex Octane 'Kaleidoscope''. Map point solved from Vice Beach + Vice City labels (fair). Assumes the map reticle (player position) is the apartment's location.",
+ "confidence":0.55}}

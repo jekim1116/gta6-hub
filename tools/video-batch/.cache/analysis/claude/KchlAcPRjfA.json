@@ -1,0 +1,31 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "weapon",
+  "items": [
+   "La Polilla Negra VF-G1",
+   "Body Armor",
+   "Cash ($10,000 per title)",
+   "Luxury Watch"
+  ],
+  "shows_map": true,
+  "map_scene_s": 8,
+  "area": "Watson Bay",
+  "landmarks": [
+   "Watson Bay",
+   "blue tarp",
+   "staircase",
+   "computer desk",
+   "safe"
+  ],
+  "location_desc": "A building on the waterfront just north of Watson Bay town: go to the right side of the water by a blue tarp, sneak up the staircase, take out the patrolling guard, and loot the rooms upstairs.",
+  "map_position": "Pause-map cursor on a small green landmass just north of the Watson Bay town and just south of an east-west road crossing the water, in the wetlands area labelled Watson Bay.",
+  "how_to_get": "Go to the right side of the waterfront by the blue tarp, sneak up the staircase and silently take out the patrolling guard; go up the staircase and in through the window. Body armor and cash are inside; the luxury watch is at the back right on a desk. A note on the computer gives safe code 1819 - type it at the desk to open the safe with more cash. Through the door, turn left to find the La Polilla gold Scar.",
+  "location_ko": "Watson Bay 마을 바로 북쪽 물가에 있는 건물입니다. 파란 방수포가 있는 물가 오른쪽으로 가서 계단으로 몰래 올라가 순찰 중인 경비를 처치하고 위층 방들을 털면 됩니다.",
+  "how_to_get_ko": "파란 방수포가 있는 물가 오른쪽으로 가서 계단을 몰래 올라가 순찰 중인 경비를 조용히 처치한 뒤, 계단을 올라 창문으로 들어갑니다. 안에 방탄복과 현금이 있고, 럭셔리 시계는 안쪽 오른편 책상 위에 있습니다. 컴퓨터 메모에 금고 코드 1819가 적혀 있으니 책상에서 입력하면 금고가 열리고 현금이 더 있습니다. 문을 지나 왼쪽으로 돌면 La Polilla 골드 Scar가 있습니다.",
+  "evidence": "Title: Gold Suppressed Scar, $10,000 cash and Luxury Watch. 0:03-0:04 pickup prompt 'LA POLILLA NEGRA VF-G1...' (cut off) on a gold rifle in a case with caption 'FIND A GOLDEN SUPPRESSED SCAR'; 0:05 body armor; 0:06-0:07 cash; 0:08-0:09 pause map with 'Watson Bay' label and cursor, captions '...TO THIS LOCATION', 'JUST ABOVE WATSON'; 0:11-0:21 captions: right side of the water, blue tarp, sneak up staircase, take out guy patrolling silently, window; 0:26-0:27 'FIND A LUXURY' watch on desk; 0:28-0:29 Spanish note on computer ending 'codigo 1819', caption 'CODE'; 0:33-0:35 safe opened, cash; 0:37-0:40 'TURN LEFT', 'THE LA POLILLA GOLD SCAR IN THE...'. The pickup name is cut off at the frame edge; the creator calls it a gold suppressed Scar.",
+  "confidence": 0.8
+ }
+}

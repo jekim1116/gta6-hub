@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Luxury Watch","Mansion supercars"],
+ "shows_map":true,
+ "map_scene_s":3,
+ "area":"Casanova Island",
+ "landmarks":["Casanova Island","Rialto Islands","Vespucci Island","Salton Memorial Island","mansion","mansion garage"],
+ "location_desc":"Inside an empty mansion on Casanova Island, entered from the back, with the watch on the second floor; the mansion's garage holds supercars.",
+ "map_position":"Destination pin on Casanova Island, a small island in a bay island cluster just east of Rialto Islands and Vespucci Island and north of Salton Memorial Island (our map approx. 539,469).",
+ "how_to_get":"Go to the mansion on Casanova Island, go around to the back to get inside, go upstairs to the second floor and take the watch; then you can take a supercar from the mansion's garage.",
+ "location_ko":"Casanova Island에 있는 빈 저택 안으로, 뒤쪽으로 돌아가 들어갈 수 있으며 시계는 2층에 있습니다. 저택 차고에는 슈퍼카들이 있습니다.",
+ "how_to_get_ko":"Casanova Island의 저택으로 가서 뒤쪽으로 돌아 들어간 뒤 2층으로 올라가 시계를 챙기세요. 그다음 저택 차고에서 슈퍼카를 타고 나갈 수 있습니다.",
+ "evidence":"0:03 pause map shows a Destination pin on Casanova Island (label partly covered by the pin and caption) with Rialto Islands, Vespucci Island and Salton Memorial Island visible. Captions 0:04-0:13: mansion, get in from the back, completely empty, go upstairs to the second floor. 0:15-0:19: luxury 'Rolex-style' watch worth over $500,000 that can be taken and worn; 0:18 frame shows the dial branded CROWEX with a rainbow gem bezel and $500,000 overlay. 0:23-0:28: leave, go to the garage and borrow one of their supercars. Locate: names solve with Rialto Islands + Salton Memorial Island (Vespucci Island label was inconsistent with the other labels and the Casanova Island label, so dropped).",
+ "confidence":0.8}}

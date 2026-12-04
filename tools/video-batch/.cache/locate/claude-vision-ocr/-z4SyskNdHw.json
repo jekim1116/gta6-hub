@@ -1,0 +1,76 @@
+{
+ "clip": [
+  15,
+  15
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 15,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   472,
+   622,
+   498,
+   645
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA MAP BRIEF PROGRESS",
+    "box_2d": [
+     36,
+     76,
+     58,
+     923
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     376,
+     295,
+     397,
+     530
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "north tip of Capri's NW hook peninsula",
+    "screen": [
+     397,
+     663
+    ],
+    "map": [
+     282.8,
+     488.8
+    ]
+   },
+   {
+    "name": "west edge of the hook peninsula",
+    "screen": [
+     430,
+     610
+    ],
+    "map": [
+     279.5,
+     494.5
+    ]
+   },
+   {
+    "name": "mainland beach shore across the channel north of Capri",
+    "screen": [
+     395,
+     966
+    ],
+    "map": [
+     301,
+     488
+    ]
+   }
+  ]
+ }
+}

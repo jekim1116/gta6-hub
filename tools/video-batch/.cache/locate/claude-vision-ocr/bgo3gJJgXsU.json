@@ -1,0 +1,112 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   523,
+   463,
+   547,
+   487
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "RAREST GOLD",
+    "box_2d": [
+     128,
+     274,
+     157,
+     726
+    ]
+   },
+   {
+    "text": "RAINBOW ROLEX? +",
+    "box_2d": [
+     172,
+     180,
+     202,
+     822
+    ]
+   },
+   {
+    "text": "$10.000 CARD-",
+    "box_2d": [
+     219,
+     244,
+     257,
+     757
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     233,
+     123,
+     242,
+     139
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     234,
+     859,
+     242,
+     879
+    ]
+   },
+   {
+    "text": "Marker",
+    "box_2d": [
+     547,
+     606,
+     560,
+     700
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "NW corner of port island",
+    "screen": [
+     445,
+     365
+    ],
+    "map": [
+     517.5,
+     522.6
+    ]
+   },
+   {
+    "name": "highway meets island west coast",
+    "screen": [
+     600,
+     165
+    ],
+    "map": [
+     515,
+     529.7
+    ]
+   },
+   {
+    "name": "highway bend to horizontal inside island",
+    "screen": [
+     697,
+     480
+    ],
+    "map": [
+     520.7,
+     532.1
+    ]
+   }
+  ]
+ }
+}

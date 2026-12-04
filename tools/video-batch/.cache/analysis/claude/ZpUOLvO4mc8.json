@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Submerge"],
+ "shows_map":true,
+ "map_scene_s":5,
+ "area":"South Leonard County, western Vice City industrial area",
+ "landmarks":["Domestobot","VCIA","Vice City"],
+ "location_desc":"A Domestobot cleaning robot in an industrial block on the west side of Vice City, just north of an elevated highway and south of a canal with industrial tanks, north-east of VCIA, holds a hidden compartment with the Crowex Submerge luxury watch.",
+ "map_position":"West of the Vice City downtown label and north-east of VCIA, in the industrial blocks beside the east-west highway (solved point ~459,509).",
+ "how_to_get":"Find the Domestobot and perform the user-defined hand signal; the robot confirms it and its hidden compartment opens, giving the Crowex Submerge watch (+$1,800, counts toward Luxury Watches).",
+ "location_ko":"Vice City 서쪽 산업 지역, 고가 고속도로 바로 북쪽이자 산업용 탱크가 있는 운하 남쪽(VCIA 북동쪽) 블록에 있는 Domestobot 청소 로봇의 숨겨진 칸에 Crowex Submerge 고급 시계가 들어 있습니다.",
+ "how_to_get_ko":"Domestobot을 찾아 사용자 지정 손 신호(hand signal)를 하면 로봇이 이를 확인하고 숨겨진 칸이 열리며 Crowex Submerge 시계(+$1,800, Luxury Watches 수집 항목)를 얻습니다.",
+ "evidence":"0:00 Domestobot dialogue 'Domestobot loves cleaning... I live to serve.'; 0:05-0:09 pause map: 0:05 shows the player cursor west of the 'Vice City' label and north-east of 'VCIA' with a 'South Leonard County' region header, 0:09 zooms in on the same spot (industrial block beside the elevated highway, canal and tanks to the north); 0:18 player in an industrial yard under an overpass; 0:30 on-screen text 'User-defined hand signal confirmed. Hidden compartment activated.'; 0:36 'WATCH'; 0:37 '+ Crowex Submerge', '+ $1,800', 'Map updated'; 0:39 'Luxury Watches 5/134' (OCR '5134'). No captions/narration. Solve: t=5 cursor, anchors VCIA + Vice City, quality fair.",
+ "confidence":0.7}}

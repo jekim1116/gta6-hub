@@ -1,0 +1,51 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1078,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   480,
+   503,
+   502
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "RIALTO ISLANDS",
+    "box_2d": [
+     484,
+     199,
+     494,
+     348
+    ]
+   },
+   {
+    "text": "VESPUCCI ISLAND",
+    "box_2d": [
+     531,
+     200,
+     542,
+     356
+    ]
+   },
+   {
+    "text": "CASANOVA ISLAND",
+    "box_2d": [
+     500,
+     437,
+     509,
+     600
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

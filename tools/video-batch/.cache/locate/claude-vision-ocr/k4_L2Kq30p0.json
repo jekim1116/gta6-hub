@@ -1,0 +1,42 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   518,
+   398,
+   540,
+   420
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Peacock Bay",
+    "box_2d": [
+     374,
+     111,
+     386,
+     207
+    ]
+   },
+   {
+    "text": "Catalan Key",
+    "box_2d": [
+     386,
+     456,
+     399,
+     548
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

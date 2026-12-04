@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"other",
+"items":["Luxury Watch","B&G Ark Royal"],
+"shows_map":true,"map_scene_s":10,
+"area":"Ocean View Beach",
+"landmarks":["Ocean View Beach (spoken, auto-captions)"],
+"location_desc":"Follow a dog met at Ocean View Beach and it leads to a rare luxury watch lying on the sand among beach grass, worth $300.",
+"map_position":"The video only shows an overview map of all 34 watch pins with a cursor sweeping over them (pin #11 'B&G Ark Royal, Ashore (gang hideout)' just north of the big airport, then pin #12 east of it); it never marks which pin is the dog's watch.",
+"how_to_get":"Find the dog at Ocean View Beach and follow it; it leads you to the watch, which you pick up for $300. It is one of 34 collectible luxury watches: collecting 10 unlocks the move time forward cheat and 20 unlocks pause time of day, both available after completing the main story.",
+"location_ko":"Ocean View Beach에서 만나는 개를 따라가면 해변 풀숲 모래 위에 놓인 $300짜리 희귀 고급 시계를 찾을 수 있습니다.",
+"how_to_get_ko":"Ocean View Beach에서 개를 찾아 따라가면 시계가 있는 곳으로 안내하며, 주우면 $300을 얻습니다. 34개의 수집용 고급 시계 중 하나로, 10개를 모으면 시간 앞당기기 치트, 20개를 모으면 시간 정지 치트가 해금되며 둘 다 메인 스토리 완료 후 사용할 수 있습니다.",
+"evidence":"24s short, captions: 00:00-00:07 'if you come across this dog at Ocean View Beach [Rampage?] and decide to follow it, you can find a rare luxury watch and get $300'; 00:09-00:12 'one of 34 collectible luxury watches hidden across Leonida'; 00:14-00:22 10 watches = move time forward cheat, 20 = pause time of day, after the main story. 00:02-00:07 gameplay: dog on a sandy beach with grass, pickup prompt 'WATCH' (no model name shown), 'Hey. Look at you.'. 00:09-00:13 a third-party-style overview map (Lummox/Kelly/Leonard/Mariana County, Mt. Kalaga National Park, Ambrosia, Grassrivers) with 34 numbered watch pins; cursor hovers pin #11 at 00:10-00:11 (tooltip 'Luxury Watch: B&G Ark Royal / Ashore (gang hideout)', a gang hideout, not a beach) then pin #12 at 00:12-00:13 (tooltip 'Luxury Watch'). The dog watch's pin is never identified, so the map position is not used. 00:18-00:20 'Alright. Bye, girl! Keep hustling'.",
+"confidence":0.5}}

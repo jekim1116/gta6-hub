@@ -1,0 +1,33 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   482,
+   472,
+   514,
+   528
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Ocean Beach",
+    "box_2d": [
+     640,
+     317,
+     657,
+     544
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

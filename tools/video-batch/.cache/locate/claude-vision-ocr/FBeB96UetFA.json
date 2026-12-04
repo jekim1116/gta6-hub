@@ -1,0 +1,42 @@
+{
+ "clip": [
+  49,
+  49
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 49,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   445,
+   470,
+   478,
+   500
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Leaf Links",
+    "box_2d": [
+     366,
+     58,
+     395,
+     305
+    ]
+   },
+   {
+    "text": "Penmarch Isle",
+    "box_2d": [
+     705,
+     528,
+     726,
+     832
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Luxury Watch"],
+ "shows_map":true,
+ "map_scene_s":15,
+ "area":"Capri Sound",
+ "landmarks":["Capri Sound"],
+ "location_desc":"Two houses right next to each other at the western tip of the island town on the east shore of Capri Sound, each holding a luxury watch in an upstairs bedroom.",
+ "map_position":"West-coast tip of the Capri island town beside Capri Sound, on the west side of the map (terrain match about map 280,501).",
+ "how_to_get":"Break open the front door (on-screen: use the snap gun), walk upstairs to the bedroom and take the watch; the second house just down the street works the same way. One watch is for Lucia, the other for Jason.",
+ "location_ko":"Capri Sound 동쪽 연안 섬 마을의 서쪽 끝에 서로 붙어 있는 두 채의 집으로, 각 집 위층 침실에 고급 시계가 있습니다.",
+ "how_to_get_ko":"현관문을 부수고 들어가(화면 표시: snap gun 사용) 위층 침실로 올라가 시계를 챙깁니다. 바로 길 아래 두 번째 집도 같은 방법입니다. 시계 하나는 Lucia용, 다른 하나는 Jason용입니다.",
+ "evidence":"00:00-00:10 title cards 'FREE LUXURY WATCHES', 'TWO LOCATIONS RIGHT BESIDE EACH OTHER', 'ONE FOR LUCIA', 'FOR JASON', $500,000 / $200,000; the creator compares them to an AP Royal Oak emerald and a fully iced-out Rolex Datejust (no in-game name shown or said). 00:12-00:13 map starts at the player's Bayside apartment (La Perle/Bayside labels), then pans to 00:15 where two star markers sit at the west tip of the island next to the 'Capri Sound' label. 00:17-00:20 'USE SNAP GUN / BREAK OPEN', walk upstairs, 'WATCH'. 00:24-00:28 zoomed map with the 'ROLEX' overlay and a star Marker 4.36 mi away beside the second star; captions: 'right down the street is a Rolex... do the same exact thing'.",
+ "confidence":0.75}}

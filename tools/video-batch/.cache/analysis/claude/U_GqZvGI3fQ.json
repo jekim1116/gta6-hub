@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Novak Laurent Argonaut"],
+"shows_map":true,
+"map_scene_s":null,
+"area":"Catalan Key",
+"landmarks":["Catalan Key","bridge","mansion","hotel"],
+"location_desc":"An iced-out Novak Laurent Argonaut watch sits on a table on the balcony of a hedged mansion on Catalan Key, next to the bridge where a cab drops you off.",
+"map_position":"",
+"how_to_get":"Take a cab to the house on Catalan Key; it stops on the bridge. Hop over the side, cut through the bushes, climb the hedge into the mansion yard, climb the wall onto the roof and drop down onto the balcony, where the watch is on the table. Only Lucia can wear it (Jason cannot).",
+"location_ko":"아이스드 아웃 Novak Laurent Argonaut 시계는 Catalan Key의 산울타리로 둘러싸인 저택 발코니 테이블 위에 있으며, 택시가 내려주는 다리 바로 옆입니다.",
+"how_to_get_ko":"택시를 불러 Catalan Key의 저택으로 가면 다리 위에 내려줍니다. 다리 옆으로 넘어가 덤불을 지나 산울타리를 타고 저택 마당으로 들어간 뒤, 벽을 올라 지붕 위로 가서 발코니로 내려가면 테이블 위에 시계가 있습니다. Lucia만 착용할 수 있습니다(Jason은 불가).",
+"evidence":"0:00-0:03 caption/title 'Iced-Out Patek' (real-world brand used by the creator for comparison; 'That's GTA's Patek' 0:21-0:23). 0:03-0:08 'I called a cab out to this house on Catalan Key, and it dropped me off right on this bridge' (OCR 'CA.TALAN' 0:05). 0:08-0:16 hopped over the side, bushes, hedge into the mansion, wall to roof, drop to balcony. 0:17-0:22 on the table; on-screen 'NOVAK LAURENT ARGONAUT' 0:20-0:22. 0:23-0:24 pause map (JASON & LUCIA / MAP tabs) zoomed into city blocks with no place names, cursor on the hotel the watch was taken back to, not the mansion, so it cannot place the item. 0:26-0:28 ACCESSORIES menu: Jason can't wear it, Lucia only.",
+"confidence":0.7}}

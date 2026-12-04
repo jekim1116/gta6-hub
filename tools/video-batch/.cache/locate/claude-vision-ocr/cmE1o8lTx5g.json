@@ -1,0 +1,159 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   272,
+   466,
+   302,
+   492
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Di:",
+    "box_2d": [
+     50,
+     0,
+     65,
+     34
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     9,
+     153,
+     26,
+     180
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     9,
+     226,
+     26,
+     402
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     9,
+     444,
+     26,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     9,
+     536,
+     26,
+     605
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     9,
+     644,
+     26,
+     770
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     9,
+     812,
+     26,
+     851
+    ]
+   },
+   {
+    "text": "STEP 1 HEAD TO CASANOVA ISLAND",
+    "box_2d": [
+     43,
+     57,
+     73,
+     847
+    ]
+   },
+   {
+    "text": "Washingto",
+    "box_2d": [
+     108,
+     846,
+     129,
+     997
+    ]
+   },
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     289,
+     249,
+     306,
+     456
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     295,
+     594,
+     308,
+     743
+    ]
+   },
+   {
+    "text": "il ft",
+    "box_2d": [
+     317,
+     471,
+     336,
+     529
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     545,
+     383,
+     560,
+     586
+    ]
+   },
+   {
+    "text": "BEACH AND",
+    "box_2d": [
+     586,
+     322,
+     616,
+     678
+    ]
+   },
+   {
+    "text": "Ocean",
+    "box_2d": [
+     539,
+     900,
+     554,
+     992
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

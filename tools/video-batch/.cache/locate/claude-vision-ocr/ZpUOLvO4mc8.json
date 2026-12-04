@@ -1,0 +1,42 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   487,
+   488,
+   510,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "VCIA",
+    "box_2d": [
+     680,
+     87,
+     709,
+     252
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     422,
+     613,
+     459,
+     949
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}

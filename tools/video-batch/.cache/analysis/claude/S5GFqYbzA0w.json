@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,
+"category":"other",
+"items":["Green Dial Luxury Watch","Domestobot","Cocaine","Cash"],
+"shows_map":true,
+"map_scene_s":5,
+"area":"Vice City",
+"landmarks":["Domestobot robot in a storage room","locked side door (snap gun)","fence"],
+"location_desc":"Inside a storeroom of a building in western Vice City, north of the airport, reached by following the road round the building, jumping a fence and breaking open a door on the left with the snap gun.",
+"map_position":"West side of Vice City, between the VCIA airport (to the southwest) and the Vice City label (to the east), just west of the river channel.",
+"how_to_get":"Go to the marked spot in Vice City, follow the road round the building, go through and jump the fence, use the snap gun on the door to your left to break it open, head inside and find the Domestobot robot. Be nice to it while talking (use the hand signal); otherwise you won't get the reward. Its hidden compartment then opens with cocaine, a green-dial watch and cash inside.",
+"location_ko":"Vice City 서쪽, 공항(VCIA) 북쪽에 있는 건물의 창고 안입니다. 건물을 돌아가는 길을 따라가 펜스를 넘은 뒤 왼쪽 문을 snap gun으로 부수고 들어가면 됩니다.",
+"how_to_get_ko":"Vice City의 표시된 지점으로 가서 건물을 도는 길을 따라가고, 펜스를 넘은 뒤 왼쪽 문을 snap gun으로 부숴 엽니다. 안으로 들어가면 Domestobot 로봇이 있습니다. 대화할 때 친절하게 대하세요(손 신호 사용). 그렇지 않으면 보상을 받지 못합니다. 그러면 숨겨진 칸이 열리고 안에 코카인, 녹색 다이얼 시계, 현금이 들어 있습니다.",
+"evidence":"00:00-00:04 captions 'THIS ROBOT ... 70,000S ... INSIDE IT IN GTA6'; 00:05-00:06 pause map (Vice C[ity] and ...CIA labels visible, cursor reticle) with captions 'HEAD TO ... IN VICE'; 00:07-00:17 'FOLLOW ROAD ROUND BUILDING, GO THROUGH AND JUMP THIS FENCE, YOUR LEFT DOOR, USE SNAP GUN TO BREAK OPEN, HEAD INSIDE'; 00:19-00:27 in-game subtitles 'I am Domestobot. Domestobot lives to serve.', 'User-defined hand signal confirmed. Hidden compartment: activated.'; 00:28-00:33 captions 'COCAINE INSIDE THE ... OPENS UP ... AND INSIDE EMERALD ROLEX CASH' with a green-dial gold watch shown on the wrist at 00:32. No in-game watch name shown; the creator calls it an emerald / green dial Rolex 'Hulk' (title). Location solved from two edge-cut labels (Vice City, VCIA), quality fair.",
+"confidence":0.6}}

@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+ "is_gta6":true,
+ "category":"other",
+ "items":["Crowex Octane \"Kaleidoscope\""],
+ "shows_map":true,
+ "map_scene_s":9,
+ "area":"Casanova Island",
+ "landmarks":["Casanova Island","Rialto Islands","Vespucci Island","Sessanta Nove"],
+ "location_desc":"Inside a mansion on Casanova Island: hop the fence, break open the front door, go past the gym gear and up the stairs to the bedroom, where the watch sits on a small table next to Sessanta Nove shopping bags.",
+ "map_position":"Casanova Island, the small island east of Vespucci Island and the Rialto Islands, crossed by the causeway road shown on the map; the map cursor is centred on it.",
+ "how_to_get":"Put on a mask, skip the gate and hop the fence; the front door can be broken open (no lockpick or keys needed) and nobody is home. Go up the stairs to the bedroom and take the watch from the little table. It is watch 1 of 34 in the Luxury Watches collection.",
+ "location_ko":"Casanova Island의 한 저택 내부: 담장을 넘어 들어가 현관문을 부수고, 운동 기구를 지나 계단을 올라 침실로 가면 Sessanta Nove 쇼핑백 더미 옆 작은 테이블 위에 시계가 놓여 있습니다.",
+ "how_to_get_ko":"마스크를 쓰고 정문 대신 담장을 넘습니다. 현관문은 락픽이나 열쇠 없이 그냥 부수고 열 수 있고 집에는 아무도 없습니다. 계단을 올라 침실의 작은 테이블에서 시계를 획득하세요. Luxury Watches 컬렉션 34개 중 1번째 시계입니다.",
+ "evidence":"0:05-0:09 narration 'This is Casanova Island' over the pause map with the cursor on the Casanova Island label (Rialto Islands, Vespucci Island visible); 0:10-0:24 mask on, hop the fence, Pfister '88 Comet and Pfister Neon in the driveway shown as alarmed with advanced trackers, front door 'BREAK OPEN' prompt; 0:26-0:33 gym gear, stairs, bedroom, table next to Sessanta Nove shopping bags; 0:36-0:40 pickup card 'CROWEX OCTANE \"KALEIDOSCOPE\"', Luxury Watches 1/34 (narration compares it to a Rolex, spoken as 'Crolex'); 0:41-0:45 Collections progress screen; 0:45 narration '34 watches, 33 more still out there'.",
+ "confidence":0.85}}

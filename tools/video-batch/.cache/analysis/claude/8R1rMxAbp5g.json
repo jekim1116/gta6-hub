@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+  "is_gta6":true,
+  "category":"other",
+  "items":["Luxury Watch"],
+  "shows_map":false,
+  "map_scene_s":null,
+  "area":"",
+  "landmarks":["elevated highway overpass","two-storey yellow townhouse block","HESITATION billboard"],
+  "location_desc":"A run-down residential street of yellow two-storey townhouses beside an elevated highway, where the player wearing a gold luxury watch is approached and robbed by a local.",
+  "map_position":"",
+  "how_to_get":"",
+  "location_ko":"고가 고속도로 옆 노란색 2층 타운하우스가 늘어선 낡은 주택가로, 금색 고급 시계를 찬 플레이어에게 동네 주민이 다가와 강도짓을 한다.",
+  "how_to_get_ko":"",
+  "evidence":"Shorts 'Wearing a Luxury WATCH in the Hood'. 00:00 player arrives in a Pfister Growler; 00:05 close-up of a gold watch with rainbow bezel and black dial on the player's wrist (caption 'luxury'); 00:07-00:11 walks through a townhouse block under an elevated highway with a 'HESITATION' billboard; 00:11-00:15 a local says 'We met before, right? ... Alright, you know what this is. I want everything.'; 00:17-00:18 prompt 'GIVE MONEY ($10,141) / DECLINE'; 00:19 'Whatever, man, you can have it'; 00:22-00:23 'What you doing with all this? You claim a set?'. No in-game watch name shown or said, no captions, no pause map in timeline or key frames.",
+  "confidence":0.6}}

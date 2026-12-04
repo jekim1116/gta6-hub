@@ -1,0 +1,15 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+  "is_gta6":true,
+  "category":"other",
+  "items":["Luxury Watch","Supercar"],
+  "shows_map":true,
+  "map_scene_s":2,
+  "area":"Vespucci Island",
+  "landmarks":["Vespucci Island","Casanova Island","Salton Memorial Island","mansion with garage"],
+  "location_desc":"A deserted mansion on the southern part of Vespucci Island, on its east shore just south of the bridge toward Casanova Island; enter from the back and the watch sits in a box on a side table on the second floor.",
+  "map_position":"Waypoint on the south-east shore of Vespucci Island, south of the east-bound bridge, with Casanova Island to the north-east and Salton Memorial Island to the south-east.",
+  "how_to_get":"Go to the mansion, sneak around to the back and slip inside (it is deserted), go up to the second floor and pick up the watch (prompt 'Watch') to put it on; then walk out to the garage and take one of the supercars (Break In / Clone Key prompts).",
+  "location_ko":"Vespucci Island 남쪽, Casanova Island로 가는 다리 바로 남쪽 동쪽 해안에 있는 빈 저택입니다. 뒤쪽으로 들어가면 2층 협탁 위 상자 안에 시계가 있습니다.",
+  "how_to_get_ko":"저택으로 가서 뒤쪽으로 돌아 안으로 들어가면(아무도 없음) 2층으로 올라가 시계를 집어('Watch' 프롬프트) 착용합니다. 이후 차고로 가서 슈퍼카 한 대를 가져갈 수 있습니다(Break In / Clone Key 프롬프트).",
+  "evidence":"0:02-0:04 pause map with waypoint pin on Vespucci Island (labels Vespucci Island, Casanova Island, Salton Memorial Island); 0:06 'massive mansion'; 0:07-0:13 sneak in the back, place deserted; 0:17-0:24 second floor, narrator calls it a 'Rolex-style watch' valued at over $500,000, in-game prompt just reads 'WATCH' (no in-game brand name shown); 0:27-0:33 garage, supercar with Break In / Clone Key prompts.",
+  "confidence":0.75}}

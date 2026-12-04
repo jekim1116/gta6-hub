@@ -1,0 +1,141 @@
+{
+ "clip": [
+  52,
+  52
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 52,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   488,
+   517,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     27,
+     69,
+     59,
+     345
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     30,
+     414,
+     56,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     28,
+     563,
+     56,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     28,
+     739,
+     56,
+     935
+    ]
+   },
+   {
+    "text": "PА)",
+    "box_2d": [
+     185,
+     42,
+     213,
+     103
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     487,
+     651,
+     511,
+     885
+    ]
+   },
+   {
+    "text": "180 ft",
+    "box_2d": [
+     539,
+     456,
+     571,
+     594
+    ]
+   },
+   {
+    "text": "Corsair Key",
+    "box_2d": [
+     937,
+     77,
+     964,
+     307
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Catalan Key main island west beach tip",
+    "screen": [
+     158,
+     415
+    ],
+    "map": [
+     494.6,
+     572.4
+    ]
+   },
+   {
+    "name": "small islet SW end below the strip",
+    "screen": [
+     603,
+     422
+    ],
+    "map": [
+     495.6,
+     610.9
+    ]
+   },
+   {
+    "name": "sand islet centre (between strip and Corsair Key)",
+    "screen": [
+     791,
+     284
+    ],
+    "map": [
+     488.8,
+     626.5
+    ]
+   },
+   {
+    "name": "Corsair Key north tip",
+    "screen": [
+     915,
+     207
+    ],
+    "map": [
+     485.6,
+     636.3
+    ]
+   }
+  ]
+ }
+}

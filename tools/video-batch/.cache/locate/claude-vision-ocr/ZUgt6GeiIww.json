@@ -1,0 +1,51 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   612,
+   512,
+   636,
+   540
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "Shoeless Keys",
+    "box_2d": [
+     499,
+     249,
+     522,
+     429
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     621,
+     119,
+     640,
+     264
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     860,
+     155,
+     885,
+     330
+    ]
+   }
+  ],
+  "ctrl": []
+ }
+}
