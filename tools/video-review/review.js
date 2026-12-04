@@ -22,8 +22,11 @@ async function initMap(){
    land:{type:'geojson',data:toFC(land)},surface:{type:'geojson',data:toFC(surface)},roads:{type:'geojson',data:toFC(roads)},rails:{type:'geojson',data:toFC(rails)},
    places:{type:'geojson',data:pointsFC([])},sugg:{type:'geojson',data:pointsFC([])},pick:{type:'geojson',data:pointsFC([])},ai:{type:'geojson',data:pointsFC([])}},
   layers:[{id:'bg',type:'background',paint:{'background-color':'#aacff0'}},
+   // Water tones run under the land, as on the site (units/map-renderer/src/map-style.js): bays, lakes and rivers show as water.
+   {id:'shallow',type:'fill',source:'surface',filter:['==',['get','layer'],'shallow'],paint:{'fill-color':'#b3d4f1'}},
+   {id:'shore',type:'fill',source:'surface',filter:['==',['get','layer'],'shore'],paint:{'fill-color':'#c9e3f7'}},
    {id:'land',type:'fill',source:'land',paint:{'fill-color':'#f5f5f3'}},
-   {id:'surface',type:'fill',source:'surface',filter:['!=',['get','layer'],'shallow'],paint:{'fill-color':['match',['get','layer'],'park','#cbe5b4','building','#e8e8e7','sand','#f3ead2','#efefed']}},
+   {id:'surface',type:'fill',source:'surface',filter:['!',['in',['get','layer'],['literal',['shallow','shore']]]],paint:{'fill-color':['match',['get','layer'],'park','#cbe5b4','building','#e8e8e7','sand','#f3ead2','#efefed']}},
    {id:'rails',type:'line',source:'rails',paint:{'line-color':'#9c9c9c','line-width':1}},
    {id:'roads',type:'line',source:'roads',paint:{'line-color':['match',['get','kind'],'highway','#f7c58b','main','#fde5a3','#ffffff'],'line-width':['interpolate',['linear'],['zoom'],2,.6,8,4]}},
    {id:'places',type:'circle',source:'places',paint:{'circle-radius':4,'circle-color':'#ffffff','circle-stroke-color':'#666','circle-stroke-width':1.5}},
