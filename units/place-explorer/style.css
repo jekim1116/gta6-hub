@@ -164,7 +164,40 @@ dialog li.progress-kind{display:grid;grid-template-columns:1fr auto;align-items:
 .video-badge{align-self:flex-start;font-size:11px;padding:2px 6px;border-radius:4px;background:#fff8e1;color:#8a6d00;border:1px solid #f3e0a0}
 .video-links{display:flex;gap:14px;align-items:center;margin-top:3px;font-size:13px}.video-links a{color:var(--naver-dark)}.video-links .text-button{font-size:13px;color:var(--naver-dark);font-weight:600}
 .video-notice{font-size:11px!important;line-height:1.6!important;color:#8b9094!important;margin:6px 0 0}.video-notice a{color:#5f6368;text-decoration:underline}
-.detail-videos{border-bottom:1px solid var(--line);padding:4px 0 6px}.detail-videos h3{font-size:12px;color:#939d8b;font-weight:600;margin:14px 0 2px}
+/* Place detail = card of the place's lead video: thumbnail on top (plays in place), item type, facts, steps */
+.detail-media{position:relative;background:#111}
+.detail-poster{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;padding:0;border-radius:0;background:#111}
+/* hqdefault is 4:3 with the 16:9 picture letterboxed (Shorts too), so cover at 16:9 drops just the black bars */
+.detail-poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.detail-poster:hover .video-play,.detail-poster:focus-visible .video-play{background:#ff0000}
+.detail-poster .video-ai{left:10px;top:auto;bottom:10px}.detail-poster .video-dur{right:10px;bottom:10px}
+/* playing: the poster gives way to the stage; the stage starts below the close button so nothing covers the player */
+.detail-media:has(.video-stage){background:none;padding-top:52px}
+.detail-media:has(.video-stage) .detail-poster{display:none}
+.detail-media .video-stage-host{margin:0;padding:0 0 12px;border-bottom:1px solid var(--n-line)}
+.detail-media .video-stage .video-frame:not([data-format=short]){border-radius:0}
+.detail-media .video-stage-info{padding:10px 23px 0}
+.detail-type{letter-spacing:0;font-weight:600}
+.detail .badge{margin-right:4px}
+.detail-sec{border-top:1px solid var(--n-line);margin-top:16px;padding-top:14px}
+.detail-sec h3{font-size:12px;font-weight:700;color:var(--n-sub);margin:0 0 8px}
+.detail-sec p{font-size:13px;line-height:1.6;color:#333;margin:0 0 6px;word-break:keep-all}
+.detail .vpage-facts{grid-template-columns:1fr 1fr}
+.detail .vpage-facts dd{font-size:13px}
+.detail .vpage-facts [data-fact=sell_price] dd,.detail .vpage-facts [data-fact=register_fee] dd,.detail .vpage-facts [data-fact=buy_price] dd,.detail .vpage-facts [data-fact=reward] dd{font-size:16px}
+.detail .vpage-steps{font-size:13px}
+.detail-guide{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.detail-guide .video-action{justify-content:center;height:36px;font-size:13px}
+.detail-ai{font-size:11px;color:var(--n-sub);margin:0}
+.detail-chips{display:flex;flex-wrap:wrap;gap:6px}
+.detail-chips .video-chip span{color:var(--n-sub);margin-left:6px;font-size:11px}
+.detail-videos .video-row{padding-top:0}
+.detail .note-label{display:block;margin-top:20px}
+.detail-foot{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:16px}
+.detail-foot .text-button{padding:0;font-size:12px}
+.detail-source{margin-top:6px;word-break:break-all}
+.detail .video-notice{margin-top:8px}
+@media(max-width:740px){.detail-poster{aspect-ratio:21/9}.detail-media .video-stage-info{padding:10px 21px 0}}
 .video-panel{position:absolute;left:0;top:0;bottom:0;width:400px;z-index:16;background:#fff;box-shadow:2px 0 8px #00000020;display:flex;flex-direction:column;padding:16px 16px 0}
 .video-panel[hidden]{display:none}
 .video-panel-head{display:flex;justify-content:space-between;align-items:flex-start;flex-shrink:0}.video-panel-head h2{font-size:20px;margin-top:4px}

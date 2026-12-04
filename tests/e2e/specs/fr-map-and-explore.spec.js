@@ -96,7 +96,8 @@ test.describe('FR-04 장소 상세 / FR-05 장소 링크',()=>{
     await openViaSearch(page,r);
     const d=page.locator('#detail');
     await expect(d.locator('h2')).toHaveText(r.name);
-    await expect(d).toContainText('종류');
+    await expect(d.locator('.detail-kicker')).toContainText({vehicles:'VEHICLE',weapons:'WEAPON',secrets:'HIDDEN DISCOVERY'}[r.group]);   // 종류는 분류 옆에(차량·무기 위치는 분류와 같은 말이라 생략)
+    if(!['vehicle','weapon'].includes(r.kind))await expect(d.locator('.detail-type')).toBeVisible();
     await expect(d).toContainText(r.area||'레오니다');
     await expect(d).toContainText(`${r.x.toFixed(1)} / ${r.y.toFixed(1)}`);
     await d.locator('[data-action=close]').click();

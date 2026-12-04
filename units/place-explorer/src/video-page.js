@@ -22,6 +22,19 @@ export const factLabel=f=>f.key==='other'?pick(f.labelKo,f.labelEn):t(`fact.${f.
 // Landmark names without the analysis' OCR notes ('Gullet (OCR, uncertain)' -> 'Gullet').
 const landmarksOf=a=>(a?.landmarks||[]).map(l=>l.replace(/\s*\([^)]*(?:OCR|uncertain)[^)]*\)/gi,'').trim()).filter(Boolean);
 const factValue=f=>isKo()&&f.valueKo&&f.valueKo!==f.value?`${f.value} (${f.valueKo})`:f.value;
+// Facts grid and numbered steps, shared by the video page and the place detail.
+export const factsHTML=facts=>`<dl class="vpage-facts">${facts.map(f=>`<div data-fact="${f.key}"><dt>${esc(factLabel(f))}</dt><dd>${esc(factValue(f))}${f.uncertain?` <span class="vpage-unsure">${t('vpage.uncertain')}</span>`:''}</dd></div>`).join('')}</dl>`;
+export const stepsOf=v=>v?.details?(isKo()?v.details.stepsKo:v.details.stepsEn):[];
+export const stepsHTML=steps=>`<ol class="vpage-steps">${steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`;
+// Facts for the place detail: prices first, then what taking it needs; at most n.
+const DETAIL_FACTS=['sell_price','register_fee','buy_price','reward','weapon_type','count','ammo','access','security','tracker','contact','mission','requirement','spawn_time','other'];
+export const detailFacts=(v,n=6)=>(v?.details?.facts||[]).slice().sort((a,b)=>DETAIL_FACTS.indexOf(a.key)-DETAIL_FACTS.indexOf(b.key)).slice(0,n);
+// The video that speaks for a place: one with details first, a person-linked one before an AI one, then confidence.
+export function leadOf(vs){let best=null,top=-1;for(const v of vs){const s=(v.details?4:0)+(reviewed(v)?2:0)+(v.analysis?.confidence??0);if(s>top){best=v;top=s}}return best}
+// Item type of a place from its video ('스포츠카'): the item whose name matches the place name, else the first one.
+export function itemTypeOf(v,name){const items=v?.details?.items||[],n=name.toLowerCase(),i=items.find(i=>{const x=i.name.toLowerCase();return n.startsWith(x)||x.startsWith(n)})||items[0];return i?pick(i.typeKo,i.typeEn):''}
+// Where the video says the item is, for videos without steps.
+export const whereOf=v=>v?.analysis?pick(v.analysis.locationKo,v.analysis.locationDesc):'';
 
 // Search text of a video for the panel's search box (lower case; English + Korean area + item types + summary).
 const hay=new WeakMap();
@@ -49,7 +62,7 @@ export function cardHTML(v,{group='',active=false}={}){
 // group: category label.
 export function pageHTML(v,{places=[],related=[],group=''}={}){
  const d=v.details,a=v.analysis,title=v.title||t('video.untitled'),items=itemsOf(v),badge=METHOD_BADGE[v.method],scene=a?.mapScene,
-  steps=d?(isKo()?d.stepsKo:d.stepsEn):[],tips=d?(isKo()?d.tipsKo:d.tipsEn):[],where=a?pick(a.locationKo,a.locationDesc):'',
+  steps=stepsOf(v),tips=d?(isKo()?d.tipsKo:d.tipsEn):[],where=whereOf(v),
   howTo=!d&&a?.howTo?a.howTo:'',area=a?.area||'',summary=summaryOf(v);
  const sec=(key,body)=>body?`<section class="vpage-sec" data-sec="${key}"><h3>${t(`vpage.${key}`)}</h3>${body}</section>`:'';
  const meta=[v.channel&&`<span class="video-channel">${esc(v.channel)}</span>`,v.published&&`<span>${esc(v.published)}</span>`,v.duration&&`<span>${clock(v.duration)}</span>`,badge&&`<span class="video-badge">${t(badge)}</span>`].filter(Boolean).join('<span class="sep"></span>');
@@ -60,8 +73,8 @@ export function pageHTML(v,{places=[],related=[],group=''}={}){
  `<div class="video-links vpage-actions">${places.length?`<button class="video-action primary" data-video-map="${esc(v.id)}">${t('video.toMap')}</button>`:''}${scene!=null?`<button class="video-action" data-video-seek="${scene}">${t('video.scene')}</button>`:''}<a class="video-action" href="${esc(watchUrl(v))}" target="_blank" rel="noopener noreferrer">${t('video.youtube')}</a></div>`+
  sec('summary',summary&&`<p>${esc(summary)}</p>`)+
  sec('items',items.length&&`<ul class="vpage-items">${items.map(i=>`<li><b>${esc(i.name)}</b>${pick(i.typeKo,i.typeEn)?`<span>${esc(pick(i.typeKo,i.typeEn))}</span>`:''}</li>`).join('')}</ul>`)+
- sec('facts',d?.facts.length&&`<dl class="vpage-facts">${d.facts.map(f=>`<div data-fact="${f.key}"><dt>${esc(factLabel(f))}</dt><dd>${esc(factValue(f))}${f.uncertain?` <span class="vpage-unsure">${t('vpage.uncertain')}</span>`:''}</dd></div>`).join('')}</dl>`)+
- sec('steps',(steps.length&&`<ol class="vpage-steps">${steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`)||(howTo&&`<p>${esc(howTo)}</p>`))+
+ sec('facts',d?.facts.length&&factsHTML(d.facts))+
+ sec('steps',(steps.length&&stepsHTML(steps))||(howTo&&`<p>${esc(howTo)}</p>`))+
  sec('tips',tips.length&&`<ul class="vpage-tips">${tips.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`)+
  sec('where',(where||area||places.length)&&`${area?`<div class="vpage-area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><b>${esc(areaName(area))}</b>${isKo()&&areaName(area)!==area?` <span>${esc(area)}</span>`:''}</div>`:''}${where&&where!==summary?`<p>${esc(where)}</p>`:''}${(lm=>lm.length?`<div class="vpage-landmarks">${lm.map(l=>`<span>${esc(l)}</span>`).join('')}</div>`:'')(landmarksOf(a))}${places.length?`<div class="vpage-places">${places.map(p=>`<button class="video-chip" data-video-map-place="${esc(p.id)}">${esc(p.name)} ›</button>`).join('')}</div>`:''}`)+
  sec('timeline',d?.timeline.length&&`<ol class="vpage-timeline">${d.timeline.map(m=>`<li><button data-video-seek="${m.t}"><time>${clock(m.t)}</time><span>${esc(pick(m.ko,m.en))}</span></button></li>`).join('')}</ol>`)+

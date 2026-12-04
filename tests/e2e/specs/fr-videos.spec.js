@@ -1,4 +1,5 @@
-// YouTube 영상 연결: 영상 피드(카드 안 click-to-load 공식 임베드), 지도 이동, 영상별 상세 페이지(?video=), 검색, 장소 상세의 영상 줄.
+// YouTube 영상 연결: 영상 피드(카드 안 click-to-load 공식 임베드), 지도 이동, 영상별 상세 페이지(?video=), 검색,
+// 장소 상세(대표 영상 썸네일·게임 속 정보·얻는 방법·다른 영상·같은 항목의 다른 위치).
 // videos.json은 page.route로 가짜 데이터를 넣고, YouTube·Google 쪽 요청은 모두 막는다(테스트가 외부로 나가지 않게).
 const {expect,test,rows,ready,DEFAULT_COUNT}=require('./helpers');
 const veh=rows.find(r=>r.group==='vehicles');
@@ -34,6 +35,7 @@ async function setup(page,data=VIDEOS){
 }
 const openPanel=async page=>{await page.locator('#videosBtn').click();await expect(page.locator('#videoPanel')).toBeVisible()};
 const tile=(page,i,root='#detail')=>page.locator(`${root} [data-video-select="${ID(i)}"]`);
+const poster=page=>page.locator('#detail [data-detail-play]');
 const card=(page,i)=>page.locator(`#videoList [data-video-card="${ID(i)}"]`);
 const embed=(i,start)=>`https://www.youtube-nocookie.com/embed/${ID(i)}?start=${start}&autoplay=1&playsinline=1&rel=0`;
 
@@ -196,7 +198,7 @@ test.describe('영상 패널: 피드',()=>{
   test('상세 정보가 없는 영상은 AI 분석 요약으로 채우고, 장소 상세의 영상에서도 상세 페이지를 연다',async({page})=>{
     await setup(page);
     await ready(page,'/?pin='+encodeURIComponent(wpn.id));
-    await tile(page,1).click();
+    await poster(page).click();
     await page.locator('#detail .video-stage').getByRole('button',{name:'상세 정보'}).click();
     const pg=page.locator('#videoPage');
     await expect(pg).toBeVisible();
@@ -247,26 +249,88 @@ test.describe('영상 패널: 피드',()=>{
     await page.locator('[data-video-tab=vehicles]').click();
     await expect(page.locator('#videoList .video-card')).toHaveCount(7);
   });
-  test('상세의 영상 줄에서 바로 재생하고, 저장을 눌러도 재생이 이어지며, 닫으면 멈춘다',async({page})=>{
-    await setup(page);
+  test('장소 상세: 대표 영상 썸네일이 맨 위에 있고, 누르면 그 자리에서 재생하며, 저장해도 이어지고 닫으면 멈춘다',async({page})=>{
+    const yt=await setup(page);
     await ready(page,'/?pin='+encodeURIComponent(wpn.id));
-    const sec=page.locator('#detail .detail-videos');
-    await expect(sec).toContainText('영상 1개');
-    await expect(sec.locator('.video-row .video-tile')).toHaveCount(1);
+    const d=page.locator('#detail');
+    await expect(poster(page).locator('img')).toHaveAttribute('src',`https://i.ytimg.com/vi/${ID(1)}/hqdefault.jpg`);
+    await expect(poster(page)).toHaveAttribute('aria-label',/무기 영상/);
+    await expect(d.locator('.video-row')).toHaveCount(0);                    // 영상이 하나면 "다른 영상" 줄이 없다
+    await expect(d.locator('[data-sec=facts]')).toHaveCount(0);              // 상세(details)가 없는 영상
+    await expect(d.locator('[data-sec=steps]')).toContainText('North runway of the air station');  // 대신 AI가 본 위치
+    await expect(d.locator('.detail-kicker')).toHaveText('WEAPON');          // '무기 위치'는 WEAPON과 같은 말이라 붙이지 않는다
+    await expect(d).not.toContainText('종류');
     await expect(page.locator('iframe')).toHaveCount(0);
-    await tile(page,1).click();
-    await expect(sec.locator('iframe')).toHaveAttribute('src',embed(1,0));
-    await expect(sec.locator('.video-notice')).toBeVisible();
-    await page.locator('#detail [data-action=save]').click();
-    await expect(page.locator('#detail [data-action=save]')).toContainText('저장됨');
-    await expect(page.locator('#detail iframe')).toHaveCount(1);
-    await page.locator('#detail [data-action=close]').click();
+    expect(yt.filter(u=>!/ytimg\.com/.test(u))).toEqual([]);
+    await poster(page).click();
+    const media=d.locator('.detail-media');
+    await expect(media.locator('iframe')).toHaveAttribute('src',embed(1,0));
+    await expect(poster(page)).toBeHidden();
+    await expect(media.locator('.video-notice')).toBeVisible();
+    await expect(media.locator('.video-analysis')).toHaveCount(0);           // 상세에 이미 있는 AI 요약은 플레이어 아래에 다시 넣지 않는다
+    expect(await page.evaluate(()=>{const f=document.querySelector('#detail iframe'),r=f.getBoundingClientRect();return document.elementFromPoint(r.left+r.width/2,r.top+8)===f})).toBe(true);   // 닫기 버튼이 플레이어를 가리지 않는다
+    await d.locator('[data-action=save]').click();
+    await expect(d.locator('[data-action=save]')).toContainText('저장됨');
+    await expect(d.locator('iframe')).toHaveCount(1);
+    await d.locator('[data-video-close]').click();                           // 영상만 닫으면 썸네일이 돌아온다
+    await expect(d.locator('iframe')).toHaveCount(0);
+    await expect(poster(page)).toBeVisible();
+    await poster(page).click();
+    await d.locator('[data-action=close]').click();
     await expect(page.locator('iframe')).toHaveCount(0);
+  });
+  test('장소 상세: 영상의 항목 종류·게임 속 정보·얻는 방법을 보여 주고, 다른 영상·같은 항목의 다른 위치로 이어진다',async({page})=>{
+    await setup(page);
+    const gold={...veh2,id:veh2.id+'-gold',name:veh2.name+' (gold)',x:veh2.x+5};
+    await page.route('**/data/locations.json',route=>route.fulfill({json:[...rows,gold]}));
+    await ready(page,'/?pin='+encodeURIComponent(veh2.id));
+    const d=page.locator('#detail');
+    await expect(d.locator('.detail-kicker')).toHaveText('VEHICLE · 전투기');
+    await expect(poster(page)).toHaveAttribute('data-detail-play',ID(0));    // 상세가 있는 영상이 대표
+    await expect(poster(page).locator('.video-dur')).toHaveText('1:00');
+    await expect(d.locator('[data-fact=sell_price] dd')).toHaveText('$12,100');
+    await expect(d.locator('[data-fact=register_fee] dd')).toHaveText('$29,450');
+    await expect(d.locator('[data-fact=security] dd')).toHaveText('Alarmed (경보 장치)');
+    await expect(d.locator('[data-fact=other] dd')).toContainText('<b>9mm</b>');   // 글자로만
+    expect(await d.locator('.vpage-facts > div').evaluateAll(xs=>xs.map(x=>x.dataset.fact))).toEqual(['sell_price','register_fee','security','other']);   // 가격 먼저
+    await expect(d.locator('[data-sec=steps] li')).toHaveText(['정문을 지납니다.','격납고 옆 전투기에 탑니다.']);
+    // 같은 항목의 다른 위치: 이름 뒤 괄호만 다른 핀
+    const same=d.locator('[data-sec=same] [data-place]');
+    await expect(same).toHaveCount(1);
+    await expect(same).toHaveAttribute('data-place',gold.id);
+    // 다른 영상 줄: 누르면 맨 위 플레이어 자리에서 재생, 하나만
+    const vids=d.locator('[data-sec=videos]');
+    await expect(vids.locator('h3')).toHaveText('다른 영상 6개');
+    await tile(page,5).click();
+    await expect(d.locator('.detail-media iframe')).toHaveAttribute('src',embed(5,0));
+    await expect(tile(page,5)).toHaveAttribute('aria-pressed','true');
+    await tile(page,6).click();
+    await expect(page.locator('iframe')).toHaveCount(1);
+    await expect(tile(page,5)).toHaveAttribute('aria-pressed','false');
+    // 목록 줄에도 항목 종류
+    await page.locator('#search').fill(veh2.name);
+    await expect(page.locator(`.results-list [data-place="${veh2.id}"] .result-meta > span:first-child`)).toHaveText('전투기');
+    // 같은 항목 칩으로 그 핀을 연다
+    await same.click();
+    await expect(d.locator('h2')).toHaveText(gold.name);
+    await expect(d.locator('.detail-media')).toHaveCount(0);                 // 영상이 없는 핀은 분류 아이콘
+    await d.locator(`[data-sec=same] [data-place="${veh2.id}"]`).click();     // 거꾸로도 이어진다
+    await expect(d.locator('h2')).toHaveText(veh2.name);
+    // 영상 공략 전체 보기 → 영상 상세 페이지
+    await page.locator('#detail').getByRole('button',{name:/영상 공략 전체 보기/}).click();
+    await expect(page.locator('#videoPage .vpage-title')).toHaveText('Lazer 전투기 얻기');
+    // 영어
+    await ready(page,'/?pin='+encodeURIComponent(veh2.id)+'&lang=en');
+    await expect(d.locator('.detail-kicker')).toHaveText('VEHICLES · Fighter jet');
+    await expect(d.locator('[data-fact=register_fee] dt')).toHaveText('Registration fee');
+    await expect(d.locator('[data-sec=steps] li').first()).toHaveText('Pass the main gate.');
   });
   test('빈 목록이면 안내 문구를 보여주고 상세에는 영상 섹션이 없다',async({page})=>{
     await setup(page,{version:1,updated:'2026-12-03',videos:[]});
     await ready(page,'/?pin='+encodeURIComponent(veh.id));
+    await expect(page.locator('#detail .detail-media')).toHaveCount(0);
     await expect(page.locator('#detail .detail-videos')).toHaveCount(0);
+    await expect(page.locator('#detail .detail-hero svg')).toBeVisible();       // 영상이 없으면 분류 아이콘
     await openPanel(page);
     await expect(page.locator('#videoList')).toContainText('아직 연결된 영상이 없어요');
     await expect(page.locator('#videoList .video-card')).toHaveCount(0);
@@ -296,7 +360,7 @@ test.describe('영상 패널 모바일',()=>{
     await page.locator('#videoPage').getByRole('button',{name:'지도에서 위치 보기'}).click();
     await expect(page.locator('#videoPanel')).toBeHidden();
     await expect(page.locator('#detail h2')).toHaveText(sec.name);
-    await expect(page.locator('#detail .detail-videos iframe')).toHaveCount(1);
+    await expect(page.locator('#detail .detail-media iframe')).toHaveCount(1);   // 재생 중이던 영상이 상세 맨 위에서 이어진다
   });
   test('상세 정보 페이지는 패널 전체에 보이고 포스터를 눌러야 재생한다',async({page})=>{
     await setup(page);
