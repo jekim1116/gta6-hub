@@ -1,0 +1,139 @@
+{
+ "clip": [
+  12,
+  12
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   630,
+   470,
+   690,
+   530
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "ON THE MAP HEAD",
+    "box_2d": [
+     304,
+     195,
+     336,
+     808
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     343,
+     115,
+     360,
+     153
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     340,
+     203,
+     360,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     341,
+     437,
+     360,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     343,
+     540,
+     360,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     342,
+     659,
+     360,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     343,
+     843,
+     360,
+     881
+    ]
+   },
+   {
+    "text": "VICL-DALL U",
+    "box_2d": [
+     371,
+     693,
+     399,
+     996
+    ]
+   },
+   {
+    "text": "DUNTY",
+    "box_2d": [
+     778,
+     0,
+     810,
+     153
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Boone Speedway oval",
+    "screen": [
+     763,
+     324
+    ],
+    "map": [
+     423.8,
+     619.6
+    ]
+   },
+   {
+    "name": "Key Lento north tip / highway end",
+    "screen": [
+     971,
+     505
+    ],
+    "map": [
+     448,
+     673
+    ]
+   },
+   {
+    "name": "sand strip south end",
+    "screen": [
+     932,
+     602
+    ],
+    "map": [
+     469,
+     672
+    ]
+   }
+  ]
+ }
+}

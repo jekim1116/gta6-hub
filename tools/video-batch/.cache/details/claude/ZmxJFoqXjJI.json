@@ -1,0 +1,14 @@
+{"id":"ZmxJFoqXjJI",
+"summary_ko":"밤에 Neptune Cir 주택가에서 웨이포인트를 따라가 차고 앞에 주차된 Benefactor Schutzen을 찾는 영상입니다. 일시정지 지도에 위치가 표시되고, 마지막에 차량 정보 화면이 나옵니다.",
+"summary_en":"The video follows a waypoint at night through the Neptune Cir residential area to a Benefactor Schutzen parked in front of a garage. A pause map shows the spot and the vehicle info screen appears at the end.",
+"items":[{"name":"Benefactor Schutzen","type_ko":"스포츠카","type_en":"Sports car","uncertain":true}],
+"facts":[
+{"key":"sell_price","value":"$16,610"},
+{"key":"register_fee","value":"$31,750"},
+{"key":"access","value":"Key Cloner"},
+{"key":"security","value":"Alarmed","value_ko":"경보 장치"},
+{"key":"tracker","value":"Improved","value_ko":"향상됨"}],
+"steps_ko":["Neptune Cir 주택가 도로로 이동합니다.","지도에 설정한 웨이포인트를 따라 갑니다.","차고 앞 진입로에 주차된 Schutzen을 찾습니다."],
+"steps_en":["Go to the residential street at Neptune Cir.","Follow the waypoint set on the map.","Find the Schutzen parked on the driveway in front of the garage."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"밤에 주택가 도로를 주행","en":"Driving a residential street at night"},{"t":19,"ko":"일시정지 지도에 Neptune Cir 웨이포인트 표시","en":"Pause map shows waypoint at Neptune Cir"},{"t":27,"ko":"걸어서 웨이포인트에 접근","en":"Approaching the waypoint on foot"},{"t":45,"ko":"Schutzen 차량 정보 화면","en":"Schutzen vehicle info screen"}]}

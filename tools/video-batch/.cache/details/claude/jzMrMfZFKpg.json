@@ -1,0 +1,13 @@
+{"id":"jzMrMfZFKpg",
+"summary_ko":"보너스 차량 5대(Enduro, Buggy, Vapid Stanier '55, Shitzu Squalo, '95 Grotti Cheetah)를 어디서 얻는지 순서대로 보여 줍니다. Enduro와 Buggy는 팬 지도 핀으로, 나머지는 챕터와 지도 색인 항목 표로 안내합니다.",
+"summary_en":"Shows where to get five bonus cars (Enduro, Buggy, Vapid Stanier '55, Shitzu Squalo, '95 Grotti Cheetah) one by one. Enduro and Buggy are shown with fan-map pins, the rest with chapter and map-index tables.",
+"items":[{"name":"Enduro","type_ko":"차량","type_en":"Vehicle"},{"name":"Buggy","type_ko":"차량","type_en":"Vehicle"},{"name":"Vapid Stanier '55","type_ko":"클래식카","type_en":"Classic car"},{"name":"Shitzu Squalo","type_ko":"보트","type_en":"Boat"},{"name":"'95 Grotti Cheetah","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[
+{"key":"other","label_ko":"Vapid Stanier '55","label_en":"Vapid Stanier '55","value":"Chapter 3, preorder","value_ko":"3장, 사전 예약"},
+{"key":"other","label_ko":"Shitzu Squalo","label_en":"Shitzu Squalo","value":"Chapter 4","value_ko":"4장"},
+{"key":"other","label_ko":"'95 Grotti Cheetah","label_en":"'95 Grotti Cheetah","value":"Chapter 4, Pegassi Residences building","value_ko":"4장, Pegassi Residences 건물"}],
+"steps_ko":["Enduro: 지도의 제이슨 집 근처(키스, 대략적 위치)로 갑니다.","Buggy: 켈리 카운티의 Thrillbilly Mud Club으로 갑니다.","Vapid Stanier '55: 3장에서 Garage, 지도 색인의 탐험 항목을 확인합니다.","Shitzu Squalo: 4장에서 워싱턴 비치 운하 부두로 갑니다.","'95 Grotti Cheetah: 4장에서 Pegassi Residences 건물로 갑니다."],
+"steps_en":["Enduro: go near Jason's house on the map (Keys, approximate).","Buggy: go to Thrillbilly Mud Club in Kelly County.","Vapid Stanier '55: in chapter 3, check Garage and the Exploration section of the map index.","Shitzu Squalo: in chapter 4, go to the Washington Beach canal dock.","'95 Grotti Cheetah: in chapter 4, go to the Pegassi Residences building."],
+"tips_ko":["영상 자막이 '저장해 두면 쓸모 있다'고 안내합니다."],
+"tips_en":["A caption suggests saving the video for later."],
+"timeline":[{"t":0,"ko":"보너스 차량 5대 소개","en":"Intro: five bonus cars"},{"t":7,"ko":"Enduro: 제이슨 집 근처 핀","en":"Enduro: pin near Jason's house"},{"t":12,"ko":"Buggy: Thrillbilly Mud Club 핀","en":"Buggy: Thrillbilly Mud Club pin"},{"t":15,"ko":"Vapid Stanier '55 (사전 예약)","en":"Vapid Stanier '55 (preorder)"},{"t":19,"ko":"Stanier 3장 표","en":"Stanier chapter 3 table"},{"t":23,"ko":"Shitzu Squalo (4장)","en":"Shitzu Squalo (chapter 4)"},{"t":26,"ko":"Squalo 부두와 Cheetah 위치 표","en":"Squalo dock and Cheetah table"}]}

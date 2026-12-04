@@ -1,0 +1,15 @@
+{"id":"Db3HM-ieTlo",
+"summary_ko":"Sound4Sound Studio의 북서쪽 포토 스튜디오에 있는 금색 Buckingham Bourbon Windsor를 얻는 방법을 보여 줍니다. 서쪽으로 침입해 차를 가져온 뒤 Moses Watkins에서 등록합니다.",
+"summary_en":"Shows how to get the gold Buckingham Bourbon Windsor from the northwestern photo studio inside Sound4Sound Studio. Sneak in from the west, take the car, then register it at Moses Watkins.",
+"items":[{"name":"Buckingham Bourbon Windsor","type_ko":"고급 쿠페","type_en":"Luxury coupe"}],
+"facts":[
+{"key":"register_fee","value":"$9,500"},
+{"key":"sell_price","value":"$24K","uncertain":true},
+{"key":"security","value":"No alarm","value_ko":"경보 없음"},
+{"key":"tracker","value":"None","value_ko":"추적기 없음"},
+{"key":"access","value":"Unlocked","value_ko":"잠겨 있지 않음"},
+{"key":"contact","value":"Moses Watkins"}],
+"steps_ko":["지도에서 Sound4Sound Studio에 웨이포인트를 설정합니다.","정문은 경비가 삼엄하니 서쪽으로 돌아갑니다.","뒤쪽 울타리를 넘어 차양 왼쪽의 이중문으로 들어갑니다.","안에서 오른쪽, 북서쪽 포토 스튜디오로 갑니다.","차를 타고 게이트로 빠져나가 Moses Watkins로 가져가 등록합니다."],
+"steps_en":["Set a waypoint to Sound4Sound Studio on the map.","Security is tight out front, so sneak around to the west side.","Hop the back fence and enter the double doors left of the awning.","Once inside, turn right into the northwestern photo studio.","Drive out the gate and take the car to Moses Watkins to register it."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"지도에 Sound4Sound Studio 위치 표시 (Stockyard, North Vice City)","en":"Map shows Sound4Sound Studio (Stockyard, North Vice City)"},{"t":9,"ko":"웨이포인트 설정 안내","en":"Set a waypoint"},{"t":13,"ko":"1단계: 서쪽으로 잠입","en":"Step 1: sneak around the west side"},{"t":21,"ko":"2단계: 포토 스튜디오의 차량","en":"Step 2: the car in the photo studio"},{"t":31,"ko":"3단계: Moses Watkins에서 등록","en":"Step 3: register at Moses Watkins"}]}

@@ -1,0 +1,9 @@
+{"id":"qp5RYmbgI2g",
+"summary_ko":"웨스트 럼목스 카운티 숲속 깊은 곳에 숨겨진 그놈 마을을 보여 줍니다. 나무 그루터기에 작은 집들이 있고, 제목에 따르면 무료 그놈 타투를 받을 수 있습니다.",
+"summary_en":"Shows a hidden gnome village deep in the forest of West Lummox County, with tiny houses on tree stumps. The title says a free gnome tattoo is available there.",
+"items":[{"name":"Hidden Gnome Village","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Gnome tattoo","type_ko":"타투","type_en":"Tattoo"}],
+"facts":[{"key":"reward","value":"Free gnome tattoo","value_ko":"무료 그놈 타투","uncertain":true}],
+"steps_ko":["지도에서 럼목스 카운티 서쪽 숲 지역으로 갑니다.","Grayson Creator 근처 숲속 깊이 들어갑니다(자막 판독 불확실).","나무 그루터기의 작은 집들이 모인 마을을 찾습니다."],
+"steps_en":["Open the map and head to the forest in the west of Lummox County.","Go deep into the forest near Grayson Creator (caption reading uncertain).","Find the village of tiny houses on the tree stumps."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":4,"ko":"일시정지 지도에서 럼목스 카운티 위치 확인","en":"Pause map shows the Lummox County area"},{"t":6,"ko":"West Lummox County 자막","en":"Caption: West Lummox County"},{"t":8,"ko":"Grayson Creator 근처 자막(불확실)","en":"Caption: near Grayson Creator (uncertain)"},{"t":10,"ko":"작은 집들이 있는 그놈 마을","en":"Gnome village tiny houses"},{"t":14,"ko":"나무 그루터기","en":"The tree stumps"}]}

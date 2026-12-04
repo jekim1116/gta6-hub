@@ -1,0 +1,9 @@
+{"id":"LQv9mfHUitk",
+"summary_ko":"Search the Dive Sites의 Urca de Santa Sierra 난파선에서 보물 6개를 찾는 영상입니다. 일시정지 지도에서 위치를 보여 주고, 잠수해 5/6번째인 Dividing Compass를 얻은 뒤 완료 표시를 보여 줍니다.",
+"summary_en":"Shows the Urca de Santa Sierra shipwreck in Search the Dive Sites, with six treasures to find. The pause map shows the site, then the diver picks up the fifth treasure, a Dividing Compass, and the site shows Complete.",
+"items":[{"name":"Urca de Santa Sierra treasure","type_ko":"수집품","type_en":"Collectible"},{"name":"Dividing Compass","type_ko":"수집품","type_en":"Collectible"}],
+"facts":[{"key":"count","value":"6"},{"key":"mission","value":"Search the Dive Sites"}],
+"steps_ko":["지도에서 Urca de Santa Sierra 다이브 사이트 표시를 확인합니다.","해당 지점에서 잠수해 난파선을 수색합니다.","보물을 하나씩 획득해 6개를 모두 모으면 완료됩니다."],
+"steps_en":["Find the Urca de Santa Sierra dive site marker on the map.","Dive at that spot and search the wreck.","Collect the treasures one by one; the site completes at 6 of 6."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"일시정지 지도에서 다이브 사이트 확인 (0/6)","en":"Pause map shows the dive site (0/6)"},{"t":2,"ko":"잠수 장면","en":"Diving footage"},{"t":15,"ko":"5/6 Dividing Compass 획득","en":"5/6 Dividing Compass found"},{"t":24,"ko":"Urca de Santa Sierra 완료","en":"Urca de Santa Sierra Complete"}]}

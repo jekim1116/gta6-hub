@@ -1,0 +1,167 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   468,
+   490,
+   488,
+   510
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "A POLGE LAMBO",
+    "box_2d": [
+     41,
+     153,
+     99,
+     835
+    ]
+   },
+   {
+    "text": "AE AO ARG MUSEUMP",
+    "box_2d": [
+     119,
+     27,
+     183,
+     969
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     332,
+     360,
+     343,
+     456
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     332,
+     471,
+     343,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     332,
+     517,
+     343,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     332,
+     571,
+     343,
+     640
+    ]
+   },
+   {
+    "text": "SERSS",
+    "box_2d": [
+     362,
+     904,
+     366,
+     977
+    ]
+   },
+   {
+    "text": "$2,309",
+    "box_2d": [
+     371,
+     912,
+     379,
+     981
+    ]
+   },
+   {
+    "text": "on seoch",
+    "box_2d": [
+     392,
+     464,
+     397,
+     544
+    ]
+   },
+   {
+    "text": "RECENTER @",
+    "box_2d": [
+     560,
+     904,
+     571,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW ®",
+    "box_2d": [
+     575,
+     916,
+     586,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     591,
+     889,
+     602,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     605,
+     870,
+     616,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     623,
+     935,
+     630,
+     977
+    ]
+   },
+   {
+    "text": "VICE",
+    "box_2d": [
+     788,
+     440,
+     820,
+     564
+    ]
+   },
+   {
+    "text": "@gtaridezhq",
+    "box_2d": [
+     930,
+     371,
+     958,
+     629
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Maibatsu '97 Penumbra FF"],
+"shows_map":true,"map_scene_s":16,
+"area":"Rialto Islands","landmarks":["Rialto Islands","Vespucci Island","Casanova Island","Catalan Island","Delphino Cir"],
+"location_desc":"A green and blue tuner coupe sits in a driveway behind a hedge and gate on the Rialto Islands, near where the creator's pause-map Destination pin is set (48 m away). The creator then drives it off over a bridge toward Catalan Island.",
+"map_position":"Destination pin sits on the Rialto Islands label, between Bayside to the west and Washington Beach / Ocean Beach to the east, just off the coast.",
+"how_to_get":"Go to the Destination pin on the Rialto Islands; the car is parked in a driveway behind a gate. The video then drives it away over the bridge.",
+"location_ko":"Rialto Islands의 진입로(울타리 뒤)에 주차되어 있으며, 일시정지 지도의 Destination 핀이 Rialto Islands 라벨 위에 찍혀 있습니다.",
+"how_to_get_ko":"지도의 Destination 핀이 있는 Rialto Islands로 가면 울타리 안쪽 진입로에 차가 서 있습니다. 영상은 이 차를 타고 다리를 건너 Catalan Island 쪽으로 이동합니다.",
+"evidence":"t6 pause map zoomed on Vespucci / Casanova Island, Catalan Island labelled. t16 zoomed-out map with Destination pin on Rialto Islands, 48 m. t50 car name caption MAIBATSU '97 PENUMBRA FF, plate reads HAD YOU, in a driveway. t61 side view with Terada Tires livery on a bridge, minimap area Catalan Island. t68-t89 driving with turn prompts and distance 309 m to 1.09 km, areas Catalan Island then Delphino Cir. Title calls it Paul Walker's Mitsubishi Eclipse (creator's real-world name).",
+"confidence":0.8}}

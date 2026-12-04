@@ -1,0 +1,158 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 886,
+  "frame_h": 1920,
+  "marker": [
+   500,
+   478,
+   518,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "East Lummox County",
+    "box_2d": [
+     378,
+     470,
+     400,
+     793
+    ]
+   },
+   {
+    "text": "Lake Tallaloko",
+    "box_2d": [
+     425,
+     554,
+     435,
+     671
+    ]
+   },
+   {
+    "text": "est Lummox County",
+    "box_2d": [
+     451,
+     4,
+     470,
+     334
+    ]
+   },
+   {
+    "text": "Millport Basin",
+    "box_2d": [
+     458,
+     750,
+     467,
+     858
+    ]
+   },
+   {
+    "text": "North Lepni",
+    "box_2d": [
+     506,
+     358,
+     529,
+     550
+    ]
+   },
+   {
+    "text": "Destinationunty",
+    "box_2d": [
+     502,
+     548,
+     525,
+     719
+    ]
+   },
+   {
+    "text": "North Kelly County",
+    "box_2d": [
+     521,
+     179,
+     537,
+     475
+    ]
+   },
+   {
+    "text": "ake Leonida",
+    "box_2d": [
+     552,
+     517,
+     567,
+     617
+    ]
+   },
+   {
+    "text": "REC",
+    "box_2d": [
+     588,
+     975,
+     598,
+     996
+    ]
+   },
+   {
+    "text": "rn",
+    "box_2d": [
+     612,
+     0,
+     623,
+     42
+    ]
+   },
+   {
+    "text": "ADIDMA",
+    "box_2d": [
+     619,
+     950,
+     623,
+     996
+    ]
+   },
+   {
+    "text": "Go to this garage on the map",
+    "box_2d": [
+     813,
+     117,
+     841,
+     871
+    ]
+   },
+   {
+    "text": "and you will find a free",
+    "box_2d": [
+     840,
+     196,
+     866,
+     788
+    ]
+   },
+   {
+    "text": "lowrider Chevrolet bel air",
+    "box_2d": [
+     867,
+     163,
+     891,
+     821
+    ]
+   },
+   {
+    "text": "muscle car",
+    "box_2d": [
+     896,
+     296,
+     916,
+     575
+    ]
+   }
+  ]
+ }
+}

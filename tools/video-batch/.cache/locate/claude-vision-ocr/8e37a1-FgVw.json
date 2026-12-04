@@ -1,0 +1,76 @@
+{
+ "clip": [
+  12,
+  12
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1078,
+  "frame_h": 1920,
+  "marker": [
+   435,
+   455,
+   485,
+   545
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "LOCATION",
+    "box_2d": [
+     74,
+     295,
+     137,
+     698
+    ]
+   },
+   {
+    "text": "VICE DALE COUNTY",
+    "box_2d": [
+     142,
+     230,
+     194,
+     774
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Gloriana east spit",
+    "screen": [
+     210.9,
+     946
+    ],
+    "map": [
+     550.5,
+     551.5
+    ]
+   },
+   {
+    "name": "Gloriana SW end",
+    "screen": [
+     359.4,
+     681.8
+    ],
+    "map": [
+     521.4,
+     578.8
+    ]
+   },
+   {
+    "name": "Catalan Key NW",
+    "screen": [
+     307.3,
+     436
+    ],
+    "map": [
+     496.9,
+     568.3
+    ]
+   }
+  ]
+ }
+}

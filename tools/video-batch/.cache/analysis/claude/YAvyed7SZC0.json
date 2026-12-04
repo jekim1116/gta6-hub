@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Kingpin Bowling","Duke 1922 Pistol","Gutterball Moreland 850"],
+"shows_map":true,"map_scene_s":13,
+"area":"Port Gellhorn","landmarks":["Port Gellhorn","Wild Hog Point","Borrachero Sound","Draper Bay","Gellhorn"],
+"location_desc":"Kingpin Bowling, an abandoned bowling alley in the southern part of Port Gellhorn, where Kolt & Associates have a pill operation.",
+"map_position":"Pin on the east side of Port Gellhorn's southern half, near the coast, east of Wild Hog Point and north-east of Borrachero Sound, beside the main road.",
+"how_to_get":"Go to the Kingpin Bowling pin on the map, clear the enemies inside, and open the safe (the map says safe code 0300) in the back office to take cash and a pistol.",
+"location_ko":"Port Gellhorn 남쪽, 해안 가까이 도로 옆에 있는 폐업한 Kingpin Bowling 볼링장입니다. Kolt & Associates가 알약 사업을 숨겨 둔 곳입니다.",
+"how_to_get_ko":"지도의 Kingpin Bowling 표시로 가서 안의 적을 처리한 뒤 사무실 금고(지도에 안전 코드 0300 표기)를 열어 현금과 권총을 챙깁니다.",
+"evidence":"0:13 pause map: KINGPIN BOWLING, Safe code: 0300, 'Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley', Security HIGH, Take value $8,100 - $15,500, Key valuables ??, Port Gellhorn / Wild Hog Point / Borrachero Sound labels. 0:37 caption 'Let's go bowling.' 0:59 second map, key valuables icons shown. 1:09 interior shootout, pickup 'Gutterball Moreland 850'. 1:35 open safe with prompt CASH and DUKE 1922 PISTOL.",
+"confidence":0.8}}

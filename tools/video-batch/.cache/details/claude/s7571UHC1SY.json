@@ -1,0 +1,9 @@
+{"id":"s7571UHC1SY",
+"summary_ko":"President's Secret Bunker 두 곳을 소개합니다. Sharktooth에서 배로 가는 곳과 Big Pine 근처 숲속 벙커이며, 격납고에서 무료 탱크와 Cold War 556 소총을 얻습니다.",
+"summary_en":"Shows two President's Secret Bunkers: one reached by boat from Sharktooth and one in the woods near Big Pine. The hangar holds a free tank and a Cold War 556 rifle.",
+"items":[{"name":"Free tank","type_ko":"탱크","type_en":"Tank"},{"name":"Cold War 556 rifle","type_ko":"소총","type_en":"Rifle"}],
+"facts":[{"key":"access","value":"Door code 010317","value_ko":"문 코드 010317","uncertain":true},{"key":"access","value":"Code behind the photo: 085355","value_ko":"사진 뒤 코드 085355"},{"key":"count","value":"2 bunkers","value_ko":"벙커 2곳"}],
+"steps_ko":["Vice City에서 Sharktooth로 이동합니다.","Sharktooth에서 배로 벙커에 갑니다.","문 코드를 입력합니다.","사진 뒤에서 코드를 확인합니다.","두 번째 벙커는 Big Pine 근처 숲속에 있고, 키패드는 나무에 있습니다.","격납고에서 무료 탱크를 얻습니다."],
+"steps_en":["Head from Vice City to Sharktooth.","Go to the bunker by boat from Sharktooth.","Enter the door code.","Check the code behind the photo.","The second bunker is in the woods near Big Pine; its keypad is on a tree.","Get the free tank in the hangar."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"제목: President's Secret Bunker","en":"Title: the President's Secret Bunker"},{"t":11,"ko":"지도에 Vice City, Sharktooth, Big Pine 표시","en":"Map shows Vice City, Sharktooth and Big Pine"},{"t":20,"ko":"팁 2: Sharktooth, 배로 이동, 문 코드","en":"Tip 2: Sharktooth by boat, door code"},{"t":27,"ko":"사진 뒤 코드","en":"Code behind the photo"},{"t":33,"ko":"팁 3: Big Pine 근처 숲 벙커","en":"Tip 3: woods bunker near Big Pine"},{"t":37,"ko":"나무에 있는 키패드","en":"Keypad on a tree"},{"t":41,"ko":"격납고의 무료 탱크","en":"Hangar with a free tank"}]}

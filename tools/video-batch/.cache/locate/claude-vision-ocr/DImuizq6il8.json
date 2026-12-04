@@ -1,0 +1,235 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   578,
+   155,
+   590,
+   171
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "1:52 pm",
+    "box_2d": [
+     351,
+     11,
+     362,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     351,
+     360,
+     362,
+     452
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     351,
+     467,
+     360,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     351,
+     517,
+     362,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     351,
+     571,
+     362,
+     640
+    ]
+   },
+   {
+    "text": "SOIDOIOES",
+    "box_2d": [
+     377,
+     10,
+     520,
+     51
+    ]
+   },
+   {
+    "text": "saa,am ©",
+    "box_2d": [
+     377,
+     900,
+     390,
+     985
+    ]
+   },
+   {
+    "text": "S0 C",
+    "box_2d": [
+     390,
+     939,
+     401,
+     985
+    ]
+   },
+   {
+    "text": "Cottenmouthll:",
+    "box_2d": [
+     401,
+     226,
+     405,
+     314
+    ]
+   },
+   {
+    "text": "RECENTER G",
+    "box_2d": [
+     580,
+     904,
+     593,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     595,
+     916,
+     606,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     610,
+     889,
+     621,
+     981
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     634,
+     540,
+     644,
+     628
+    ]
+   },
+   {
+    "text": "SET DESTINATION &",
+    "box_2d": [
+     625,
+     866,
+     636,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     640,
+     931,
+     651,
+     981
+    ]
+   },
+   {
+    "text": "ALL 6 BOTTLES ARE IN GAMBIT BAY -",
+    "box_2d": [
+     767,
+     96,
+     804,
+     908
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "boomerang island",
+    "screen": [
+     526,
+     347
+    ],
+    "map": [
+     411.3,
+     685.8
+    ]
+   },
+   {
+    "name": "green islet",
+    "screen": [
+     551,
+     472
+    ],
+    "map": [
+     424.3,
+     689.7
+    ]
+   },
+   {
+    "name": "SW sand island",
+    "screen": [
+     634,
+     243
+    ],
+    "map": [
+     401.3,
+     704.7
+    ]
+   },
+   {
+    "name": "Key Lento beach",
+    "screen": [
+     630,
+     622
+    ],
+    "map": [
+     438.2,
+     704.1
+    ]
+   },
+   {
+    "name": "lake landmass tip",
+    "screen": [
+     497,
+     338
+    ],
+    "map": [
+     412.4,
+     680.1
+    ]
+   },
+   {
+    "name": "east green island",
+    "screen": [
+     578,
+     815
+    ],
+    "map": [
+     446.5,
+     709.5
+    ]
+   }
+  ]
+ }
+}

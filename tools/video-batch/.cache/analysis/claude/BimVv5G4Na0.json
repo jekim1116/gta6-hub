@@ -1,0 +1,11 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle", "items": ["Vapid Citrus Ganado"],
+"shows_map": true, "map_scene_s": 14,
+"area": "North Mariana County, near Nehrling River and Pigeon Plum Rd", "landmarks": ["Gulf of Leonida", "Pigeon Plum Rd", "Nehrling River", "Tola Bay", "Bobcat Bight", "Tortoise Lake", "North Mariana County"],
+"location_desc": "An orange Vapid Citrus Ganado pickup parked on a dirt lot beside a road next to a sand quarry with cranes; two police cars are nearby. The pause map puts the spot on the coast side of Leonida near the Nehrling River and Pigeon Plum Rd, close to the Pay 'N' Spray - Grassrivers.",
+"map_position": "Map cursor sits inland of the Gulf of Leonida coast, west of the airport and north of Tola Bay, close to the Nehrling River.",
+"how_to_get": "Go to the spot shown on the map near Pigeon Plum Rd, where the Citrus Ganado is parked on the dirt lot, and smash the window to take it.",
+"location_ko": "지도상 Nehrling River와 Pigeon Plum Rd 근처, 모래 채석장 옆 도로변 흙길에 주차된 주황색 Vapid Citrus Ganado입니다. Pay 'N' Spray - Grassrivers 가까이에 있습니다.",
+"how_to_get_ko": "지도에 표시된 Pigeon Plum Rd 근처 위치로 가서, 주차된 Citrus Ganado의 창문을 깨고(SMASH WINDOW) 탑니다.",
+"evidence": "t3 phone reminders; t14 pause map, cursor near Gulf of Leonida coast; t37 prompt SLIM JIM / SMASH WINDOW; t44 car name card VAPID CITRUS GANADO, orange pickup by quarry with police cars; t51 zoomed map, Pigeon Plum Rd; t56 Pay 'N' Spray - Grassrivers tooltip 'Interested in Vapid '70 Ganado', sell value $1,800, registration fee $6,500 (OCR); t61 map zoomed out, Nehrling River, Tortoise Lake, North Mariana. Title: Vapid Citrus Ganado.",
+"confidence": 0.7}}

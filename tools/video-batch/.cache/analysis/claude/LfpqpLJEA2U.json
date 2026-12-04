@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"weapon","items":["Low Point Nipper .38 Pistol"],
+"shows_map":true,"map_scene_s":5,
+"area":"Little Cuba, Vice City","landmarks":["Rockridge","Little Cuba","Payday Loans","Payroll & More"],
+"location_desc":"On a rooftop by the highway near the Payday Loans shop in Little Cuba; reached via side stairs up to the walkway, not at street level. The pistol sits on top of a rooftop vent unit.",
+"map_position":"Pin sits east of the Little Cuba label, beside the big highway interchange, south of Rockridge.",
+"how_to_get":"Go to the Payday Loans by the highway, take the side stairs up to the walkway, and pick up the pistol from the top of the rooftop unit.",
+"location_ko":"Little Cuba의 고속도로 옆 Payday Loans 근처 옥상. 길거리가 아니라 옆 계단으로 올라간 통로 위에 있습니다.",
+"how_to_get_ko":"고속도로 옆 Payday Loans로 가서 옆 계단으로 통로까지 올라간 뒤, 옥상 설비 위에 놓인 권총을 줍습니다.",
+"evidence":"0s caption 'Lucia's unique gun', pickup prompt 'Low Point Nipper .38 Pistol'; 3s pause map 'Where is it?'; 5s map pin, captions Little Cuba / Vice City, labels Rockridge, Little Cuba; 7s caption 'Payday Loans by the highway', shop sign Payroll & More; 10s 'Not on the street'; 12s 'Side stairs up to the walkway'; 17s 'Low Point Nipper .38 sits on top' with pickup prompt; 20s 'Easier in Chapter 3'.",
+"confidence":0.75}}

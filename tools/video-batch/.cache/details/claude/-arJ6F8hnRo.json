@@ -1,0 +1,17 @@
+{"id":"-arJ6F8hnRo",
+"summary_ko":"카프리 동쪽 소방서 앞에 주차된 MTL Pumper 소방차의 위치를 보여 줍니다. 차량 정보 카드와 일시정지 지도로 위치를 확인합니다.",
+"summary_en":"Shows where the MTL Pumper fire truck is parked, in front of a fire station east of Capri, with its vehicle info card and a pause map of the spot.",
+"items":[{"name":"MTL Pumper","type_ko":"소방차","type_en":"Fire truck"}],
+"facts":[
+{"key":"access","value":"Locked","value_ko":"잠김"},
+{"key":"security","value":"Alarmed","value_ko":"경보 장치"},
+{"key":"tracker","value":"Standard"},
+{"key":"other","label_ko":"유형","label_en":"Type","value":"Emergency","value_ko":"긴급"},
+{"key":"other","label_ko":"연식","label_en":"Era","value":"2000s Modern"},
+{"key":"other","label_ko":"좌석","label_en":"Seats","value":"5"},
+{"key":"other","label_ko":"수납","label_en":"Storage","value":"4"}],
+"steps_ko":["카프리 동쪽, 토터스 호수 옆 소방서로 갑니다.","소방서 Engine 2 차고 앞에 주차된 MTL Pumper를 찾습니다."],
+"steps_en":["Go to the fire station east of Capri, next to Tortoise Lake.","Find the MTL Pumper parked in front of the Engine 2 bay."],
+"tips_ko":["차량 접근 상태가 Locked이고 보안이 Alarmed입니다."],
+"tips_en":["The truck is Locked and its security is Alarmed."],
+"timeline":[{"t":0,"ko":"소방서와 소방차 앞으로 달려감","en":"Running up to the fire station and truck"},{"t":10,"ko":"MTL Pumper 정보 카드","en":"MTL Pumper info card"},{"t":18,"ko":"접근 Locked, 보안 Alarmed, 추적기 Standard","en":"Access Locked, security Alarmed, tracker Standard"},{"t":24,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":36,"ko":"지도를 축소해 지역 확인","en":"Map zoomed out to show the region"}]}

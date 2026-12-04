@@ -1,0 +1,68 @@
+{
+ "clip": [
+  44,
+  44
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 44,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   445,
+   520,
+   512
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     73,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAР",
+    "box_2d": [
+     34,
+     410,
+     60,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     552,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     735,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Heavy Armour Military Beast",
+    "box_2d": [
+     161,
+     107,
+     190,
+     759
+    ]
+   }
+  ]
+ }
+}

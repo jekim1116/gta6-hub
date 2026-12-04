@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Invetero Enforcer Coquette"],
+"shows_map":true,"map_scene_s":31,
+"area":"Capri, Leonida (Capri Sound coast)","landmarks":["Capri Police Department","Capri Leonida","Capri Sound","Tola Bay"],
+"location_desc":"A white police-livery Enforcer Coquette sits on a display plinth with the Capri Police Department seal on the lawn in front of the Capri Leonida police department building.",
+"map_position":"The player blip (the statue spot) is on the Capri island/peninsula, east of Capri Sound, inside the Capri district outline.",
+"how_to_get":"The video only shows the car on display in front of the police department; it does not show how to take or obtain it.",
+"location_ko":"카프리 경찰서(Capri Police Department) 앞 잔디밭 기념 좌대 위에 전시되어 있습니다.",
+"how_to_get_ko":"영상은 전시된 차량의 위치와 정보 화면만 보여 주며 획득 방법은 나오지 않습니다.",
+"evidence":"0s: walking toward statue, Capri Police Department plinth, waypoint 48 ft. 5s: phone menu. 10s/15s: vehicle info card INVETERO ENFORCER COQUETTE, Type Sport, Era 2020s Current, Seats 2, Storage 2, Body condition Top, Specialist None; building sign Police Department Capri Leonida. 24s/31s/39s: pause map zoomed out, player blip on Capri, labels Capri Sound, Tola Bay, Gulf of Leonida. Title mentions Coquette; no real-world make used in captions.",
+"confidence":0.8}}

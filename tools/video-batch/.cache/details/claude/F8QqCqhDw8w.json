@@ -1,0 +1,12 @@
+{
+ "id": "F8QqCqhDw8w",
+ "summary_ko": "Grayson의 목조 창고 옆 지붕 아래에 숨겨진 Bravado Driveshaft Gauntlet의 위치를 보여 줍니다. 지도로 위치를 확인하고 걸어가서 차를 타고 떠납니다.",
+ "summary_en": "Shows where a Bravado Driveshaft Gauntlet is hidden under a lean-to beside a wooden shed in Grayson. The video checks the map, walks to the car and drives it away.",
+ "items": [{"name": "Bravado Driveshaft Gauntlet", "type_ko": "머슬카", "type_en": "Muscle car"}],
+ "facts": [{"key": "other", "label_ko": "번호판", "label_en": "Plate", "value": "DAY TWO"}],
+ "steps_ko": ["San Malo Bay 해안의 Grayson으로 갑니다.", "갈색 목조 창고 옆으로 걸어갑니다.", "지붕 아래 세워진 차에 다가가 탑승합니다."],
+ "steps_en": ["Go to Grayson on the San Malo Bay coast.", "Walk to the brown wooden shed.", "Approach the car under the lean-to and get in."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [{"t": 12, "ko": "Grayson 방향으로 운전", "en": "Driving toward Grayson"}, {"t": 19, "ko": "창고로 걸어감", "en": "On foot to the shed"}, {"t": 26, "ko": "일시정지 지도에서 위치 확인", "en": "Pause map shows the spot"}, {"t": 33, "ko": "지붕 아래 차량 발견", "en": "Car found under the lean-to"}, {"t": 44, "ko": "차량 이름 Bravado Driveshaft Gauntlet 표시", "en": "Car name shown as Bravado Driveshaft Gauntlet"}, {"t": 53, "ko": "차를 몰고 출발", "en": "Driving it away"}]
+}

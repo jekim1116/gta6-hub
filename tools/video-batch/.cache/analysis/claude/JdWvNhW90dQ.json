@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+ "is_gta6": true, "category": "vehicle",
+ "items": ["Gold Rush Tempesta"],
+ "shows_map": true, "map_scene_s": 42,
+ "area": "Washington Beach", "landmarks": ["Washington Beach", "Leaf Links"],
+ "location_desc": "A gold-painted supercar parked in an open-sided covered parking area facing the sea, in a beachfront building area of Washington Beach. The creator walks up to it with Jason and Lucia; the waypoint distance counts down to 362 ft.",
+ "map_position": "Pause map: the player icon with the waypoint pin right beside it sits on the beachfront strip of Washington Beach, north of the 'Washington Beach' label and west of the sand coast.",
+ "how_to_get": "Set a waypoint to the spot and walk or drive there; the gold car is parked in the sea-facing parking area.",
+ "location_ko": "Washington Beach 해안가 건물의 바다가 보이는 지붕 있는 주차 구역에 금색 슈퍼카가 세워져 있습니다.",
+ "how_to_get_ko": "지도에 웨이포인트를 찍고 해당 주차 구역으로 이동하면 금색 차량이 주차되어 있습니다.",
+ "evidence": "t0-12 gold supercar driven out of/through a parking structure, waypoint 0.31 mi. t12-18 on foot as Jason and Lucia, waypoint 357 ft then 362 ft, gold car parked by the sea. t42 pause map on Washington Beach (OCR 'Washington Beach', 'Leaf Links') with player icon and waypoint pin. Title/caption name it Gold Rush Tempesta; the car model name itself is not shown on screen.",
+ "confidence": 0.55}}

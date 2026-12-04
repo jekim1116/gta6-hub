@@ -1,0 +1,149 @@
+{
+ "clip": [
+  18,
+  18
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 18,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   411,
+   449,
+   477,
+   567
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "THE MAP",
+    "box_2d": [
+     26,
+     414,
+     54,
+     590
+    ]
+   },
+   {
+    "text": "STEPS 3/8",
+    "box_2d": [
+     72,
+     766,
+     100,
+     951
+    ]
+   },
+   {
+    "text": "PARK RIGHT HERE",
+    "box_2d": [
+     597,
+     188,
+     644,
+     816
+    ]
+   },
+   {
+    "text": "THE BEAST",
+    "box_2d": [
+     730,
+     57,
+     752,
+     222
+    ]
+   },
+   {
+    "text": "CLEAR LIGHTS",
+    "box_2d": [
+     732,
+     276,
+     755,
+     479
+    ]
+   },
+   {
+    "text": "THE MAP",
+    "box_2d": [
+     732,
+     552,
+     752,
+     686
+    ]
+   },
+   {
+    "text": "RETRY",
+    "box_2d": [
+     733,
+     812,
+     752,
+     923
+    ]
+   },
+   {
+    "text": "OTHER SPAWNS",
+    "box_2d": [
+     786,
+     31,
+     806,
+     241
+    ]
+   },
+   {
+    "text": "FOUND IT",
+    "box_2d": [
+     786,
+     310,
+     806,
+     448
+    ]
+   },
+   {
+    "text": "REGISTER",
+    "box_2d": [
+     784,
+     548,
+     806,
+     697
+    ]
+   },
+   {
+    "text": "YOUR CAR",
+    "box_2d": [
+     786,
+     785,
+     806,
+     935
+    ]
+   },
+   {
+    "text": "STEPS",
+    "box_2d": [
+     866,
+     23,
+     897,
+     153
+    ]
+   },
+   {
+    "text": "3/8",
+    "box_2d": [
+     866,
+     893,
+     894,
+     977
+    ]
+   },
+   {
+    "text": "Subpixel Byte",
+    "box_2d": [
+     950,
+     417,
+     981,
+     682
+    ]
+   }
+  ]
+ }
+}

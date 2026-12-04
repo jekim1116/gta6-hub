@@ -1,0 +1,158 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   455,
+   497,
+   525,
+   535
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "URCA DE SANTA SIERRA Treasure Locations",
+    "box_2d": [
+     44,
+     83,
+     119,
+     904
+    ]
+   },
+   {
+    "text": "S235",
+    "box_2d": [
+     157,
+     922,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "SEARCH THE DIVE SITES",
+    "box_2d": [
+     394,
+     545,
+     418,
+     657
+    ]
+   },
+   {
+    "text": "URCA DE SANTA SIERRA",
+    "box_2d": [
+     448,
+     573,
+     483,
+     726
+    ]
+   },
+   {
+    "text": "Search a 17th century shipwreck for old",
+    "box_2d": [
+     494,
+     545,
+     521,
+     802
+    ]
+   },
+   {
+    "text": "0.42 m",
+    "box_2d": [
+     525,
+     491,
+     563,
+     539
+    ]
+   },
+   {
+    "text": "maritime instruments and equipment.",
+    "box_2d": [
+     532,
+     541,
+     559,
+     791
+    ]
+   },
+   {
+    "text": "E 0/6 TREASURES FOUND",
+    "box_2d": [
+     575,
+     550,
+     598,
+     677
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     903,
+     782,
+     961
+    ]
+   },
+   {
+    "text": "L3)",
+    "box_2d": [
+     759,
+     963,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     916,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ghang",
+    "box_2d": [
+     854,
+     409,
+     923,
+     498
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     851,
+     890,
+     878,
+     961
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     961
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     950,
+     935,
+     973,
+     978
+    ]
+   }
+  ]
+ }
+}

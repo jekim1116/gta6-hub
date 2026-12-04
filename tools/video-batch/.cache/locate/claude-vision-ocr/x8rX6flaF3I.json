@@ -1,0 +1,188 @@
+{
+ "clip": [
+  52,
+  52
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 52,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   668,
+   403,
+   695,
+   451
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "gтaVt",
+    "box_2d": [
+     26,
+     310,
+     103,
+     705
+    ]
+   },
+   {
+    "text": "GARAGE",
+    "box_2d": [
+     83,
+     308,
+     162,
+     704
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     200,
+     226,
+     218,
+     406
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     200,
+     441,
+     218,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     200,
+     536,
+     218,
+     609
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     200,
+     647,
+     218,
+     770
+    ]
+   },
+   {
+    "text": "RJ",
+    "box_2d": [
+     200,
+     812,
+     218,
+     854
+    ]
+   },
+   {
+    "text": ") A",
+    "box_2d": [
+     276,
+     0,
+     319,
+     103
+    ]
+   },
+   {
+    "text": "Atlan",
+    "box_2d": [
+     390,
+     927,
+     403,
+     996
+    ]
+   },
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     502,
+     195,
+     539,
+     663
+    ]
+   },
+   {
+    "text": "SUBSCRIBED",
+    "box_2d": [
+     838,
+     318,
+     869,
+     686
+    ]
+   },
+   {
+    "text": "CapCut",
+    "box_2d": [
+     948,
+     762,
+     970,
+     920
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Gloriana NE spit tip",
+    "screen": [
+     648,
+     656
+    ],
+    "map": [
+     551.6,
+     552.7
+    ]
+   },
+   {
+    "name": "Port Vice east corner",
+    "screen": [
+     595,
+     722
+    ],
+    "map": [
+     561.8,
+     534.1
+    ]
+   },
+   {
+    "name": "Port Vice west tip",
+    "screen": [
+     584,
+     446
+    ],
+    "map": [
+     517,
+     522.9
+    ]
+   },
+   {
+    "name": "Catalan Key SW tip",
+    "screen": [
+     711,
+     329
+    ],
+    "map": [
+     494.9,
+     570.5
+    ]
+   },
+   {
+    "name": "Gloriana NW corner",
+    "screen": [
+     641,
+     493
+    ],
+    "map": [
+     522.6,
+     549.2
+    ]
+   }
+  ]
+ }
+}

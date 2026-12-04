@@ -1,0 +1,121 @@
+{
+ "clip": [
+  1,
+  1
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 1,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   480,
+   520,
+   520
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     31,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     60,
+     931
+    ]
+   },
+   {
+    "text": "Gellhorn",
+    "box_2d": [
+     366,
+     0,
+     402,
+     303
+    ]
+   },
+   {
+    "text": "10)0",
+    "box_2d": [
+     476,
+     444,
+     515,
+     602
+    ]
+   },
+   {
+    "text": "TO THIS",
+    "box_2d": [
+     606,
+     349,
+     651,
+     632
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway junction",
+    "screen": [
+     542,
+     671
+    ],
+    "map": [
+     351.3,
+     412.8
+    ]
+   },
+   {
+    "name": "river turns south",
+    "screen": [
+     245,
+     639
+    ],
+    "map": [
+     355.4,
+     372.4
+    ]
+   },
+   {
+    "name": "road crosses river",
+    "screen": [
+     174,
+     361
+    ],
+    "map": [
+     327.0,
+     364.7
+    ]
+   }
+  ]
+ }
+}

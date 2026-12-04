@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["ThrillBilly pickup truck"],
+"shows_map": true, "map_scene_s": 52,
+"area": "Vice-Dale County", "landmarks": ["VICE-DALE COUNTY"],
+"location_desc": "A yard with a forklift and workers in orange vests, behind a brown roller shutter door that leads into a garage holding a tan lifted pickup truck with orange stripes on the tailgate.",
+"map_position": "Pause map labelled VICE-DALE COUNTY; a purple question-mark marker sits on the southern island just next to the player arrow, south of the label.",
+"how_to_get": "Walk through the yard past the workers, crouch at the brown roller door to open it, then enter the garage where the pickup is parked.",
+"location_ko": "지게차와 주황 조끼 작업자가 있는 마당의 갈색 셔터 문 뒤 차고 안입니다. 일시정지 지도에서는 VICE-DALE COUNTY 글자 남쪽 섬에 보라색 물음표 표시가 있습니다.",
+"how_to_get_ko": "마당의 작업자들을 지나 갈색 셔터 문 앞에서 웅크려 문을 열고 차고로 들어가면 픽업트럭이 있습니다.",
+"evidence": "t0 yard with a waypoint 11 m away; t4 workers and forklift; t9 PICK UP / LOOT prompt on a downed worker; t13-17 player at the brown shutter door, crouching; t24 inside the garage next to a tan pickup, PICK UP / LOOT prompt on a worker; t36 pickup with orange tailgate stripes in the garage; t52 pause map, VICE-DALE COUNTY, purple ? marker near player arrow. The truck's in-game name is not shown; ThrillBilly comes from the title only.",
+"confidence": 0.5}}

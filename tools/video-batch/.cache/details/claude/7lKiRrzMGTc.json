@@ -1,0 +1,27 @@
+{
+ "id": "7lKiRrzMGTc",
+ "summary_ko": "Casa Guardia Little 강도 장소를 보여 주는 영상입니다. 일시정지 지도에서 위치를 보여 준 뒤, 금고 옆 폭탄과 2층 책상 위의 Watch, Sticky Bomb을 보여 줍니다. 제목은 니트로 차량을 무료로 준다고 합니다.",
+ "summary_en": "The video shows the Casa Guardia Little robbery spot. After the pause map shows its location, it shows bombs beside a safe and a Watch and Sticky Bomb on the upstairs desk. The title promises a free nitrous car.",
+ "items": [
+  {"name": "Casa Guardia", "type_ko": "강도 장소", "type_en": "Robbery spot"},
+  {"name": "Sticky Bomb", "type_ko": "투척 무기", "type_en": "Throwable"},
+  {"name": "Watch", "type_ko": "수집품", "type_en": "Collectible"}
+ ],
+ "facts": [
+  {"key": "count", "value": "4 prizes", "value_ko": "보상 4개", "uncertain": true},
+  {"key": "reward", "value": "Nitrous car", "value_ko": "니트로 차량", "uncertain": true}
+ ],
+ "steps_ko": ["지도에서 Rockridge 남쪽의 Casa Guardia Little로 갑니다.", "경비병이 곳곳을 순찰하니 조심합니다.", "금고 옆에 있는 폭탄을 사용합니다.", "2층 책상에서 Watch와 Sticky Bomb을 챙깁니다."],
+ "steps_en": ["Go to Casa Guardia Little, south of Rockridge on the map.", "Guards patrol everywhere, so be careful.", "Use the bombs that sit beside the safe.", "Take the Watch and Sticky Bomb from the upstairs desk."],
+ "tips_ko": ["무기 휠에서 맨손(UNARMED)은 개수에 포함되지 않습니다."],
+ "tips_en": ["Unarmed in the weapon wheel does not count."],
+ "timeline": [
+  {"t": 0, "ko": "4 PRIZES + NITROUS CAR 소개", "en": "Intro: 4 prizes + nitrous car"},
+  {"t": 5, "ko": "일시정지 지도에서 Casa Guardia Little 위치", "en": "Pause map shows Casa Guardia Little"},
+  {"t": 9, "ko": "무기 휠: 맨손은 개수에 포함되지 않음", "en": "Weapon wheel: unarmed does not count"},
+  {"t": 13, "ko": "경비병이 곳곳을 순찰", "en": "Guards patrol everywhere"},
+  {"t": 25, "ko": "Saber Shipping 손글씨 지도", "en": "Handwritten map at Saber Shipping"},
+  {"t": 30, "ko": "금고 옆에 폭탄", "en": "Bombs sit beside the safe"},
+  {"t": 35, "ko": "2층 책상의 Watch와 Sticky Bomb", "en": "Watch and Sticky Bomb on the upstairs desk"}
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   690,
+   100,
+   735,
+   190
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "NEW MISSION",
+    "box_2d": [
+     136,
+     111,
+     155,
+     322
+    ]
+   },
+   {
+    "text": "STEAL THE TEMPESTA",
+    "box_2d": [
+     161,
+     103,
+     205,
+     713
+    ]
+   },
+   {
+    "text": "3 steps",
+    "box_2d": [
+     213,
+     96,
+     235,
+     222
+    ]
+   },
+   {
+    "text": "LE C",
+    "box_2d": [
+     256,
+     0,
+     472,
+     996
+    ]
+   },
+   {
+    "text": "TEQUESTA",
+    "box_2d": [
+     571,
+     217,
+     664,
+     794
+    ]
+   },
+   {
+    "text": "RETREAT",
+    "box_2d": [
+     670,
+     260,
+     750,
+     755
+    ]
+   },
+   {
+    "text": "RETREAT",
+    "box_2d": [
+     769,
+     371,
+     811,
+     629
+    ]
+   },
+   {
+    "text": "Vice Citv",
+    "box_2d": [
+     951,
+     459,
+     999,
+     939
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "island east vertex",
+    "screen": [
+     552,
+     843
+    ],
+    "map": [
+     518.0,
+     545.4
+    ]
+   },
+   {
+    "name": "island SW tip bottom",
+    "screen": [
+     826,
+     139
+    ],
+    "map": [
+     501.8,
+     556.3
+    ]
+   },
+   {
+    "name": "island west extreme at SW",
+    "screen": [
+     781,
+     51
+    ],
+    "map": [
+     500.5,
+     554.6
+    ]
+   },
+   {
+    "name": "island NW top corner",
+    "screen": [
+     359,
+     231
+    ],
+    "map": [
+     502.8,
+     539.0
+    ]
+   }
+  ]
+ }
+}

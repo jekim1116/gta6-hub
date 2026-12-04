@@ -1,0 +1,22 @@
+{
+ "id": "i6sbWOsAQXw",
+ "summary_ko": "워싱턴 섬의 옥상에서 Internal Affairs FF-SR Sniper와 FIB SM-69 Sniper를 얻는 영상입니다. 일시정지 지도로 위치를 보여 주고, 옥상에 놓인 저격소총을 줍는 장면이 나옵니다.",
+ "summary_en": "Shows rooftop spots on Washington Island where the Internal Affairs FF-SR Sniper and the FIB SM-69 Sniper can be picked up. A pause map shows the location, then the rifles are picked up on the roof.",
+ "items": [
+  {"name": "Internal Affairs FF-SR Sniper", "type_ko": "저격소총", "type_en": "Sniper rifle"},
+  {"name": "FIB SM-69 Sniper", "type_ko": "저격소총", "type_en": "Sniper rifle"}
+ ],
+ "facts": [
+  {"key": "count", "value": "3", "uncertain": true}
+ ],
+ "steps_ko": ["지도에서 Washington Island 북쪽 건물 밀집 지역의 표시된 지점으로 갑니다.", "옥상으로 올라가 바닥에 놓인 저격소총에서 LB로 줍습니다."],
+ "steps_en": ["Go to the marked spot in the built-up north part of Washington Island on the map.", "Get onto the rooftop and press LB at a sniper rifle lying on the floor."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "Internal Affairs FF-SR Sniper 줍기 표시", "en": "Internal Affairs FF-SR Sniper pickup prompt"},
+  {"t": 5, "ko": "일시정지 지도에서 위치 표시", "en": "Pause map shows the spot"},
+  {"t": 23, "ko": "확대 지도, 헬리패드 옆", "en": "Zoomed map beside a helipad"},
+  {"t": 36, "ko": "FIB SM-69 Sniper 줍기 표시", "en": "FIB SM-69 Sniper pickup prompt"}
+ ]
+}

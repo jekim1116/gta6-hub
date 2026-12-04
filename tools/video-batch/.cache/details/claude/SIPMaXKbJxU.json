@@ -1,0 +1,12 @@
+{"id":"SIPMaXKbJxU",
+"summary_ko":"Watson Bay 근처 숲속의 숨겨진 오두막을 찾아가는 영상입니다. 일시정지 지도로 목적지를 보여 주고, 게임 속 이메일과 메시지에서 금고 코드를 얻는다고 설명합니다. 보상은 $67,000 전리품과 gold ticket이라고 화면에 표시됩니다.",
+"summary_en":"The video leads to a hidden cabin in a forest near Watson Bay, shows the destination on the pause map, and says in-game emails and messages give the safe code. The screen lists the reward as $67,000 in loot plus a gold ticket.",
+"items":[{"name":"Gold ticket","type_ko":"수집품","type_en":"Collectible"}],
+"facts":[
+{"key":"reward","value":"$67,000 in loot + Gold ticket"},
+{"key":"other","label_ko":"금고 코드","label_en":"Safe code","value":"80085","uncertain":true}
+],
+"steps_ko":["일시정지 지도에서 Watson Bay 라벨 바로 아래의 목적지로 이동합니다.","숨겨진 오두막을 찾습니다.","게임 속 이메일과 메시지에서 금고 코드를 확인합니다."],
+"steps_en":["On the pause map, go to the destination just below the Watson Bay label.","Find the hidden cabin.","Check the in-game emails and messages for the safe code."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"숨겨진 오두막 소개","en":"Hidden cabin shown"},{"t":20,"ko":"지도에서 목적지 확인","en":"Destination on pause map"},{"t":31,"ko":"메시지에서 금고 코드","en":"Safe code in messages"},{"t":43,"ko":"Burg Industries 이메일","en":"Burg Industries emails"},{"t":51,"ko":"Watson Bay 목적지 지도","en":"Watson Bay destination map"}]}

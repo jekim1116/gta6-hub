@@ -1,0 +1,86 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   312,
+   398,
+   354,
+   463
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "VICE CITY 6",
+    "box_2d": [
+     93,
+     65,
+     134,
+     295
+    ]
+   },
+   {
+    "text": "AT SIX",
+    "box_2d": [
+     119,
+     115,
+     134,
+     218
+    ]
+   },
+   {
+    "text": "Gameplay: WiLLiSGaming",
+    "box_2d": [
+     149,
+     65,
+     168,
+     391
+    ]
+   },
+   {
+    "text": "Find it at our",
+    "box_2d": [
+     597,
+     287,
+     625,
+     582
+    ]
+   },
+   {
+    "text": "Neptune Circle location,",
+    "box_2d": [
+     627,
+     157,
+     662,
+     713
+    ]
+   },
+   {
+    "text": "NEPTUNE CIRCLE",
+    "box_2d": [
+     672,
+     65,
+     690,
+     314
+    ]
+   },
+   {
+    "text": "THE MANSION GARAGE",
+    "box_2d": [
+     709,
+     77,
+     741,
+     697
+    ]
+   }
+  ]
+ }
+}

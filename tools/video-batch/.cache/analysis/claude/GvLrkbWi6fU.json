@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+ "is_gta6": true, "category": "vehicle",
+ "items": ["Buccaneer"],
+ "shows_map": true, "map_scene_s": 0,
+ "area": "near Lago Tallaloko, north of Millport", "landmarks": ["Lago Tallaloko", "Millport"],
+ "location_desc": "A dark green lowrider-style coupe with gold pinstripe paint and a supercharger sits parked in a gravel yard beside tent-like greenhouse structures and stacked white tanks, at the spot where the pause map shows a teal car blip right next to the player arrow on the east shore of Lago Tallaloko.",
+ "map_position": "Teal car blip just east of the player arrow, on the east shore of Lago Tallaloko, on a road branch; Millport label lies well south of it.",
+ "how_to_get": "Go to the marked spot at the lake shore; the car is parked in the yard next to the greenhouse tents. The video does not show how it is obtained beyond walking up to it.",
+ "location_ko": "Lago Tallaloko 동쪽 호숫가, Millport 북쪽. 온실 천막과 흰 탱크가 쌓인 자갈 마당에 주차되어 있습니다.",
+ "how_to_get_ko": "지도에 표시된 호숫가 지점으로 가면 온실 천막 옆 마당에 차량이 세워져 있습니다. 획득 방법은 영상에서 더 보여 주지 않습니다.",
+ "evidence": "0s pause map (Italian menu: MAPA) shows player arrow and teal car blip by Lago Tallaloko, Millport label to the south. 2-14s gameplay: green coupe with gold pinstripes and supercharger parked by greenhouse tents; 8s close-up shows 'BUCCANEER' badge on the grille. Title calls it a 1965 Buick Riviera (creator's real-world name). At 10-12s a different colour paint preview looks to be shown.",
+ "confidence": 0.5}}

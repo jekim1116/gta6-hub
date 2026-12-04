@@ -1,0 +1,10 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret", "items": ["Dead Whale"], "shows_map": true, "map_scene_s": 22,
+"area": "South Kelly County", "landmarks": ["Crude Islands", "Gellhorn", "Capri Sound", "Tortoise Lake"],
+"location_desc": "A whale carcass lies on a sandy beach on the west coast of South Kelly County, next to the Gellhorn track area, north of the Capri town area; two people stand beside it.",
+"map_position": "Waypoint pin on the sandy shoreline west of the Gellhorn race track, between Crude Islands/Capri Sound water and the track, north of Capri.",
+"how_to_get": "Set a waypoint on the beach shown on the map and walk along the shoreline from the waypoint (55 m, then 44 m) until the whale comes into view on the sand.",
+"location_ko": "South Kelly County 서쪽 해안의 모래 해변으로, Gellhorn 트랙 서쪽, Capri 북쪽에 있습니다. 고래 사체 옆에 사람 두 명이 서 있습니다.",
+"how_to_get_ko": "지도에서 해변에 웨이포인트를 찍고, 해안선을 따라 걸어가면(55m, 44m 표시) 모래 위의 고래 사체가 보입니다.",
+"evidence": "t0-15 walking along beach toward waypoint, distance 55 m then 44 m, whale visible on sand from t5; t22 pause map with Crude Islands, Gellhorn, Capri Sound, Tortoise Lake labels and waypoint at the beach; t27 zoomed map; t32 whale close up with two bystanders; t64 end card. Title mentions loot and cocaine but no loot is shown in the stills.",
+"confidence": 0.7}}

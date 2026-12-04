@@ -1,0 +1,149 @@
+{
+ "clip": [
+  11,
+  11
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   470,
+   510,
+   533
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "RARE CAR HUNT / GTA VI / EP 13",
+    "box_2d": [
+     129,
+     69,
+     144,
+     636
+    ]
+   },
+   {
+    "text": "BROKEN OAK",
+    "box_2d": [
+     155,
+     65,
+     192,
+     563
+    ]
+   },
+   {
+    "text": "ВOВСАТ",
+    "box_2d": [
+     200,
+     65,
+     237,
+     376
+    ]
+   },
+   {
+    "text": "DECLASSE",
+    "box_2d": [
+     243,
+     69,
+     259,
+     226
+    ]
+   },
+   {
+    "text": "NORTH LEONARD COUNTY A",
+    "box_2d": [
+     289,
+     73,
+     304,
+     433
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     291,
+     460,
+     302,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     291,
+     521,
+     302,
+     575
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     291,
+     598,
+     302,
+     686
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     291,
+     716,
+     302,
+     739
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     481,
+     556,
+     494,
+     690
+    ]
+   },
+   {
+    "text": "97 ft",
+    "box_2d": [
+     509,
+     464,
+     532,
+     544
+    ]
+   },
+   {
+    "text": "REMOVE DI",
+    "box_2d": [
+     644,
+     900,
+     659,
+     996
+    ]
+   },
+   {
+    "text": "This one's in North",
+    "box_2d": [
+     737,
+     264,
+     761,
+     674
+    ]
+   },
+   {
+    "text": "Leonard County-",
+    "box_2d": [
+     764,
+     290,
+     794,
+     656
+    ]
+   }
+  ]
+ }
+}

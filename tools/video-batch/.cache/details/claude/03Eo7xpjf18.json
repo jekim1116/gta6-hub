@@ -1,0 +1,9 @@
+{"id":"03Eo7xpjf18",
+"summary_ko":"일시정지 지도에서 붉은 원 안의 핀으로 숨겨진 장소를 보여 주고, 그곳 공터에 세워진 몬스터 트럭들을 보여 줍니다. 제목은 한 장소에서 몬스터 트럭 2대를 찾았다고 말합니다.",
+"summary_en":"A pause map shows a pin inside a red circle for a secret spot, then the video shows monster trucks parked in a yard there. The title says two monster trucks are found in one location.",
+"items":[{"name":"Monster trucks","type_ko":"몬스터 트럭","type_en":"Monster truck"}],
+"facts":[{"key":"count","value":"2","uncertain":true}],
+"steps_ko":["지도에서 Hamlet 남서쪽, Grassrivers 남쪽 습지의 붉은 원 안 핀으로 갑니다.","트레일러 사무실이 있는 공터로 들어가 세워진 몬스터 트럭을 찾습니다."],
+"steps_en":["Go to the pin in the red circle in the marsh south of Grassrivers, southwest of Hamlet.","Enter the yard with the trailer office and find the parked monster trucks."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":4,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":8,"ko":"트레일러 사무실이 있는 공터","en":"Yard with a trailer office"},{"t":12,"ko":"빨간 몬스터 트럭","en":"Red monster truck"},{"t":20,"ko":"RIPPA 표시가 있는 흰색 몬스터 트럭","en":"White monster truck marked RIPPA"}]}

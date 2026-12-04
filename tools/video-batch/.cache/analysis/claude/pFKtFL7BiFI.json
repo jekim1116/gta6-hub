@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["red supercar", "Pegassi gold supercar", "purple supercar", "red hypercar"],
+"shows_map": true, "map_scene_s": 3,
+"area": "Starfish Island", "landmarks": ["Salton Memorial Island", "Starfish Island", "Waxman Island", "Links", "Mariposa Ave"],
+"location_desc": "The first pause map (caption 'WHERE TO') shows a destination waypoint on Starfish Island, 0.95 mi away. A second map at 39s shows a waypoint next to a golf course labelled 'LINKS', 1.18 mi away.",
+"map_position": "Waypoint in the north-east part of Starfish Island, east of the 'Starfish Island' label, in the bay between Salton Memorial Island and Waxman Island.",
+"how_to_get": "The video only shows the destination waypoints and the cars being driven; no pickup steps are shown.",
+"location_ko": "첫 일시정지 지도에서 목적지 표시가 Starfish Island 북동쪽에 있고, 두 번째 지도에서는 Links 골프장 옆에 있습니다.",
+"how_to_get_ko": "영상은 목적지 표시와 주행 장면만 보여 주며 획득 방법은 나오지 않습니다.",
+"evidence": "3s: pause map, caption 'WHERE TO', waypoint 0.95 mi on Starfish Island. 10s: caption 'THE CAR', red supercar on a bridge. 33s: caption 'PEGASSI', gold supercar parked in front of Paramour Hotel. 39s: pause map, caption 'LINKS', waypoint 1.18 mi. 45s: caption 'LAP TIMES', pale gold supercar on Mariposa Ave. 53s: 'THE ONLY WAY', purple supercar. 62s: '9.3/10', red hypercar. Car names other than Pegassi are not readable; ranking order is not clear.",
+"confidence": 0.4}}

@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Key Lento","Invetero Spiderweb Coquette"],
+"shows_map":true,"map_scene_s":12,
+"area":"Key Lento (north-east end, beside the bridge)",
+"landmarks":[],
+"location_desc":"Pause map at 0:12 captioned KEY LENTO shows a Destination waypoint (5.90 mi) on a coastal strip with warehouses by the water, just south of a road bridge. No place names are visible on the map.",
+"map_position":"Waypoint on the east shoreline of Key Lento's north-east end, south-east of the junction where the bridge road meets the road to the green park, with water to the east.",
+"how_to_get":"Set the waypoint at the Key Lento spot, take a RydeMe ride there, then enter the unguarded house and garage and take the loot (coffee pour, cash pickup, a red spiderweb-livery car, gas can).",
+"location_ko":"일시정지 지도에서 KEY LENTO 자막과 함께 목적지 표시가 키 렌토 북동쪽 끝, 다리 근처 동쪽 해안가에 찍혀 있습니다.",
+"how_to_get_ko":"목적지를 지정하고 RydeMe 택시로 이동한 뒤, 경비가 없는 집과 차고에서 전리품을 챙깁니다.",
+"evidence":"0:04 and 0:50 caption $120,000+ FREE LOOT, garage with red car whose HUD reads INVETERO SPIDERWEB COQUETTE (title calls it a Corvette; 0:44 caption CLASSIC CORVETTE, real-world name only here). 0:12 pause map captioned KEY LENTO, Destination 5.90 mi. 0:17 RydeMe 'Your driver has arrived'. 0:24 NO GUARDS, Cardio Workout notice. 0:31 kitchen, POUR COFFEE prompt, +$200. 0:44 GAS CAN prompt. 0:58 pause menu Map/Game.",
+"confidence":0.5}}

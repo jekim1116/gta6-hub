@@ -1,0 +1,9 @@
+{"id":"RnbxU24Dn7s",
+"summary_ko":"Key Lento 위치에서 경비 없이 전리품을 챙기는 영상입니다. 지도에 목적지를 찍고 RydeMe로 이동하면, 집 안에서 현금을 얻고 차고에서 Invetero Spiderweb Coquette를 볼 수 있습니다.",
+"summary_en":"Shows free loot at the Key Lento spot with no guards. A destination is set on the map, a RydeMe ride takes you there, and the house gives cash while the garage holds an Invetero Spiderweb Coquette.",
+"items":[{"name":"Invetero Spiderweb Coquette","type_ko":"클래식 스포츠카","type_en":"Classic sports car"}],
+"facts":[{"key":"other","label_ko":"경비","label_en":"Guards","value":"None","value_ko":"없음"},{"key":"other","label_ko":"집 안 현금","label_en":"Cash in house","value":"+$200","uncertain":true}],
+"steps_ko":["일시정지 지도에서 Key Lento 위치에 목적지를 지정합니다.","RydeMe 택시를 타고 이동합니다.","집 안에서 전리품을 챙깁니다.","차고에서 Invetero Spiderweb Coquette와 Gas Can을 확인합니다."],
+"steps_en":["Set a destination at the Key Lento spot on the pause map.","Ride there with RydeMe.","Take the loot inside the house.","Check the garage for the Invetero Spiderweb Coquette and a Gas Can."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":4,"ko":"차고의 Spiderweb Coquette","en":"Spiderweb Coquette in the garage"},{"t":12,"ko":"지도에서 Key Lento 목적지","en":"Key Lento destination on the map"},{"t":17,"ko":"RydeMe 도착","en":"RydeMe driver arrives"},{"t":24,"ko":"경비 없음","en":"No guards"},{"t":31,"ko":"주방에서 현금 획득","en":"Cash in the kitchen"},{"t":44,"ko":"차고의 Gas Can","en":"Gas Can in the garage"}]}

@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Benefactor Schutzen"],"shows_map":true,"map_scene_s":19,
+"area":"Neptune Cir","landmarks":["Neptune Cir","Vespucci Island","Casanova Island","Catalan Island"],
+"location_desc":"A Benefactor Schutzen is parked in a driveway in front of a garage on a residential street; the pause map shows a waypoint 14 m from the player on the street labelled Neptune Cir.",
+"map_position":"Waypoint sits among houses on the west side of a north-south street, just north of a crossroads, in the street area labelled Neptune Cir.",
+"how_to_get":"Drive down the residential street to the waypoint at night, find the Schutzen parked in the driveway; its info shows access via Key Cloner with alarm on.",
+"location_ko":"Neptune Cir 주택가 도로 옆 차고 앞 진입로에 Benefactor Schutzen이 주차되어 있습니다. 일시정지 지도에서 웨이포인트가 Neptune Cir 구역에 표시됩니다.",
+"how_to_get_ko":"밤에 주택가 도로를 따라 웨이포인트까지 이동하면 진입로에 주차된 Schutzen을 찾을 수 있습니다. 차량 정보에는 접근 방법이 Key Cloner, 경보 장치가 켜져 있다고 나옵니다.",
+"evidence":"0s Benefactor Lucias Dubsta shown in HUD while driving at night; 14-19s pause map (game UI in German) with waypoint 'Ziel' 14 m away, street label Neptune Cir; 27s on foot through palms, waypoint marker 15 m; 45s vehicle info Benefactor Schutzen: Zugriff Schlusselkloner, Sicherheit Alarmanlage an, Peilsender verbessert, Verkaufswert 16 610 $, Registrierungskosten 31 750 $.",
+"confidence":0.8}}

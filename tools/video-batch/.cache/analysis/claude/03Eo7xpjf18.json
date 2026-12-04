@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Monster trucks"],
+"shows_map": true, "map_scene_s": 4,
+"area": "South Vice-Dale County (Grassrivers)", "landmarks": ["Grassrivers", "Watson Bay", "Hamlet", "South Vice-Dale County"],
+"location_desc": "A hidden yard with a trailer office, where monster trucks (one marked RIPPA) are parked; the pause map marks it with a pin inside a red circle in the swamp southwest of Hamlet.",
+"map_position": "Pin inside a pink search circle in the marshes south of Grassrivers and Watson Bay, southwest of Hamlet.",
+"how_to_get": "Go to the pinned spot on the map and walk into the yard where the monster trucks are parked.",
+"location_ko": "Hamlet 남서쪽, Grassrivers 남쪽 습지의 붉은 원 안 핀 위치에 있는 숨겨진 공터입니다.",
+"how_to_get_ko": "지도의 핀 위치로 가서 몬스터 트럭이 세워진 공터로 들어갑니다.",
+"evidence": "t4 caption 'THIS IS A SECRET' over pause map with Grassrivers, Watson Bay, Hamlet, South Vice-Dale County labels and a pin in a red circle; t8-t12 character in yard with a trailer office and a red monster truck; t20 white monster truck labelled RIPPA; caption 'FOR MORE HIDDEN RARE CARS'. Title says two monster trucks.",
+"confidence": 0.6}}

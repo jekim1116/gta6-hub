@@ -1,0 +1,9 @@
+{"id":"zMn7sdVl4c4",
+"summary_ko":"일시정지 지도의 웨이포인트를 따라 해변 공사장으로 가 울타리를 넘고, 주차된 흰색·하늘색 스포츠카 트렁크에서 Cocaine과 Duke 1922 Pistol을 꺼내는 영상입니다.",
+"summary_en":"Follows a pause-map waypoint to a beach construction site, climbs the fence, and opens the trunk of a parked white and light-blue sports car holding Cocaine and a Duke 1922 Pistol.",
+"items":[{"name":"Cocaine","type_ko":"아이템","type_en":"Item"},{"name":"Duke 1922 Pistol","type_ko":"권총","type_en":"Pistol"}],
+"facts":[],
+"steps_ko":["지도에서 해변 부두 근처 웨이포인트를 확인합니다.","공사장 울타리를 넘어 들어갑니다.","SCOOP 컨테이너 쪽으로 이동합니다.","주차된 스포츠카의 트렁크를 엽니다."],
+"steps_en":["Check the waypoint on the map near the beach pier.","Climb over the construction-site fence.","Head toward the SCOOP container.","Open the trunk of the parked sports car."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":1,"ko":"일시정지 지도에서 웨이포인트","en":"Pause map with waypoint"},{"t":5,"ko":"울타리 넘기","en":"Climbing the fence"},{"t":28,"ko":"SCOOP 컨테이너","en":"SCOOP container"},{"t":40,"ko":"트렁크에서 Cocaine, Duke 1922 Pistol","en":"Trunk shows Cocaine, Duke 1922 Pistol"}]}

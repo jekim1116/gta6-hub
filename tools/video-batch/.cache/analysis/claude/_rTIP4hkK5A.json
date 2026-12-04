@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"other","items":["Lev Volkov (Silver) basketball card"],
+"shows_map":true,"map_scene_s":24,"area":"Capri","landmarks":["Capri Sound","Tortoise Lake","Belpoint","South Kelly"],
+"location_desc":"A house garage area on the western peninsula of Capri, next to a red car, reached by following the route set on the map.",
+"map_position":"Destination waypoint on the western arm of Capri island, west of the Capri town centre and Tortoise Lake, in the water of Capri Sound side.",
+"how_to_get":"Set the waypoint shown on the map, walk to the house garage, find the basketball card in the yard (a basketball is visible near the plants), and pick it up to add Lev Volkov (Silver) to the Liberty City Penetrators set.",
+"location_ko":"Capri 서쪽 반도 지역의 주택 차고 옆 마당입니다.",
+"how_to_get_ko":"지도에 표시된 목적지로 이동해 주택 차고 옆으로 간 뒤 카드를 집으면 Liberty City Penetrators 세트에 Lev Volkov (Silver)가 추가됩니다.",
+"evidence":"t5-11 navigation HUD 'Turn Left' toward destination; t15 map with route to waypoint; t24 pause map, Destination 59 ft, labels Capri Sound, Tortoise Lake, Belpoint; t37 garage with prompts BREAK IN / CLONE KEY and a red car (creator context, not the card); t44 card 'LEV VOLKOV', pickup text '+ Lev Volkov (Silver)', 'Liberty City Penetrators 4 / 24'.",
+"confidence":0.6}}

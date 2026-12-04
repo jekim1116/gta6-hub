@@ -1,0 +1,10 @@
+{"id":"_ZvFyFlMHek",
+"summary_ko":"Vapid '56 Slamvan의 위치를 보여 주는 영상입니다. 지도에서 Port Gellhorn 남쪽 Gellhorn 지역에 웨이포인트가 찍혀 있고, 핫로드가 모여 있는 지붕 아래 주차장에서 차량을 볼 수 있습니다.",
+"summary_en":"Shows where to find the Vapid '56 Slamvan. The map marks a waypoint south of Port Gellhorn in the Gellhorn area, and the car is parked among hot rods under a covered lot.",
+"items":[{"name":"Vapid '56 Slamvan","type_ko":"머슬카","type_en":"Muscle"}],
+"facts":[{"key":"sell_price","value":"$4,750"},{"key":"register_fee","value":"$17,500"},{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"Standard"},{"key":"other","label_ko":"시대","label_en":"Era","value":"1950s Restored"},{"key":"other","label_ko":"전문 분야","label_en":"Specialist","value":"Hot Rods"}],
+"steps_ko":["지도를 열어 Port Gellhorn 남쪽 웨이포인트 위치를 확인합니다.","그 지점의 지붕 있는 주차장으로 갑니다.","핫로드들 사이에 세워진 '56 Slamvan을 찾습니다."],
+"steps_en":["Open the map and check the waypoint south of Port Gellhorn.","Go to the covered parking lot at that spot.","Find the '56 Slamvan parked among the hot rods."],
+"tips_ko":["차량은 잠겨 있고 경보 장치가 있습니다."],
+"tips_en":["The vehicle is locked and alarmed."],
+"timeline":[{"t":0,"ko":"Slamvan 정보 카드","en":"Slamvan info card"},{"t":6,"ko":"지도에서 Port Gellhorn 남쪽 웨이포인트","en":"Map waypoint south of Port Gellhorn"},{"t":14,"ko":"Kelly County 전체 지도","en":"Zoomed-out Kelly County map"},{"t":30,"ko":"종류와 시대 정보","en":"Type and era details"},{"t":41,"ko":"지도로 다시 위치 확인","en":"Map location again"},{"t":46,"ko":"판매가와 등록비 확인","en":"Sell value and registration cost"}]}

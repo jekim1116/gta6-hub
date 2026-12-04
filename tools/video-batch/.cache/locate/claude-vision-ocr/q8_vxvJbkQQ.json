@@ -1,0 +1,195 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   445,
+   515,
+   525
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     31,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     32,
+     414,
+     58,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     59,
+     931
+    ]
+   },
+   {
+    "text": "EONHD",
+    "box_2d": [
+     347,
+     -1,
+     424,
+     571
+    ]
+   },
+   {
+    "text": "BLACK EAGLE",
+    "box_2d": [
+     403,
+     648,
+     433,
+     927
+    ]
+   },
+   {
+    "text": "Ammu-Nation dis",
+    "box_2d": [
+     450,
+     648,
+     472,
+     996
+    ]
+   },
+   {
+    "text": "guns, mods, amm",
+    "box_2d": [
+     487,
+     648,
+     513,
+     996
+    ]
+   },
+   {
+    "text": "266 ft",
+    "box_2d": [
+     517,
+     444,
+     541,
+     548
+    ]
+   },
+   {
+    "text": "INVENTORY",
+    "box_2d": [
+     530,
+     648,
+     550,
+     816
+    ]
+   },
+   {
+    "text": "CEATUNEO",
+    "box_2d": [
+     571,
+     651,
+     584,
+     801
+    ]
+   },
+   {
+    "text": "OFFICE ON THE LEFT",
+    "box_2d": [
+     623,
+     360,
+     649,
+     648
+    ]
+   },
+   {
+    "text": "VIC",
+    "box_2d": [
+     716,
+     874,
+     765,
+     996
+    ]
+   },
+   {
+    "text": "Footage: JayWayyGaming (CC BY)",
+    "box_2d": [
+     813,
+     322,
+     832,
+     682
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "river-canal-highway junction",
+    "screen": [
+     285,
+     407
+    ],
+    "map": [
+     425.6,
+     427.8
+    ]
+   },
+   {
+    "name": "road oval loop",
+    "screen": [
+     492,
+     401
+    ],
+    "map": [
+     423.7,
+     471.5
+    ]
+   },
+   {
+    "name": "South Leonard lake",
+    "screen": [
+     359,
+     634
+    ],
+    "map": [
+     449.9,
+     442.2
+    ]
+   },
+   {
+    "name": "canal-highway crossing",
+    "screen": [
+     570,
+     537
+    ],
+    "map": [
+     433.4,
+     479.1
+    ]
+   }
+  ]
+ }
+}

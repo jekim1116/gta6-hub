@@ -1,0 +1,10 @@
+{"id": "AX-39Qht2Vo",
+"summary_ko": "South Kelly County 서쪽 해변에 떠밀려 온 Dead Whale의 위치를 일시정지 지도와 함께 보여 줍니다. 해안선을 따라 웨이포인트까지 걸어가면 모래 위의 고래 사체를 볼 수 있습니다.",
+"summary_en": "Shows where the Dead Whale lies on a beach on the west side of South Kelly County, with a pause map. Walking along the shoreline toward the waypoint brings the whale carcass into view.",
+"items": [{"name": "Dead Whale", "type_ko": "이스터에그", "type_en": "Easter egg"}],
+"facts": [],
+"steps_ko": ["지도에서 Gellhorn 트랙 서쪽 해변에 웨이포인트를 설정합니다.", "해안선을 따라 웨이포인트 쪽으로 걸어갑니다.", "모래 해변 위의 고래 사체를 찾습니다."],
+"steps_en": ["Set a waypoint on the beach west of the Gellhorn track on the map.", "Walk along the shoreline toward the waypoint.", "Find the whale carcass on the sand."],
+"tips_ko": ["제목은 전리품과 코카인을 언급하지만 화면에서는 확인되지 않습니다."],
+"tips_en": ["The title mentions loot and cocaine, but the footage does not show them."],
+"timeline": [{"t": 0, "ko": "웨이포인트까지 55m", "en": "Waypoint 55 m away"}, {"t": 5, "ko": "해변에 고래가 보이기 시작", "en": "Whale comes into view on the beach"}, {"t": 22, "ko": "일시정지 지도에서 해변 위치 표시", "en": "Pause map shows the beach spot"}, {"t": 32, "ko": "고래 사체 근접", "en": "Close to the whale carcass"}]}

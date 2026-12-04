@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["President's Secret Bunker","Free tank","Cold War 556 rifle"],
+"shows_map":true,"map_scene_s":11,
+"area":"Vice City / Sharktooth / Big Pine","landmarks":["Vice City","Sharktooth","Big Pine","José"],
+"location_desc":"The video shows two bunkers: one reached from Vice City by boat via Sharktooth, and a second in the woods near Big Pine. A hangar holds a free tank.",
+"map_position":"Overview map shows a pin at José, Vice City on the east side, with a route up to Sharktooth on the north coast and a second pin with a car icon at Big Pine in the south-west.",
+"how_to_get":"Enter the bunker door code, use the code found behind the photo, and in the Big Pine woods bunker find the keypad on a tree; the hangar holds a free tank and a Cold War 556 rifle.",
+"location_ko":"영상은 벙커 두 곳을 보여 줍니다. 하나는 Vice City에서 Sharktooth를 거쳐 배로 가는 곳이고, 다른 하나는 Big Pine 근처 숲속입니다. 격납고에 무료 탱크가 있습니다.",
+"how_to_get_ko":"Russo's Codes에 표시된 번호로 문을 열고, 사진 뒤의 코드를 확인하며, Big Pine 숲 벙커에서는 나무에 달린 키패드를 사용합니다. 격납고에서 무료 탱크와 Cold War 556 소총을 얻습니다.",
+"evidence":"t0 title 'THE PRESIDENT'S SECRET BUNKER / FREE TANK + UNIQUE WEAPONS'; t5 and t11 GTABase overview map with pins at Vice City (JOSÉ), Sharktooth and Big Pine; t20 'TIP 2 SHARKTOOTH, BY BOAT: DOOR 010317'; t27 'BEHIND THE PHOTO: 085355'; t33 'TIP 3 BUNKER 2: WOODS, NEAR BIG PINE' with in-game map; t37 'THE KEYPAD IS ON A TREE: 085355'; t41 'HANGAR: A FREE TANK + COLD WAR 556 RIFLE' showing an armoured vehicle in a hangar. Codes shown under 'Russo's Codes' (010317 uncertain OCR, 085355).",
+"confidence":0.6}}

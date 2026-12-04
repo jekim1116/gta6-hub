@@ -1,0 +1,15 @@
+{"id":"OkOlElWAI4k",
+"summary_ko":"Vice-Dale County에서 문이 달린 집 차고에 있는 파란 슈퍼카 Truffade Thrax를 무료로 얻는 방법을 소개하는 영상입니다. Rosy Palms Tree Surgeon 픽업트럭이 단서로 나옵니다.",
+"summary_en":"The video shows how to get the blue supercar Truffade Thrax for free from a gated garage in Vice-Dale County. A Rosy Palms Tree Surgeon pickup appears as the clue.",
+"items":[{"name":"Truffade Thrax","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[
+{"key":"access","value":"Unlocked","value_ko":"잠금 해제"},
+{"key":"security","value":"Deactivated","value_ko":"해제됨"},
+{"key":"tracker","value":"None","value_ko":"없음"},
+{"key":"sell_price","value":"$1,000,000"},
+{"key":"register_fee","value":"$70,000"},
+{"key":"contact","value":"Rosy Palms Tree Surgeon 1-999-056-9456","uncertain":true}],
+"steps_ko":["지도에서 Vice-Dale County로 갑니다.","문이 달린 집 앞에서 Rosy Palms Tree Surgeon 픽업트럭을 찾습니다."],
+"steps_en":["Go to Vice-Dale County on the map.","Find the Rosy Palms Tree Surgeon pickup in front of the gated house."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차고 앞 파란 슈퍼카","en":"Blue supercar in front of the garage"},{"t":7,"ko":"차량 정보 화면: 접근 잠금 해제","en":"Vehicle screen shows access unlocked"},{"t":14,"ko":"일시정지 지도에서 Vice-Dale County","en":"Pause map at Vice-Dale County"},{"t":22,"ko":"밤에 문 앞의 픽업트럭","en":"Pickup at the gates at night"},{"t":50,"ko":"휴대폰 알림 화면","en":"Phone notifications screen"}]}

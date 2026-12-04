@@ -1,0 +1,21 @@
+{
+"id": "8y_Q17e1d_Q",
+"summary_ko": "쓰레기통 속에 있는 Dumpster Lawyer와 대화하는 장면을 보여 줍니다. 마약을 건네는 선택지가 나오고 그가 'Alright, here you go.'라며 무언가를 넘기지만, 영상 화면에서는 무기 이름이 확인되지 않습니다.",
+"summary_en": "Shows a conversation with the Dumpster Lawyer inside a dumpster. A give-narcotics option appears and he says 'Alright, here you go.' while handing something over, but no weapon name is visible in the stills.",
+"items": [{"name": "Dumpster Lawyer", "type_ko": "이스터에그", "type_en": "Easter egg"}],
+"facts": [
+ {"key": "contact", "value": "Dumpster Lawyer"},
+ {"key": "other", "label_ko": "선택지", "label_en": "Options", "value": "GIVE NARCOTICS / DECLINE"}
+],
+"steps_ko": ["지도에서 VCIA 동쪽 육지 부분으로 갑니다.", "고가도로 옆 골목의 파란 쓰레기통 속 Dumpster Lawyer에게 L2로 말을 겁니다.", "GIVE NARCOTICS 또는 DECLINE 선택지가 나옵니다."],
+"steps_en": ["Go to the land strip east of VCIA on the map.", "In the alley beside the elevated road, talk to the Dumpster Lawyer in the blue dumpster (L2).", "A GIVE NARCOTICS or DECLINE choice appears."],
+"tips_ko": ["대화 후에도 질문(Question)과 Legal Advice 선택지로 추가 대화를 이어 갈 수 있습니다."],
+"tips_en": ["After the exchange you can keep talking via the Question and Legal Advice options."],
+"timeline": [
+ {"t": 0, "ko": "일시정지 지도: VCIA 동쪽에 플레이어 아이콘", "en": "Pause map: player icon east of VCIA"},
+ {"t": 15, "ko": "Dumpster Lawyer와 첫 대화", "en": "First lines with the Dumpster Lawyer"},
+ {"t": 30, "ko": "GIVE NARCOTICS / DECLINE 선택지", "en": "GIVE NARCOTICS / DECLINE prompts"},
+ {"t": 55, "ko": "'Alright, here you go.'", "en": "'Alright, here you go.'"},
+ {"t": 72, "ko": "옛 의뢰인의 물건이라는 대사", "en": "Line about an old client's item"},
+ {"t": 102, "ko": "추가 법률 조언 선택지", "en": "More legal advice option"}
+]}

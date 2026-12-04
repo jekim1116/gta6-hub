@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+ "is_gta6": true, "category": "vehicle",
+ "items": ["Pfister grey sports coupe (rear badge reads PFISTER)"],
+ "shows_map": false, "map_scene_s": null,
+ "area": "Dolos Exotic Car Rental garage", "landmarks": ["Dolos Exotic Car Rental", "Loading Area"],
+ "location_desc": "The player walks past a LOADING AREA door at the back of a building, enters a garage where an NPC is knocked down, and reaches the Dolos Exotic Car Rental garage where a grey coupe stands on display.",
+ "map_position": "No map is shown.",
+ "how_to_get": "The video only walks to the car inside the Dolos Exotic Car Rental garage; no steps for taking it are shown.",
+ "location_ko": "Dolos Exotic Car Rental 차고 안에 전시된 회색 쿠페입니다. 건물 뒤편 LOADING AREA 문을 지나 차고로 들어갑니다.",
+ "how_to_get_ko": "영상은 차고 안의 차까지 걸어가는 모습만 보여 주며, 차를 얻는 방법은 나오지 않습니다.",
+ "evidence": "0-4s: player at a LOADING AREA door behind a building. 8-12s: inside a garage, an NPC is knocked down. 16s: grey car in a storage garage. 20s: DOLOS EXOTIC CAR RENTAL wall sign, grey car beside it. 24s: rear badge reads PFISTER (blurry). Title and overlay say Porsche Taycan (creator's real-world name); no in-game name shown. No map.",
+ "confidence": 0.35}}

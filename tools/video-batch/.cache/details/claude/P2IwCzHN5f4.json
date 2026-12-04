@@ -1,0 +1,9 @@
+{"id":"P2IwCzHN5f4",
+"summary_ko":"컨테이너 야적장에서 Maibatsu Royal Sanchez 오토바이를 얻는 방법을 보여 줍니다. 컨테이너 자물쇠를 연 뒤 근처에 있는 오토바이를 타고, 일시정지 지도로 Grassrivers 부근 위치를 표시합니다.",
+"summary_en":"Shows how to get the Maibatsu Royal Sanchez motorbike in a container yard. The creator breaks a container lock, takes the nearby bike, and the pause map marks the spot near Grassrivers.",
+"items":[{"name":"Maibatsu Royal Sanchez","type_ko":"오토바이","type_en":"Motorbike"}],
+"facts":[{"key":"sell_price","value":"$1,050"},{"key":"register_fee","value":"$3,950"},{"key":"access","value":"Unlocked","value_ko":"잠금 해제"},{"key":"security","value":"Deactivated","value_ko":"해제됨"},{"key":"tracker","value":"None","value_ko":"없음"}],
+"steps_ko":["Mariana County의 Grassrivers 부근 컨테이너 야적장으로 갑니다.","컨테이너 자물쇠에서 RT를 눌러 엽니다.","옆에 있는 Royal Sanchez 오토바이를 탑니다."],
+"steps_en":["Go to the container yard near Grassrivers in Mariana County.","Hold RT on the container lock to open it.","Take the Royal Sanchez bike next to it."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"컨테이너 자물쇠 해제","en":"Breaking the container lock"},{"t":25,"ko":"차량 정보 화면","en":"Vehicle info card"},{"t":31,"ko":"Royal Sanchez 이름 표시","en":"Vehicle name shown"},{"t":47,"ko":"오토바이 주행","en":"Riding the bike"},{"t":71,"ko":"일시정지 지도에서 위치 확인","en":"Pause map shows the location"}]}

@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Pfister Growler", "red liveried supercar (game name not visible)"],
+"shows_map": false, "map_scene_s": null,
+"area": "Leonida, near Auntie's Place (Crosstown / Bayside signs seen)", "landmarks": ["LaPerle", "Auntie's Place", "Waning Sands", "Crosstown", "Bayside", "Leonard Co."],
+"location_desc": "A phone text says to go to LaPerle right next to Auntie's Place and use a code (92665) to get the car; the player finds a yellow Growler in a back lot with a garage door, and later a red liveried car in the same lot with a garage marker 44 ft away.",
+"map_position": "No map shown.",
+"how_to_get": "Read the text from Unknown on the phone, go to LaPerle next to Auntie's Place, use the code 92665 there; a Growler is parked in the lot behind a garage door.",
+"location_ko": "전화 문자에 따르면 Auntie's Place 바로 옆 LaPerle입니다. 영상에서는 차고 문이 있는 뒤편 주차 공간에 차가 있습니다.",
+"how_to_get_ko": "폰의 Unknown 문자를 확인하고 Auntie's Place 옆 LaPerle로 가서 코드 92665를 사용하면 Growler를 얻습니다.",
+"evidence": "t19-24 phone chat: 'Go to LaPerle right next to Auntie's Place and use 92665 to get it'. t30 subtitle 'Auntie's Place... This is it. Car should be here somewhere' with yellow Growler. t39 pink Growler (plate A55 GRL) under a highway sign (Waning Sands, Crosstown, Bayside); caption 'A PORCHE'. t51 caption 'FERRARI', red liveried car with garage marker 44 ft. Title says Ferrari and garage; no pause map.",
+"confidence": 0.5}}

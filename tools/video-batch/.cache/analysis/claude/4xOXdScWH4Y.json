@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Muckspreader Bandito"],
+"shows_map": false, "map_scene_s": null,
+"area": "Hamlet", "landmarks": ["Hamlet junkyard"],
+"location_desc": "A locked yellow SCOOP shipping container in a junkyard (the game's vehicle description says Hamlet junkyard), beside an orange school bus and a forklift; another car sits on top of a container.",
+"map_position": "No pause map shown; only the minimap, which is not readable as a position.",
+"how_to_get": "Break in to the locked SCOOP container in the junkyard (BREAK IN prompt, hold RT to cut the lock), open the doors and the BF Muckspreader Bandito buggy is inside.",
+"location_ko": "Hamlet 폐차장에 있는 잠긴 노란색 SCOOP 컨테이너 안에 있습니다. 근처에 주황색 스쿨버스와 지게차가 있습니다.",
+"how_to_get_ko": "폐차장의 잠긴 SCOOP 컨테이너에서 BREAK IN 프롬프트로 자물쇠를 끊고(RT) 문을 열면 안에 BF Muckspreader Bandito 버기가 있습니다.",
+"evidence": "0s caption 'SECRET BUGGY INSIDE LOCKED JUNKYARD CONTAINER', junkyard with forklift, school bus, MTL excavator. 6s SCOOP container, prompt BREAK IN. 8s and 13s lock being cut (RT), container markings. 18-20s container open with buggy, card BF MUCKSPREADER BANDITO (ACCESS, SECURITY, TRACKER, SELL VALUE, COST TO REGISTER, values cut off). 22s vehicle page: 'Heavily customized '77 BF Bandito with massive tires and extra thrust. Found in a container in Hamlet junkyard.', rating 713.",
+"confidence": 0.85}}

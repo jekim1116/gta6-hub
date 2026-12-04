@@ -1,0 +1,103 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   265,
+   495,
+   310
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     73,
+     63,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     37,
+     414,
+     60,
+     517
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     544,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     736,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Belville",
+    "box_2d": [
+     653,
+     414,
+     683,
+     625
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "runway top",
+    "screen": [
+     461,
+     252
+    ],
+    "map": [
+     464.42,
+     403.5
+    ]
+   },
+   {
+    "name": "pond",
+    "screen": [
+     503,
+     356
+    ],
+    "map": [
+     468.5,
+     405.78
+    ]
+   },
+   {
+    "name": "field corner",
+    "screen": [
+     594,
+     551
+    ],
+    "map": [
+     473.6,
+     412.68
+    ]
+   }
+  ]
+ }
+}

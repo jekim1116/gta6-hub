@@ -1,0 +1,121 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   480,
+   480,
+   520,
+   520
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     116,
+     146,
+     140,
+     375
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     116,
+     429,
+     140,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     116,
+     552,
+     140,
+     644
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     116,
+     693,
+     140,
+     855
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     119,
+     912,
+     140,
+     954
+    ]
+   },
+   {
+    "text": "Leonida Bay",
+    "box_2d": [
+     210,
+     329,
+     236,
+     525
+    ]
+   },
+   {
+    "text": "NOWI, FOR THE FIRST ONE",
+    "box_2d": [
+     722,
+     276,
+     759,
+     724
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "causeway bend at Southwind",
+    "screen": [
+     508,
+     278
+    ],
+    "map": [
+     312.2,
+     728.2
+    ]
+   },
+   {
+    "name": "Abismo Key west tip",
+    "screen": [
+     579,
+     528
+    ],
+    "map": [
+     343.0,
+     741.7
+    ]
+   },
+   {
+    "name": "Maroon Key",
+    "screen": [
+     510,
+     778
+    ],
+    "map": [
+     376.0,
+     729.1
+    ]
+   }
+  ]
+ }
+}

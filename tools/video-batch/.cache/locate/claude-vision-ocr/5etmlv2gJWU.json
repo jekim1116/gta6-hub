@@ -1,0 +1,122 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   534,
+   481,
+   552,
+   519
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "grand",
+    "box_2d": [
+     34,
+     360,
+     80,
+     529
+    ]
+   },
+   {
+    "text": "theft",
+    "box_2d": [
+     73,
+     394,
+     102,
+     564
+    ]
+   },
+   {
+    "text": "auto",
+    "box_2d": [
+     99,
+     383,
+     127,
+     521
+    ]
+   },
+   {
+    "text": "JASON E LUCIA",
+    "box_2d": [
+     317,
+     241,
+     330,
+     395
+    ]
+   },
+   {
+    "text": "MAI",
+    "box_2d": [
+     317,
+     425,
+     330,
+     456
+    ]
+   },
+   {
+    "text": "REGISTRO",
+    "box_2d": [
+     317,
+     510,
+     330,
+     605
+    ]
+   },
+   {
+    "text": "PROGRESSO",
+    "box_2d": [
+     316,
+     636,
+     330,
+     747
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     315,
+     778,
+     332,
+     812
+    ]
+   },
+   {
+    "text": "AR Lendária Silenciada Gratuita!!",
+    "box_2d": [
+     351,
+     115,
+     375,
+     870
+    ]
+   },
+   {
+    "text": "(H",
+    "box_2d": [
+     787,
+     877,
+     806,
+     923
+    ]
+   },
+   {
+    "text": "NESSA",
+    "box_2d": [
+     834,
+     375,
+     871,
+     628
+    ]
+   }
+  ]
+ }
+}

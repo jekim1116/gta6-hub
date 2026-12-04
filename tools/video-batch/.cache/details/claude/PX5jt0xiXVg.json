@@ -1,0 +1,53 @@
+{
+ "id": "PX5jt0xiXVg",
+ "summary_ko": "녹슨 프로젝트 스포츠 쿠페를 폐차 마당에서 트레일러에 싣는 장면과, 일시정지 지도에서 247 - BAYSIDE 상점 근처 목적지 핀으로 위치를 보여 줍니다. 이후 밤에 Crosstown 지역에서 그 차를 운전합니다.",
+ "summary_en": "Shows a rusty project sports coupe being loaded onto a flatbed in a junk yard, then a pause map with a Destination pin near the 247 - Bayside store. The car is then driven at night in Crosstown.",
+ "items": [
+  {
+   "name": "rusty project sports coupe",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car",
+   "uncertain": true
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도에서 목적지 핀을 확인합니다.",
+  "247 - BAYSIDE 상점 근처로 이동합니다.",
+  "마당의 녹슨 차를 트레일러에 싣습니다."
+ ],
+ "steps_en": [
+  "Check the Destination pin on the pause map.",
+  "Head to the area near the 247 - Bayside store.",
+  "Load the rusty car in the yard onto the trailer."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "폐차 마당의 녹슨 차들",
+   "en": "Rusty cars in the junk yard"
+  },
+  {
+   "t": 12,
+   "ko": "차를 트레일러에 싣는 장면",
+   "en": "Car loaded onto flatbed"
+  },
+  {
+   "t": 19,
+   "ko": "지도의 목적지 핀",
+   "en": "Map Destination pin"
+  },
+  {
+   "t": 28,
+   "ko": "247 - BAYSIDE 근처 확대",
+   "en": "Zoom near 247 - Bayside"
+  },
+  {
+   "t": 43,
+   "ko": "Crosstown에서 밤 운전",
+   "en": "Night drive in Crosstown"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"id":"AtEFWFI5VmQ",
+"summary_ko":"트레일러에 나왔던 교외 주택에 실제로 들어갈 수 있고, 차고 안 코르크 보드에 \"IT'S A SIMULATION\" 같은 메모가 가득한 자각하는 NPC의 흔적이 있다는 영상입니다. 지도나 지역 이름은 나오지 않습니다.",
+"summary_en":"The video shows that the suburban house from the trailer can actually be entered, and a garage corkboard covered in notes like \"IT'S A SIMULATION\" points to a self-aware NPC. No map or area name is shown.",
+"items":[{"name":"Self-aware NPC house","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[],
+"steps_ko":["트레일러에 나온 집으로 갑니다.","차고 안으로 들어갑니다.","벽의 코르크 보드를 확인합니다."],
+"steps_en":["Go to the house from the trailer.","Enter the garage.","Look at the corkboard on the wall."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"집 앞 거리, 웨이포인트 82ft","en":"Street in front of the house, waypoint 82 ft"},{"t":4,"ko":"트레일러에 나온 집 사진","en":"Framed photo of the house"},{"t":12,"ko":"차고 내부와 벽의 낙서","en":"Garage interior with wall writing"},{"t":26,"ko":"\"IT'S A SIMULATION\" 코르크 보드","en":"Corkboard with \"IT'S A SIMULATION\""}]}

@@ -1,0 +1,9 @@
+{"id":"TgkHgD2BUT0",
+"summary_ko":"맵의 Destination 웨이포인트를 따라 Vespucci Island의 저택으로 가면 차고 안에 Progen Royal Ruby Emerus가 있고, Pay 'N' Spray에서 등록할 수 있다고 보여 주는 영상입니다.",
+"summary_en":"The video follows a Destination waypoint to a mansion on Vespucci Island, where a Progen Royal Ruby Emerus sits in the garage, then registers it at Pay 'N' Spray.",
+"items":[{"name":"Progen Royal Ruby Emerus","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"register_fee","value":"$29,900"},{"key":"other","label_ko":"속도","label_en":"Speed","value":"8.6"},{"key":"other","label_ko":"가속","label_en":"Acceleration","value":"8.4"}],
+"steps_ko":["지도에서 Destination 웨이포인트(Rialto Islands 표시 구역)로 갑니다.","Vespucci Island의 저택으로 갑니다.","차고 안의 Emerus를 가져옵니다.","Pay 'N' Spray에서 번호판을 바꾸고 $29,900에 등록합니다."],
+"steps_en":["Go to the Destination waypoint on the map (the Rialto Islands label area).","Head to the mansion on Vespucci Island.","Take the Emerus from inside the garage.","Swap plates and register it at Pay 'N' Spray for $29,900."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":3,"ko":"일시정지 지도에서 웨이포인트 표시","en":"Pause map shows the waypoint"},{"t":5,"ko":"Vespucci Island 위치 설명","en":"Location named as Vespucci Island"},{"t":10,"ko":"Progen Royal Ruby Emerus 차량 정보","en":"Progen Royal Ruby Emerus vehicle card"},{"t":14,"ko":"등록 비용 $29,900","en":"Register cost $29,900"},{"t":16,"ko":"세 단계 요약","en":"Three-step summary"}]}

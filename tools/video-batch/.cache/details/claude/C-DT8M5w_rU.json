@@ -1,0 +1,10 @@
+{"id": "C-DT8M5w_rU",
+ "summary_ko": "건물 뒤편 LOADING AREA 문을 지나 차고로 들어가 Dolos Exotic Car Rental 차고에 서 있는 회색 쿠페를 보여 주는 영상입니다. 지도는 나오지 않습니다.",
+ "summary_en": "The video walks past a LOADING AREA door into a garage and on to the Dolos Exotic Car Rental garage, where a grey coupe is parked. No map is shown.",
+ "items": [{"name": "Pfister grey sports coupe", "type_ko": "스포츠카", "type_en": "Sports car"}],
+ "facts": [{"key": "other", "label_ko": "차량 후면 표기", "label_en": "Rear badge", "value": "PFISTER", "uncertain": true}],
+ "steps_ko": ["건물 뒤편 LOADING AREA 표지가 있는 문 쪽으로 갑니다.", "차고 안으로 들어가 Dolos Exotic Car Rental 간판이 있는 차고까지 갑니다."],
+ "steps_en": ["Go to the door marked LOADING AREA at the back of the building.", "Enter the garage and continue to the one with the Dolos Exotic Car Rental sign."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [{"t": 0, "ko": "LOADING AREA 표지가 있는 문 앞", "en": "At the LOADING AREA door"}, {"t": 8, "ko": "차고 안", "en": "Inside the garage"}, {"t": 20, "ko": "Dolos Exotic Car Rental 간판과 회색 차", "en": "Dolos Exotic Car Rental sign and the grey car"}, {"t": 24, "ko": "차 후면 PFISTER 표기", "en": "PFISTER badge on the rear"}]}

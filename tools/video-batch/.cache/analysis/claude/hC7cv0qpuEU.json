@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Revolver", "Body armor", "Sniper rifle", "Car trunk storage"],
+"shows_map": false, "map_scene_s": null,
+"area": "unknown (a house in a coastal residential street)", "landmarks": [],
+"location_desc": "A small yellow wooden house on a sandy residential street with palm trees; the video only shows a waypoint 106 m away on the road, no pause map.",
+"map_position": "No pause map shown.",
+"how_to_get": "Enter the house through the side door and loot it: a revolver on the hall table, body armor in the bedroom, a sniper rifle case in the kitchen, then store the weapons in the car trunk.",
+"location_ko": "모래 길가 주택가에 있는 노란색 목조 집. 일시정지 지도는 나오지 않고 도로에서 106m 떨어진 웨이포인트만 보입니다.",
+"how_to_get_ko": "집 옆문으로 들어가 현관 테이블의 리볼버, 침실의 방탄복, 주방의 저격소총 케이스를 챙기고 차 트렁크에 무기를 보관합니다.",
+"evidence": "t6 driving a purple SUV (rear badge unreadable) toward a waypoint marked 106 m, caption 'KNOW'; t12 subtitle 'What the fuck? Who's out there?' at the house door; t17 revolver, phone, cap and laptop on a hall table under pennants and framed certificates, caption 'FIND'; t19 bedroom, wearing a vest, caption 'ARMOR'; t22 kitchen, sniper rifle in an open case, caption 'SNIPER'; t26 car trunk prompts 'CLOSE', 'LOADOUT', 'STORAGE (2/4)', caption 'TRUNK'. Title says 'best house to loot'.",
+"confidence": 0.5}}

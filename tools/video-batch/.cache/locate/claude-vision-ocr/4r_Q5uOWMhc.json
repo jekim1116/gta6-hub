@@ -1,0 +1,255 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   370,
+   515,
+   400
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "CARBON",
+    "box_2d": [
+     93,
+     621,
+     106,
+     732
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     321,
+     215,
+     332,
+     326
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     321,
+     349,
+     332,
+     383
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     321,
+     402,
+     332,
+     448
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     321,
+     471,
+     332,
+     548
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     321,
+     575,
+     332,
+     598
+    ]
+   },
+   {
+    "text": "$35,333",
+    "box_2d": [
+     353,
+     870,
+     366,
+     946
+    ]
+   },
+   {
+    "text": "67,335 ©",
+    "box_2d": [
+     366,
+     877,
+     379,
+     966
+    ]
+   },
+   {
+    "text": "Panos Plaza",
+    "box_2d": [
+     381,
+     142,
+     392,
+     249
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     441,
+     598,
+     457,
+     751
+    ]
+   },
+   {
+    "text": "Lucia",
+    "box_2d": [
+     496,
+     437,
+     506,
+     483
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     534,
+     525,
+     547,
+     670
+    ]
+   },
+   {
+    "text": "RECENTER (3",
+    "box_2d": [
+     594,
+     869,
+     608,
+     966
+    ]
+   },
+   {
+    "text": "/2D VIEN C",
+    "box_2d": [
+     606,
+     877,
+     627,
+     962
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     634,
+     854,
+     644,
+     962
+    ]
+   },
+   {
+    "text": "SET DESTINATION &",
+    "box_2d": [
+     651,
+     828,
+     664,
+     962
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     670,
+     904,
+     681,
+     962
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "beach west tip",
+    "screen": [
+     421,
+     369
+    ],
+    "map": [
+     516.4,
+     495.6
+    ]
+   },
+   {
+    "name": "bridge west shore",
+    "screen": [
+     436,
+     310
+    ],
+    "map": [
+     515.2,
+     497
+    ]
+   },
+   {
+    "name": "starfish south",
+    "screen": [
+     507,
+     639
+    ],
+    "map": [
+     535.3,
+     505.6
+    ]
+   },
+   {
+    "name": "starfish west tip",
+    "screen": [
+     462,
+     567
+    ],
+    "map": [
+     530.3,
+     500.4
+    ]
+   },
+   {
+    "name": "islet west tip",
+    "screen": [
+     571,
+     622
+    ],
+    "map": [
+     533.4,
+     511.2
+    ]
+   },
+   {
+    "name": "pier peninsula tip",
+    "screen": [
+     528,
+     348
+    ],
+    "map": [
+     513.3,
+     506.1
+    ]
+   },
+   {
+    "name": "waxman SW corner",
+    "screen": [
+     547,
+     407
+    ],
+    "map": [
+     522,
+     510.5
+    ]
+   }
+  ]
+ }
+}

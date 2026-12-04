@@ -1,0 +1,230 @@
+{
+ "clip": [
+  52,
+  52
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 52,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   490,
+   490,
+   515,
+   510
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "12:06 pm",
+    "box_2d": [
+     34,
+     17,
+     61,
+     73
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     111,
+     384,
+     134,
+     498
+    ]
+   },
+   {
+    "text": "$85,918",
+    "box_2d": [
+     118,
+     901,
+     154,
+     966
+    ]
+   },
+   {
+    "text": "South Lec",
+    "box_2d": [
+     180,
+     888,
+     219,
+     998
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     375,
+     222,
+     398,
+     321
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     418,
+     565,
+     464,
+     784
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     437,
+     409,
+     464,
+     487
+    ]
+   },
+   {
+    "text": "West Vice-Dale County",
+    "box_2d": [
+     559,
+     670,
+     602,
+     933
+    ]
+   },
+   {
+    "text": "VCIA",
+    "box_2d": [
+     674,
+     931,
+     709,
+     989
+    ]
+   },
+   {
+    "text": "North Mariana County",
+    "box_2d": [
+     705,
+     638,
+     747,
+     888
+    ]
+   },
+   {
+    "text": "RECENTER L",
+    "box_2d": [
+     754,
+     903,
+     786,
+     979
+    ]
+   },
+   {
+    "text": "2D VIEW T",
+    "box_2d": [
+     801,
+     916,
+     835,
+     981
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     839,
+     597,
+     866,
+     651
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     849,
+     892,
+     882,
+     981
+    ]
+   },
+   {
+    "text": "SET DESTINATION (A",
+    "box_2d": [
+     900,
+     869,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     933,
+     981,
+     981
+    ]
+   }
+  ]
+ }
+}

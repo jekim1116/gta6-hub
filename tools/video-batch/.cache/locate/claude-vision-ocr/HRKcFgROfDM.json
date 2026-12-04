@@ -1,0 +1,185 @@
+{
+ "clip": [
+  73,
+  73
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 73,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   638,
+   463,
+   675,
+   523
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "GTI",
+    "box_2d": [
+     254,
+     333,
+     278,
+     425
+    ]
+   },
+   {
+    "text": "MEANING ALL YOU",
+    "box_2d": [
+     302,
+     195,
+     334,
+     808
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     343,
+     203,
+     362,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     343,
+     441,
+     362,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     343,
+     540,
+     362,
+     621
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     342,
+     659,
+     363,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     343,
+     843,
+     360,
+     885
+    ]
+   },
+   {
+    "text": "Partridge Bay",
+    "box_2d": [
+     392,
+     367,
+     414,
+     552
+    ]
+   },
+   {
+    "text": "Moreau River",
+    "box_2d": [
+     474,
+     207,
+     494,
+     387
+    ]
+   },
+   {
+    "text": "East Lammox County",
+    "box_2d": [
+     541,
+     295,
+     576,
+     881
+    ]
+   },
+   {
+    "text": "ake Tal",
+    "box_2d": [
+     638,
+     471,
+     653,
+     575
+    ]
+   },
+   {
+    "text": "10Đ",
+    "box_2d": [
+     651,
+     452,
+     677,
+     552
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     655,
+     605,
+     671,
+     763
+    ]
+   },
+   {
+    "text": "502 K",
+    "box_2d": [
+     674,
+     460,
+     698,
+     533
+    ]
+   },
+   {
+    "text": "Millport Bas",
+    "box_2d": [
+     709,
+     843,
+     727,
+     996
+    ]
+   },
+   {
+    "text": "North Leonard County",
+    "box_2d": [
+     825,
+     157,
+     858,
+     713
+    ]
+   },
+   {
+    "text": "elly County",
+    "box_2d": [
+     858,
+     0,
+     890,
+     272
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     946,
+     395,
+     961,
+     575
+    ]
+   }
+  ]
+ }
+}

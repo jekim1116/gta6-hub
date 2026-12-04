@@ -1,0 +1,215 @@
+{
+ "clip": [
+  11,
+  11
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   448,
+   481,
+   474,
+   515
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "P OpusClip",
+    "box_2d": [
+     135,
+     111,
+     180,
+     449
+    ]
+   },
+   {
+    "text": "#17 HAMLET WAREHOUSE",
+    "box_2d": [
+     356,
+     19,
+     373,
+     268
+    ]
+   },
+   {
+    "text": "Peacock Estates",
+    "box_2d": [
+     351,
+     774,
+     362,
+     923
+    ]
+   },
+   {
+    "text": "3 BIG POOLS BY THE HIGHWAY",
+    "box_2d": [
+     394,
+     318,
+     418,
+     678
+    ]
+   },
+   {
+    "text": "RUMPO",
+    "box_2d": [
+     433,
+     556,
+     442,
+     605
+    ]
+   },
+   {
+    "text": "VAPID",
+    "box_2d": [
+     422,
+     559,
+     433,
+     602
+    ]
+   },
+   {
+    "text": "• $11,120 - Max stash value",
+    "box_2d": [
+     453,
+     559,
+     464,
+     782
+    ]
+   },
+   {
+    "text": "SPECIALIST",
+    "box_2d": [
+     470,
+     556,
+     481,
+     628
+    ]
+   },
+   {
+    "text": "NONE",
+    "box_2d": [
+     470,
+     843,
+     481,
+     881
+    ]
+   },
+   {
+    "text": "RATING",
+    "box_2d": [
+     487,
+     556,
+     498,
+     605
+    ]
+   },
+   {
+    "text": "203 EД 345 IA",
+    "box_2d": [
+     484,
+     777,
+     501,
+     886
+    ]
+   },
+   {
+    "text": "let.",
+    "box_2d": [
+     556,
+     0,
+     571,
+     73
+    ]
+   },
+   {
+    "text": "ON THE MAP",
+    "box_2d": [
+     606,
+     425,
+     625,
+     575
+    ]
+   },
+   {
+    "text": "SET D",
+    "box_2d": [
+     619,
+     962,
+     629,
+     996
+    ]
+   },
+   {
+    "text": "ON THE MAP",
+    "box_2d": [
+     650,
+     287,
+     706,
+     724
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "curvy pond tip",
+    "screen": [
+     458,
+     315
+    ],
+    "map": [
+     445.5,
+     604.25
+    ]
+   },
+   {
+    "name": "right pool centre",
+    "screen": [
+     430,
+     500
+    ],
+    "map": [
+     455.75,
+     601.5
+    ]
+   },
+   {
+    "name": "green NE corner",
+    "screen": [
+     388,
+     556
+    ],
+    "map": [
+     464.5,
+     593.5
+    ]
+   },
+   {
+    "name": "road fork",
+    "screen": [
+     459,
+     231
+    ],
+    "map": [
+     443.4,
+     602.25
+    ]
+   },
+   {
+    "name": "big pool bottom",
+    "screen": [
+     482,
+     417
+    ],
+    "map": [
+     452,
+     607.25
+    ]
+   }
+  ]
+ }
+}

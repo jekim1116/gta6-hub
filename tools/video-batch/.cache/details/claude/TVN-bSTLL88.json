@@ -1,0 +1,9 @@
+{"id":"TVN-bSTLL88",
+"summary_ko":"창고 보관실에 있는 Domestobot 로봇에게 말을 걸면 비밀 칸이 활성화되고, 안에 있는 표시된 지폐를 가져가는 영상입니다. 시작 지도에는 항만 근처 공업 지역의 플레이어 위치만 나옵니다.",
+"summary_en":"The video shows a Domestobot robot in a warehouse storage room whose secret compartment activates and holds marked bills to pick up. The opening map only shows the player's position in an industrial area near the waterfront.",
+"items":[{"name":"Domestobot","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Marked Bills","type_ko":"수집품","type_en":"Loot"}],
+"facts":[{"key":"reward","value":"Marked Bills","value_ko":"표시된 지폐","uncertain":true}],
+"steps_ko":["창고 외벽을 따라 건물 안으로 들어갑니다.","보관실에서 Domestobot 로봇에게 다가가 말을 겁니다.","'비밀 칸 활성화' 안내가 나오면 표시된 지폐를 가져갑니다."],
+"steps_en":["Follow the warehouse wall and go inside.","In the storage room, approach and talk to the Domestobot.","When the secret compartment is activated, take the marked bills."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":1,"ko":"일시정지 지도에 플레이어 위치 표시","en":"Pause map shows the player's position"},{"t":4,"ko":"창고 외벽을 따라 이동","en":"Walking along the warehouse wall"},{"t":8,"ko":"Domestobot의 대사","en":"Domestobot speaks"},{"t":18,"ko":"비밀 칸 활성화 안내","en":"Secret compartment activated"},{"t":29,"ko":"표시된 지폐 획득 안내","en":"Marked bills pickup prompt"}]}

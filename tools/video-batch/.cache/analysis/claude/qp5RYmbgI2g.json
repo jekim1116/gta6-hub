@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret","items":["Hidden Gnome Village","Gnome tattoo"],
+"shows_map":true,"map_scene_s":4,
+"area":"West Lummox County","landmarks":["Lummox County","West Lummox County","Grayson Creator"],
+"location_desc":"A hidden gnome village with tiny houses and tree stumps deep in the forest of West Lummox County, near Grayson Creator (caption reading uncertain).",
+"map_position":"The pause map shows Lucia's player marker on a forested peninsula south-west of the LUMMOX COUNTY label, near the coast; no separate pin for the village.",
+"how_to_get":"Go deep into the forest in West Lummox County near Grayson Creator and find the tiny gnome houses on the tree stumps; the title says a free gnome tattoo is available there.",
+"location_ko":"웨스트 럼목스 카운티의 깊은 숲속, Grayson Creator 근처(자막 판독 불확실)에 숨겨진 그놈 마을이 있습니다.",
+"how_to_get_ko":"웨스트 럼목스 카운티 숲속 깊이 들어가 나무 그루터기에 달린 작은 집들을 찾습니다. 제목에 따르면 무료 그놈 타투를 받을 수 있습니다.",
+"evidence":"0-2s news-style overlay 'SECRET GNOME VILLAGE + FREE GNOME TATTOO' (parody channel overlay, clip by @xGarbett). 4s pause map with Lucia marker near LUMMOX COUNTY, caption 'DEEP IN THE'. 6s caption 'WEST LUMMOX COUNTY'. 8s 'NEAR GRAYSON CREATOR' (uncertain). 10-12s 'VILLAGE TINY HOUSES'. 14s 'THE TREE STUMPS'. Tattoo itself not shown in stills; only in title/overlay.",
+"confidence":0.5}}

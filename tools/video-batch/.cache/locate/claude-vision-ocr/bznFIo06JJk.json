@@ -1,0 +1,181 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   523,
+   433,
+   579,
+   542
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "SON & LUCIA",
+    "box_2d": [
+     34,
+     0,
+     60,
+     230
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     295,
+     60,
+     379
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     444,
+     60,
+     812
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     39,
+     885,
+     56,
+     931
+    ]
+   },
+   {
+    "text": "Fenmarch isie",
+    "box_2d": [
+     86,
+     471,
+     106,
+     785
+    ]
+   },
+   {
+    "text": "Come to this location",
+    "box_2d": [
+     306,
+     241,
+     339,
+     751
+    ]
+   },
+   {
+    "text": "Islands",
+    "box_2d": [
+     478,
+     0,
+     504,
+     199
+    ]
+   },
+   {
+    "text": "Casa.ena Island",
+    "box_2d": [
+     485,
+     234,
+     528,
+     594
+    ]
+   },
+   {
+    "text": "лeci Island",
+    "box_2d": [
+     555,
+     0,
+     583,
+     226
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     759,
+     88,
+     782,
+     586
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Salton green island",
+    "screen": [
+     771,
+     333
+    ],
+    "map": [
+     538.4,
+     484.7
+    ]
+   },
+   {
+    "name": "Penmarch hook tip",
+    "screen": [
+     206,
+     468
+    ],
+    "map": [
+     542.2,
+     456.1
+    ]
+   },
+   {
+    "name": "Casanova W tip",
+    "screen": [
+     542,
+     215
+    ],
+    "map": [
+     534.75,
+     473.1
+    ]
+   },
+   {
+    "name": "Casanova S",
+    "screen": [
+     591,
+     380
+    ],
+    "map": [
+     538.1,
+     476.1
+    ]
+   },
+   {
+    "name": "Vespucci S",
+    "screen": [
+     729,
+     102
+    ],
+    "map": [
+     532.2,
+     482.7
+    ]
+   },
+   {
+    "name": "SE landmass corner",
+    "screen": [
+     693,
+     759
+    ],
+    "map": [
+     549.1,
+     481.9
+    ]
+   }
+  ]
+ }
+}

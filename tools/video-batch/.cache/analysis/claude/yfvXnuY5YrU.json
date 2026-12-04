@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["'74 Vamos"],
+"shows_map": true, "map_scene_s": 32,
+"area": "Capri Sound (island near Capri)", "landmarks": ["Capri Sound", "Tortoise Lake", "Belpoint", "South Kelly County"],
+"location_desc": "A garage on a small island in Capri Sound, just north-west of the Capri district, marked by a blip on the pause map. The player breaks into the garage and steals a red muscle car with a supercharger from it.",
+"map_position": "Blip sits on a small island in Capri Sound, north-west of Capri and Tortoise Lake, east of the Belpoint label.",
+"how_to_get": "Go to the marked garage, use BREAK IN on the garage door, then use Slim Jim or Smash Window on the red car inside, drive it out and sell it at Watkins Auto Parts.",
+"location_ko": "Capri Sound의 작은 섬에 있는 차고입니다. 일시정지 지도에서 Capri 지구 북서쪽, Tortoise Lake 서쪽에 표시됩니다.",
+"how_to_get_ko": "표시된 차고로 가서 문에서 BREAK IN을 하고, 안의 빨간 차를 Slim Jim 또는 Smash Window로 열어 훔친 뒤 Watkins Auto Parts에서 판매합니다.",
+"evidence": "0s driving with Keep Right nav and Randy text message about bringing nice cars; 12s BREAK IN prompt at garage door; 25-32s pause map (3D then 2D) with blip in Capri Sound, labels Capri Sound, Tortoise Lake, Belpoint; 42s SLIM JIM / SMASH WINDOW prompts at red car with a white sports car outside; 64s subtitle 'Good looking on that last gig, turned out great.' at Watkins Auto Parts; 76s Sell screen showing DECLASSE '74 VAMOS, +$1,195, rating 244/464. Title says Dom's Chevelle / Nova; the creator's real-world car names are not in-game names.",
+"confidence": 0.6}}

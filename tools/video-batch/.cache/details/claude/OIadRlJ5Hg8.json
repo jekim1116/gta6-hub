@@ -1,0 +1,12 @@
+{
+"id": "OIadRlJ5Hg8",
+"summary_ko": "폐차장의 주황색 컨테이너 자물쇠를 앵글 그라인더로 자르면 안에 주황색 ATV가 숨겨져 있는 것을 보여 줍니다. 영상 끝에 일시정지 지도로 위치를 보여 줍니다.",
+"summary_en": "Shows a hidden orange ATV inside a locked orange container in a scrapyard, reached by cutting the red lock with an angle grinder. The pause map at the end shows the location.",
+"items": [{"name": "orange ATV", "type_ko": "ATV", "type_en": "ATV"}],
+"facts": [{"key": "access", "value": "Angle grinder on the container lock", "value_ko": "컨테이너 자물쇠를 앵글 그라인더로 절단"}],
+"steps_ko": ["폐차장에서 주황색 컨테이너를 찾습니다.", "R2를 눌러 앵글 그라인더로 빨간 자물쇠를 자릅니다.", "컨테이너를 열고 안의 ATV를 꺼내 탑니다."],
+"steps_en": ["Find the orange container in the scrapyard.", "Hold R2 to cut the red lock with the angle grinder.", "Open the container and ride out the ATV inside."],
+"tips_ko": [],
+"tips_en": [],
+"timeline": [{"t": 3, "ko": "주황색 컨테이너", "en": "The orange container"}, {"t": 7, "ko": "그라인더로 자물쇠 절단 (R2)", "en": "Cutting the lock with the grinder (R2)"}, {"t": 13, "ko": "컨테이너 안의 주황색 ATV", "en": "Orange ATV inside"}, {"t": 22, "ko": "ATV를 타고 폐차장을 나옴", "en": "Riding out through the scrapyard"}, {"t": 38, "ko": "일시정지 지도의 위치", "en": "Pause map location"}]
+}

@@ -1,0 +1,30 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Karin Futo",
+   "Moses' Sultan",
+   "Declasse Yosemite 1500",
+   "Annis Hellion",
+   "Western Nightblade"
+  ],
+  "shows_map": true,
+  "map_scene_s": 78,
+  "area": "Port Gellhorn / Draper Island",
+  "landmarks": [
+   "Draper Island",
+   "Draper Bay",
+   "Port Gellhorn"
+  ],
+  "location_desc": "The pause map (t78) is labelled KARIN FUTO: the marked point is where the Karin Futo (the vehicle to steal for Moses) is, on the water between Draper Island and Port Gellhorn. At t94 a zoomed map shows the 'Steal vehicles for Moses' Karin Futo pin beside a highway at 0.26 mi.",
+  "map_position": "Cursor (the Karin Futo spot) sits on the bridge/road line over the water between Draper Island and the Port Gellhorn coast, east of Draper Bay.",
+  "how_to_get": "Complete Moses' vehicle-stealing job: steal and deliver vehicles for Moses, then collect Moses' Gift, a unique Street Racer Moses' Sultan, from the garage.",
+  "location_ko": "지도에 표시된 지점은 Karin Futo가 있는 곳으로, Draper Island와 Port Gellhorn 사이 해안 도로 부근입니다. Moses' Sultan의 위치가 아닙니다.",
+  "how_to_get_ko": "Moses를 위해 차량을 훔쳐 배달하는 의뢰를 마치면 차고에서 Moses' Gift인 Moses' Sultan을 받습니다.",
+  "evidence": "t7 HUD 'COLLECT MOSES' GIFT - Unique Street Racer - Moses' Sultan' in a garage; t33 caption Declasse Yosemite 1500 'returning'; t64 Annis Hellion at Watkins garage ('We export, we deliver'); t78 pause map Draper Island/Draper Bay/Port Gellhorn with cursor; t94 'Steal vehicles for Moses' Karin Futo 0.26 mi; t130 caption Western Nightblade inside; t157 caption garage near 'complete Brake Service'. Captions are creator's.",
+  "confidence": 0.6
+ }
+}

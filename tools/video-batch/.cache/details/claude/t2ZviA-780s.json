@@ -1,0 +1,9 @@
+{"id":"t2ZviA-780s",
+"summary_ko":"할로윈 장식이 된 집 진입로에 'LET'S HAUNT!' 문구가 적힌 짙은 파랑·초록 스테이션 왜건이 서 있는 모습을 보여 줍니다. 마지막 지도 화면에서 플레이어 위치는 Tortoise Lake 남동쪽 Capri 지역입니다.",
+"summary_en":"Shows a dark blue and green station wagon with 'LET'S HAUNT!' lettering parked in the driveway of a Halloween-decorated house. The final map shows the player in Capri, south-east of Tortoise Lake.",
+"items":[{"name":"Halloween station wagon (\"LET'S HAUNT!\" paint)","type_ko":"왜건","type_en":"Station wagon"}],
+"facts":[{"key":"other","label_ko":"번호판","label_en":"Plate","value":"F09 72X","uncertain":true}],
+"steps_ko":["Capri 지역에서 지붕 위에 해골이 있는 할로윈 장식 집을 찾습니다.","진입로에 주차된 차를 확인합니다."],
+"steps_en":["Find the Halloween-decorated house with a skeleton on the roof in Capri.","Look for the car parked in the driveway."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"할로윈 장식 집 앞을 지나감","en":"Walking past the decorated house"},{"t":4,"ko":"진입로의 차 뒷면, 'LET'S HAUNT!' 문구","en":"Car rear with 'LET'S HAUNT!' lettering"},{"t":9,"ko":"지도에서 Capri, Tortoise Lake 근처 위치","en":"Map shows Capri near Tortoise Lake"}]}

@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Domestobot", "Crowex Submerge watch"],
+"shows_map": false, "map_scene_s": null,
+"area": "Salton", "landmarks": ["Levelheaded Co. building", "Ammu-Nation", "elevated highway"],
+"location_desc": "Levelheaded Co. building in Salton, just south of the Ammu-Nation by the elevated highway, as reported by guides (caption, not shown on a map).",
+"map_position": "No in-game map shown.",
+"how_to_get": "Go around the back, through the gray door by a wooden pallet, cross the first room to the white double doors with a no smoking sign. Talk to Domestobot, then lock on and use the secret gesture (PS5: hold L2 + press R1; Xbox: hold LT + press RB) so his chest opens and drops the stash.",
+"location_ko": "Salton의 Levelheaded Co. 건물, 고속도로 옆 Ammu-Nation 바로 남쪽 (가이드 제보, 캡션 기준).",
+"how_to_get_ko": "건물 뒤쪽으로 돌아 나무 팔레트 옆 회색 문으로 들어가 첫 방을 지나 금연 표지가 있는 흰 양문으로 갑니다. Domestobot과 대화한 뒤 락온하고 비밀 제스처(PS5: L2 누른 채 R1, Xbox: LT 누른 채 RB)를 쓰면 가슴이 열립니다.",
+"evidence": "t6 caption: Levelheaded Co. building in Salton, just south of the Ammu-Nation by the highway (as reported by guides; driving footage, no map). t10 GTA Boom's route: gray door by wooden pallet, cross first room, white double doors, no smoking sign, no mission needed (art labelled AI-generated, not in-game). t14 talk to him first, lines listed. t18 lock on, PS5 hold L2 + R1, Xbox hold LT + RB, chest pops open. t20 contents: Crowex Submerge watch, narcotics, marked bills, sell to a fence. Title says flip off a hidden robot.",
+"confidence": 0.6}}

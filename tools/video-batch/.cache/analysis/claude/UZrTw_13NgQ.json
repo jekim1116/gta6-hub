@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Progen Seaspray Emerus"],"shows_map":true,"map_scene_s":52,
+"area":"Capri Sound, West Vice-Dale County","landmarks":["Capri Sound","Borrachero Sound","Tola Bay","South Kelly County","North Mariana County","VCIA"],
+"location_desc":"The car sits in a player garage (teal walls, blue tool wall) shown at the start; the pause map then shows the player marker on the small peninsula town in Capri Sound.",
+"map_position":"Marker on the coastal town on the peninsula inside Capri Sound, west of West Vice-Dale County and north-west of VCIA; a car icon sits just below it.",
+"how_to_get":"The video shows the car parked in a garage, then checks it on the phone and in the vehicle info screen. It does not show how it was obtained.",
+"location_ko":"Capri Sound의 작은 반도 마을에 있는 차고에 주차되어 있습니다.",
+"how_to_get_ko":"영상은 차고에 주차된 차량과 정보 화면만 보여 주며 입수 방법은 보여 주지 않습니다.",
+"evidence":"0s garage with a blue/orange liveried supercar; 7s phone home screen (Reminders, Snapmatic); 20-31s and 60s vehicle info card PROGEN SEASPRAY EMERUS, Type Super, Era 2010s Current, Seats 2, Body condition Top, Specialist Luxury; 52s pause map with player marker in Capri Sound. Title says Seaspray Emerus.",
+"confidence":0.6}}

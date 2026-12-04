@@ -1,0 +1,221 @@
+{
+ "clip": [
+  27,
+  27
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 27,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   480,
+   480,
+   520,
+   520
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "7:57 am",
+    "box_2d": [
+     34,
+     15,
+     57,
+     67
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "577-781",
+    "box_2d": [
+     192,
+     901,
+     222,
+     961
+    ]
+   },
+   {
+    "text": "ST",
+    "box_2d": [
+     226,
+     942,
+     249,
+     957
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     253,
+     616,
+     299,
+     836
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     280,
+     256,
+     303,
+     334
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     429,
+     522,
+     452,
+     597
+    ]
+   },
+   {
+    "text": "West Vice-Dal",
+    "box_2d": [
+     525,
+     836,
+     563,
+     998
+    ]
+   },
+   {
+    "text": "Belpoint",
+    "box_2d": [
+     571,
+     166,
+     594,
+     220
+    ]
+   },
+   {
+    "text": "Nehrling River",
+    "box_2d": [
+     670,
+     659,
+     690,
+     735
+    ]
+   },
+   {
+    "text": "RECENTER \"",
+    "box_2d": [
+     755,
+     903,
+     785,
+     978
+    ]
+   },
+   {
+    "text": "North Marian& vEw Rini",
+    "box_2d": [
+     797,
+     769,
+     835,
+     998
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     851,
+     888,
+     881,
+     981
+    ]
+   },
+   {
+    "text": "Bobcat Bight",
+    "box_2d": [
+     893,
+     450,
+     916,
+     522
+    ]
+   },
+   {
+    "text": "SET DESTINATION A",
+    "box_2d": [
+     900,
+     869,
+     927,
+     976
+    ]
+   },
+   {
+    "text": "East Buckley Dr",
+    "box_2d": [
+     946,
+     50,
+     969,
+     142
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     933,
+     977,
+     981
+    ]
+   }
+  ]
+ }
+}

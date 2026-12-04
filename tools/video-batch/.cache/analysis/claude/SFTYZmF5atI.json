@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret","items":["Shark Knife"],"shows_map":true,"map_scene_s":6,
+"area":"Saint Attaway Islands","landmarks":["Saint Attaway Islands","Hyde Island","Bonanza","Moreau"],
+"location_desc":"Video says the knife is north of the Saint Attaway Islands label on the official map; the spot itself is not pinned.",
+"map_position":"A pink arrow and yellow ellipse point at the Saint Attaway Islands label off the north coast; caption says the knife is north of here and not pinned.",
+"how_to_get":"Dive down north of Saint Attaway, find the shark cage, and look for the shark knife. If lost, the video says you can get it back (locker illustration).",
+"location_ko":"Saint Attaway 북쪽 바다, 지도상 Saint Attaway Islands 라벨 북쪽입니다. 정확한 지점은 표시되지 않습니다.",
+"how_to_get_ko":"Saint Attaway 북쪽으로 가서 물속으로 잠수해 상어 우리(shark cage)를 찾고 Shark Knife를 찾습니다. 잃어버렸다면 되찾을 수 있다고 영상이 말합니다.",
+"evidence":"t4 official map, 'North of Saint Attaway'. t6 arrow/ellipse at Saint Attaway Islands, caption 'knife is north of here, not pinned'. t8-12 'Dive down', 'Find the shark cage', 'The shark knife' (cartoon illustrations, not in-game art). t19 'Lost it? Get it back' (sources GameSpot, PC Gamer). t23 'Shark Knife - Saint Attaway'. Sources credited: IGN, Dexerto, Beebom.",
+"confidence":0.5}}

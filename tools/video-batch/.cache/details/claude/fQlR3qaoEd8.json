@@ -1,0 +1,9 @@
+{"id":"fQlR3qaoEd8",
+"summary_ko":"빨강/흰색 Declasse '55 Bobcat 500이 꽃밭 옆 고속도로변 창고 아래에 있는 모습을 보여 줍니다. 일시정지 지도에서 Nehrling River 남쪽, Bobcat Bight 동쪽을 가리킵니다.",
+"summary_en":"Shows a red and white Declasse '55 Bobcat 500 parked under a shed beside a flower field and highway. The pause map points to just south of Nehrling River, east of Bobcat Bight.",
+"items":[{"name":"Declasse '55 Bobcat 500","type_ko":"픽업트럭","type_en":"Pickup truck"}],
+"facts":[{"key":"sell_price","value":"$4,000"},{"key":"register_fee","value":"$14,750"},{"key":"access","value":"Locked"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"Standard"}],
+"steps_ko":["지도에서 Nehrling River 바로 남쪽, Bobcat Bight 동쪽 육지로 갑니다.","꽃밭 옆 고속도로변 창고 아래의 빨강/흰색 트럭을 찾습니다."],
+"steps_en":["Go to the land just south of Nehrling River, east of Bobcat Bight.","Look for the red and white truck under the shed beside the flower field and highway."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":2,"ko":"차량 정보 카드","en":"Vehicle info card"},{"t":18,"ko":"창고 아래 트럭","en":"Truck under the shed"},{"t":37,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"}]}

@@ -1,0 +1,122 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   497,
+   488,
+   525,
+   512
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "grand",
+    "box_2d": [
+     129,
+     421,
+     172,
+     602
+    ]
+   },
+   {
+    "text": "theft",
+    "box_2d": [
+     164,
+     456,
+     194,
+     636
+    ]
+   },
+   {
+    "text": "auto",
+    "box_2d": [
+     192,
+     448,
+     222,
+     594
+    ]
+   },
+   {
+    "text": "Washingto",
+    "box_2d": [
+     319,
+     858,
+     336,
+     996
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     494,
+     590,
+     509,
+     732
+    ]
+   },
+   {
+    "text": "Riälto Islands",
+    "box_2d": [
+     500,
+     257,
+     517,
+     452
+    ]
+   },
+   {
+    "text": "83 ft",
+    "box_2d": [
+     526,
+     479,
+     539,
+     525
+    ]
+   },
+   {
+    "text": "On theice Beách",
+    "box_2d": [
+     541,
+     360,
+     589,
+     874
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     761,
+     387,
+     774,
+     582
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     823,
+     176,
+     849,
+     559
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     860,
+     172,
+     899,
+     475
+    ]
+   }
+  ]
+ }
+}

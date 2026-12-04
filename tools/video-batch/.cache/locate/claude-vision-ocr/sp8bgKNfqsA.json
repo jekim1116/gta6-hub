@@ -1,0 +1,50 @@
+{
+ "clip": [
+  13,
+  13
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 13,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   474,
+   458,
+   529,
+   542
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "There's a hidden loot container in",
+    "box_2d": [
+     97,
+     149,
+     125,
+     897
+    ]
+   },
+   {
+    "text": "GTA 6 that you might easily miss a0",
+    "box_2d": [
+     131,
+     115,
+     164,
+     927
+    ]
+   },
+   {
+    "text": "SMALL ISLAND",
+    "box_2d": [
+     711,
+     345,
+     739,
+     651
+    ]
+   }
+  ]
+ }
+}

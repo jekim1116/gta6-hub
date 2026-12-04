@@ -1,0 +1,9 @@
+{"id":"LHzkGkPcQ2s",
+"summary_ko":"지도에서 항구 컨테이너 부지의 표시 지점을 보여 준 뒤, 주황색 SCOOP 컨테이너를 BREAK IN으로 열어 안에 있는 Progen Black Widow Emerus를 얻는 영상입니다.",
+"summary_en":"The video shows a marked spot in a harbour container yard on the map, then breaks into an orange SCOOP container to find a Progen Black Widow Emerus inside.",
+"items":[{"name":"Progen Black Widow Emerus","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[{"key":"access","value":"BREAK IN","value_ko":"컨테이너 침입"}],
+"steps_ko":["지도에서 화물선 옆 항구 컨테이너 부지의 표시 지점으로 갑니다.","주황색 SCOOP 컨테이너 앞에서 BREAK IN을 누릅니다.","컨테이너 안의 차를 꺼냅니다."],
+"steps_en":["Go to the marked spot in the container yard beside the cargo ship.","At the orange SCOOP container, press BREAK IN.","Drive the car out of the container."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"일시정지 지도 열기","en":"Pause map opens"},{"t":4,"ko":"항구 부지에 표시된 지점","en":"Marker on the dock yard"},{"t":10,"ko":"SCOOP 컨테이너 BREAK IN","en":"BREAK IN on the SCOOP container"},{"t":27,"ko":"컨테이너 안의 Progen Black Widow Emerus","en":"Progen Black Widow Emerus inside"}]}

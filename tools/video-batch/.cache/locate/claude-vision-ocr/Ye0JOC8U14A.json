@@ -1,0 +1,195 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   485,
+   475,
+   515,
+   525
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "POV: You Found the FREE",
+    "box_2d": [
+     71,
+     74,
+     112,
+     926
+    ]
+   },
+   {
+    "text": "Progen Black Widow",
+    "box_2d": [
+     119,
+     149,
+     162,
+     851
+    ]
+   },
+   {
+    "text": "Emerus in GTA 6!",
+    "box_2d": [
+     158,
+     103,
+     203,
+     675
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     278,
+     291,
+     291,
+     429
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     278,
+     456,
+     291,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     278,
+     529,
+     291,
+     582
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     277,
+     605,
+     292,
+     705
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     280,
+     739,
+     291,
+     766
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     493,
+     571,
+     507,
+     686
+    ]
+   },
+   {
+    "text": "1.71 ml",
+    "box_2d": [
+     511,
+     475,
+     524,
+     521
+    ]
+   },
+   {
+    "text": "HEAD",
+    "box_2d": [
+     849,
+     414,
+     886,
+     582
+    ]
+   },
+   {
+    "text": "gRand",
+    "box_2d": [
+     918,
+     858,
+     937,
+     954
+    ]
+   },
+   {
+    "text": "theft",
+    "box_2d": [
+     935,
+     877,
+     950,
+     962
+    ]
+   },
+   {
+    "text": "auGo",
+    "box_2d": [
+     946,
+     873,
+     964,
+     943
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "bridge east landing",
+    "screen": [
+     370,
+     463
+    ],
+    "map": [
+     557.6,
+     508.8
+    ]
+   },
+   {
+    "name": "long pier tip",
+    "screen": [
+     492,
+     338
+    ],
+    "map": [
+     555,
+     517.6
+    ]
+   },
+   {
+    "name": "peninsula east tip",
+    "screen": [
+     435,
+     171
+    ],
+    "map": [
+     550.4,
+     515
+    ]
+   },
+   {
+    "name": "port north shore corner",
+    "screen": [
+     628,
+     407
+    ],
+    "map": [
+     545.2,
+     520.2
+    ]
+   }
+  ]
+ }
+}

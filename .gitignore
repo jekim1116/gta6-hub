@@ -9,3 +9,4 @@ units/map-data/source/
 units/map-data/.venv/
 units/map-data/build/
 practice/
+tools/video-batch/.cache/terrain/

@@ -1,0 +1,9 @@
+{"id":"jIz3iaI8tl0",
+"summary_ko":"스쿠버 장비를 챙겨 수중 동굴로 들어가 Explorer's Knife를 무료로 얻는 방법을 보여 주는 영상입니다. 안내 줄을 따라 칼이 있는 곳까지 헤엄친 뒤 출구를 찾아 나무 계단으로 올라옵니다.",
+"summary_en":"The video shows how to get the Explorer's Knife for free by taking scuba gear into an underwater cave. You follow the guide line to the knife, then find an opening and climb out onto wooden stairs.",
+"items":[{"name":"Explorer's Knife","type_ko":"근접 무기","type_en":"Melee weapon"}],
+"facts":[{"key":"other","label_ko":"등급","label_en":"Rarity","value":"Legendary","value_ko":"전설","uncertain":true}],
+"steps_ko":["스쿠버 장비를 챙깁니다.","수중 동굴 안으로 들어가 안내 줄을 따라갑니다.","칼이 있는 곳까지 헤엄칩니다.","출구를 찾아 나무 계단 쪽으로 올라옵니다."],
+"steps_en":["Pick up some scuba gear.","Enter the underwater cave and follow the guide line.","Swim over to the knife.","Find an opening and make your way onto the wooden stairs."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"Explorer's Knife 소개","en":"Explorer's Knife shown"},{"t":14,"ko":"스쿠버 장비 착용","en":"Scuba gear picked up"},{"t":23,"ko":"동굴 안에서 안내 줄을 따라감","en":"Following the guide line inside"},{"t":33,"ko":"칼 쪽으로 헤엄","en":"Swimming over to the knife"},{"t":43,"ko":"나무 계단으로 나옴","en":"Climbing out onto the stairs"}]}

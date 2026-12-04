@@ -1,0 +1,9 @@
+{"id":"kRu5W3x3FA0",
+"summary_ko":"숨겨진 방으로 이어지는 단서(그림, 낙서 문, 손글씨 프로토콜 번호)를 따라가 창고에서 Cold War 556 Assault Rifle을 얻는 영상입니다. 일시정지 지도에는 North Mariana의 Tola Bay 해안에 목적지가 표시됩니다. 제목과 달리 황금 무기는 보이지 않습니다.",
+"summary_en":"The video follows clues (a framed picture, a graffiti door, handwritten protocol numbers) to a storeroom where a Cold War 556 Assault Rifle can be picked up. The pause map marks a destination on the Tola Bay coast in North Mariana. Despite the title, no gold weapon is shown.",
+"items":[{"name":"Cold War 556 Assault Rifle","type_ko":"돌격소총","type_en":"Assault rifle"}],
+"facts":[{"key":"other","label_ko":"프로토콜 번호","label_en":"Protocol numbers","value":"#1-4132, #2-2841, #3-3129","uncertain":true}],
+"steps_ko":["지도에서 North Mariana의 Tola Bay 해안 목적지로 향합니다.","단서가 되는 그림과 낙서 문을 확인합니다.","메모에 적힌 프로토콜 번호를 읽습니다.","창고의 상자에서 Cold War 556 Assault Rifle을 획득합니다."],
+"steps_en":["Head to the destination on the Tola Bay coast in North Mariana.","Check the clue picture and the graffiti door.","Read the protocol numbers written on the note.","Pick up the Cold War 556 Assault Rifle from the crate in the storeroom."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":1,"ko":"일시정지 지도 (Downtown)","en":"Pause map (Downtown)"},{"t":16,"ko":"단서가 되는 액자 그림","en":"Framed picture clue"},{"t":37,"ko":"낙서가 있는 문","en":"Graffiti door"},{"t":56,"ko":"프로토콜 번호 메모","en":"Protocol number note"},{"t":76,"ko":"Tola Bay 목적지 지도","en":"Tola Bay destination on map"},{"t":96,"ko":"Cold War 556 Assault Rifle 획득 문구","en":"Cold War 556 Assault Rifle pickup prompt"}]}

@@ -1,0 +1,104 @@
+{
+ "clip": [
+  15,
+  15
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 15,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   440,
+   400,
+   490,
+   490
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "PATCHPULSE",
+    "box_2d": [
+     13,
+     437,
+     30,
+     563
+    ]
+   },
+   {
+    "text": "SECRET LOOT #13",
+    "box_2d": [
+     34,
+     360,
+     60,
+     640
+    ]
+   },
+   {
+    "text": "VESPUCCI ISLAND",
+    "box_2d": [
+     155,
+     272,
+     188,
+     713
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     465,
+     598,
+     494,
+     878
+    ]
+   },
+   {
+    "text": "48 m",
+    "box_2d": [
+     519,
+     368,
+     550,
+     479
+    ]
+   },
+   {
+    "text": "VILLA GARAGE • VESPUCCI ISLAND",
+    "box_2d": [
+     634,
+     226,
+     659,
+     854
+    ]
+   },
+   {
+    "text": "PIN",
+    "box_2d": [
+     797,
+     211,
+     851,
+     368
+    ]
+   },
+   {
+    "text": "GAMEPLAY: @Maka91Productions",
+    "box_2d": [
+     914,
+     314,
+     931,
+     678
+    ]
+   },
+   {
+    "text": "VIA GAMESRADAR + VICE + INSIDER GAMING",
+    "box_2d": [
+     981,
+     291,
+     998,
+     709
+    ]
+   }
+  ]
+ }
+}

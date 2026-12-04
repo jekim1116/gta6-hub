@@ -1,0 +1,9 @@
+{"id":"6RFtp1MCCXQ",
+"summary_ko":"Robbery Op 의뢰 중 창고에서 Duke 556 Assault Rifle과 Klose K17 Pistol을 얻는 장면을 보여 줍니다. 영상 시작에는 윈치가 달린 트럭이 나오지만 제목의 ATM 트럭 획득법은 화면에 나오지 않습니다.",
+"summary_en":"Shows picking up the Duke 556 Assault Rifle and Klose K17 Pistol in a warehouse during a Robbery Op. A winch-equipped truck appears at the start, but how to get the ATM truck from the title is not shown.",
+"items":[{"name":"Duke 556 Assault Rifle","type_ko":"돌격소총","type_en":"Assault rifle"},{"name":"Klose K17 Pistol","type_ko":"권총","type_en":"Pistol"}],
+"facts":[{"key":"mission","value":"Robbery Op"},{"key":"contact","value":"Dook","uncertain":true}],
+"steps_ko":["지도에서 VCIA 북동쪽의 Robbery Op 표시로 갑니다.","창고 안으로 들어갑니다.","Duke 556 Assault Rifle을 줍습니다.","Klose K17 Pistol을 루팅합니다."],
+"steps_en":["Go to the Robbery Op marker north-east of VCIA on the map.","Get inside the warehouse.","Pick up the Duke 556 Assault Rifle.","Loot the Klose K17 Pistol."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":2,"ko":"윈치 달린 트럭 소개","en":"Winch-equipped truck shown"},{"t":14,"ko":"일시정지 지도에서 Robbery Op 위치","en":"Pause map shows Robbery Op"},{"t":28,"ko":"창고 안으로 진입","en":"Entering the warehouse"},{"t":36,"ko":"Duke 556 Assault Rifle 줍기","en":"Duke 556 Assault Rifle pickup"},{"t":51,"ko":"Klose K17 Pistol 루팅","en":"Klose K17 Pistol loot"},{"t":58,"ko":"Watch 줍기 프롬프트","en":"Watch pickup prompt"}]}

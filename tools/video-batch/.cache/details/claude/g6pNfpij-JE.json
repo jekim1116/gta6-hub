@@ -1,0 +1,10 @@
+{"id":"g6pNfpij-JE",
+"summary_ko":"Rialto Islands의 Destination 핀 위치에서 울타리 뒤 진입로에 서 있는 초록·파랑 도색의 Maibatsu '97 Penumbra FF를 보여 줍니다. 이후 이 차를 몰고 다리를 건너 Catalan Island 방향으로 이동합니다.",
+"summary_en":"Shows the green and blue Maibatsu '97 Penumbra FF parked in a driveway behind a gate at the Destination pin on the Rialto Islands. The creator then drives it over a bridge toward Catalan Island.",
+"items":[{"name":"Maibatsu '97 Penumbra FF","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"other","label_ko":"번호판","label_en":"License plate","value":"HAD YOU","uncertain":true},
+{"key":"other","label_ko":"도색","label_en":"Livery","value":"Terada Tires","uncertain":true}],
+"steps_ko":["일시정지 지도에서 Rialto Islands에 Destination 핀을 찍습니다.","핀 위치로 가면 울타리 뒤 진입로에 차가 있습니다."],
+"steps_en":["Set a Destination pin on the Rialto Islands in the pause map.","Go to the pin; the car is in a driveway behind a gate."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":6,"ko":"일시정지 지도 확대","en":"Pause map zoomed in"},{"t":16,"ko":"Rialto Islands에 Destination 핀","en":"Destination pin on Rialto Islands"},{"t":50,"ko":"Maibatsu '97 Penumbra FF 이름 표시","en":"Car name caption shown"},{"t":61,"ko":"다리 위 주행, Catalan Island","en":"Driving over bridge, Catalan Island"},{"t":89,"ko":"Delphino Cir 도착 구간","en":"Reaching Delphino Cir"}]}

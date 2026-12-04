@@ -1,0 +1,25 @@
+{
+ "id": "qPRyAOsuG7Q",
+ "summary_ko": "Watson Bay 마을의 창고 안에 잠겨 있는 노란색 Imponte Soaring Phoenix의 위치를 보여 줍니다. 근처의 Jack Sheepe B3000 Excavator를 조작한 뒤 Slim Jim 또는 창문 깨기로 차에 접근하는 모습이 나옵니다.",
+ "summary_en": "Shows the locked yellow Imponte Soaring Phoenix inside a shed in the Watson Bay settlement. The video then uses a nearby Jack Sheepe B3000 Excavator and finally shows the Slim Jim / Smash Window prompts at the car.",
+ "items": [{"name": "Imponte Soaring Phoenix", "type_ko": "차량", "type_en": "Vehicle"}],
+ "facts": [
+  {"key": "access", "value": "Locked", "value_ko": "잠김"},
+  {"key": "security", "value": "None", "value_ko": "없음"},
+  {"key": "tracker", "value": "None", "value_ko": "없음"},
+  {"key": "sell_price", "value": "$3,250"},
+  {"key": "register_fee", "value": "$11,900"}
+ ],
+ "steps_ko": ["지도에서 Hamlet 서쪽, Watson Bay 마을로 갑니다.", "창고 창문 너머로 차를 확인합니다.", "근처의 Jack Sheepe B3000 Excavator를 조작합니다.", "차에서 Slim Jim 또는 Smash Window를 선택합니다."],
+ "steps_en": ["Go to the Watson Bay settlement, west of Hamlet on the map.", "Spot the car through the shed window.", "Operate the nearby Jack Sheepe B3000 Excavator.", "At the car choose Slim Jim or Smash Window."],
+ "tips_ko": ["Excavator의 CLOSE CLAW와 MOVE ARM 조작이 영상에 나옵니다."],
+ "tips_en": ["The video shows the excavator's CLOSE CLAW and MOVE ARM controls."],
+ "timeline": [
+  {"t": 2, "ko": "차량 정보 카드: 잠김, 판매가 $3,250", "en": "Vehicle card: locked, sell value $3,250"},
+  {"t": 14, "ko": "일시정지 지도에서 Watson Bay 위치", "en": "Pause map shows the Watson Bay spot"},
+  {"t": 36, "ko": "Jack Sheepe B3000 Excavator", "en": "Jack Sheepe B3000 Excavator"},
+  {"t": 45, "ko": "Excavator 조작 (CLOSE CLAW)", "en": "Operating the excavator (CLOSE CLAW)"},
+  {"t": 81, "ko": "Slim Jim / Smash Window 선택지", "en": "Slim Jim / Smash Window prompts"},
+  {"t": 99, "ko": "지도로 위치 재확인", "en": "Map shown again"}
+ ]
+}

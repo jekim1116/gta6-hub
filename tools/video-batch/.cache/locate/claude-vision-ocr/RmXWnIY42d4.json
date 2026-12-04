@@ -1,0 +1,41 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   478,
+   463,
+   522,
+   540
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "HOG STARS GARAGE",
+    "box_2d": [
+     144,
+     172,
+     196,
+     831
+    ]
+   },
+   {
+    "text": "Acacia",
+    "box_2d": [
+     235,
+     218,
+     270,
+     444
+    ]
+   }
+  ]
+ }
+}

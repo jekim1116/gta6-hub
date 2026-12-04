@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Osprey Driveshaft Journey","Vapid '98 Stanier"],
+"shows_map":true,"map_scene_s":43,
+"area":"Watson Bay, Grassrivers",
+"landmarks":["Watson Bay","Grassrivers","Pelican River","Gullet Marsh","Hamlet"],
+"location_desc":"A 1970s classic van parked beside a two-storey stilt house on a gravel drive in Watson Bay; a Vapid '98 Stanier is parked next to it. The pause map shows the player on the north side of the Watson Bay town, just above its name label.",
+"map_position":"Player arrow sits NE of the Watson Bay label, on the northern part of the Watson Bay peninsula, west of Pelican River and south of the Grassrivers label.",
+"how_to_get":"Go to the house in Watson Bay shown on the map and find the van parked in the drive; it is locked, so it must be unlocked before use.",
+"location_ko":"Watson Bay 북쪽 지역의 2층 필로티 주택 앞 자갈 진입로에 주차된 1970년대 클래식 밴입니다. 옆에 Vapid '98 Stanier도 있습니다.",
+"how_to_get_ko":"지도에 표시된 Watson Bay의 집으로 가면 진입로에 밴이 서 있습니다. 문이 잠겨 있습니다.",
+"evidence":"0s: vehicle card OSPREY DRIVESHAFT JOURNEY, type Van, era 1970s Classic, seats 6, storage 10, body condition Poor, specialist None. 5s/22s/49s: access Locked, security None, tracker None. 13s/53s: Vapid '98 Stanier, access Locked, security Alarmed, tracker None, sell value $950, cost to register $3,400. 28s/43s: pause map, player arrow in Watson Bay, labels Grassrivers, Hamlet, Pelican River, Gullet Marsh.",
+"confidence":0.75}}

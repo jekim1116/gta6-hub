@@ -1,0 +1,9 @@
+{"id":"_rTIP4hkK5A",
+"summary_ko":"Capri 지도의 목적지로 이동해 숨겨진 Lev Volkov 농구 카드를 찾는 영상입니다. 카드를 집으면 Liberty City Penetrators 세트에 Lev Volkov (Silver)가 추가됩니다.",
+"summary_en":"The video goes to a map destination in Capri and finds the hidden Lev Volkov basketball card. Picking it up adds Lev Volkov (Silver) to the Liberty City Penetrators set.",
+"items":[{"name":"Lev Volkov (Silver)","type_ko":"수집품","type_en":"Collectible"}],
+"facts":[{"key":"count","value":"Liberty City Penetrators 4 / 24"}],
+"steps_ko":["지도에서 Capri의 목적지 표시로 길을 설정합니다.","안내에 따라 주택 차고 쪽으로 이동합니다.","카드를 집어 Lev Volkov (Silver)를 획득합니다."],
+"steps_en":["Set the route to the destination marker in Capri on the map.","Follow the navigation to the house garage area.","Pick up the card to get Lev Volkov (Silver)."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":15,"ko":"지도에서 목적지까지 경로 표시","en":"Map shows the route to the destination"},{"t":24,"ko":"일시정지 지도에서 Capri 목적지 위치","en":"Pause map shows the Capri destination"},{"t":37,"ko":"주택 차고 앞에 도착","en":"Arrives at the house garage"},{"t":44,"ko":"Lev Volkov (Silver) 카드 획득","en":"Lev Volkov (Silver) card obtained"}]}

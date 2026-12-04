@@ -1,0 +1,9 @@
+{"id":"PU4kXD3GEWo",
+"summary_ko":"Gallivanter Big Shot Baller - STD의 위치를 보여 주는 영상입니다. 지도에서 Washington Beach 부근에 목적지를 찍고 그곳까지 운전해 가며, 도착 지점은 The Wash 건물 앞입니다.",
+"summary_en":"Shows where to find the Gallivanter Big Shot Baller - STD. A destination is set near Washington Beach on the map and the creator drives there, ending outside a building signed The Wash.",
+"items":[{"name":"Gallivanter Big Shot Baller - STD","type_ko":"SUV","type_en":"SUV"}],
+"facts":[{"key":"sell_price","value":"$7,050"},{"key":"register_fee","value":"$27,600"},{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"None","value_ko":"없음"}],
+"steps_ko":["지도를 열어 Washington Beach 라벨 바로 북쪽에 목적지를 설정합니다.","목적지까지 운전해 이동합니다.","The Wash 건물 근처 목적지 부근에서 차량을 찾습니다."],
+"steps_en":["Open the map and set the destination just north of the Washington Beach label.","Drive to the destination.","Look for the vehicle near the Wash building by the destination."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":5,"ko":"일시정지 지도에서 목적지 표시","en":"Pause map shows the destination"},{"t":21,"ko":"The Wash 건물 앞에 도착","en":"On foot outside The Wash"},{"t":40,"ko":"차량 정보창","en":"Vehicle info card"},{"t":61,"ko":"목적지까지 0.68 mi","en":"Driving, 0.68 mi to go"},{"t":70,"ko":"Penmarch Isle 지나 0.52 mi","en":"Penmarch Isle, 0.52 mi to go"}]}

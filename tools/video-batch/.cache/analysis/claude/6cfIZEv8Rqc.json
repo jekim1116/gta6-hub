@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Declasse '74 Vamos","Bravado Driveshaft Gauntlet","custom muscle car"],
+"shows_map":true,"map_scene_s":22,
+"area":"private island (Mariana County)","landmarks":["Mariana County","Whisler Motorsport","Kelly County"],
+"location_desc":"The Chevelle equivalent, the Declasse '74 Vamos, is locked in a mansion garage on a private island shown on the pause map. The Charger equivalent (Bravado Driveshaft Gauntlet) is in a cabin garage. A free custom muscle car is at Whisler Motorsport, Kelly County.",
+"map_position":"Zoomed-out pause map shows the island off the Mariana County coast; a zoomed view shows a cursor on a mansion at the island's inner curve.",
+"how_to_get":"Vamos: in a locked mansion garage on the private island. Gauntlet: hidden in a cabin garage. Custom muscle car: free at Whisler Motorsport, Kelly County.",
+"location_ko":"Declasse '74 Vamos는 지도에 보이는 개인 섬의 저택 차고에 있고, Bravado Driveshaft Gauntlet은 오두막 차고에 있습니다. 무료 커스텀 머슬카는 Kelly County의 Whisler Motorsport에 있습니다.",
+"how_to_get_ko":"Vamos는 개인 섬 저택의 잠긴 차고에, Gauntlet은 오두막 차고에 있습니다. 커스텀 머슬카는 Whisler Motorsport에서 무료로 얻을 수 있습니다.",
+"evidence":"0s intro: Dom's two most famous muscle cars hiding in GTA 6. 9-13s: Dom's Charger = Bravado Driveshaft Gauntlet, hidden in a cabin garage (found by Maka91Productions). 18s: pause map, Mariana County label, Dom's Chevelle = Declasse '74 Vamos. 22s: zoomed island map, caption 'locked in a mansion garage on this private island'. 25s: '74 Vamos shown. 29s: 'Free custom muscle car, Whisler Motorsport, Kelly County', found by JFM.",
+"confidence":0.7}}

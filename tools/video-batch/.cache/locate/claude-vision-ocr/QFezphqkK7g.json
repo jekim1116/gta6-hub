@@ -1,0 +1,194 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   495,
+   533,
+   517,
+   553
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "3:08 pm",
+    "box_2d": [
+     38,
+     17,
+     57,
+     71
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     34,
+     325,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     66,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "STEP 1: VISIT GOLF COURSE",
+    "box_2d": [
+     80,
+     45,
+     111,
+     306
+    ]
+   },
+   {
+    "text": "Head to the course in Kelly County",
+    "box_2d": [
+     111,
+     45,
+     138,
+     256
+    ]
+   },
+   {
+    "text": "$2,081",
+    "box_2d": [
+     119,
+     909,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "SO",
+    "box_2d": [
+     157,
+     942,
+     184,
+     963
+    ]
+   },
+   {
+    "text": "Frogswater",
+    "box_2d": [
+     283,
+     440,
+     315,
+     520
+    ]
+   },
+   {
+    "text": "Ambrosia",
+    "box_2d": [
+     402,
+     914,
+     429,
+     994
+    ]
+   },
+   {
+    "text": "Y9",
+    "box_2d": [
+     529,
+     19,
+     567,
+     37
+    ]
+   },
+   {
+    "text": "RECENTER C3",
+    "box_2d": [
+     755,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     851,
+     892,
+     878,
+     983
+    ]
+   },
+   {
+    "text": "SET DESTINATION X",
+    "box_2d": [
+     900,
+     871,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     978
+    ]
+   }
+  ]
+ }
+}

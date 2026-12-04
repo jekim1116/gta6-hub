@@ -1,0 +1,177 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   530,
+   572,
+   572,
+   616
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON E LUCIA",
+    "box_2d": [
+     32,
+     15,
+     61,
+     288
+    ]
+   },
+   {
+    "text": "МАРА",
+    "box_2d": [
+     34,
+     352,
+     60,
+     456
+    ]
+   },
+   {
+    "text": "REGISTRO",
+    "box_2d": [
+     32,
+     525,
+     60,
+     705
+    ]
+   },
+   {
+    "text": "PROGRESSO",
+    "box_2d": [
+     32,
+     770,
+     60,
+     989
+    ]
+   },
+   {
+    "text": "Bonnie & Clyde Locations",
+    "box_2d": [
+     198,
+     73,
+     254,
+     931
+    ]
+   },
+   {
+    "text": "Par",
+    "box_2d": [
+     313,
+     935,
+     332,
+     996
+    ]
+   },
+   {
+    "text": "Okchiloha Bay",
+    "box_2d": [
+     337,
+     61,
+     365,
+     337
+    ]
+   },
+   {
+    "text": "Rio Moreau",
+    "box_2d": [
+     428,
+     728,
+     453,
+     947
+    ]
+   },
+   {
+    "text": "Diso",
+    "box_2d": [
+     528,
+     828,
+     573,
+     996
+    ]
+   },
+   {
+    "text": "DISTRITO LUMMOX",
+    "box_2d": [
+     614,
+     280,
+     677,
+     958
+    ]
+   },
+   {
+    "text": "((sudoeste)",
+    "box_2d": [
+     764,
+     0,
+     812,
+     399
+    ]
+   },
+   {
+    "text": "Distrito Le",
+    "box_2d": [
+     934,
+     609,
+     978,
+     997
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "small lake",
+    "screen": [
+     627.6,
+     620.4
+    ],
+    "map": [
+     408.05,
+     287.06
+    ]
+   },
+   {
+    "name": "big lake",
+    "screen": [
+     763,
+     750
+    ],
+    "map": [
+     422.75,
+     304.35
+    ]
+   },
+   {
+    "name": "Moreau island",
+    "screen": [
+     471.4,
+     717.6
+    ],
+    "map": [
+     419.6,
+     258.85
+    ]
+   },
+   {
+    "name": "west bay south tip",
+    "screen": [
+     604.2,
+     55.6
+    ],
+    "map": [
+     369.2,
+     280.2
+    ]
+   }
+  ]
+ }
+}

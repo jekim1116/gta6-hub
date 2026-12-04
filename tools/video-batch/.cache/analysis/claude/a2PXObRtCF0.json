@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Declasse Yosemite 1500"],
+"shows_map": false, "map_scene_s": null,
+"area": "", "landmarks": [],
+"location_desc": "No map or place name is shown. The clips show a yellow pickup with a NUTBUSTA tailgate decal and a Declasse Yosemite badge, taken from a tow truck on a residential street, then driven away in a car park.",
+"map_position": "",
+"how_to_get": "Mission objective 'Steal the Yosemite 1500': a tow truck driver is shown loading the yellow pickup (repossession); the player takes it and hot-wires it.",
+"location_ko": "지도나 지명은 나오지 않습니다. 노란색 픽업트럭(NUTBUSTA 테일게이트 데칼, Declasse Yosemite 배지)이 주택가 도로에서 견인차에 실리는 장면과 주차장에서 시동을 거는 장면이 보입니다.",
+"how_to_get_ko": "'Steal the Yosemite 1500' 목표가 표시되며, 견인차가 노란 픽업을 싣는(압류) 장면 뒤 플레이어가 차를 가져가 직결(hot wire)로 시동을 겁니다.",
+"evidence": "t0 title card with a yellow truck and a film still captioned 'PUSSY WAGON' (PSY WGN plate), the creator's movie reference for the title's Kill Bill truck; t4 pickup rear: NUTBUSTA decal, YOSEMITE and DECLASSE badges, caption 'differences'; t10 caption 'that Moses wants' (uncertain context); t14 tow truck, objective text 'Steal the Yosemite 1500', caption 'to the location'; t18 tow truck carrying the yellow pickup, caption 'getting repossessed'; t22 caption 'once you drop' (tow truck lowering); t26 character at the yellow pickup, caption 'hot wire it'; t30 yellow pickup with lightning-bolt decal, caption 'almost exactly the'. No pause map.",
+"confidence": 0.5}}

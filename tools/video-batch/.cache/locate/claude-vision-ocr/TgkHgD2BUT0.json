@@ -1,0 +1,95 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   645,
+   468,
+   690,
+   520
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "GTA 6 RARE MCLAREN",
+    "box_2d": [
+     291,
+     184,
+     334,
+     816
+    ]
+   },
+   {
+    "text": "(SAVE THIS)",
+    "box_2d": [
+     336,
+     322,
+     381,
+     674
+    ]
+   },
+   {
+    "text": "side",
+    "box_2d": [
+     584,
+     0,
+     599,
+     69
+    ]
+   },
+   {
+    "text": "Rialto Islands",
+    "box_2d": [
+     603,
+     387,
+     621,
+     605
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     663,
+     601,
+     679,
+     755
+    ]
+   },
+   {
+    "text": "275 ft",
+    "box_2d": [
+     694,
+     444,
+     720,
+     548
+    ]
+   },
+   {
+    "text": "FIRST, MAKE YOUR WAY TO THIS",
+    "box_2d": [
+     733,
+     46,
+     780,
+     958
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     907,
+     544,
+     920,
+     755
+    ]
+   }
+  ]
+ }
+}

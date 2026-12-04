@@ -1,0 +1,320 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   475,
+   485,
+   525,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "ACTIVITIES",
+    "box_2d": [
+     34,
+     15,
+     77,
+     110
+    ]
+   },
+   {
+    "text": "Nehrling River",
+    "box_2d": [
+     84,
+     625,
+     107,
+     705
+    ]
+   },
+   {
+    "text": "A",
+    "box_2d": [
+     119,
+     17,
+     153,
+     37
+    ]
+   },
+   {
+    "text": "•- TARGET DECK: TURTLE SHELLS AND",
+    "box_2d": [
+     119,
+     50,
+     154,
+     267
+    ]
+   },
+   {
+    "text": "Blue Axanthic Iguana",
+    "box_2d": [
+     107,
+     717,
+     164,
+     945
+    ]
+   },
+   {
+    "text": "IGUANA GENES",
+    "box_2d": [
+     149,
+     71,
+     176,
+     155
+    ]
+   },
+   {
+    "text": "524674",
+    "box_2d": [
+     157,
+     909,
+     188,
+     961
+    ]
+   },
+   {
+    "text": "* North Bobcat Key",
+    "box_2d": [
+     199,
+     67,
+     226,
+     196
+    ]
+   },
+   {
+    "text": "Recommended Weapon Wartham W-22",
+    "box_2d": [
+     200,
+     650,
+     245,
+     927
+    ]
+   },
+   {
+    "text": "ộ Tola Bay",
+    "box_2d": [
+     257,
+     62,
+     288,
+     136
+    ]
+   },
+   {
+    "text": "North Mariana",
+    "box_2d": [
+     249,
+     780,
+     284,
+     938
+    ]
+   },
+   {
+    "text": "Cour",
+    "box_2d": [
+     245,
+     944,
+     284,
+     998
+    ]
+   },
+   {
+    "text": "© Bobcat Creek",
+    "box_2d": [
+     318,
+     62,
+     345,
+     172
+    ]
+   },
+   {
+    "text": "TARGET DECK: TURTLE SHELLS AND IGUANA GENES",
+    "box_2d": [
+     352,
+     545,
+     376,
+     780
+    ]
+   },
+   {
+    "text": "Bobcat Bight",
+    "box_2d": [
+     360,
+     369,
+     383,
+     444
+    ]
+   },
+   {
+    "text": "NORTH BOBCAT KEY",
+    "box_2d": [
+     406,
+     545,
+     437,
+     675
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Hunt the animals on Bret's target deck.",
+    "box_2d": [
+     448,
+     547,
+     475,
+     797
+    ]
+   },
+   {
+    "text": "He said where they're likely to be found.",
+    "box_2d": [
+     487,
+     545,
+     510,
+     804
+    ]
+   },
+   {
+    "text": "Y4",
+    "box_2d": [
+     533,
+     19,
+     563,
+     37
+    ]
+   },
+   {
+    "text": "193 m",
+    "box_2d": [
+     529,
+     485,
+     552,
+     519
+    ]
+   },
+   {
+    "text": "Gulf Coast Box Turtle",
+    "box_2d": [
+     529,
+     575,
+     552,
+     716
+    ]
+   },
+   {
+    "text": "Blue Axanthic Iguana",
+    "box_2d": [
+     575,
+     575,
+     602,
+     709
+    ]
+   },
+   {
+    "text": "Leonida Black Bobcat",
+    "box_2d": [
+     617,
+     573,
+     640,
+     713
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     905,
+     778,
+     961
+    ]
+   },
+   {
+    "text": "L3",
+    "box_2d": [
+     759,
+     963,
+     785,
+     981
+    ]
+   },
+   {
+    "text": "Bobcat Key",
+    "box_2d": [
+     766,
+     509,
+     797,
+     591
+    ]
+   },
+   {
+    "text": "3D VIEW",
+    "box_2d": [
+     805,
+     918,
+     828,
+     963
+    ]
+   },
+   {
+    "text": "R3",
+    "box_2d": [
+     805,
+     961,
+     835,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     890,
+     882,
+     961
+    ]
+   },
+   {
+    "text": "SELDESUNATION",
+    "box_2d": [
+     896,
+     868,
+     940,
+     968
+    ]
+   },
+   {
+    "text": "er",
+    "box_2d": [
+     908,
+     972,
+     939,
+     998
+    ]
+   },
+   {
+    "text": "CLOSE MENU",
+    "box_2d": [
+     949,
+     894,
+     974,
+     961
+    ]
+   }
+  ]
+ }
+}

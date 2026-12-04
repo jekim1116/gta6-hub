@@ -1,0 +1,9 @@
+{"id":"aTk9h3l8OR8",
+"summary_ko":"Belpoint 섬 근처에 난파된 요트가 숨겨져 있다는 영상입니다. 지도에서 섬 위치를 보여 주고, 요트 뒤쪽으로 들어가 코드를 입력하는 장면이 나옵니다.",
+"summary_en":"The video shows a wrecked yacht hiding near Belpoint island. It marks the island on the map, then shows entering the yacht from the back and a code prompt.",
+"items":[{"name":"Wrecked yacht","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"other","label_ko":"입력","label_en":"Prompt","value":"ENTER CODE","value_ko":"코드 입력"}],
+"steps_ko":["지도에서 Gulf of Leonida의 Belpoint 섬으로 갑니다.","섬 북서쪽 끝 부근 바다의 난파된 요트를 찾습니다.","요트 뒤쪽으로 들어갑니다.","ENTER CODE 프롬프트에서 코드를 입력합니다."],
+"steps_en":["Head to Belpoint island in the Gulf of Leonida on the map.","Find the wrecked yacht in the water near the island's northwest tip.","Enter the yacht from the back.","Enter the code at the ENTER CODE prompt."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"난파된 요트를 위에서 봄","en":"Wrecked yacht seen from above"},{"t":8,"ko":"일시정지 지도에서 Gulf of Leonida","en":"Pause map in the Gulf of Leonida"},{"t":10,"ko":"Belpoint 섬 확대, 웨이포인트","en":"Belpoint island zoomed, waypoint"},{"t":14,"ko":"요트 뒤쪽으로 접근","en":"Approaching the yacht from the back"},{"t":19,"ko":"ENTER CODE 프롬프트","en":"ENTER CODE prompt"}]}

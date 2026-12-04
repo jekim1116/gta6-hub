@@ -1,0 +1,131 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 886,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   465,
+   510,
+   555
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     144,
+     66,
+     168,
+     346
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     144,
+     413,
+     165,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     144,
+     563,
+     165,
+     696
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     142,
+     704,
+     165,
+     933
+    ]
+   },
+   {
+    "text": "VUGE SEUTCIU",
+    "box_2d": [
+     184,
+     283,
+     200,
+     767
+    ]
+   },
+   {
+    "text": "RIBRERY OP",
+    "box_2d": [
+     459,
+     754,
+     473,
+     996
+    ]
+   },
+   {
+    "text": "Dook mentioned",
+    "box_2d": [
+     494,
+     650,
+     514,
+     992
+    ]
+   },
+   {
+    "text": "159 ft",
+    "box_2d": [
+     511,
+     471,
+     531,
+     554
+    ]
+   },
+   {
+    "text": "weaponry moving",
+    "box_2d": [
+     525,
+     646,
+     546,
+     996
+    ]
+   },
+   {
+    "text": "MEET LUGIA AT LO",
+    "box_2d": [
+     571,
+     708,
+     594,
+     996
+    ]
+   },
+   {
+    "text": "NOW",
+    "box_2d": [
+     708,
+     367,
+     748,
+     633
+    ]
+   },
+   {
+    "text": "VCIA",
+    "box_2d": [
+     744,
+     292,
+     771,
+     471
+    ]
+   }
+  ]
+ }
+}

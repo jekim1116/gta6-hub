@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["custom sports car (promo artwork, in-game name not shown)"],
+"shows_map": true, "map_scene_s": null,
+"area": "Oldby Island (map shows Ayoka Jewelers, not the car)", "landmarks": ["Oldby Island", "Ayoka Jewelers", "Catalan", "Dale County"],
+"location_desc": "The video never shows where the car or hidden garage is. The pause maps show a general map view and the Ayoka Jewelers heist marker on Oldby Island, which is unrelated to a car.",
+"map_position": "Second pause map (t=49) has a green gem waypoint for AYOKA JEWELERS on Oldby Island; no car or garage marker.",
+"how_to_get": "Not shown. Title claims a code unlocks a custom sports car and hidden garage, but no code or garage appears in the stills.",
+"location_ko": "영상에는 해당 차량이나 숨겨진 차고의 위치가 나오지 않습니다. 일시정지 지도에는 Oldby Island의 AYOKA JEWELERS 표시만 보입니다.",
+"how_to_get_ko": "영상에서 확인되지 않습니다. 제목은 코드로 커스텀 스포츠카와 숨겨진 차고를 얻는다고 하지만, 코드나 차고는 화면에 나오지 않습니다.",
+"evidence": "t=1 and t=9: stylised promo-style artwork of a Ferrari-badged car, plate reads LEONIDA, creator talks to camera ('main aaj ... zyada unique'). t=19: in-game phone home screen (8:03 am, WhatUp). t=30: caption 'Worker: Stop right there, hold up!'. t=38: pause map, Catalan and Dale County labels. t=49: pause map, AYOKA JEWELERS marker on Oldby Island, 1.62 mi, SECURITY, TAKE VALUE, INVITE JASON. t=68: message '1010: ONE MORE. Just 1 more mural to find...'. t=79: caption 'Lucia: Let's do something crazy.' No code entry, garage or custom car appears.",
+"confidence": 0.3}}

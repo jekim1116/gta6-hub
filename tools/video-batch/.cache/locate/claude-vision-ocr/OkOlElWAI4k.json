@@ -1,0 +1,114 @@
+{
+ "clip": [
+  14,
+  14
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 14,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   585,
+   470,
+   625,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "OLL MS",
+    "box_2d": [
+     119,
+     736,
+     198,
+     977
+    ]
+   },
+   {
+    "text": "OLLMS",
+    "box_2d": [
+     300,
+     137,
+     338,
+     338
+    ]
+   },
+   {
+    "text": "FROM VICE DALE COUNTY",
+    "box_2d": [
+     343,
+     142,
+     386,
+     858
+    ]
+   },
+   {
+    "text": "EONIDA",
+    "box_2d": [
+     422,
+     -1,
+     466,
+     376
+    ]
+   },
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     619,
+     456,
+     651,
+     854
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish Island centre",
+    "screen": [
+     594,
+     778
+    ],
+    "map": [
+     538.2,
+     499
+    ]
+   },
+   {
+    "name": "Salton Memorial Island",
+    "screen": [
+     555,
+     781
+    ],
+    "map": [
+     538.4,
+     485
+    ]
+   },
+   {
+    "name": "Gloriana Key north beach",
+    "screen": [
+     730,
+     747
+    ],
+    "map": [
+     532,
+     547.4
+    ]
+   },
+   {
+    "name": "Gloriana Key south beach",
+    "screen": [
+     828,
+     741
+    ],
+    "map": [
+     528,
+     583.3
+    ]
+   }
+  ]
+ }
+}

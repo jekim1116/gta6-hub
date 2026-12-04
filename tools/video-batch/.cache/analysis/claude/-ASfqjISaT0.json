@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Rococo Rich"],
+"shows_map": true, "map_scene_s": 80,
+"area": "Ocean Beach", "landmarks": ["Ocean Beach", "CALLUS", "Starfish Island", "Vice Beach"],
+"location_desc": "Rococo Rich jewelry store on a street in Ocean Beach, across the street from a CALLUS shop; the pause map shows its green ring icon in the Ocean Beach streets.",
+"map_position": "Green ring icon just above the player marker, inside the Ocean Beach street grid, slightly north of the 'Ocean Beach' label and east of the large park.",
+"how_to_get": "Walk to the Rococo Rich jewelry store in Ocean Beach, enter through the glass door and greet the staff member at the counter.",
+"location_ko": "Ocean Beach 거리에 있는 Rococo Rich 보석 가게. 맞은편에 CALLUS 매장이 보이며, 일시정지 지도에서는 초록색 반지 아이콘으로 표시됩니다.",
+"how_to_get_ko": "Ocean Beach의 Rococo Rich 보석 가게로 걸어가 유리문으로 들어가 카운터의 직원에게 인사합니다.",
+"evidence": "t6 storefront 'Rococo Rich JEWELRY STORE', GOLD/SILVER/DIAMONDS windows, OPEN sign, green ring prompt on door; t33/t41 interior sign, GREET / STAFF MEMBER prompts; t60 view out of the door shows CALLUS across the street, location caption 'Ocean Beach'; t72 pause map Ocean Beach (cursor on Ferruccio Tucci); t80 pause map Ocean Beach, green ring icon beside player marker (cursor on Gabriel Wexler). Title says Ocean Beach.",
+"confidence": 0.75}}

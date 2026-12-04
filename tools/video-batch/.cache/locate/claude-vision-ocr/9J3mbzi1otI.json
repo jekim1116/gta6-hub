@@ -1,0 +1,176 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   458,
+   500,
+   500,
+   555
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "CATALAN KEY SCLANS",
+    "box_2d": [
+     54,
+     146,
+     80,
+     579
+    ]
+   },
+   {
+    "text": "REPONDHTS POLME",
+    "box_2d": [
+     56,
+     621,
+     78,
+     996
+    ]
+   },
+   {
+    "text": "CATALAN KEY",
+    "box_2d": [
+     137,
+     84,
+     176,
+     456
+    ]
+   },
+   {
+    "text": "VICE-DALE COUNTY",
+    "box_2d": [
+     177,
+     84,
+     196,
+     421
+    ]
+   },
+   {
+    "text": "€ChaosDropl",
+    "box_2d": [
+     244,
+     38,
+     263,
+     188
+    ]
+   },
+   {
+    "text": "MANSION LOCATION",
+    "box_2d": [
+     466,
+     563,
+     485,
+     839
+    ]
+   },
+   {
+    "text": "STEP 1",
+    "box_2d": [
+     618,
+     88,
+     647,
+     207
+    ]
+   },
+   {
+    "text": "MANSION LOCATI",
+    "box_2d": [
+     664,
+     96,
+     694,
+     456
+    ]
+   },
+   {
+    "text": "Follow the coastal road to the",
+    "box_2d": [
+     720,
+     92,
+     735,
+     467
+    ]
+   },
+   {
+    "text": "gated mansion.",
+    "box_2d": [
+     741,
+     92,
+     759,
+     287
+    ]
+   },
+   {
+    "text": "SELECT",
+    "box_2d": [
+     834,
+     115,
+     856,
+     249
+    ]
+   },
+   {
+    "text": "HERE'S EXACTLY",
+    "box_2d": [
+     834,
+     280,
+     864,
+     736
+    ]
+   },
+   {
+    "text": "TO GO.",
+    "box_2d": [
+     871,
+     429,
+     901,
+     621
+    ]
+   },
+   {
+    "text": "Select tinn",
+    "box_2d": [
+     929,
+     356,
+     942,
+     490
+    ]
+   },
+   {
+    "text": "Brose",
+    "box_2d": [
+     929,
+     636,
+     942,
+     709
+    ]
+   },
+   {
+    "text": "Select B",
+    "box_2d": [
+     927,
+     797,
+     942,
+     923
+    ]
+   },
+   {
+    "text": "Bа",
+    "box_2d": [
+     929,
+     969,
+     942,
+     996
+    ]
+   }
+  ]
+ }
+}

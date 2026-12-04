@@ -1,0 +1,249 @@
+{
+ "clip": [
+  19,
+  19
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 19,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   475,
+   487,
+   540,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "9:25 pm",
+    "box_2d": [
+     34,
+     15,
+     61,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     69,
+     453
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     61,
+     638
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "LE COUNTY",
+    "box_2d": [
+     69,
+     0,
+     111,
+     121
+    ]
+   },
+   {
+    "text": "$24,527",
+    "box_2d": [
+     119,
+     901,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "SO",
+    "box_2d": [
+     157,
+     942,
+     180,
+     961
+    ]
+   },
+   {
+    "text": "106",
+    "box_2d": [
+     479,
+     478,
+     540,
+     537
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     490,
+     545,
+     518,
+     623
+    ]
+   },
+   {
+    "text": "0.19 ml",
+    "box_2d": [
+     525,
+     478,
+     552,
+     515
+    ]
+   },
+   {
+    "text": "Atlantic Ocean",
+    "box_2d": [
+     521,
+     843,
+     544,
+     937
+    ]
+   },
+   {
+    "text": "YS",
+    "box_2d": [
+     716,
+     442,
+     743,
+     459
+    ]
+   },
+   {
+    "text": "VICO DALE COUNTY",
+    "box_2d": [
+     728,
+     448,
+     778,
+     679
+    ]
+   },
+   {
+    "text": "RECENTER L3",
+    "box_2d": [
+     755,
+     905,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     801,
+     914,
+     831,
+     978
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     849,
+     890,
+     879,
+     979
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION X",
+    "box_2d": [
+     900,
+     847,
+     923,
+     978
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     946,
+     935,
+     973,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Decor junction",
+    "screen": [
+     341,
+     536
+    ],
+    "map": [
+     499,
+     450
+    ]
+   },
+   {
+    "name": "Waxman bridge coast",
+    "screen": [
+     653,
+     573
+    ],
+    "map": [
+     515,
+     498.5
+    ]
+   },
+   {
+    "name": "Waxman road bend",
+    "screen": [
+     718,
+     609
+    ],
+    "map": [
+     521.8,
+     505.5
+    ]
+   },
+   {
+    "name": "Waxman road east end",
+    "screen": [
+     722,
+     724
+    ],
+    "map": [
+     555,
+     511
+    ]
+   }
+  ]
+ }
+}

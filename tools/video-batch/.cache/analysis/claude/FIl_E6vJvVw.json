@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+ "is_gta6": true, "category": "vehicle",
+ "items": ["Gold G-Wagon", "Gold jet ski"],
+ "shows_map": true, "map_scene_s": 8,
+ "area": "Starfish Island", "landmarks": ["Starfish Island", "Salton Memorial Island", "Leaf Links"],
+ "location_desc": "A mansion on Starfish Island holds two gold G-Wagons in its garage, with two gold jet skis next to them. The video says to boat in or take a taxi.",
+ "map_position": "Teal pin on the western part of the Starfish Island, near the loop driveway north-west of the player marker; Salton Memorial Island label at the top.",
+ "how_to_get": "Go to the Starfish Island mansion (caption: Leaf Links, Cream Mansion), reach it by boat or taxi, enter the garage and clone the key.",
+ "location_ko": "스타피시 아일랜드의 저택 차고에 금색 G-Wagon 두 대가 있고, 옆에 금색 제트스키 두 대도 있습니다.",
+ "how_to_get_ko": "보트나 택시로 스타피시 아일랜드의 저택에 가서 차고에 들어가 키를 복제합니다.",
+ "evidence": "t5 caption TWO GOLD G-WAGONS; t8 pause map with teal pin, caption STARFISH ISLAND, label Salton Memorial Island; t12 SOLID GOLD, PARKED NEXT (gold SUV in garage); t15 TO TWO GOLD JET SKIS; t18 170 ft waypoint, BOAT IN, OR TAKE A TAXI; t22 LEAF LINKS, CREAM MANSION; t26 CLONE THE KEY.",
+ "confidence": 0.8}}

@@ -1,0 +1,7902 @@
+{
+"screened_at": "2026-12-04",
+"how": "titles read by 4 agents: y = promises where/how to get a specific in-game thing, m = maybe, n = not a location guide",
+"labels": {
+"j1yn1Ay4YTA": {
+"label": "n",
+"item": ""
+},
+"r5ZW9an8Z7g": {
+"label": "n",
+"item": ""
+},
+"XUTsngATFUk": {
+"label": "n",
+"item": ""
+},
+"uz-Iq7nCfnA": {
+"label": "m",
+"item": ""
+},
+"6kL_SHjZ6YI": {
+"label": "m",
+"item": ""
+},
+"13x3enmFPM0": {
+"label": "n",
+"item": ""
+},
+"Ok06cqF97zk": {
+"label": "n",
+"item": ""
+},
+"K5RWxFf3FRU": {
+"label": "n",
+"item": ""
+},
+"oHq_br7c_p0": {
+"label": "n",
+"item": ""
+},
+"BwlnqVJB1TU": {
+"label": "n",
+"item": ""
+},
+"srIJ3wpiI3w": {
+"label": "m",
+"item": ""
+},
+"nPA55csY5us": {
+"label": "n",
+"item": ""
+},
+"72IEtK4FrUw": {
+"label": "m",
+"item": ""
+},
+"xEIkW7NvNIg": {
+"label": "n",
+"item": ""
+},
+"SVLtbwxhEro": {
+"label": "n",
+"item": ""
+},
+"gVZrlTwFUmQ": {
+"label": "n",
+"item": ""
+},
+"0lg-G34y3MQ": {
+"label": "m",
+"item": ""
+},
+"br5tA4P8Ia8": {
+"label": "n",
+"item": ""
+},
+"Z105yvp2k0k": {
+"label": "n",
+"item": ""
+},
+"SDu9JP1mBlk": {
+"label": "m",
+"item": ""
+},
+"lSo56Eoq0FY": {
+"label": "n",
+"item": ""
+},
+"docvEw4uzNM": {
+"label": "n",
+"item": ""
+},
+"_UGQQOhU_2Y": {
+"label": "n",
+"item": ""
+},
+"JEaW9KnTijQ": {
+"label": "n",
+"item": ""
+},
+"MoNLMwesBos": {
+"label": "m",
+"item": ""
+},
+"W6k1qMUmzJs": {
+"label": "n",
+"item": ""
+},
+"kRu5W3x3FA0": {
+"label": "y",
+"item": "Gold weapons"
+},
+"EDq3AWenHWE": {
+"label": "n",
+"item": ""
+},
+"Y51Q3Nnfk5s": {
+"label": "n",
+"item": ""
+},
+"1a1xzIdZdA8": {
+"label": "n",
+"item": ""
+},
+"nvlVQNc6K0Q": {
+"label": "n",
+"item": ""
+},
+"176-qTtdIas": {
+"label": "n",
+"item": ""
+},
+"8EbwurmrhwY": {
+"label": "m",
+"item": ""
+},
+"k_lY3knNvaU": {
+"label": "n",
+"item": ""
+},
+"GJDpIcNem70": {
+"label": "n",
+"item": ""
+},
+"gQ6FHlYD0gs": {
+"label": "m",
+"item": ""
+},
+"La2Hi7vqP98": {
+"label": "m",
+"item": ""
+},
+"gAjSfgqnbG4": {
+"label": "n",
+"item": ""
+},
+"BSWR8zHr470": {
+"label": "n",
+"item": ""
+},
+"kFwsWRtgvhg": {
+"label": "n",
+"item": ""
+},
+"s0_D8RTP074": {
+"label": "n",
+"item": ""
+},
+"vrSooRh2Lxo": {
+"label": "m",
+"item": ""
+},
+"u6mi1m03OpI": {
+"label": "n",
+"item": ""
+},
+"UUEP_5Iax8g": {
+"label": "n",
+"item": ""
+},
+"YKtNEkzy6iw": {
+"label": "n",
+"item": ""
+},
+"7RYvFG_mF74": {
+"label": "m",
+"item": ""
+},
+"0bF99-qHsXY": {
+"label": "m",
+"item": ""
+},
+"gbsOSgQetMo": {
+"label": "n",
+"item": ""
+},
+"ohE-RuARb04": {
+"label": "n",
+"item": ""
+},
+"_Eo2i6Nl-7g": {
+"label": "n",
+"item": ""
+},
+"wSMNsz5WM7M": {
+"label": "n",
+"item": ""
+},
+"2zjG0xnknNk": {
+"label": "m",
+"item": ""
+},
+"TGIhoZjwXf0": {
+"label": "m",
+"item": ""
+},
+"fxPAqMMF_jI": {
+"label": "n",
+"item": ""
+},
+"JdMbTv3NRx8": {
+"label": "n",
+"item": ""
+},
+"xlb36LURqDo": {
+"label": "m",
+"item": ""
+},
+"Bzp3S17I6MA": {
+"label": "n",
+"item": ""
+},
+"PoZhTuXZP58": {
+"label": "n",
+"item": ""
+},
+"9NbJeY9Y76I": {
+"label": "m",
+"item": ""
+},
+"bAS3j6Hm8EU": {
+"label": "m",
+"item": ""
+},
+"clncXOzX34E": {
+"label": "m",
+"item": ""
+},
+"ioPrzjw-65Q": {
+"label": "m",
+"item": ""
+},
+"mZFaBmKB7qY": {
+"label": "n",
+"item": ""
+},
+"lnAcmg7rHRk": {
+"label": "m",
+"item": ""
+},
+"Rb7X6Rtb-9w": {
+"label": "m",
+"item": ""
+},
+"0toWcrxCV1U": {
+"label": "n",
+"item": ""
+},
+"hP75ltm7pNg": {
+"label": "n",
+"item": ""
+},
+"4aVU8aLLHzc": {
+"label": "n",
+"item": ""
+},
+"r_M6TjrJoJo": {
+"label": "n",
+"item": ""
+},
+"0En2pr-jCKk": {
+"label": "n",
+"item": ""
+},
+"N-YCpQhAQzI": {
+"label": "n",
+"item": ""
+},
+"JoWaAMH_T0U": {
+"label": "m",
+"item": ""
+},
+"1facUieu6jk": {
+"label": "n",
+"item": ""
+},
+"7Cu4LvE6RZA": {
+"label": "n",
+"item": ""
+},
+"Owtw9PnJLNo": {
+"label": "n",
+"item": ""
+},
+"EMXCrro05ds": {
+"label": "m",
+"item": ""
+},
+"klMVYO6tO2g": {
+"label": "n",
+"item": ""
+},
+"HBt4T8L8vAE": {
+"label": "n",
+"item": ""
+},
+"OMqZ0odV6U0": {
+"label": "n",
+"item": ""
+},
+"omqzjdZAdPA": {
+"label": "n",
+"item": ""
+},
+"6v8oY-3osN0": {
+"label": "n",
+"item": ""
+},
+"Gtnq-hIXihM": {
+"label": "n",
+"item": ""
+},
+"TNRDFWIy6-8": {
+"label": "m",
+"item": ""
+},
+"BzFx1dtvtGI": {
+"label": "n",
+"item": ""
+},
+"eO-jaG0HkZI": {
+"label": "y",
+"item": "Tactical clothing"
+},
+"ZVaKJhLI_jA": {
+"label": "y",
+"item": "UFO abduction easter egg"
+},
+"1VxdNrw_m9g": {
+"label": "y",
+"item": "Bugatti"
+},
+"uhf4qRY5-00": {
+"label": "n",
+"item": ""
+},
+"FoiHVulSWSs": {
+"label": "m",
+"item": ""
+},
+"QghK99Kos7k": {
+"label": "n",
+"item": ""
+},
+"mz5AzBfBE3o": {
+"label": "n",
+"item": ""
+},
+"NkKY14BozDQ": {
+"label": "n",
+"item": ""
+},
+"JLSSFHnkGMY": {
+"label": "m",
+"item": ""
+},
+"M_mfVu3c2W4": {
+"label": "n",
+"item": ""
+},
+"PxfJduZDcLg": {
+"label": "n",
+"item": ""
+},
+"pwTcdTREKTo": {
+"label": "m",
+"item": ""
+},
+"NCNcIVN0cD4": {
+"label": "n",
+"item": ""
+},
+"RRcsAACH8Rs": {
+"label": "n",
+"item": ""
+},
+"FESoEhjU1oI": {
+"label": "m",
+"item": ""
+},
+"9A2VSwYuO2o": {
+"label": "n",
+"item": ""
+},
+"43TRuk2aHLY": {
+"label": "m",
+"item": ""
+},
+"3KxbNGoSfow": {
+"label": "n",
+"item": ""
+},
+"DZVpwb7JZ4o": {
+"label": "m",
+"item": ""
+},
+"HHtm5qI7Hi0": {
+"label": "m",
+"item": ""
+},
+"tx6ZPcG0ynQ": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"veE74L-dx9c": {
+"label": "n",
+"item": ""
+},
+"JmKvynhaJGU": {
+"label": "y",
+"item": "Dodge Challenger"
+},
+"0jDDLRHYhtY": {
+"label": "n",
+"item": ""
+},
+"sMR2-hfPUf4": {
+"label": "m",
+"item": ""
+},
+"MhVAQ6b5tXU": {
+"label": "n",
+"item": ""
+},
+"hI6EXpIQO_M": {
+"label": "n",
+"item": ""
+},
+"xA0yA9I1OVw": {
+"label": "y",
+"item": "Paul Walker's Fast & Furious car"
+},
+"Z8JkZrIw5j4": {
+"label": "y",
+"item": "Secret upgrades"
+},
+"hS8720jf4-s": {
+"label": "n",
+"item": ""
+},
+"FvaXm6dRhgs": {
+"label": "n",
+"item": ""
+},
+"4sO_1VfHZRo": {
+"label": "m",
+"item": ""
+},
+"sYwTZM18qOk": {
+"label": "y",
+"item": "Leviathan easter egg"
+},
+"px59yqfxqDw": {
+"label": "m",
+"item": ""
+},
+"1BX5AW3f1eE": {
+"label": "n",
+"item": ""
+},
+"Qp8zOQ1U14E": {
+"label": "m",
+"item": ""
+},
+"S7_HczZk900": {
+"label": "y",
+"item": "Ferrari"
+},
+"b9GP7mVmO40": {
+"label": "n",
+"item": ""
+},
+"5cdXnYDeitQ": {
+"label": "y",
+"item": "Moses reward car"
+},
+"7smxH6-4yoM": {
+"label": "n",
+"item": ""
+},
+"dQqQ_9FEaPE": {
+"label": "n",
+"item": ""
+},
+"PruGR3OBcFA": {
+"label": "m",
+"item": ""
+},
+"VCyAIVnhAlw": {
+"label": "n",
+"item": ""
+},
+"bp_qo88Nji0": {
+"label": "n",
+"item": ""
+},
+"yUS6hH6Y8xo": {
+"label": "n",
+"item": ""
+},
+"Krj6Mhyr844": {
+"label": "y",
+"item": "Custom guns"
+},
+"X1y24jLWg-s": {
+"label": "y",
+"item": "Vice City car"
+},
+"1ub_3wu6xTQ": {
+"label": "m",
+"item": ""
+},
+"Rj2zJLbExd0": {
+"label": "m",
+"item": ""
+},
+"qnWvQ_q-yVg": {
+"label": "m",
+"item": ""
+},
+"kcuB9mr9GCE": {
+"label": "y",
+"item": "Bunker car"
+},
+"aRWfu2RFzMI": {
+"label": "m",
+"item": ""
+},
+"Xnl3h4NKTsQ": {
+"label": "n",
+"item": ""
+},
+"1kNMKvJSZSw": {
+"label": "m",
+"item": ""
+},
+"Xq7sZpES60w": {
+"label": "n",
+"item": ""
+},
+"-XVyZ4-8gdU": {
+"label": "y",
+"item": "Strip club"
+},
+"Gf0Z4uBs498": {
+"label": "n",
+"item": ""
+},
+"wd0aEPDZXsE": {
+"label": "y",
+"item": "Secret supercars"
+},
+"OWNmo2OW1aU": {
+"label": "m",
+"item": ""
+},
+"oIcaUvnKQ90": {
+"label": "m",
+"item": ""
+},
+"AtEFWFI5VmQ": {
+"label": "y",
+"item": "Secret house"
+},
+"gEK5IBXU2D8": {
+"label": "m",
+"item": ""
+},
+"tbwxb1Uqg6s": {
+"label": "y",
+"item": "Black Moth Kamacho"
+},
+"2hFeCc5PJ6Y": {
+"label": "m",
+"item": ""
+},
+"YO32VzkpVpA": {
+"label": "y",
+"item": "Bugatti"
+},
+"GdQae4QznVM": {
+"label": "n",
+"item": ""
+},
+"ytOHzoDyMIQ": {
+"label": "n",
+"item": ""
+},
+"0FDJbOsXNzg": {
+"label": "n",
+"item": ""
+},
+"hC7cv0qpuEU": {
+"label": "y",
+"item": "Loot house"
+},
+"HRKcFgROfDM": {
+"label": "y",
+"item": "Secret cabin"
+},
+"b-ha7yR1954": {
+"label": "m",
+"item": ""
+},
+"IlLVJcyzZkU": {
+"label": "m",
+"item": ""
+},
+"ZRtV2PTZG2s": {
+"label": "n",
+"item": ""
+},
+"WU5fsmWBzac": {
+"label": "n",
+"item": ""
+},
+"SpPxMlAF6Iw": {
+"label": "n",
+"item": ""
+},
+"Jo1SSfCNhtE": {
+"label": "y",
+"item": "Key Cloner"
+},
+"jiOwGho58To": {
+"label": "y",
+"item": "Free supercars"
+},
+"-PLiA3PPf3s": {
+"label": "n",
+"item": ""
+},
+"pFKtFL7BiFI": {
+"label": "y",
+"item": "Fastest cars"
+},
+"SYn0bMpTn4Q": {
+"label": "n",
+"item": ""
+},
+"g6pNfpij-JE": {
+"label": "y",
+"item": "Mitsubishi Eclipse"
+},
+"jt71BM2dKJc": {
+"label": "y",
+"item": "Paul Walker's car"
+},
+"jxewlXnCwxA": {
+"label": "y",
+"item": "Tank"
+},
+"Efo-p3a8CAo": {
+"label": "y",
+"item": "Presidential bunker"
+},
+"i-_eFgUaWKg": {
+"label": "n",
+"item": ""
+},
+"YEUBz9Frxbg": {
+"label": "n",
+"item": ""
+},
+"gjDwpd-p0b0": {
+"label": "m",
+"item": ""
+},
+"F-iZDNjoDXI": {
+"label": "m",
+"item": ""
+},
+"RsGwfB29e10": {
+"label": "n",
+"item": ""
+},
+"weZpzE3pxx8": {
+"label": "n",
+"item": ""
+},
+"7klqw__D9Oo": {
+"label": "y",
+"item": "Gold Lamborghini Urus"
+},
+"-mzJSlSHK-A": {
+"label": "y",
+"item": "Thrax (Bugatti Divo)"
+},
+"qHheAichLcE": {
+"label": "m",
+"item": ""
+},
+"vwKRoAmbN6s": {
+"label": "n",
+"item": ""
+},
+"EgkNZIQSAJA": {
+"label": "n",
+"item": ""
+},
+"0CwT3gZkREo": {
+"label": "m",
+"item": ""
+},
+"LPxpFl5tceA": {
+"label": "n",
+"item": ""
+},
+"OkOlElWAI4k": {
+"label": "y",
+"item": "Bugatti Divo"
+},
+"BFI_wsm308E": {
+"label": "n",
+"item": ""
+},
+"qFB3X38ZIfE": {
+"label": "n",
+"item": ""
+},
+"KzKFKVAxt0c": {
+"label": "n",
+"item": ""
+},
+"ZrtuF9Gx9Bk": {
+"label": "n",
+"item": ""
+},
+"JU8SqW5BoIU": {
+"label": "n",
+"item": ""
+},
+"xRiJZOrxV6Y": {
+"label": "y",
+"item": "Rocket launcher bunker"
+},
+"Mvn-N1Urh-s": {
+"label": "n",
+"item": ""
+},
+"VVESMwdP7GI": {
+"label": "m",
+"item": ""
+},
+"fwBsSuz2OPE": {
+"label": "y",
+"item": "Scuba treasure"
+},
+"zFPsPLFaW5U": {
+"label": "m",
+"item": ""
+},
+"-bP7wd5vuyQ": {
+"label": "n",
+"item": ""
+},
+"Nft9ACLBZZ8": {
+"label": "n",
+"item": ""
+},
+"eGETr-PqDzA": {
+"label": "n",
+"item": ""
+},
+"zg9dyvFNsIw": {
+"label": "n",
+"item": ""
+},
+"XYGddI8OrJ4": {
+"label": "n",
+"item": ""
+},
+"66mtnzs4mgo": {
+"label": "m",
+"item": ""
+},
+"pUaCg7NFtmQ": {
+"label": "n",
+"item": ""
+},
+"JQ4N2fXEIvE": {
+"label": "y",
+"item": "Custom muscle cars"
+},
+"AkcVu8OhOzo": {
+"label": "n",
+"item": ""
+},
+"CWOg7i6lYBs": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"89Wsg3D1r8c": {
+"label": "n",
+"item": ""
+},
+"H86SF_lMYbw": {
+"label": "n",
+"item": ""
+},
+"F8QqCqhDw8w": {
+"label": "y",
+"item": "Dom's Charger"
+},
+"SD6nbMt-ORE": {
+"label": "n",
+"item": ""
+},
+"5_qqZg46qaI": {
+"label": "n",
+"item": ""
+},
+"Ce47LOQauQY": {
+"label": "y",
+"item": "Assassin Nipper .38"
+},
+"YAvyed7SZC0": {
+"label": "y",
+"item": "Kingpin Bowling valuables"
+},
+"yX_UK_AQGKI": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"1t0xat3cDDA": {
+"label": "y",
+"item": "Sultan"
+},
+"yR5NulCfzms": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"QNOgqwJAMPE": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"MYu6GAIhD98": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"F7yOzW2JNUk": {
+"label": "n",
+"item": ""
+},
+"_b3WpGFYh-o": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"tsWwtBxLY5g": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"x5utmLIOq_Q": {
+"label": "n",
+"item": ""
+},
+"2kv5IR2HjDg": {
+"label": "n",
+"item": ""
+},
+"zQiRlZugK0A": {
+"label": "n",
+"item": ""
+},
+"QBMZ1ZXlflk": {
+"label": "m",
+"item": ""
+},
+"tgOiVDnA4p8": {
+"label": "y",
+"item": "Karin Futo"
+},
+"R6MCesiLJv0": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"1h_-MtbLE2o": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"FsV1JA0Ujc8": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"QUp7MEXdpCk": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"HaPuYwM-LWs": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"dFX8DSFt2pE": {
+"label": "n",
+"item": ""
+},
+"SK64xquYdV8": {
+"label": "n",
+"item": ""
+},
+"GzEUa8gLOL0": {
+"label": "n",
+"item": ""
+},
+"XrCsGQ8lg5Y": {
+"label": "y",
+"item": "Karin Futo"
+},
+"3a-umDBTHkM": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"ZtZb3g2CbcA": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"09yzIl3a7Rc": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"yfvXnuY5YrU": {
+"label": "y",
+"item": "Dom's Chevelle"
+},
+"cYXHHykIzfg": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"Nx5fa4qjBt4": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"mQWc-L66nzY": {
+"label": "m",
+"item": ""
+},
+"hhZQq6ccbec": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"Ip-R_lanfX0": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"jHw8ENIRvL0": {
+"label": "y",
+"item": "BF Bandito"
+},
+"5zvroLh91tw": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"czGWqDG67-E": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"K9m2u6lo-2A": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"jzMrMfZFKpg": {
+"label": "y",
+"item": "Bonus cars"
+},
+"FwZ1IdFU4o0": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"_376jxNakjc": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"25whKMCKYjU": {
+"label": "y",
+"item": "Helicopter"
+},
+"Dur2tR9DiWI": {
+"label": "y",
+"item": "Chains & Watches"
+},
+"FROQb1_qV9U": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"rH9ut2vpI5w": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"J--R3W_qXSE": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"XVwiUeL0DHU": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"Y51QOHsAIXQ": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"EWqplMWu6b4": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"7wRpog_vgJ8": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"IPHBXS7Aobk": {
+"label": "y",
+"item": ""
+},
+"QfPCDdmE5pk": {
+"label": "n",
+"item": ""
+},
+"mOcQQ2T_1dc": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"NXLJmViglqA": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"KreUR5ova_Q": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"DJIGkRrny-o": {
+"label": "y",
+"item": "Karin Futo"
+},
+"eUuStr41_Ys": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"qnk61jt4DAA": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"bLMBKkHUrgM": {
+"label": "n",
+"item": ""
+},
+"8UWD1avjRgs": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"8a7wkTAOM7o": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"2vQjI1VrQGM": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"Dy2YYy9gP68": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"6M71gGnxNEM": {
+"label": "n",
+"item": ""
+},
+"iNKD0BjetBg": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"mdxTZMiAww8": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"HYxsrCEl1mU": {
+"label": "n",
+"item": ""
+},
+"9xnnCaMfn8M": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"WK55pbKcdKc": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"8s0QVNgJs6M": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"s6NO9afUCAs": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"LxmShGlW8B8": {
+"label": "y",
+"item": "Helicopter"
+},
+"O8o2FekLlWs": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"fqAHcJeR0dY": {
+"label": "y",
+"item": "Helicopter"
+},
+"QyomUtI8uxw": {
+"label": "y",
+"item": "BF Bandito"
+},
+"GikIbLDK6Ls": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"xExv4z_ZBcw": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"VMXjgdnGTxE": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"F6Bqz5NHfFM": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"ggvgUN7F_W4": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"SyDastOZYjo": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"_i68fEXlwfo": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"1K5RSUDA4tw": {
+"label": "y",
+"item": "Karin Futo"
+},
+"vmR8-sRN78o": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"A73v66KphAY": {
+"label": "n",
+"item": ""
+},
+"ixaIFQmvZO4": {
+"label": "y",
+"item": "Helicopter"
+},
+"VDRvHO1r240": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"L6J6Jl0at2k": {
+"label": "n",
+"item": ""
+},
+"QCKMfv8_7es": {
+"label": "n",
+"item": ""
+},
+"_Cn2hHDqZt8": {
+"label": "y",
+"item": "Helicopter"
+},
+"0ltu3d6LrY8": {
+"label": "n",
+"item": ""
+},
+"N5WDb0fu8m4": {
+"label": "y",
+"item": "Karin Futo"
+},
+"ZA2C8DK_QXs": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"0K9FZkoa7NA": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"Voom-Z1U4lY": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"LKahdEEwyQA": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"lEcI11U2XeE": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"P23RcmW3V3Q": {
+"label": "y",
+"item": "Karin Futo"
+},
+"MbcnTh_plhY": {
+"label": "y",
+"item": "Helicopter"
+},
+"NXcDSBTBUZ4": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"GqFMognPK4U": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"V-eK4azRl5k": {
+"label": "n",
+"item": ""
+},
+"2EVrMmDiVPU": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"ZpJex9yK-4o": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"bFKhj2xy7wA": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"BoznJ_W5Q9k": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"GaHrnaSxtEg": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"Fmv0t1DDugs": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"cQOekL3fTX4": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"Vb8Qete-H3s": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"TJ3JkZTfR-Q": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"bOAZ_7eTfIc": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"xdtn6ewE3F0": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"JlJ0Uy6I8Ag": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"rXJTQKQnZPo": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"rvdiXu3rG5k": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"M4BPNV10K2A": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"_7UFvG1V4vk": {
+"label": "y",
+"item": "Pegassi Lustrous Toros"
+},
+"W3TCwMl_vTs": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"O-1VWWy663o": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"5hwaaydoQtI": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"A0MUroMU7Es": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"SvJiJVdur9o": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"1i7qhmKvPBI": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"LK0NEeCr78c": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"FiDvXBXwQvg": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"6ZhRk1jM018": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"vSgDY8GxQjc": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"UfdCwc4zyU0": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"zFgb96gjRTQ": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"-3uMVY_n6UY": {
+"label": "n",
+"item": ""
+},
+"c_mlHrzz28I": {
+"label": "y",
+"item": "Helicopter"
+},
+"5Fy8nXv7Smg": {
+"label": "y",
+"item": "BF Bandito"
+},
+"y-upsi0OIZU": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"v13XWin-Kdw": {
+"label": "n",
+"item": ""
+},
+"MOyU-glz7ls": {
+"label": "y",
+"item": "Float Helicopter"
+},
+"p_pY_b5_Yoc": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"__akERV4TPs": {
+"label": "y",
+"item": "Helicopter"
+},
+"wGllc2P0HsM": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"HPvF1CRXQgc": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"8IXYH5NJx3o": {
+"label": "n",
+"item": ""
+},
+"Zsi8xk55nhw": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"59YaukH5SI8": {
+"label": "y",
+"item": "BF Bandito"
+},
+"7-RCQQiP-wc": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"XdPwygAsG_Q": {
+"label": "y",
+"item": "BF Bandito"
+},
+"KN0z-crEBy8": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"ZT28kkZW1vE": {
+"label": "y",
+"item": "Black Eagle Import M306 TMR"
+},
+"A0Uh9o2PuxQ": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"MAypD5Cma18": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"7piljMM9-Ss": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"dv_ljLDkQRY": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"xQ7TKBjUw-c": {
+"label": "n",
+"item": ""
+},
+"ggutLwNFrP4": {
+"label": "y",
+"item": "Sea Sparrow"
+},
+"gLQkOQKBJuI": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"rFs9Nig5k0E": {
+"label": "n",
+"item": ""
+},
+"ASjg2upERNY": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"_SJOzGlw53I": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"AFtnxg7yYjA": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"O4457MoiY3Y": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"kAguaIMYVMA": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"eF45ovfKu7o": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"fCijjDaAs1A": {
+"label": "n",
+"item": ""
+},
+"gAOks_PjhKk": {
+"label": "m",
+"item": "Invetero Coquette D10"
+},
+"So37C23Prcg": {
+"label": "y",
+"item": "BF Bandito"
+},
+"zcRfhPyMnic": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"l8R0IPaHd34": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"05Mg8s49J8w": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"VG7bnB8WCWU": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"ybyOHK9p-bI": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"9_wV9abNw6g": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"8-1ulE5ki3w": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"bkbIL8C_HlU": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"kMFVgPWWc8M": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"EVdDePdGK-Y": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"0CG5neHGsYE": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"Wv5NzIf5l68": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"r117CPqtu9M": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"pYtjKU2YNHA": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"fxSGL0Qqiz0": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"rD1zWex_RNE": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"V8crtYDk-d4": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"3g_P3CKpefk": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"rsxMq9TQpnE": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"qu3-oXbYfKI": {
+"label": "y",
+"item": "Gilded Dubsta"
+},
+"KtEHtZCTWlc": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"GG52JB7NjSY": {
+"label": "y",
+"item": "Sea Sparrow"
+},
+"tWljwmm1lz4": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"9gIInmwk9Cg": {
+"label": "n",
+"item": ""
+},
+"JcrnMRhuoOw": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"lNvzGy1dSCs": {
+"label": "y",
+"item": "Karin Futo"
+},
+"C-QvzNfUUZE": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"JKvKzH1w1wk": {
+"label": "y",
+"item": "Karin Futo"
+},
+"-BHrXOIWH1c": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"fyAhtznytqw": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"ftVZXMp1IFU": {
+"label": "y",
+"item": "Pussycat Mammatus"
+},
+"hcbCCu-1T9M": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"X-j4KUPp2Fg": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"Z4hdKhNXEjI": {
+"label": "n",
+"item": ""
+},
+"kZxQ1O5w-HM": {
+"label": "y",
+"item": "BF Bandito"
+},
+"OzUX8nN-ycI": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"DwNQIabuOrY": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"RaJfx8qqyOE": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"Kd0KwmtRuyI": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"2tc3z_MDZNE": {
+"label": "n",
+"item": ""
+},
+"IBlQAPkhzMc": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"E3dWkNE4Xrw": {
+"label": "n",
+"item": ""
+},
+"ZDsS-CyQxkw": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"tZDryb_TGPY": {
+"label": "y",
+"item": "Karin Futo"
+},
+"DPAcsqpxtgE": {
+"label": "y",
+"item": "Karin Futo"
+},
+"fodngR4ahT8": {
+"label": "y",
+"item": "BF Bandito"
+},
+"2W9LjMMjfkk": {
+"label": "n",
+"item": ""
+},
+"Tb_xr8XGC4Y": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"s1p2VRrR0ek": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"U20W37Ald-4": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"vu3sKdAZXMo": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"UvfETjfXe0s": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"LW55bzfTSxo": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"ewPJVqhy8Lg": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"GmJNzfT9F8E": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"LlWOYxS_lBg": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"ydrZ51hghIA": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"Yshi3SesIQc": {
+"label": "n",
+"item": ""
+},
+"nwVzAyeeNow": {
+"label": "y",
+"item": "BF Bandito"
+},
+"2-x8HsxsolY": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"K4puKZIICUA": {
+"label": "n",
+"item": ""
+},
+"xHbVPmIST9c": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"wL15VSLn7P0": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"PlARobgPyP4": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"HQgE8MaPEWI": {
+"label": "n",
+"item": ""
+},
+"AK9VlmzZkGg": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"2Uh04dBGnqQ": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"DmAuksehbeU": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"2fuHqmfi8_c": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"82hw3_yui0A": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"jHWjwf57CjU": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"uP2CDehONfI": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"xWI8RJtaaXU": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"CTohCYf_cs8": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"i45oTSJXhOA": {
+"label": "n",
+"item": ""
+},
+"YJo-q5cWJks": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"Mf85FNVeMVM": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"lh3DlrQpM_Y": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"gwL9wH2OHpU": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"adtC3tUHtO8": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"lAh-FAxF-ZM": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"INIZ2vi5Qz8": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"RzRu2xRxiU4": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"5j6fDbT3JeI": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"p7J4IIAH3-k": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"bqEVa2da2cI": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"PLj9yGkJL6M": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"KaGOM2KBuNM": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"ZaMxwfebJ6M": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"gvwoUxESvtM": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"RFCu9mrz9t0": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"6GzpQiy4rJ4": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"Og98J2Hb1hs": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"kEvlyQ7wD0M": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"9wifmvpJmyI": {
+"label": "n",
+"item": ""
+},
+"hBzjb4k4Uoo": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"9g-QUF3wKm4": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"AA3i6jApImQ": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"Gzu0jOJvkLI": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"nFDgU-YONdI": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"cl8MglT5Qus": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"gOW6xZi4fV8": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"YqEVmkVuTCs": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"bg0_YulXpNI": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"CyUPuRUAdzo": {
+"label": "y",
+"item": "Helicopter"
+},
+"kadCCJhv0-Q": {
+"label": "n",
+"item": ""
+},
+"ro2EgbRFPbI": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"DMNmnZh7Ppw": {
+"label": "y",
+"item": "BF Bandito"
+},
+"2ZEMba1UGVY": {
+"label": "n",
+"item": ""
+},
+"FxI38-cjTHk": {
+"label": "y",
+"item": "Pegassi Lustrous Toros"
+},
+"j5R-_jZbewc": {
+"label": "n",
+"item": ""
+},
+"hJl3fxQcV6w": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"Mze8ED2Gn8U": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"CxS3isfSf9E": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"nq-maNO_6Wg": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"uDj8dX5UhtA": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"9Ea-4L7ThCw": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"327rk_uJL0c": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"sq-ZWPI8bkM": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"HXNco99iVcQ": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"Ikjmfdz63dw": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"0IFV2nGHI1s": {
+"label": "m",
+"item": "Western Nightblade"
+},
+"H81-xonUihs": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"St6LzjN7YdY": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"SyS2mrvH964": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"vln9JArgYbY": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"_q5lN2LlG9E": {
+"label": "n",
+"item": ""
+},
+"tmjtnrqINaY": {
+"label": "y",
+"item": "Mammatus"
+},
+"Vs6ehjgvmT0": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"AIRwppKGee8": {
+"label": "n",
+"item": ""
+},
+"rPLTp-Dw1Pg": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"NBPAlAuztF8": {
+"label": "y",
+"item": "BF Bandito"
+},
+"qNrqIuGJNCk": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"3UnqW-xBNHU": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"4NJl4ZGPrgE": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"FlTgwNFRxGE": {
+"label": "y",
+"item": "BF Bandito"
+},
+"fFJTxU5gTek": {
+"label": "y",
+"item": "BF Bandito"
+},
+"7xhD4H74I9Y": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"_yflE-0iWkM": {
+"label": "y",
+"item": "BF Bandito"
+},
+"2DaTgUzQ0X8": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"umi0GLTQm6Q": {
+"label": "n",
+"item": ""
+},
+"tfWCauJCXLM": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"0O-GrI9Qj7o": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"sS71zc5AWKQ": {
+"label": "y",
+"item": "BF Bandito"
+},
+"Sg3JZ00G8o4": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"S2MOL1jscec": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"rOqh3fG0Wiw": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"bJFO2Qy9jTc": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"JGQBYhJxQjU": {
+"label": "n",
+"item": ""
+},
+"c0bl8XLFShM": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"Bb45MwqkTCk": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"ATMsJeoaxLI": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"eum1tNDp7hE": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"qpNk9m-PWZE": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"pbjYun_12PA": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"E-bPqUUd6y0": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"Oi0mID8YTRs": {
+"label": "m",
+"item": "Canis Crawler"
+},
+"5KYSD1AOakA": {
+"label": "y",
+"item": "Pegassi Lustrous Toros"
+},
+"jlDcfTF9PWE": {
+"label": "n",
+"item": ""
+},
+"vRG8Zt7T1i0": {
+"label": "n",
+"item": ""
+},
+"FkOUd9HCMBA": {
+"label": "y",
+"item": "BF Bandito"
+},
+"i6zrD4xrtvQ": {
+"label": "m",
+"item": "Invetero Coquette D10"
+},
+"Bix9XDaHaRg": {
+"label": "y",
+"item": "BF Bandito"
+},
+"-82sN9y9kK0": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"q2-D2ra70uU": {
+"label": "y",
+"item": "BF Bandito"
+},
+"k8Rj4uh0bW0": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"a9idKiC-JvI": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"5t4tmkh6FK4": {
+"label": "y",
+"item": "BF Bandito"
+},
+"cq3ofSvYfvI": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"TcR1pDtx560": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"e2_67__FaSY": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"M9SsfyiJOpE": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"R0y3X684vME": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"Ay6ZqoweCp0": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"ti4VPO2neHg": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"hw7HwoKSxfU": {
+"label": "n",
+"item": ""
+},
+"kyvtyD_ewpI": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"ZviPbIKb4bk": {
+"label": "n",
+"item": ""
+},
+"dIq6E2CxsW4": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"_g1qufd1Y4g": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"KCUO15nt4QI": {
+"label": "n",
+"item": ""
+},
+"A1huYCVhK_M": {
+"label": "m",
+"item": "Canis Crawler"
+},
+"wvOCW16Tqes": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"_vdegkyMdz8": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"GKmfxsjiQTc": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"DYa7YPa5TvE": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"IlqwKZCVw1M": {
+"label": "y",
+"item": "BF Bandito"
+},
+"QCbrwRuQ6VE": {
+"label": "n",
+"item": ""
+},
+"3AkAxqWrw6s": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"s1M5ykrMfpE": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"lUzByp1ZA20": {
+"label": "m",
+"item": "Emperor Sultan"
+},
+"m55ZObx-vKg": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"H5Vmlkwkfbg": {
+"label": "y",
+"item": "BF Bandito"
+},
+"2JSXX5QSd68": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"Fk43Msgd1Vs": {
+"label": "m",
+"item": "Granforma Zorrusso"
+},
+"IglxskoauXk": {
+"label": "m",
+"item": "Canis Crawler"
+},
+"y4gwF8zXTkQ": {
+"label": "m",
+"item": "BF Bandito"
+},
+"ggzpqe9WqjM": {
+"label": "n",
+"item": ""
+},
+"byDif43vr1o": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"Jlm8yl_LHCY": {
+"label": "n",
+"item": ""
+},
+"gLAKZsw8byo": {
+"label": "y",
+"item": "Mammatus"
+},
+"g2y-eOP2G8Y": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"IYAFXg2bsis": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"E7MQYYlCi0k": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"nnEza1IV7zE": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"6sSaS_EAa4E": {
+"label": "m",
+"item": "Mammatus"
+},
+"KMM4GW_od9k": {
+"label": "m",
+"item": "Canis Crawler"
+},
+"U2CyPH_lZ48": {
+"label": "n",
+"item": ""
+},
+"aAmOyiCLRDY": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"WbLlOHvRbx8": {
+"label": "y",
+"item": "BF Bandito"
+},
+"JTYg7NvIexQ": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"vj8Wc7nQAgY": {
+"label": "n",
+"item": ""
+},
+"ZJzKQQ4fCjw": {
+"label": "n",
+"item": ""
+},
+"PDmkL-xCwZc": {
+"label": "y",
+"item": "Mammatus"
+},
+"Tma4A6pB8WI": {
+"label": "y",
+"item": "Mammatus"
+},
+"KWM_N-A-_9s": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"902-aKSq2Zk": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"XUPqGfRBxCE": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"V2t4QoiVmXs": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"c2152OBucLc": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"xP-jULj7EF8": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"0xzUC_eV-mU": {
+"label": "n",
+"item": ""
+},
+"bpZEXaHHYOg": {
+"label": "n",
+"item": ""
+},
+"-YjIQU6SlWo": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"-3YIFCbpjK4": {
+"label": "y",
+"item": "BF Bandito"
+},
+"gI4ugcsL1lE": {
+"label": "y",
+"item": "BF Bandito"
+},
+"25LjnWlKa8I": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"m8wmedd5ozQ": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"Udi7nvsO6nA": {
+"label": "n",
+"item": ""
+},
+"35rBG09qknw": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"DSmAgOawgWM": {
+"label": "n",
+"item": ""
+},
+"wK21_xL7nlA": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"wrj-ZjxB1MU": {
+"label": "m",
+"item": "BF Bandito"
+},
+"mFNHiTKTyTA": {
+"label": "y",
+"item": "BF Bandito"
+},
+"VlwEjcqBRfw": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"wiqdOc0tk1Q": {
+"label": "y",
+"item": "Canis Crawler"
+},
+"LjRgF3a0XZ8": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"21z1SrHMTOo": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"ov9yE5vMsi0": {
+"label": "y",
+"item": "BF Bandito"
+},
+"CGo9ivgjyCU": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"9zZwOBOU_Y0": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"3V916neWEt4": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"1Bh1KM5tQvI": {
+"label": "m",
+"item": "Annis Hellion"
+},
+"R5peBCOA304": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"fwBdcFDjS2A": {
+"label": "y",
+"item": "Mammatus"
+},
+"0EXb_J2KyoQ": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"0C5Jq1WrJY4": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"QS889ENapTU": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"xJeEWEmf-vI": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"7ZeuBupZJDY": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"N0rwkfleq8k": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"cHrzctyLUP8": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"41YiyKnwBo0": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"zIojVCKH7xY": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"aRlQmqyd6No": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"V2P51qc5g1c": {
+"label": "y",
+"item": "BF Bandito"
+},
+"bObe-1jCNyo": {
+"label": "y",
+"item": "Mammatus"
+},
+"FL7G07gBofA": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"QAD5BzEJQuM": {
+"label": "y",
+"item": "Mammatus"
+},
+"i5R4qaJCQRg": {
+"label": "m",
+"item": "Annis Hellion"
+},
+"gJq6__BBkdc": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"hdHKzM3qDQg": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"UqDFdPNID8s": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"nCGkahgz_wA": {
+"label": "n",
+"item": ""
+},
+"OqKC9-F7P0c": {
+"label": "n",
+"item": ""
+},
+"AtUuIAipBaY": {
+"label": "y",
+"item": "BF Bandito"
+},
+"oTejdhtrMHQ": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"8jRFXVcpLcI": {
+"label": "m",
+"item": "Annis Hellion"
+},
+"V5aTSmJiCpA": {
+"label": "n",
+"item": ""
+},
+"cbWTMvRNbuk": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"7lNW6w0ZNxM": {
+"label": "n",
+"item": ""
+},
+"l8CN2rlI42s": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"TFihwX9y_lc": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"ke-ohneskEc": {
+"label": "n",
+"item": ""
+},
+"tm1GFZtyRSw": {
+"label": "y",
+"item": "Annis Hellion"
+},
+"nReqzPG1Ulc": {
+"label": "n",
+"item": ""
+},
+"DZfMUcQ8jUc": {
+"label": "n",
+"item": ""
+},
+"DEI7DRGwcXs": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"1qOIyRKzwCU": {
+"label": "y",
+"item": ""
+},
+"9XIRkQWt3t8": {
+"label": "m",
+"item": "Dodo Seaplane"
+},
+"Zj9EY8WzV5s": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"OKCZeTtqRjA": {
+"label": "y",
+"item": "Declasse Yosemite 1500"
+},
+"LkaApPnuKfQ": {
+"label": "n",
+"item": ""
+},
+"Me5fZEN7U5Q": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"lTTiqf1gZDE": {
+"label": "y",
+"item": "Mammatus"
+},
+"PnkR9OnsH-M": {
+"label": "y",
+"item": "Mammatus"
+},
+"5RgHLBuNLrY": {
+"label": "y",
+"item": "Vapid Stanier"
+},
+"dSdr5t9tOEc": {
+"label": "y",
+"item": "Mammatus"
+},
+"d1Hckk3EzYw": {
+"label": "y",
+"item": "Mammatus"
+},
+"VfztLThyp3Y": {
+"label": "y",
+"item": "Mammatus"
+},
+"Uvv8RQn7HRY": {
+"label": "y",
+"item": "Dodo Seaplane"
+},
+"wx6i7ZFNs68": {
+"label": "y",
+"item": "Mammatus"
+},
+"bTOHloqo6Uk": {
+"label": "y",
+"item": "Mammatus"
+},
+"_TZIrgX3Gnw": {
+"label": "y",
+"item": "Mammatus"
+},
+"1GAuzZempI8": {
+"label": "y",
+"item": "Mammatus"
+},
+"VbZANj6KC-s": {
+"label": "y",
+"item": "Mammatus"
+},
+"qAZZvQszavk": {
+"label": "y",
+"item": "Mammatus"
+},
+"Wieie0yQTic": {
+"label": "y",
+"item": "Mammatus"
+},
+"1rCQY0YrosY": {
+"label": "y",
+"item": "Mammatus"
+},
+"9jDdHM5fKuI": {
+"label": "y",
+"item": "Mammatus"
+},
+"PmaQiRNDKLg": {
+"label": "y",
+"item": ""
+},
+"3WuF0NgnlUk": {
+"label": "n",
+"item": ""
+},
+"mRvZ0BWTt0k": {
+"label": "y",
+"item": ""
+},
+"ot7qNsOLa5Q": {
+"label": "m",
+"item": ""
+},
+"KxMpEP3Z6Lw": {
+"label": "n",
+"item": ""
+},
+"tgH3YdM9x_o": {
+"label": "n",
+"item": ""
+},
+"vThEZPLq2Dk": {
+"label": "m",
+"item": ""
+},
+"TwvdCxa-7KI": {
+"label": "n",
+"item": ""
+},
+"SO_Gf9tq0mI": {
+"label": "n",
+"item": ""
+},
+"9zuNmjF-QX8": {
+"label": "y",
+"item": ""
+},
+"eHk0RN9p99Y": {
+"label": "n",
+"item": ""
+},
+"yYJ9Hjs10MM": {
+"label": "m",
+"item": ""
+},
+"6qfYBgHdyyI": {
+"label": "y",
+"item": ""
+},
+"XKvLvj-OanU": {
+"label": "y",
+"item": ""
+},
+"DHezzKb2Cso": {
+"label": "m",
+"item": ""
+},
+"GwbtREARNUk": {
+"label": "n",
+"item": ""
+},
+"8iXlWB6ssPk": {
+"label": "m",
+"item": ""
+},
+"J4bY6MVm75k": {
+"label": "y",
+"item": ""
+},
+"sq-sjhf_Ur4": {
+"label": "y",
+"item": ""
+},
+"0lLEiIyIjA0": {
+"label": "y",
+"item": ""
+},
+"KG1ugI8ksYs": {
+"label": "m",
+"item": ""
+},
+"ty_8AQ95wGI": {
+"label": "y",
+"item": ""
+},
+"tQeZxGPDLAc": {
+"label": "y",
+"item": ""
+},
+"--j6BHcNtsM": {
+"label": "m",
+"item": ""
+},
+"R-Sdd0UucoY": {
+"label": "y",
+"item": ""
+},
+"TLOqOqPwDlU": {
+"label": "y",
+"item": ""
+},
+"YO_uiQqCWR0": {
+"label": "y",
+"item": ""
+},
+"xz8rQ0mHsJ4": {
+"label": "y",
+"item": ""
+},
+"KSbrVJarrMw": {
+"label": "m",
+"item": ""
+},
+"zhTer5EkkE4": {
+"label": "y",
+"item": ""
+},
+"cIyshl6kI0k": {
+"label": "y",
+"item": ""
+},
+"JgfZlR0VtDA": {
+"label": "y",
+"item": ""
+},
+"6mmhpp73p9M": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"B-hzA7RN2n4": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"OxBD2_I13jM": {
+"label": "y",
+"item": ""
+},
+"bVN50f9y8Pc": {
+"label": "m",
+"item": ""
+},
+"kYhHG2X1deI": {
+"label": "y",
+"item": "Free tank"
+},
+"ZhQXnfak0Os": {
+"label": "y",
+"item": "Bonnie & Clyde easter egg"
+},
+"S4iEiuWH9-A": {
+"label": "m",
+"item": ""
+},
+"6li19uyzVXM": {
+"label": "y",
+"item": ""
+},
+"XfQrkwk1GMY": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"3iHJHgNnMfM": {
+"label": "m",
+"item": ""
+},
+"_F1HhBuNVz8": {
+"label": "m",
+"item": ""
+},
+"U7STSlcmLM0": {
+"label": "m",
+"item": ""
+},
+"eN6a_iY0ujc": {
+"label": "y",
+"item": ""
+},
+"LrOpeVKEuJc": {
+"label": "n",
+"item": ""
+},
+"-o7ebsUSnnA": {
+"label": "y",
+"item": ""
+},
+"s1hb18QPbXQ": {
+"label": "y",
+"item": ""
+},
+"c359KEoNI0U": {
+"label": "n",
+"item": ""
+},
+"l44mlsDhn_k": {
+"label": "y",
+"item": ""
+},
+"l6b7fp5P5lM": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"eiiuW1d9HoQ": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"DsGvK_e2qBc": {
+"label": "y",
+"item": ""
+},
+"_2Vq23qZvlw": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"69192e3BSxY": {
+"label": "n",
+"item": ""
+},
+"fB1oQGuEjLg": {
+"label": "n",
+"item": ""
+},
+"IlceRXs4ZMk": {
+"label": "y",
+"item": ""
+},
+"vrDPpxZbrFk": {
+"label": "y",
+"item": ""
+},
+"w5pCxdCRaOE": {
+"label": "y",
+"item": ""
+},
+"W-niVOZ82Ds": {
+"label": "y",
+"item": ""
+},
+"KmzSPhIzhlE": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"DeRS82aC9Io": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"sTGMc9qDahs": {
+"label": "y",
+"item": "Gold weapons"
+},
+"DmK9DxWz6S0": {
+"label": "m",
+"item": ""
+},
+"W3pEk5dtwbk": {
+"label": "y",
+"item": ""
+},
+"RGjSVt5C4-c": {
+"label": "n",
+"item": ""
+},
+"yKxb9Ek1rVs": {
+"label": "y",
+"item": ""
+},
+"r94GSi74r4E": {
+"label": "y",
+"item": ""
+},
+"bkfkLtv2-G8": {
+"label": "y",
+"item": ""
+},
+"Hs777PW1RTU": {
+"label": "y",
+"item": ""
+},
+"qfMVZYtvQcA": {
+"label": "y",
+"item": ""
+},
+"KRBU9n4CnyE": {
+"label": "m",
+"item": ""
+},
+"u5_TxCl3CMY": {
+"label": "n",
+"item": ""
+},
+"hMaWdOI7v2o": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"jvBTkRdXiJo": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"uTtVeEYlBQE": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"1CRimmMVV2k": {
+"label": "n",
+"item": ""
+},
+"MfY8WP5sa9E": {
+"label": "m",
+"item": ""
+},
+"-tXMCfdAD5k": {
+"label": "n",
+"item": ""
+},
+"aeZZNwfjZ5Q": {
+"label": "y",
+"item": ""
+},
+"DJx9KQHIm4g": {
+"label": "y",
+"item": ""
+},
+"bScHEmZsUe0": {
+"label": "m",
+"item": ""
+},
+"mbcVX6vldHk": {
+"label": "m",
+"item": ""
+},
+"cX9Gv-57BQE": {
+"label": "m",
+"item": ""
+},
+"PvQ9cGEEdpg": {
+"label": "y",
+"item": ""
+},
+"PN6Jb5woys8": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"NbZpUVjNCWs": {
+"label": "y",
+"item": ""
+},
+"ebCDjece6PM": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"evRwERBjFqc": {
+"label": "m",
+"item": ""
+},
+"EWrKfd2ddjo": {
+"label": "n",
+"item": ""
+},
+"SHBv6wMEEhE": {
+"label": "n",
+"item": ""
+},
+"jHhdAx6meHw": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"u7Rtegrtsp8": {
+"label": "y",
+"item": ""
+},
+"GanTKVP2-YE": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"zjWoIH_UbEQ": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"CKYeYriEtPU": {
+"label": "m",
+"item": ""
+},
+"gCj0yPkvVZI": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"dWlrNYptmV8": {
+"label": "m",
+"item": "Vercetti Estate"
+},
+"6QL014geaqE": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"RV1omkfCEjE": {
+"label": "m",
+"item": ""
+},
+"G7F87MGrGQ4": {
+"label": "n",
+"item": ""
+},
+"cfldNrUTIG0": {
+"label": "y",
+"item": "Bravado Gauntlet"
+},
+"Nu-S_aHQVBI": {
+"label": "y",
+"item": ""
+},
+"yJVXo6EuZKw": {
+"label": "m",
+"item": ""
+},
+"Az_0Hl6Tyqs": {
+"label": "n",
+"item": ""
+},
+"cohu5ucle3Q": {
+"label": "y",
+"item": ""
+},
+"ZPhhKfvdMms": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"OxmA36Hnaho": {
+"label": "n",
+"item": ""
+},
+"vesGCB9l-oc": {
+"label": "y",
+"item": "Free tank"
+},
+"yzFQmkAg5t0": {
+"label": "y",
+"item": ""
+},
+"7TAiNQLWZpc": {
+"label": "y",
+"item": "Gold weapons"
+},
+"SrMNeAJoUv4": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"p1Dr2rBrnCo": {
+"label": "m",
+"item": ""
+},
+"9ipoe2A3km0": {
+"label": "m",
+"item": ""
+},
+"zvXU7SSsN9Q": {
+"label": "m",
+"item": ""
+},
+"801d0nmReMM": {
+"label": "y",
+"item": "B&G Ark Royal watch"
+},
+"WyNniy9kRdY": {
+"label": "m",
+"item": ""
+},
+"_uDHZzsEpO4": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"FZMRKlIkZ18": {
+"label": "m",
+"item": ""
+},
+"jQswciY6V7g": {
+"label": "y",
+"item": ""
+},
+"gxk4RR3Fa50": {
+"label": "m",
+"item": ""
+},
+"o6y_YZiJ3ls": {
+"label": "m",
+"item": ""
+},
+"zcZsM-MCcvc": {
+"label": "m",
+"item": ""
+},
+"vei4ujMTcf8": {
+"label": "n",
+"item": ""
+},
+"MlOxhhP4gi8": {
+"label": "y",
+"item": "Gold weapons"
+},
+"9neTG1tex3Y": {
+"label": "n",
+"item": ""
+},
+"L0G-WkK3tUo": {
+"label": "m",
+"item": ""
+},
+"fe_khYi7GqQ": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"91KkuLSAG9k": {
+"label": "y",
+"item": ""
+},
+"b6XpOdyGe2g": {
+"label": "n",
+"item": ""
+},
+"a9H8fzUiQlk": {
+"label": "y",
+"item": ""
+},
+"X2BNZRlyxjE": {
+"label": "m",
+"item": ""
+},
+"ihOyHI4-f3w": {
+"label": "y",
+"item": ""
+},
+"v4E6w91IRHw": {
+"label": "y",
+"item": ""
+},
+"p5Th49cI_ik": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"X-LArV6obIg": {
+"label": "n",
+"item": ""
+},
+"arXZfpWjFcg": {
+"label": "n",
+"item": ""
+},
+"kl6El_xVcTM": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"L6Y7V8eQa4U": {
+"label": "y",
+"item": ""
+},
+"-66UNOe4KHI": {
+"label": "m",
+"item": ""
+},
+"R58ppyMUePs": {
+"label": "y",
+"item": ""
+},
+"nTU4il4XjfU": {
+"label": "y",
+"item": ""
+},
+"2baiuqzjaG8": {
+"label": "n",
+"item": ""
+},
+"4bjkmvdzzWQ": {
+"label": "m",
+"item": ""
+},
+"1GuwcKSEXKA": {
+"label": "n",
+"item": ""
+},
+"gHyzI5nncm8": {
+"label": "m",
+"item": ""
+},
+"dmMRZskjT9I": {
+"label": "y",
+"item": ""
+},
+"2Dbk1kXw9eE": {
+"label": "y",
+"item": ""
+},
+"Jj4ACz5bzMQ": {
+"label": "y",
+"item": "Gold Lustrous Toros"
+},
+"EHGWf7FtRPQ": {
+"label": "n",
+"item": ""
+},
+"BUgdghQdSB8": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"riLbHWmMPzQ": {
+"label": "y",
+"item": ""
+},
+"GaUg1Y4l2kU": {
+"label": "n",
+"item": ""
+},
+"BULIgzSlg5o": {
+"label": "n",
+"item": ""
+},
+"MsTp5iuTbpI": {
+"label": "m",
+"item": ""
+},
+"1SR1W1LnyYY": {
+"label": "n",
+"item": ""
+},
+"DCYYjhI7Skk": {
+"label": "n",
+"item": ""
+},
+"avbLK7DU_AE": {
+"label": "n",
+"item": ""
+},
+"eJSmz1CjT64": {
+"label": "n",
+"item": ""
+},
+"S6KOlhQZApk": {
+"label": "n",
+"item": ""
+},
+"lyA03yKyQ5E": {
+"label": "y",
+"item": ""
+},
+"njWv6VW0tt4": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"5INVQ2nzLg0": {
+"label": "m",
+"item": "Revenant Gauntlet"
+},
+"SLc8aa75s8s": {
+"label": "m",
+"item": ""
+},
+"6JZefS396II": {
+"label": "n",
+"item": ""
+},
+"3PTdaTso5NM": {
+"label": "m",
+"item": ""
+},
+"RjWcdQbEdDU": {
+"label": "y",
+"item": ""
+},
+"aIhTikw7aeg": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"_CcFipIrHnI": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"9EbucPN89Uc": {
+"label": "n",
+"item": ""
+},
+"e8Squ9I_AdY": {
+"label": "y",
+"item": ""
+},
+"a2PXObRtCF0": {
+"label": "y",
+"item": "Kill Bill truck"
+},
+"NuwaymLzBX0": {
+"label": "y",
+"item": "Free tank"
+},
+"ey6sHPJNqZM": {
+"label": "y",
+"item": "Gold Gilded Dubsta"
+},
+"0ZQTrhe0p04": {
+"label": "m",
+"item": ""
+},
+"t6h7E3NXl2s": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"qgzzMuGCFs4": {
+"label": "m",
+"item": ""
+},
+"v7dxwoTETxw": {
+"label": "y",
+"item": ""
+},
+"X-JRHxC0Yz0": {
+"label": "y",
+"item": ""
+},
+"FMQuGfQwvx8": {
+"label": "m",
+"item": ""
+},
+"9T9iQeSOmHQ": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"mbe81OdFBkg": {
+"label": "m",
+"item": ""
+},
+"PbWQNViBxg0": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"gTxMoJoGfhY": {
+"label": "y",
+"item": ""
+},
+"8VQg35VeDUA": {
+"label": "y",
+"item": "Vapid Marshall"
+},
+"EvTHkk_Pr9s": {
+"label": "m",
+"item": ""
+},
+"yxIWzCQmrGk": {
+"label": "m",
+"item": ""
+},
+"R-iXYY-LmHo": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"m6fY4rgtwFY": {
+"label": "y",
+"item": ""
+},
+"2NqYHHLTd4I": {
+"label": "m",
+"item": ""
+},
+"7axPGJFw6nQ": {
+"label": "y",
+"item": ""
+},
+"A7OddsrU-Ok": {
+"label": "y",
+"item": ""
+},
+"C1g1rrluBTw": {
+"label": "y",
+"item": ""
+},
+"1r67v-5XmY8": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"3hFGqyV5SLo": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"T_J8zlWl-cI": {
+"label": "n",
+"item": ""
+},
+"MYfUo1RMWEk": {
+"label": "m",
+"item": ""
+},
+"shk0A962sGk": {
+"label": "y",
+"item": ""
+},
+"n9yUqOPT_70": {
+"label": "y",
+"item": ""
+},
+"LchtPb4zaLw": {
+"label": "y",
+"item": "AP Royal Oak watch"
+},
+"eRkH2_mfrO4": {
+"label": "y",
+"item": "Granforma Tsunami Zorrusso"
+},
+"VBwV_KbJ81w": {
+"label": "y",
+"item": ""
+},
+"_k7sem5cmog": {
+"label": "n",
+"item": ""
+},
+"vRb2lVi534U": {
+"label": "y",
+"item": ""
+},
+"bDDhmKjVyts": {
+"label": "y",
+"item": ""
+},
+"uJJOMQv-bes": {
+"label": "n",
+"item": ""
+},
+"Pd7tO6C-reo": {
+"label": "y",
+"item": ""
+},
+"Z99iVvumXOI": {
+"label": "n",
+"item": ""
+},
+"N_s3duR9OTw": {
+"label": "m",
+"item": ""
+},
+"uBJpzceKmj4": {
+"label": "n",
+"item": ""
+},
+"p9gxXRosQq0": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"28dp31UcRs0": {
+"label": "y",
+"item": ""
+},
+"sVnPkuLR8BI": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"pePsPZjcPSc": {
+"label": "y",
+"item": ""
+},
+"KP0JG04T-h0": {
+"label": "y",
+"item": ""
+},
+"B_1FUfg5knM": {
+"label": "y",
+"item": ""
+},
+"N9_VKfv1kf8": {
+"label": "y",
+"item": ""
+},
+"73iDqIUvY2g": {
+"label": "y",
+"item": ""
+},
+"-P98kZjuWuU": {
+"label": "y",
+"item": ""
+},
+"-DL7FyZAHsk": {
+"label": "m",
+"item": ""
+},
+"v-VMFWTZMzE": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"dlQqYIxhVRs": {
+"label": "n",
+"item": ""
+},
+"y2x1C2QaCkU": {
+"label": "n",
+"item": ""
+},
+"Db9ElWbERWc": {
+"label": "m",
+"item": ""
+},
+"p7SiXSkmOgk": {
+"label": "y",
+"item": ""
+},
+"8V0kF4pFe8o": {
+"label": "n",
+"item": ""
+},
+"0rT4ZAJSaDI": {
+"label": "y",
+"item": ""
+},
+"c4cEeSGWrW4": {
+"label": "y",
+"item": ""
+},
+"blnivtwZSdQ": {
+"label": "y",
+"item": ""
+},
+"CBDQxhCxqDY": {
+"label": "y",
+"item": ""
+},
+"dmxYXBFI-GM": {
+"label": "y",
+"item": ""
+},
+"eki_ZXu-SUU": {
+"label": "m",
+"item": ""
+},
+"CE6M2sfQrT8": {
+"label": "m",
+"item": ""
+},
+"gElo2M3CmFk": {
+"label": "m",
+"item": ""
+},
+"2P4eE6uhE5Y": {
+"label": "m",
+"item": ""
+},
+"cqm4zMpCHQg": {
+"label": "y",
+"item": ""
+},
+"Si1clOBvYJs": {
+"label": "n",
+"item": ""
+},
+"IewnuNL0dnA": {
+"label": "y",
+"item": ""
+},
+"JxrnB1yPgDI": {
+"label": "m",
+"item": ""
+},
+"37BsnnOa05Y": {
+"label": "m",
+"item": ""
+},
+"yK-8Y6-pgBk": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"eJWTPVYxmAU": {
+"label": "m",
+"item": ""
+},
+"HVaErBW3h6I": {
+"label": "y",
+"item": ""
+},
+"Fnr5MSp5PWQ": {
+"label": "y",
+"item": "Free tank"
+},
+"EcCnNiwlzIE": {
+"label": "m",
+"item": ""
+},
+"UOZclJErZ-U": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"P0I4Gds7xeU": {
+"label": "m",
+"item": ""
+},
+"kiCvcOi4ZUE": {
+"label": "n",
+"item": ""
+},
+"bgR4Y9IWFqg": {
+"label": "y",
+"item": ""
+},
+"rO6i-KHlrz8": {
+"label": "y",
+"item": ""
+},
+"0o4G_N0Tlto": {
+"label": "y",
+"item": ""
+},
+"gtmkLO6O3VA": {
+"label": "y",
+"item": "Free tank"
+},
+"dDsG1PBt92k": {
+"label": "n",
+"item": ""
+},
+"IRTWiWVcKzc": {
+"label": "n",
+"item": ""
+},
+"GvLrkbWi6fU": {
+"label": "y",
+"item": "1965 Buick Riviera"
+},
+"P9QfBT67aI8": {
+"label": "y",
+"item": ""
+},
+"L7_YesK4pGY": {
+"label": "y",
+"item": ""
+},
+"LxqJVyD3FcM": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"_e9WUCGNzUY": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"9116X3hRWo4": {
+"label": "y",
+"item": ""
+},
+"kuMB9hyh-GU": {
+"label": "y",
+"item": ""
+},
+"Q6SdD8Bdids": {
+"label": "m",
+"item": ""
+},
+"YlIosLnBawo": {
+"label": "y",
+"item": ""
+},
+"fOvY8RH1Z6g": {
+"label": "n",
+"item": ""
+},
+"h6KfQXL7Utw": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"w1PrFOITXPs": {
+"label": "n",
+"item": ""
+},
+"YNJWOhl1Sas": {
+"label": "y",
+"item": ""
+},
+"QaMYuH_Q3EY": {
+"label": "m",
+"item": ""
+},
+"qbf4BPOHmrc": {
+"label": "y",
+"item": ""
+},
+"VenYaHK39gs": {
+"label": "y",
+"item": ""
+},
+"eBfcXGl_BKo": {
+"label": "y",
+"item": "Bonnie & Clyde car"
+},
+"vt0qarcz7e0": {
+"label": "n",
+"item": ""
+},
+"H0Sit5xRN2c": {
+"label": "n",
+"item": ""
+},
+"Bb-zxJ2fUCg": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"V5MVI5ptzlI": {
+"label": "n",
+"item": ""
+},
+"sK4_CaEXdzo": {
+"label": "m",
+"item": ""
+},
+"UvfDdw8SiGA": {
+"label": "m",
+"item": ""
+},
+"eTLn7EuKP6Q": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"kX79fmF6I8g": {
+"label": "m",
+"item": ""
+},
+"JdWvNhW90dQ": {
+"label": "y",
+"item": "Gold Rush Tempesta"
+},
+"tKGOjTeNYQI": {
+"label": "m",
+"item": ""
+},
+"9Fa3_cl1Pao": {
+"label": "m",
+"item": ""
+},
+"mguT-A1QiXI": {
+"label": "y",
+"item": ""
+},
+"Y7kgUTf3LCQ": {
+"label": "y",
+"item": ""
+},
+"HZkefcARIlk": {
+"label": "y",
+"item": "Novak Laurent Argonaut watch"
+},
+"6cBPzSxb4_E": {
+"label": "n",
+"item": ""
+},
+"BO2nvbHlakE": {
+"label": "n",
+"item": ""
+},
+"b0Kne6B8OCY": {
+"label": "m",
+"item": ""
+},
+"OcFVoRWKx2o": {
+"label": "y",
+"item": ""
+},
+"1EplfXHmvx0": {
+"label": "y",
+"item": ""
+},
+"BYuGxRFI62k": {
+"label": "y",
+"item": ""
+},
+"jmUsJdJ0yGc": {
+"label": "m",
+"item": ""
+},
+"BVLJmyZr7d0": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"4u0cD6jBEMI": {
+"label": "n",
+"item": ""
+},
+"7596S92p7_k": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"Cxzhfhnvarg": {
+"label": "y",
+"item": ""
+},
+"2taq1bCHFNc": {
+"label": "m",
+"item": ""
+},
+"ajF4OsCvjhM": {
+"label": "y",
+"item": ""
+},
+"hsYQeHXU4Uk": {
+"label": "n",
+"item": ""
+},
+"nmdGSKZHsOM": {
+"label": "m",
+"item": ""
+},
+"tytHjoYTfhw": {
+"label": "y",
+"item": ""
+},
+"OTedwWpoVKE": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"F8l7nJVvIYA": {
+"label": "y",
+"item": ""
+},
+"RxNEL8Ve5tk": {
+"label": "y",
+"item": ""
+},
+"T2zy4z77ycw": {
+"label": "m",
+"item": ""
+},
+"4tp4-hhwrjE": {
+"label": "y",
+"item": ""
+},
+"TlMYsBgUYHo": {
+"label": "m",
+"item": ""
+},
+"if_RSGd-jh8": {
+"label": "y",
+"item": ""
+},
+"WrEqhrnYXRo": {
+"label": "y",
+"item": ""
+},
+"jX6qkFYtIVc": {
+"label": "n",
+"item": ""
+},
+"CQjcVDmYmIM": {
+"label": "y",
+"item": ""
+},
+"6L0Kk1Y9XK4": {
+"label": "y",
+"item": ""
+},
+"g1an3NZFtZs": {
+"label": "n",
+"item": ""
+},
+"Mhc9ZKHAWRI": {
+"label": "y",
+"item": ""
+},
+"qPfdTBNZYsc": {
+"label": "y",
+"item": ""
+},
+"Bjr3PQxSUow": {
+"label": "y",
+"item": ""
+},
+"ZCYuyhQGsp4": {
+"label": "y",
+"item": ""
+},
+"aPmIcDqgDT8": {
+"label": "y",
+"item": ""
+},
+"m7qbOcYuHcM": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"7hRt0SryygY": {
+"label": "m",
+"item": ""
+},
+"-0NdDnDXa64": {
+"label": "n",
+"item": ""
+},
+"Nah0AM8GGUM": {
+"label": "m",
+"item": "Easter egg"
+},
+"_pMusSkDF-k": {
+"label": "n",
+"item": ""
+},
+"1e6aMXQoQMw": {
+"label": "y",
+"item": ""
+},
+"vE9cmQbc56c": {
+"label": "m",
+"item": ""
+},
+"Dlnq5MS8wZ0": {
+"label": "y",
+"item": "Albany Cuban Hermes"
+},
+"DDXBpjdX4KE": {
+"label": "y",
+"item": ""
+},
+"44fw2XrvUfA": {
+"label": "n",
+"item": ""
+},
+"Pp8EPgEZBxA": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"9AE4eNqv9Yg": {
+"label": "y",
+"item": "Legendary knife"
+},
+"7VN7uWEZPXo": {
+"label": "y",
+"item": "Free tank"
+},
+"18SjlXStTE4": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"BX03EJgJfyQ": {
+"label": "y",
+"item": "Gold Lamborghini"
+},
+"RQCU8qzsAj8": {
+"label": "y",
+"item": "Shark Knife"
+},
+"n1jD_7R5FKs": {
+"label": "y",
+"item": "Gold weapons"
+},
+"krdSHQHpKYc": {
+"label": "m",
+"item": ""
+},
+"fv3f50FZNBw": {
+"label": "y",
+"item": "Pink Mammatus plane"
+},
+"-4xNgMie8eU": {
+"label": "m",
+"item": "Legendary gun"
+},
+"pdfSxWnX8sU": {
+"label": "y",
+"item": "Royal Ruby Emerus"
+},
+"KmTZGOhLp94": {
+"label": "y",
+"item": "Kingfishers W-22 Small Game Rifle"
+},
+"m-EyXpGLWUg": {
+"label": "n",
+"item": ""
+},
+"cFM9GCneK2Q": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"9hmxbaxZWfs": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"UV6kHWjjz2o": {
+"label": "y",
+"item": "Alien easter egg"
+},
+"qdUu9uuOW-o": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"eSFDQYoxChk": {
+"label": "y",
+"item": "Gold weapons"
+},
+"_dIZq_8OHbM": {
+"label": "y",
+"item": "Dragon Gate Furia"
+},
+"oxHqryfdlRk": {
+"label": "y",
+"item": "BF Bandito"
+},
+"ClESNlYrzJU": {
+"label": "m",
+"item": ""
+},
+"ZusbfT47yfg": {
+"label": "m",
+"item": "Mansion gun room"
+},
+"rQLqBFOkm6Y": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"wOSuSVxXDmQ": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"xr-10HcnJno": {
+"label": "y",
+"item": "Moses' Sultan"
+},
+"MKudGqeb2DA": {
+"label": "n",
+"item": ""
+},
+"4j88Bjtaggo": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"YiNKXUYiGvw": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"Ut3CHflsLmI": {
+"label": "n",
+"item": ""
+},
+"FignbWRdNSI": {
+"label": "n",
+"item": ""
+},
+"AeCo3Og4lMY": {
+"label": "m",
+"item": ""
+},
+"g5uUA0MoDZM": {
+"label": "y",
+"item": ""
+},
+"eem_jaDaSR4": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"jPOX-phBpxs": {
+"label": "y",
+"item": "Tsunami Zorrusso"
+},
+"4PFDiiNB9uk": {
+"label": "y",
+"item": "Copperheads Gauntlet"
+},
+"OENpY0c2Z10": {
+"label": "m",
+"item": "Easter egg"
+},
+"LfpqpLJEA2U": {
+"label": "y",
+"item": "Lucia's unique gun"
+},
+"g3V1xDjZiNg": {
+"label": "n",
+"item": ""
+},
+"Lnwc6cvBtaU": {
+"label": "y",
+"item": "Cursed knife"
+},
+"gSFy4WXLXg0": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"esoaQiL3QYI": {
+"label": "n",
+"item": ""
+},
+"DImuizq6il8": {
+"label": "y",
+"item": "Message in a bottle"
+},
+"KueG6WgSUSA": {
+"label": "y",
+"item": "Private jet"
+},
+"t2ZviA-780s": {
+"label": "y",
+"item": "Ghostbusters car"
+},
+"VfYRCcbvKKs": {
+"label": "y",
+"item": ""
+},
+"wXrNAKiTKpY": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"3pSmSFe4ph4": {
+"label": "y",
+"item": "Pfister Growler Abejorro"
+},
+"eSmJjBoJxQg": {
+"label": "m",
+"item": "Easter egg"
+},
+"yXyynAqp3uU": {
+"label": "y",
+"item": ""
+},
+"-VB6J4CqZZA": {
+"label": "y",
+"item": "Gold Dubsta"
+},
+"FWw8HH70fic": {
+"label": "y",
+"item": "Red Queen Dubsta"
+},
+"RAXDJD2ftDs": {
+"label": "m",
+"item": "Easter egg"
+},
+"PeDQCm-Ae3U": {
+"label": "y",
+"item": "Saw trap sniper"
+},
+"FhwKoly5ctg": {
+"label": "m",
+"item": "Demonic easter egg"
+},
+"NiKhAbuaxeI": {
+"label": "n",
+"item": ""
+},
+"h0vhBuowLDc": {
+"label": "y",
+"item": "Free tank"
+},
+"DmhE1DcXZKI": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"MTgYj8ZyVcc": {
+"label": "n",
+"item": ""
+},
+"SCeGodGz9co": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"ngsbDsjzd_U": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"q-g2JUHAVWQ": {
+"label": "y",
+"item": "Gold weapons"
+},
+"EcpJO1qvHss": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"bznFIo06JJk": {
+"label": "y",
+"item": "Kit car"
+},
+"V023RvhYf78": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"sexOLBWzqXk": {
+"label": "y",
+"item": ""
+},
+"CX6UsP74cS0": {
+"label": "y",
+"item": "Free shotgun"
+},
+"jkRDp02pBQI": {
+"label": "y",
+"item": ""
+},
+"b0-vop7GSRA": {
+"label": "y",
+"item": "Legendary sniper rifles"
+},
+"CzrTKoZghYY": {
+"label": "y",
+"item": ""
+},
+"WBJQniLWngk": {
+"label": "m",
+"item": "Easter egg"
+},
+"mcNttGUVkLk": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"kXdUQE9GzPI": {
+"label": "y",
+"item": "Mustang GT"
+},
+"J9ipvj67EFQ": {
+"label": "n",
+"item": ""
+},
+"aRt_mZbpBQ0": {
+"label": "m",
+"item": "Rare cop car"
+},
+"rFncNrEWRK0": {
+"label": "y",
+"item": "Knife in tank"
+},
+"-qPkjHJ4Nug": {
+"label": "y",
+"item": ""
+},
+"gBQaajDjirA": {
+"label": "m",
+"item": "Jurassic Park easter egg"
+},
+"Xi-BDWgypbM": {
+"label": "y",
+"item": "Glock with switch"
+},
+"ShyvqfLd99E": {
+"label": "y",
+"item": ""
+},
+"nS3FfvLmTuE": {
+"label": "m",
+"item": ""
+},
+"hdcKAte9WbY": {
+"label": "y",
+"item": ""
+},
+"1MpKP-3BqSM": {
+"label": "y",
+"item": ""
+},
+"fK4p2IvsVH4": {
+"label": "y",
+"item": "K17 MCD"
+},
+"yA0uB1bJX7A": {
+"label": "y",
+"item": ""
+},
+"8e37a1-FgVw": {
+"label": "y",
+"item": "Vapid Dominator GT"
+},
+"adJcnOxppt8": {
+"label": "y",
+"item": "Secret bunker"
+},
+"wGlrgWmdlDI": {
+"label": "m",
+"item": "Hot Wheels car"
+},
+"BNmLamk_R2I": {
+"label": "y",
+"item": "Mercenary LMG"
+},
+"fch82Vvlgu0": {
+"label": "y",
+"item": "Free tank"
+},
+"_HM8MQHCz7E": {
+"label": "m",
+"item": ""
+},
+"OIadRlJ5Hg8": {
+"label": "y",
+"item": "ATV"
+},
+"0J66O2f4aSg": {
+"label": "m",
+"item": "Hellfire Club easter egg"
+},
+"KWB9pyZ-IBU": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"GLK53ZvCiNU": {
+"label": "n",
+"item": ""
+},
+"wA5JPdQXRmU": {
+"label": "m",
+"item": ""
+},
+"f4j2F09pC1A": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"b7vz68HjbXY": {
+"label": "y",
+"item": "Custom Ferrari"
+},
+"NOr0Wn49JKA": {
+"label": "n",
+"item": ""
+},
+"3JmXC6bEyPM": {
+"label": "y",
+"item": "K17 pistol"
+},
+"CnPKzS0fZzs": {
+"label": "m",
+"item": ""
+},
+"DwN3B2Ey71g": {
+"label": "y",
+"item": ""
+},
+"deKFVqbBKJE": {
+"label": "y",
+"item": "Free tank"
+},
+"uNoXarZJqgk": {
+"label": "y",
+"item": ""
+},
+"fhgQzfp7ldA": {
+"label": "y",
+"item": "Honeycomb Emerus"
+},
+"oRQpzSscpII": {
+"label": "m",
+"item": "Silent Hill ghost easter egg"
+},
+"3_RfsG7WT9s": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"TI0fXGzjq9U": {
+"label": "m",
+"item": "Breaking Bad easter eggs"
+},
+"zAbH66CgUm8": {
+"label": "n",
+"item": ""
+},
+"xFAhzUf_kBw": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"OgYpfkq7Lr4": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"TgkHgD2BUT0": {
+"label": "y",
+"item": "McLaren"
+},
+"FaSmYOPKbRs": {
+"label": "y",
+"item": "Super400 shotgun"
+},
+"H85QA7aH8FQ": {
+"label": "m",
+"item": "Easter egg"
+},
+"6C3pe1mYKJo": {
+"label": "y",
+"item": "Fighter jet"
+},
+"ZQA2bleC6Fg": {
+"label": "y",
+"item": "Bigfoot"
+},
+"ypYTxRUE1JQ": {
+"label": "n",
+"item": ""
+},
+"Sw22UXm_0mo": {
+"label": "y",
+"item": "Legendary sniper rifles"
+},
+"WjEp85iGHS4": {
+"label": "m",
+"item": ""
+},
+"JxFtTPLPdG0": {
+"label": "m",
+"item": ""
+},
+"55TomKotK2c": {
+"label": "y",
+"item": "Fast and Furious car"
+},
+"Ye0JOC8U14A": {
+"label": "y",
+"item": "Black Widow Emerus"
+},
+"U6d536AmzMw": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"51mQwBkhWnM": {
+"label": "y",
+"item": "Schafter"
+},
+"1zw-0uNVIPc": {
+"label": "y",
+"item": "Legendary guns"
+},
+"5etmlv2gJWU": {
+"label": "y",
+"item": "Silenced legendary AR"
+},
+"CSVJXXer99I": {
+"label": "m",
+"item": ""
+},
+"h49Hr__3__s": {
+"label": "n",
+"item": ""
+},
+"a_f_YiP2jvE": {
+"label": "m",
+"item": ""
+},
+"7kCNhGg-Zwk": {
+"label": "y",
+"item": ""
+},
+"MjzzeqW7nrM": {
+"label": "n",
+"item": ""
+},
+"q8_vxvJbkQQ": {
+"label": "y",
+"item": "Golden gun"
+},
+"9ZgmGTIIbHI": {
+"label": "y",
+"item": ""
+},
+"VRVw1jzL6B4": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"MslI64yTVAU": {
+"label": "y",
+"item": ""
+},
+"yrkpkYYzalE": {
+"label": "y",
+"item": "Grenade launcher"
+},
+"FSeMJ1L_hnQ": {
+"label": "y",
+"item": "Cursed knife"
+},
+"h8dSw9UhaFw": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"-yyau_4PBk8": {
+"label": "y",
+"item": ""
+},
+"_QLOLwMg-24": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"jtl-gBen8AA": {
+"label": "n",
+"item": ""
+},
+"q2e9KAYxRu4": {
+"label": "m",
+"item": ""
+},
+"_Lysa8-Xkjg": {
+"label": "m",
+"item": ""
+},
+"7lKiRrzMGTc": {
+"label": "y",
+"item": "Casa Guardia"
+},
+"mfRia3jfbuc": {
+"label": "m",
+"item": "Ghostbusters car"
+},
+"GaoyyRH9jDo": {
+"label": "y",
+"item": "Tommy Vercetti weapon container"
+},
+"LYwkmmcmg7E": {
+"label": "m",
+"item": ""
+},
+"CdHPA1INy3I": {
+"label": "n",
+"item": ""
+},
+"Q0dCrLTKdV4": {
+"label": "y",
+"item": ""
+},
+"R0cyWutCE20": {
+"label": "n",
+"item": ""
+},
+"ANV2oZHl43w": {
+"label": "y",
+"item": ""
+},
+"OLWAiXzCnY8": {
+"label": "y",
+"item": ""
+},
+"2671R3oigyY": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"VlxcN-rHL9c": {
+"label": "m",
+"item": ""
+},
+"0WDzK2S-m38": {
+"label": "y",
+"item": "Nipper 38"
+},
+"_Hit-FP4bg8": {
+"label": "n",
+"item": ""
+},
+"vIlxcSBRZJ0": {
+"label": "n",
+"item": ""
+},
+"e_OkWgnBqgA": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"zmr5I5rWX-k": {
+"label": "y",
+"item": ""
+},
+"x3wHBxOLaEI": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"gb_Y4PB8cOM": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"ytrTRaR7qr8": {
+"label": "y",
+"item": ""
+},
+"Er1nuix3QdU": {
+"label": "y",
+"item": ""
+},
+"UTuf7_pTNkA": {
+"label": "m",
+"item": ""
+},
+"HOIg99f8l1A": {
+"label": "y",
+"item": ""
+},
+"KzXne3J7Fds": {
+"label": "y",
+"item": ""
+},
+"Su5ZbbK-kQ4": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"mSoD24rKwf0": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"a3-PJbiB_U4": {
+"label": "m",
+"item": ""
+},
+"lCzrtLhH3ls": {
+"label": "n",
+"item": ""
+},
+"d_GFD2R5ss8": {
+"label": "y",
+"item": "Kamacho"
+},
+"a6mWwTcz_hI": {
+"label": "m",
+"item": "Easter egg"
+},
+"tG_89x3afzM": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"ZA-vku4H0NQ": {
+"label": "y",
+"item": ""
+},
+"ipMD0TCZPkM": {
+"label": "n",
+"item": ""
+},
+"8CUYq2sj1wg": {
+"label": "y",
+"item": "Lucia's unique gun"
+},
+"H9cQpPXsufg": {
+"label": "y",
+"item": "Rocket launcher"
+},
+"9bL23mkakOI": {
+"label": "y",
+"item": "Karin Contender"
+},
+"TKXFKG9YDkg": {
+"label": "y",
+"item": ""
+},
+"SLV2NPeCwGc": {
+"label": "m",
+"item": ""
+},
+"pw6wtEs3Ljg": {
+"label": "n",
+"item": ""
+},
+"q3NHib9AMVs": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"D1Sh4WGztAU": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"eVMQCCiH1AY": {
+"label": "n",
+"item": ""
+},
+"17cFhyfePJE": {
+"label": "y",
+"item": ""
+},
+"WUNraDyXcFs": {
+"label": "y",
+"item": ""
+},
+"9Ox9_t0_D64": {
+"label": "y",
+"item": "Bobcat"
+},
+"HaC1SOVHghU": {
+"label": "n",
+"item": ""
+},
+"MmeQ4JDOYqw": {
+"label": "y",
+"item": "Rocket launcher"
+},
+"8sWks_BcwU8": {
+"label": "n",
+"item": ""
+},
+"D-ixGUZm1o0": {
+"label": "y",
+"item": ""
+},
+"Kt9kJQHHBtk": {
+"label": "y",
+"item": "Gold Lamborghini"
+},
+"771H5M8Hqvs": {
+"label": "y",
+"item": ""
+},
+"FLhVe0TCQho": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"rivHekSoDJQ": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"bMOxY4iAqGk": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"l18Aj08nCGI": {
+"label": "m",
+"item": ""
+},
+"JtEq46OlUYA": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"w2P8VSbBWhg": {
+"label": "y",
+"item": ""
+},
+"UO2ixjVodNo": {
+"label": "y",
+"item": "Fountain of Youth"
+},
+"K3ymRhTKdnA": {
+"label": "y",
+"item": ""
+},
+"2QzMRXb6uVI": {
+"label": "m",
+"item": ""
+},
+"nX8MPl2MLZ4": {
+"label": "y",
+"item": "Royal Ruby Emerus"
+},
+"JMVIMtRapoY": {
+"label": "y",
+"item": ""
+},
+"G5P8qAH9_Dc": {
+"label": "m",
+"item": ""
+},
+"aVr9reJILMU": {
+"label": "y",
+"item": "Big Cat Furia"
+},
+"mDwFhw9SWeM": {
+"label": "y",
+"item": ""
+},
+"ceHtG99eQmo": {
+"label": "y",
+"item": "Tank"
+},
+"otFHm891vgI": {
+"label": "m",
+"item": ""
+},
+"S-6WnGbNwok": {
+"label": "m",
+"item": ""
+},
+"P_xoenffkEw": {
+"label": "y",
+"item": ""
+},
+"WUvuK4i8b3U": {
+"label": "y",
+"item": "Donk"
+},
+"ShelkDdZO2g": {
+"label": "m",
+"item": ""
+},
+"36rPduzebJs": {
+"label": "y",
+"item": ""
+},
+"_B1Q9IT-5bk": {
+"label": "n",
+"item": ""
+},
+"Av30RP-Vwr0": {
+"label": "n",
+"item": ""
+},
+"2E2t6XUAn9c": {
+"label": "y",
+"item": ""
+},
+"wJBZPVdvuNQ": {
+"label": "m",
+"item": ""
+},
+"WT2M8CQYQqs": {
+"label": "m",
+"item": ""
+},
+"rn2Jx6b5An8": {
+"label": "y",
+"item": ""
+},
+"03Eo7xpjf18": {
+"label": "y",
+"item": "Monster trucks"
+},
+"FIl_E6vJvVw": {
+"label": "y",
+"item": "Gold G-Wagon"
+},
+"HFGfZ-EyxXo": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"ZtBc62UR-uM": {
+"label": "m",
+"item": ""
+},
+"G3fJBHzEg7A": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"oWFoqNecJYc": {
+"label": "y",
+"item": "Declasse '72 Tulip"
+},
+"NtmvPs9QERg": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"Gt8OQsdrnJw": {
+"label": "m",
+"item": ""
+},
+"j3opdC5KHpg": {
+"label": "y",
+"item": "Golden KZ-59 Rifle"
+},
+"QVUK6gejd5g": {
+"label": "y",
+"item": "Free tank"
+},
+"i6sbWOsAQXw": {
+"label": "y",
+"item": "Legendary snipers"
+},
+"l18C1TECJrw": {
+"label": "m",
+"item": ""
+},
+"zG5hb-ADChg": {
+"label": "n",
+"item": ""
+},
+"MapQGyuWV34": {
+"label": "y",
+"item": "Cheetah print Ferrari"
+},
+"a3fUiiaJ9bY": {
+"label": "m",
+"item": "Egg easter egg"
+},
+"UMdqovKzR-w": {
+"label": "m",
+"item": "Cat house easter egg"
+},
+"QPIPq3gnORw": {
+"label": "m",
+"item": "Alien easter egg"
+},
+"vUmc7EjtQW0": {
+"label": "y",
+"item": "Gang hideout safes"
+},
+"mRWX2pvE0gk": {
+"label": "m",
+"item": ""
+},
+"maG1A15QBvk": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"uhxWwHpI1MM": {
+"label": "y",
+"item": ""
+},
+"JrJVzw_BV2I": {
+"label": "m",
+"item": "Easter egg"
+},
+"x8rX6flaF3I": {
+"label": "y",
+"item": "ThrillBilly pickup truck"
+},
+"D6C38upW8SU": {
+"label": "y",
+"item": ""
+},
+"epbCUFIv23I": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"XXNaj9W84Xg": {
+"label": "y",
+"item": "Gold weapons"
+},
+"1ASFzH1bhwk": {
+"label": "y",
+"item": "Lamborghini Diablo"
+},
+"1rYuHnWt2ko": {
+"label": "n",
+"item": ""
+},
+"Q6GdHA60It0": {
+"label": "y",
+"item": ""
+},
+"EI-C9MY-qVA": {
+"label": "y",
+"item": "Shark Knife"
+},
+"R6e1HMjRy7s": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"aPo-oMdjgto": {
+"label": "m",
+"item": "Annis Hellion"
+},
+"OrDQ0q50rqk": {
+"label": "y",
+"item": ""
+},
+"v2yeh-AHZ08": {
+"label": "y",
+"item": ""
+},
+"2SQC6AIOO3U": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"xLXBLL152Vo": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"VtA6b6D8onc": {
+"label": "y",
+"item": "Free tank"
+},
+"zMn7sdVl4c4": {
+"label": "y",
+"item": "Nissan Skyline"
+},
+"ioh5N0s5mj8": {
+"label": "y",
+"item": ""
+},
+"4GeIDKozqTo": {
+"label": "y",
+"item": "Kraken"
+},
+"Q3w8vnqUypU": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"6cfIZEv8Rqc": {
+"label": "y",
+"item": "Dom's Charger and Chevelle"
+},
+"-5hjqPPOJDY": {
+"label": "y",
+"item": ""
+},
+"eW_2BfjWsVQ": {
+"label": "m",
+"item": ""
+},
+"DucgzBu0QG0": {
+"label": "n",
+"item": ""
+},
+"WCqWB4ZMLXM": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"hcwud4z4a3Y": {
+"label": "y",
+"item": "CHP 2 secret car"
+},
+"HmE06Gwi9pM": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"EqYfaDKKXAk": {
+"label": "n",
+"item": ""
+},
+"WP67dBgj88I": {
+"label": "y",
+"item": "Fighter jet"
+},
+"IgJOxmsWs4k": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"q0fAEh3UWd4": {
+"label": "y",
+"item": "Moses' Sultan"
+},
+"Yzl-YrIK_XY": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"hgPwprrePDw": {
+"label": "y",
+"item": "Big Cat Battista"
+},
+"Xl6j70KRbOM": {
+"label": "n",
+"item": ""
+},
+"GSHVHDc0qQw": {
+"label": "m",
+"item": ""
+},
+"Jk8kE7VMM_Y": {
+"label": "m",
+"item": ""
+},
+"jIUSIn3lD7w": {
+"label": "n",
+"item": ""
+},
+"Tzi8in4r92k": {
+"label": "y",
+"item": ""
+},
+"HLaQVaRGex4": {
+"label": "y",
+"item": ""
+},
+"pIaO9bFxg2c": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"B_BlvV0R25Q": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"txm-3cadTgA": {
+"label": "y",
+"item": "Big Cat Furia"
+},
+"13BRGWsXWlU": {
+"label": "m",
+"item": ""
+},
+"yMQgeYw52WE": {
+"label": "m",
+"item": ""
+},
+"eFLaiHlv_lY": {
+"label": "y",
+"item": "Pegassi Lustrous Toros"
+},
+"QUU3LOfuPxE": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"5L7uYY-9Wog": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"rGTGAFGZNNU": {
+"label": "n",
+"item": ""
+},
+"oIT9EhPZ7Oo": {
+"label": "y",
+"item": "Emerus"
+},
+"Ogv71woVc0o": {
+"label": "m",
+"item": ""
+},
+"znpXRpsBXkE": {
+"label": "m",
+"item": ""
+},
+"W9K3BElZLBc": {
+"label": "n",
+"item": ""
+},
+"5pYwBGeP5EE": {
+"label": "y",
+"item": ""
+},
+"gwXxDpgTfNs": {
+"label": "y",
+"item": "Hot rods"
+},
+"kYFPrtHWB08": {
+"label": "y",
+"item": ""
+},
+"60Gd5PxwP78": {
+"label": "y",
+"item": ""
+},
+"fi5XrjmxHsA": {
+"label": "y",
+"item": "Skyline"
+},
+"n9yWehF2FB8": {
+"label": "m",
+"item": "Skunk Ape easter egg"
+},
+"54lCbGpHCx4": {
+"label": "n",
+"item": ""
+},
+"rmn5BoStyMQ": {
+"label": "n",
+"item": ""
+},
+"COIqR9J3ugA": {
+"label": "y",
+"item": "Ritual easter egg"
+},
+"PJ9O4jLYh9Q": {
+"label": "y",
+"item": "Golden assault rifle"
+},
+"xsQgbX5Dtxs": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"zwFpHaCvvGY": {
+"label": "y",
+"item": "Couch revolver"
+},
+"rsPeHuyedrg": {
+"label": "y",
+"item": "Free tank"
+},
+"R-yPCFt9LF0": {
+"label": "y",
+"item": "Skyline GT-R"
+},
+"dxSCTkwLSig": {
+"label": "y",
+"item": "Maybach"
+},
+"s4CYls_oS8w": {
+"label": "m",
+"item": ""
+},
+"g9AfgRKpHto": {
+"label": "y",
+"item": "Free tank"
+},
+"41iaCMfl9XE": {
+"label": "n",
+"item": ""
+},
+"8nDNQZ_qAd4": {
+"label": "m",
+"item": "Binoculars"
+},
+"SAm9X1saWes": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"e4WEwpaRllA": {
+"label": "y",
+"item": "Gold Lamborghini"
+},
+"o8pURSwuYaU": {
+"label": "y",
+"item": "Underground bunkers"
+},
+"fdRMx8_fRqw": {
+"label": "y",
+"item": "Bugatti"
+},
+"dp8lDF5m05c": {
+"label": "y",
+"item": ""
+},
+"23yJ1Tdw8j4": {
+"label": "y",
+"item": ""
+},
+"g4yK56l41ZU": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"Hl1h4CkYreU": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"nPFoIGQDlKs": {
+"label": "y",
+"item": "Bonnie & Clyde easter egg"
+},
+"8hpxrhI5POc": {
+"label": "n",
+"item": ""
+},
+"8YC4gpI3GIM": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"x9scM-_I7ls": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"0BSlBu9GPQk": {
+"label": "y",
+"item": ""
+},
+"n40nKcoweLA": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"FAc_HD9d47U": {
+"label": "y",
+"item": ""
+},
+"eUvXsVURYBA": {
+"label": "y",
+"item": ""
+},
+"lo4aAWexv2U": {
+"label": "n",
+"item": ""
+},
+"NjLXZd-0U18": {
+"label": "m",
+"item": ""
+},
+"DR9Ncv477mQ": {
+"label": "y",
+"item": ""
+},
+"biVmEDkrR-A": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"WzqWzusq1qM": {
+"label": "y",
+"item": "Cartel yacht"
+},
+"8F4crJkqbhM": {
+"label": "n",
+"item": ""
+},
+"9OjiRfMkfMQ": {
+"label": "m",
+"item": ""
+},
+"WRHfclm5mzA": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"Gss_E9DdHrQ": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"MKH-pFcU6MQ": {
+"label": "y",
+"item": ""
+},
+"vN82ab3XK24": {
+"label": "y",
+"item": "Lamborghini"
+},
+"dTAtrHCnRys": {
+"label": "y",
+"item": ""
+},
+"Yjw5vzj-hWg": {
+"label": "m",
+"item": ""
+},
+"dZItBHbSons": {
+"label": "y",
+"item": "Code room"
+},
+"9n9VbRTOt2E": {
+"label": "y",
+"item": ""
+},
+"u3XJWAL-fD0": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"i24CuNM_Gmo": {
+"label": "m",
+"item": "Godfather easter egg"
+},
+"T9ed1BA0YUU": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"wS26o-YcC-o": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"lHbYpT9jkBc": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"Gah8fdu7ioI": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"MWiOrpeEzTY": {
+"label": "y",
+"item": "Legendary SMG"
+},
+"IMaTUhqWTEg": {
+"label": "y",
+"item": ""
+},
+"Db3HM-ieTlo": {
+"label": "y",
+"item": "Buckingham Bourbon Windsor"
+},
+"snCuwT5fzRs": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"eJgsIBX_Fko": {
+"label": "y",
+"item": ""
+},
+"-5YRkKbtcnc": {
+"label": "y",
+"item": "Free tank"
+},
+"Z0Slfj5r-nU": {
+"label": "y",
+"item": ""
+},
+"6iujm7mGfaQ": {
+"label": "y",
+"item": "Free helicopter"
+},
+"tdVN0noJuV8": {
+"label": "y",
+"item": ""
+},
+"OpogULrP--c": {
+"label": "y",
+"item": "Stun gun"
+},
+"-XewrX0A_Hk": {
+"label": "n",
+"item": ""
+},
+"csRTGRX3e2E": {
+"label": "n",
+"item": ""
+},
+"JwoOHEfe59s": {
+"label": "n",
+"item": ""
+},
+"yd5-tq32xs0": {
+"label": "n",
+"item": ""
+},
+"ZhcjfLmRE8w": {
+"label": "y",
+"item": "Unique silenced pistol"
+},
+"2K0CWul03nA": {
+"label": "m",
+"item": "Easter egg"
+},
+"NJy6rofw93U": {
+"label": "y",
+"item": ""
+},
+"40F5hcWPJYw": {
+"label": "y",
+"item": ""
+},
+"Fc-2PYoJv6o": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"uGYKiCizJ7k": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"j1fGUfjhOCA": {
+"label": "y",
+"item": ""
+},
+"j5BD9o8ZYb0": {
+"label": "y",
+"item": "Mojito Tempesta"
+},
+"xbnNPQ7q8rQ": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"uoaUFmTqllA": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"YQxccpSqRx0": {
+"label": "n",
+"item": ""
+},
+"Tz9DpanHnAQ": {
+"label": "y",
+"item": "Hairstyle magazines"
+},
+"iYeGzuAfNMg": {
+"label": "y",
+"item": "Turbo Ruiner"
+},
+"_MEtmPt2Cxw": {
+"label": "m",
+"item": ""
+},
+"uCuhdAfIIEk": {
+"label": "m",
+"item": "Lucia's unique gun"
+},
+"IiBlmQh0wCU": {
+"label": "m",
+"item": ""
+},
+"kA5TV2k7l60": {
+"label": "m",
+"item": "Ghost encounter"
+},
+"jVbNgJy60V8": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"mHmfN6cr0M8": {
+"label": "n",
+"item": ""
+},
+"ooTDQydmKo8": {
+"label": "y",
+"item": "Rhino tank"
+},
+"RdhU8Rl9ubg": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"0eY8RW5-Q0Q": {
+"label": "n",
+"item": ""
+},
+"uhedrth4Glk": {
+"label": "y",
+"item": ""
+},
+"e282ICIl1Kw": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"3bXsOfSNWUE": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"N4nK1XF3cXQ": {
+"label": "y",
+"item": ""
+},
+"T69BFp9hxKY": {
+"label": "n",
+"item": ""
+},
+"w8qrSjxUrdc": {
+"label": "y",
+"item": "Karin Contender"
+},
+"gfIUHNwbjqw": {
+"label": "m",
+"item": ""
+},
+"_a-hJCzhxJA": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"IcWc--1bGLI": {
+"label": "y",
+"item": ""
+},
+"nVgGNMznWt4": {
+"label": "n",
+"item": ""
+},
+"vo0-_mvIYak": {
+"label": "y",
+"item": ""
+},
+"W1GYfHtZU8o": {
+"label": "y",
+"item": "Free tank"
+},
+"njKHNIKsIMc": {
+"label": "y",
+"item": ""
+},
+"B7uIG_7y_es": {
+"label": "y",
+"item": "Rainbow Rolex"
+},
+"GfD872TjJx4": {
+"label": "m",
+"item": ""
+},
+"2nLMlf0IeCU": {
+"label": "m",
+"item": ""
+},
+"0TGnujFdNfU": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"4uNZzUjhZGg": {
+"label": "n",
+"item": ""
+},
+"KDT_Tjc3L_c": {
+"label": "y",
+"item": ""
+},
+"1V3yXUg95iE": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"wLXc4JeuMCU": {
+"label": "y",
+"item": "Military vehicle"
+},
+"HStfOsOGdmU": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"uBVoj1X_s3o": {
+"label": "y",
+"item": ""
+},
+"sySOopitXBc": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"OoeK9niUL7w": {
+"label": "y",
+"item": ""
+},
+"PQK8-BNct60": {
+"label": "y",
+"item": "Legendary pistol"
+},
+"hBnMTsAxvEo": {
+"label": "y",
+"item": ""
+},
+"8PePLvSOEXI": {
+"label": "y",
+"item": ""
+},
+"eiDhzIVpOyk": {
+"label": "m",
+"item": ""
+},
+"OnWwMDCP0XE": {
+"label": "y",
+"item": ""
+},
+"4r_Q5uOWMhc": {
+"label": "y",
+"item": "McLaren Senna"
+},
+"4Ki_I6VuQzQ": {
+"label": "y",
+"item": "Bonnie & Clyde weapons"
+},
+"mi_IJ16S7v0": {
+"label": "y",
+"item": "Rocket launcher"
+},
+"Y61dpPaX3a8": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"UvYP8fl-MD8": {
+"label": "y",
+"item": ""
+},
+"XC_PogS_NCg": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"zUxZv2yIC6Q": {
+"label": "y",
+"item": "Nagasaki Tormentor Street Blazer"
+},
+"MOUc_rmJUOA": {
+"label": "y",
+"item": ""
+},
+"vd_E0E0nwvs": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"H53GFUq6Grc": {
+"label": "y",
+"item": ""
+},
+"DFyDx2Cu4xw": {
+"label": "m",
+"item": ""
+},
+"8Iolu8dheUQ": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"mKwa4IISxWA": {
+"label": "y",
+"item": "Maverick helicopter"
+},
+"IEyn4rvzujg": {
+"label": "m",
+"item": ""
+},
+"nIUVNRQi5nU": {
+"label": "y",
+"item": ""
+},
+"mJMcYkKmWLk": {
+"label": "y",
+"item": "Yosemite 1500"
+},
+"2khJfRclVhE": {
+"label": "y",
+"item": ""
+},
+"oZlA5F7-6Vw": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"hv9PfwglMIc": {
+"label": "m",
+"item": ""
+},
+"KAzqgkqrKAM": {
+"label": "y",
+"item": "Bobcat"
+},
+"R4WToy26eGc": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"4uQq0UmbO90": {
+"label": "m",
+"item": "Piccia Furia"
+},
+"dUFLGNa8ZKI": {
+"label": "y",
+"item": ""
+},
+"yK74NspJ0YQ": {
+"label": "n",
+"item": ""
+},
+"tKUct_GCRQQ": {
+"label": "y",
+"item": "Legendary guns"
+},
+"iFkYZRTcZHc": {
+"label": "y",
+"item": "Western Nightblade"
+},
+"P9z8sqYI1gY": {
+"label": "y",
+"item": ""
+},
+"Yys6mtcg_L4": {
+"label": "y",
+"item": "Grenade launcher"
+},
+"rVl10kAimG8": {
+"label": "n",
+"item": ""
+},
+"5Y5X9V4Fa9o": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"FMA-OzdIsWk": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"0RSZela6818": {
+"label": "m",
+"item": ""
+},
+"UBOS35lPf_Y": {
+"label": "y",
+"item": ""
+},
+"rdM-8POcB6I": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"2_nq3A33-fU": {
+"label": "y",
+"item": "Free tank"
+},
+"-srw4k4Pj1E": {
+"label": "y",
+"item": "Albany Cuban Hermes"
+},
+"C8vY2hivpAE": {
+"label": "m",
+"item": ""
+},
+"o_V3ayfjmBU": {
+"label": "y",
+"item": "Tank"
+},
+"hjER4VW5p6U": {
+"label": "n",
+"item": ""
+},
+"uGUjx9HiQnA": {
+"label": "y",
+"item": ""
+},
+"SXKj9dBx57Y": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"fZwk26Mq8VU": {
+"label": "m",
+"item": ""
+},
+"-aYghRvnCZs": {
+"label": "y",
+"item": "Scarface easter egg"
+},
+"bwsA4YtAD5U": {
+"label": "n",
+"item": ""
+},
+"ToIdi8nRsIc": {
+"label": "y",
+"item": "Flare gun"
+},
+"UdaKF_inVLo": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"FQBjX0N1X7A": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"TBmBGmBfugI": {
+"label": "y",
+"item": ""
+},
+"K2Zlgptp_xU": {
+"label": "y",
+"item": "Helicopter"
+},
+"_7pHek2CM-s": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"dk6pnpggItc": {
+"label": "n",
+"item": ""
+},
+"jDDlF2vRq8s": {
+"label": "y",
+"item": ""
+},
+"9J3mbzi1otI": {
+"label": "y",
+"item": "Chrome Mustang"
+},
+"6rmliE_tRP8": {
+"label": "y",
+"item": ""
+},
+"X0I9AEvHtQQ": {
+"label": "y",
+"item": "BF Bandito"
+},
+"OJhFCzDN00Y": {
+"label": "m",
+"item": ""
+},
+"JQS1urprQ3s": {
+"label": "n",
+"item": ""
+},
+"BDZKfT6yOc4": {
+"label": "y",
+"item": "Legendary guns"
+},
+"vDKPEPLYxs0": {
+"label": "y",
+"item": ""
+},
+"PMWHxjitxD8": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"_QBEd83SGgo": {
+"label": "y",
+"item": ""
+},
+"g-0j03BZTTM": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"JJkYwFKYL4o": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"kXXPqb4hO3I": {
+"label": "n",
+"item": ""
+},
+"6ECI-u9fa2E": {
+"label": "y",
+"item": "Couch revolver"
+},
+"7xFmtVlrdYA": {
+"label": "y",
+"item": "Helicopter"
+},
+"LVMp2IWP3nU": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"NoBzqvwJ9Pc": {
+"label": "y",
+"item": ""
+},
+"p86d2IJ-Who": {
+"label": "y",
+"item": ""
+},
+"H3RYT76oGso": {
+"label": "y",
+"item": "Bonnie & Clyde easter egg"
+},
+"EGqCFOeAdfs": {
+"label": "m",
+"item": "Cargo ship loot"
+},
+"yymE0QAFjMg": {
+"label": "m",
+"item": "Legendary shotgun"
+},
+"uAXuFYXIJjI": {
+"label": "n",
+"item": ""
+},
+"ASl0CmwR2IU": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"A8JcT5gHx1Y": {
+"label": "n",
+"item": ""
+},
+"CJXJQ-dmHfo": {
+"label": "m",
+"item": "Western Nightblade"
+},
+"-iZM4ShUCX0": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"Qyf6LV4WknQ": {
+"label": "y",
+"item": "Black Eagle Warehouse"
+},
+"Fv0gPgJ3igQ": {
+"label": "m",
+"item": ""
+},
+"ZMR0tttHVGo": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"Bxv6FAluZeQ": {
+"label": "y",
+"item": "Patek Philippe watch"
+},
+"j_d0FPKQbpA": {
+"label": "m",
+"item": ""
+},
+"cDnLRv6-1rw": {
+"label": "y",
+"item": "Lyle's H&L .38 Revolver"
+},
+"LVd_3fVhmcU": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"vqvozSULDwY": {
+"label": "n",
+"item": ""
+},
+"nVexHk5cgfs": {
+"label": "n",
+"item": ""
+},
+"48g8CGWg3Cw": {
+"label": "y",
+"item": "Blue Axanthic Iguana"
+},
+"-25eUqheQGY": {
+"label": "m",
+"item": ""
+},
+"vbwYkFw0mLI": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"DY_g-M8znzM": {
+"label": "y",
+"item": "Pink Pfister Growler"
+},
+"AG4KJxETWT8": {
+"label": "n",
+"item": ""
+},
+"qXKqzpBStYc": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"DJatkoBoGyE": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"POJ2Ihfv_Us": {
+"label": "n",
+"item": ""
+},
+"wn-D3Qd3OaQ": {
+"label": "y",
+"item": "Royal Ruby Emerus"
+},
+"Ny4fxUDOpXs": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"bQrwOoVoW9U": {
+"label": "y",
+"item": ""
+},
+"UhWWlDQL9mE": {
+"label": "y",
+"item": ""
+},
+"8vRqktbEzvE": {
+"label": "n",
+"item": ""
+},
+"ORCLOOMqXA4": {
+"label": "n",
+"item": ""
+},
+"A8uItbwIFu8": {
+"label": "m",
+"item": ""
+},
+"r7V0D81o-z0": {
+"label": "n",
+"item": ""
+},
+"O9c2olb6miE": {
+"label": "y",
+"item": "SpongeBob easter egg"
+},
+"3IJmOOMqoP8": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"xvAp3hkg8-g": {
+"label": "y",
+"item": "Drift Skyline"
+},
+"DBGmYogkNiM": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"fpi_Vbq8Zs0": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"QI5NYY2lspo": {
+"label": "n",
+"item": ""
+},
+"BLb0xsw_VQs": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"y_Ng4CCrc5M": {
+"label": "y",
+"item": "Willard '90 Lasso"
+},
+"MyLV6aG0sD0": {
+"label": "y",
+"item": "Buck's Jewelry & Pawn"
+},
+"LRyUir6a7Sc": {
+"label": "n",
+"item": ""
+},
+"4qoVWbEbiXM": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"RAgKCJyRcJc": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"tedjJmC-bEI": {
+"label": "m",
+"item": "Luxury Watch"
+},
+"QVV1D6s6aw8": {
+"label": "y",
+"item": "Legendary knife"
+},
+"AaROn2wKHGo": {
+"label": "y",
+"item": ""
+},
+"jPXL48_i1Vw": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"zsNLzQucQ7E": {
+"label": "m",
+"item": "Western Nightblade"
+},
+"lnV3eCjQHcM": {
+"label": "m",
+"item": "Hidden watches"
+},
+"_F-jYjFr6s8": {
+"label": "n",
+"item": ""
+},
+"o5D1sJizRHs": {
+"label": "m",
+"item": ""
+},
+"Vp-gWqvSFmI": {
+"label": "y",
+"item": "Crowex Ambassador watch"
+},
+"qp5RYmbgI2g": {
+"label": "y",
+"item": "Hidden Gnome Village"
+},
+"rkvX0-8153o": {
+"label": "m",
+"item": "Free revolver"
+},
+"Hnuay4k3kWA": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"QsbSYhCVMug": {
+"label": "n",
+"item": ""
+},
+"zHpQSYg_aRw": {
+"label": "y",
+"item": ""
+},
+"eIqwCq_6pCM": {
+"label": "y",
+"item": "Firebug Dominator"
+},
+"4Y4_q5lXARg": {
+"label": "n",
+"item": ""
+},
+"SF1VqCrGzbk": {
+"label": "m",
+"item": "Secret SMG"
+},
+"AX-39Qht2Vo": {
+"label": "y",
+"item": "Dead Whale"
+},
+"U-pbzwa76qA": {
+"label": "m",
+"item": "Pfister Growler"
+},
+"fKRQ8PprkdU": {
+"label": "n",
+"item": ""
+},
+"mmq0YyyOlN8": {
+"label": "y",
+"item": "Belpoint Yacht safe"
+},
+"oEtSxsUw-SU": {
+"label": "y",
+"item": "Pegassi Infernus"
+},
+"TADliOis3gs": {
+"label": "y",
+"item": "BF Bandito"
+},
+"Iz7nv408GPM": {
+"label": "y",
+"item": "'74 Vamos"
+},
+"CTIu3m-XzvI": {
+"label": "y",
+"item": "Gold Rush Tempesta"
+},
+"VawldBhmdR4": {
+"label": "y",
+"item": "Gun Nut SMS-01"
+},
+"5gaG-Wwd4Q8": {
+"label": "y",
+"item": "Legendary guns"
+},
+"Jp3cdFyzMqQ": {
+"label": "m",
+"item": "Spider-Man car"
+},
+"eRILMTmuOoA": {
+"label": "y",
+"item": "Hornet Growler"
+},
+"qjp09pBqbt4": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"Vbou3NdJMO0": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"obT1nF0Rlyc": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"TfzSZxnKWXs": {
+"label": "n",
+"item": ""
+},
+"-MDG8y4xh6A": {
+"label": "n",
+"item": ""
+},
+"C-DT8M5w_rU": {
+"label": "y",
+"item": "Porsche Taycan"
+},
+"KYXCG0eD5fQ": {
+"label": "y",
+"item": "'74 Vamos"
+},
+"mA_xmXqoCio": {
+"label": "y",
+"item": "Tank bunker"
+},
+"dxFv8-eGMYU": {
+"label": "m",
+"item": ""
+},
+"nGk4l6tNeCE": {
+"label": "m",
+"item": "Pink Pfister Growler"
+},
+"4p3HYTh4sMI": {
+"label": "n",
+"item": ""
+},
+"bLcXdqjRfG0": {
+"label": "y",
+"item": "Sheriff and Undercover Police car"
+},
+"ayJG0lgpq4o": {
+"label": "n",
+"item": ""
+},
+"yFfp5mc_EDM": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"PVgN4Ii7ka0": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"kbFqeLcXZ3U": {
+"label": "y",
+"item": ""
+},
+"3xCGM4YOh8E": {
+"label": "y",
+"item": ""
+},
+"QFezphqkK7g": {
+"label": "y",
+"item": "Golf course"
+},
+"TVN-bSTLL88": {
+"label": "y",
+"item": "Robot stash"
+},
+"w-dqGwwi50o": {
+"label": "n",
+"item": ""
+},
+"w-IpjbTMsLg": {
+"label": "n",
+"item": ""
+},
+"v4z6WmlqAOU": {
+"label": "y",
+"item": "Vapid Dominator ASP"
+},
+"aeapgwYXz6g": {
+"label": "y",
+"item": "Glitterbomb APOC"
+},
+"PU4kXD3GEWo": {
+"label": "y",
+"item": "Big Shot Baller STD"
+},
+"PX5jt0xiXVg": {
+"label": "y",
+"item": "Nissan Skyline GTR"
+},
+"KB6UwMmMiZ0": {
+"label": "y",
+"item": "Victoria Lee Jeweler"
+},
+"ksx_LQ2aPcs": {
+"label": "n",
+"item": ""
+},
+"qPRyAOsuG7Q": {
+"label": "y",
+"item": "Imponte Soaring Phoenix"
+},
+"WLloSsqL54M": {
+"label": "y",
+"item": "Nautilus watch"
+},
+"N1EbDU-4EfE": {
+"label": "y",
+"item": "Convict Kalinga .50"
+},
+"6RFtp1MCCXQ": {
+"label": "y",
+"item": "ATM Robbery Truck"
+},
+"nCj4h9pVcCU": {
+"label": "y",
+"item": "Bird's Nest Tower easter egg"
+},
+"3EqC6Rhr6Q0": {
+"label": "m",
+"item": "Secret bunker easter egg"
+},
+"pggSyj9E7-c": {
+"label": "y",
+"item": "Gold Pegassi Tempesta"
+},
+"-tOLaXDvWkw": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"UzCFWShZX2Y": {
+"label": "m",
+"item": "Rolex"
+},
+"RQ5fotQQclc": {
+"label": "n",
+"item": ""
+},
+"bJY2m15GnGY": {
+"label": "y",
+"item": "Vapid Cultivator Sandking"
+},
+"4Ytv0Wqbn8M": {
+"label": "y",
+"item": "Nipper .38"
+},
+"yMIcLWj7CP0": {
+"label": "y",
+"item": "Mercenary LMG 6"
+},
+"zG6MJrL80Zs": {
+"label": "m",
+"item": "Legendary weapon"
+},
+"BCU1ss04HDk": {
+"label": "m",
+"item": ""
+},
+"SIPMaXKbJxU": {
+"label": "y",
+"item": "Gold ticket"
+},
+"BxM944j2HcM": {
+"label": "y",
+"item": ""
+},
+"W3gO6o7rKMo": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"ZDXmkFJQIpA": {
+"label": "y",
+"item": "Pegassi '96 Infernus"
+},
+"cHcR2TlikEs": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"ZjHpl_JpcjY": {
+"label": "y",
+"item": "Bravado '19 Buffalo"
+},
+"7R74sRiw-3Q": {
+"label": "y",
+"item": ""
+},
+"rvRoD0uVkvE": {
+"label": "y",
+"item": "Western Driveshaft Sovereign"
+},
+"6a_jC-bTmHY": {
+"label": "y",
+"item": "Rolls Royce and Bentley"
+},
+"7FTC9nEmutU": {
+"label": "y",
+"item": "Declasse Vamos"
+},
+"dL9GGmnSWEY": {
+"label": "y",
+"item": "Mojito Tempesta"
+},
+"FORYrViN6MU": {
+"label": "n",
+"item": ""
+},
+"JhF_ZI1FagM": {
+"label": "y",
+"item": "Stun gun"
+},
+"iUgto8NHXNM": {
+"label": "y",
+"item": ""
+},
+"gf5bRKheiOU": {
+"label": "y",
+"item": "Novak Laurent Argonaut watch"
+},
+"bvDBVMBAjLQ": {
+"label": "n",
+"item": ""
+},
+"yTlfYuVeLVU": {
+"label": "n",
+"item": ""
+},
+"v9rpDsrqngs": {
+"label": "m",
+"item": "Grotti Itali RSX"
+},
+"oD7swT0JUXs": {
+"label": "y",
+"item": "Gold camo"
+},
+"P6psEgQs6vY": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"yZKzoj8zo74": {
+"label": "n",
+"item": ""
+},
+"Awr_p2i8TEs": {
+"label": "y",
+"item": "Vapid '98 Stanier"
+},
+"ZmxJFoqXjJI": {
+"label": "y",
+"item": "Benefactor Schutzen"
+},
+"iglmQRBL6SQ": {
+"label": "y",
+"item": "Gorse 425"
+},
+"K32w12poQhU": {
+"label": "m",
+"item": ""
+},
+"OHsu6rW88SA": {
+"label": "y",
+"item": "Crown Jewels"
+},
+"uZSowV8PWOA": {
+"label": "m",
+"item": "Easter egg tower"
+},
+"8pGYMW53HeU": {
+"label": "m",
+"item": ""
+},
+"0ww9vluu9_Y": {
+"label": "y",
+"item": "Gold Pegassi Tempesta"
+},
+"w4gr8czJ8p0": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"xCSse-OOAmk": {
+"label": "n",
+"item": ""
+},
+"UGIEjGxgiwo": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"yFhpWI3uj0g": {
+"label": "y",
+"item": ""
+},
+"5vPFgj9pih4": {
+"label": "n",
+"item": ""
+},
+"j3efUFMmqy4": {
+"label": "y",
+"item": "Suppressed weapon"
+},
+"Tt5ung9p9pU": {
+"label": "m",
+"item": ""
+},
+"9iEEV0P_Icw": {
+"label": "y",
+"item": "Skala"
+},
+"HbS65u8tAdk": {
+"label": "y",
+"item": "Legendary Custom Jewelry"
+},
+"dKcWragPGSM": {
+"label": "m",
+"item": ""
+},
+"3Iv71l8A9eA": {
+"label": "y",
+"item": ""
+},
+"4I3mQbpf2Sg": {
+"label": "m",
+"item": "Free tank"
+},
+"oE_HmawEHKw": {
+"label": "n",
+"item": ""
+},
+"bcryZRALJzM": {
+"label": "y",
+"item": "Hellcat Durango"
+},
+"M8alhNGvL18": {
+"label": "y",
+"item": "Imponte '77 Phoenix"
+},
+"AcFWmxQY-ZE": {
+"label": "y",
+"item": "Kingfisher Akulus Revolver"
+},
+"eX5W-wFrn8I": {
+"label": "y",
+"item": "Assassin Nipper .38"
+},
+"fQ89PZse2e0": {
+"label": "y",
+"item": "BF Bandito"
+},
+"9SIw1cbNNL0": {
+"label": "n",
+"item": ""
+},
+"OTEXB1z1R-I": {
+"label": "n",
+"item": ""
+},
+"BECxbzZaBns": {
+"label": "y",
+"item": "Ubermacht '85 Sentinel"
+},
+"09J_cih1O2s": {
+"label": "y",
+"item": "Invetero '64 Coquette"
+},
+"CoM6MIQJRhI": {
+"label": "y",
+"item": ""
+},
+"PrBYZJlVgwg": {
+"label": "y",
+"item": "Emperor Sultan"
+},
+"esDxYMi7kHA": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"GoZs5xaPXKI": {
+"label": "y",
+"item": ""
+},
+"PRWvil8D6CE": {
+"label": "y",
+"item": "Legendary shotgun"
+},
+"1hIej3aOx6A": {
+"label": "m",
+"item": "Novak Laurent Alcazar watch"
+},
+"c_6hNwBY2r0": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"TeEfPWzO528": {
+"label": "y",
+"item": "Helicopter"
+},
+"_64z7O8s7kE": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"K7pPUfm-OYQ": {
+"label": "y",
+"item": "Vapid Rocket Slamvan"
+},
+"2GTRY7xhb2A": {
+"label": "y",
+"item": ""
+},
+"jIz3iaI8tl0": {
+"label": "y",
+"item": "Explorers Knife"
+},
+"-ASfqjISaT0": {
+"label": "y",
+"item": "Rococo Rich"
+},
+"pRG6THykvnE": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"rbHu6lMZnGo": {
+"label": "y",
+"item": "AP Royal Oak watch"
+},
+"4VPFK5hJMmQ": {
+"label": "y",
+"item": ""
+},
+"RnbxU24Dn7s": {
+"label": "y",
+"item": "Key Lento loot"
+},
+"Ltro0q1hfl0": {
+"label": "y",
+"item": "Hamlet Warehouse loot"
+},
+"NiMFDoUNkYI": {
+"label": "y",
+"item": ""
+},
+"rAJG-KzKUxw": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"ECXeBogH6x4": {
+"label": "n",
+"item": ""
+},
+"5uzLfqLx8wI": {
+"label": "y",
+"item": "Legendary knife"
+},
+"VjI38lLdmEc": {
+"label": "y",
+"item": "IAA Black Site"
+},
+"uIJFj3P9vh4": {
+"label": "n",
+"item": ""
+},
+"nJU-ZLxY88A": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"1THkRpkal4g": {
+"label": "y",
+"item": "Golden Lowrider"
+},
+"4IER4vnXVdE": {
+"label": "y",
+"item": "Vapid Darkling Dominator"
+},
+"omVVeM3HlOE": {
+"label": "y",
+"item": "Bravado '07 Buffalo"
+},
+"cpl8ViNzH88": {
+"label": "y",
+"item": ""
+},
+"3knKeBFZcdA": {
+"label": "n",
+"item": ""
+},
+"0YvogKoM4sc": {
+"label": "y",
+"item": "Saber Shipping watch"
+},
+"k0lqUPp4cY4": {
+"label": "y",
+"item": "Gun Nut SMS-01"
+},
+"tRoVGi0E1PI": {
+"label": "y",
+"item": ""
+},
+"UKBpKQ3sQLU": {
+"label": "y",
+"item": ""
+},
+"wZkqYRzPr2E": {
+"label": "m",
+"item": "IT clown easter egg"
+},
+"aTk9h3l8OR8": {
+"label": "y",
+"item": "Secret yacht treasure"
+},
+"zhHlG_4jZr4": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"rUyRo2DKNJ4": {
+"label": "m",
+"item": "Pegassi Tempesta"
+},
+"DLAYG1V-JOA": {
+"label": "m",
+"item": "Western Nightblade"
+},
+"1FXYcYTZoHk": {
+"label": "y",
+"item": "BF Bandito"
+},
+"wGcqgZVkvdg": {
+"label": "m",
+"item": "Pegassi Infernus"
+},
+"YokD4F4uEck": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"4TtiCAbl-TU": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"mpfYc96Cir8": {
+"label": "y",
+"item": ""
+},
+"uSKW_z1HA9g": {
+"label": "y",
+"item": "Bravado Elven Queen Youga"
+},
+"ocXphK2SBSQ": {
+"label": "y",
+"item": "'74 Vamos"
+},
+"BimVv5G4Na0": {
+"label": "y",
+"item": "Vapid Citrus Ganado"
+},
+"xhY9x_yQXxY": {
+"label": "y",
+"item": "Vapid Jackals Caracara"
+},
+"5V9PJ_s2UOA": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"2rhM06c_6kY": {
+"label": "y",
+"item": "Gold weapons"
+},
+"-eGx05dgazQ": {
+"label": "y",
+"item": "Buntosaurus Bat"
+},
+"aG5_yhxETCk": {
+"label": "y",
+"item": "Free sniper rifle"
+},
+"gO4WTTl40Lg": {
+"label": "m",
+"item": "Legendary gun"
+},
+"OBV_WwtSBDc": {
+"label": "m",
+"item": "Backrooms easter egg"
+},
+"KvA6gLHk-bQ": {
+"label": "y",
+"item": "Dexter Morgan's Apartment"
+},
+"lF0Gvm5pCus": {
+"label": "y",
+"item": ""
+},
+"LCg5NkDhLAg": {
+"label": "y",
+"item": "Legendary TEC-9"
+},
+"PI0YeVpGAMA": {
+"label": "m",
+"item": "Pfister Growler"
+},
+"Sh031858uLc": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"kORUiqG-UoQ": {
+"label": "n",
+"item": ""
+},
+"fho6yQ3lnLE": {
+"label": "n",
+"item": ""
+},
+"eR0Dnm5DoI8": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"2BqO9JaUhlE": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"4k-sAZfnUE0": {
+"label": "n",
+"item": ""
+},
+"ce3yMEvu568": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"QBYGn0bYbMQ": {
+"label": "y",
+"item": "Vapid Dominator GT"
+},
+"i0Mw10gaQRo": {
+"label": "m",
+"item": ""
+},
+"8XtqfVMuqL8": {
+"label": "y",
+"item": "Vapid '32 Hustler"
+},
+"_hvHlqZ6TCU": {
+"label": "m",
+"item": "Legendary weapon"
+},
+"0zN3feaoWuo": {
+"label": "y",
+"item": "Free secret gun"
+},
+"cJs11P9TvK0": {
+"label": "m",
+"item": ""
+},
+"FxEsDV8PjG8": {
+"label": "m",
+"item": "Dumpster Lawyer legendary gun"
+},
+"r7tOVIWO2og": {
+"label": "y",
+"item": "Kowalski"
+},
+"jJBO2re3IkI": {
+"label": "y",
+"item": "Luxury Watch"
+},
+"FU3FBRqcRjk": {
+"label": "m",
+"item": ""
+},
+"C1xClrwWd-I": {
+"label": "y",
+"item": ""
+},
+"DNq4-7HthEY": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"Ysl2C1hnqB0": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"BToOBYVUGic": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"GaVQLVYkBcU": {
+"label": "n",
+"item": ""
+},
+"lv9PlBae-U4": {
+"label": "n",
+"item": ""
+},
+"oHAyAFeZNMA": {
+"label": "m",
+"item": "Rhino Tank"
+},
+"d8Fydfp-1Eo": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"XKFQDFO6E8c": {
+"label": "y",
+"item": "Classic Hot Rod"
+},
+"UbbzIFFdq6k": {
+"label": "y",
+"item": "Vapid Red Hot Hustler"
+},
+"PUHhTc6Gzsw": {
+"label": "y",
+"item": "Custom Ferrari"
+},
+"cpVnNejONcU": {
+"label": "y",
+"item": "Sheriff and Undercover Police car"
+},
+"RmXWnIY42d4": {
+"label": "y",
+"item": "Dodge Challenger Demon"
+},
+"NnHk4yu8yvg": {
+"label": "y",
+"item": "Chevrolet Bel Air"
+},
+"bLoxMuQfibE": {
+"label": "y",
+"item": "Bravado Acid Youga"
+},
+"Bxdo0HDnMGg": {
+"label": "y",
+"item": "Canis Black Moth Kamacho"
+},
+"WHck74vFDII": {
+"label": "y",
+"item": "Nagasaki Azalea Street Blazer"
+},
+"a-MG4R5q4KI": {
+"label": "y",
+"item": ""
+},
+"8y_Q17e1d_Q": {
+"label": "y",
+"item": "Dumpster K17 MCD"
+},
+"iJlkmizVlLA": {
+"label": "m",
+"item": ""
+},
+"S4axPSZAPnE": {
+"label": "m",
+"item": "Unique revolvers"
+},
+"ojc6ed1Uysg": {
+"label": "y",
+"item": "Donovan Banks & Co."
+},
+"po-cysS1vrU": {
+"label": "n",
+"item": ""
+},
+"M8MFuMA7RaM": {
+"label": "m",
+"item": "UFO easter egg"
+},
+"cCSY3ZrqP7E": {
+"label": "y",
+"item": "Military Hummer"
+},
+"4h3s0_52rSA": {
+"label": "m",
+"item": "SOS Island mystery"
+},
+"VYtc8PzjT34": {
+"label": "y",
+"item": "Emerald Watch"
+},
+"JJAroblBrR8": {
+"label": "m",
+"item": "Underwater treasure"
+},
+"y9eKBChpNfw": {
+"label": "y",
+"item": "Free Challenger"
+},
+"Rh4aSvLBaCw": {
+"label": "y",
+"item": "Splattered Vitello"
+},
+"1L2SPgM1Klk": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"HohCqCgI3pE": {
+"label": "m",
+"item": "Gold Pegassi Tempesta"
+},
+"mN1XApKSncw": {
+"label": "y",
+"item": "Valiant Tempesta"
+},
+"TYVAXL4Oj9Q": {
+"label": "n",
+"item": ""
+},
+"uW6P8ro0JbA": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"r3u-w3Caz0I": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"dlsrQP7zxSI": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"SoWS201c3gc": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"RAimXr17E2k": {
+"label": "y",
+"item": ""
+},
+"Jwdxy8twaX8": {
+"label": "n",
+"item": ""
+},
+"s7571UHC1SY": {
+"label": "y",
+"item": "President's Secret Bunker"
+},
+"HMheEoGAJ2U": {
+"label": "n",
+"item": ""
+},
+"Lvog2pCCNaw": {
+"label": "n",
+"item": ""
+},
+"z6kHwOnj-Ak": {
+"label": "m",
+"item": "Ocelot Jugular"
+},
+"-K-uiNno0iE": {
+"label": "y",
+"item": "Benefactor Dubsta"
+},
+"AUA4A21OFkk": {
+"label": "y",
+"item": "Ruiner"
+},
+"EbMsniix6_E": {
+"label": "y",
+"item": ""
+},
+"P2IwCzHN5f4": {
+"label": "y",
+"item": "Maibatsu Royal Sanchez"
+},
+"iVHlJ_DeOwQ": {
+"label": "y",
+"item": ""
+},
+"j_jMcFCyKE4": {
+"label": "y",
+"item": "Western Peacock Sovereign"
+},
+"2AjMCOk5NWQ": {
+"label": "y",
+"item": "Sirius '61 Sungrazer"
+},
+"qoaSfCkjN1Y": {
+"label": "y",
+"item": "Silenced sniper"
+},
+"zBI--tpZrJ4": {
+"label": "y",
+"item": "Silenced pistol"
+},
+"OygY2jqwgYI": {
+"label": "y",
+"item": "Gold weapons"
+},
+"AI9WP9yxk3Q": {
+"label": "m",
+"item": "Bigfoot easter egg"
+},
+"qdZmvQ_FF4g": {
+"label": "y",
+"item": "Supercar in mansion"
+},
+"Rg21ZZEtjYI": {
+"label": "y",
+"item": "Pink Pfister Growler"
+},
+"ctwsaCRAusM": {
+"label": "m",
+"item": ""
+},
+"dx-B0OQMoCc": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"E2tHQsB6eoo": {
+"label": "n",
+"item": ""
+},
+"uTw-yZArA30": {
+"label": "y",
+"item": "Invetero Coquette D10"
+},
+"utE6yS5gTXM": {
+"label": "y",
+"item": "Bravado Gauntlet Hellfire"
+},
+"ifBXeQrVu-4": {
+"label": "n",
+"item": ""
+},
+"Em0KnyWVXNc": {
+"label": "y",
+"item": "Vapid '98 Stanier"
+},
+"HttClB5sjFI": {
+"label": "n",
+"item": ""
+},
+"TFsHB5K8Cdw": {
+"label": "y",
+"item": "Tank"
+},
+"ADe-SlisfTQ": {
+"label": "y",
+"item": "Tank bunker"
+},
+"o6sxWjf5X9Y": {
+"label": "y",
+"item": ""
+},
+"Qo86LW3DlL0": {
+"label": "y",
+"item": "Declasse '64 Mamba GT"
+},
+"1ENtJouRngU": {
+"label": "y",
+"item": "Custom Mercedes-AMG"
+},
+"jaoPlKqQBLY": {
+"label": "y",
+"item": "Invetero Enforcer Coquette"
+},
+"FbmuUBkicCg": {
+"label": "y",
+"item": "Brute Cherry Popper Boxville"
+},
+"JuU35czxXCw": {
+"label": "y",
+"item": "Vapid Montagne"
+},
+"cvmjN4ra8wU": {
+"label": "y",
+"item": "Osprey Driveshaft Journey"
+},
+"-arJ6F8hnRo": {
+"label": "y",
+"item": "MTL Pumper"
+},
+"fQlR3qaoEd8": {
+"label": "y",
+"item": "Declasse '55 Bobcat 500"
+},
+"Nd0Y-BFfaeg": {
+"label": "y",
+"item": "Bravado King of Swing Youga"
+},
+"gsI3tXJ2R-k": {
+"label": "y",
+"item": "Declasse Ambulance"
+},
+"iEprG8qBGJ0": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"saifyEHb9gs": {
+"label": "y",
+"item": "Vapid Dominator"
+},
+"_ZvFyFlMHek": {
+"label": "y",
+"item": "Vapid '56 Slamvan"
+},
+"uhzM7HU0cHc": {
+"label": "y",
+"item": "Declasse '67 Yosemite"
+},
+"DtltwulxHj0": {
+"label": "y",
+"item": "Buckingham GILF Windsor"
+},
+"UZrTw_13NgQ": {
+"label": "y",
+"item": "Progen Seaspray Emerus"
+},
+"6KCCr-Xx7Iw": {
+"label": "y",
+"item": "Maibatsu Blue Drake Penumbra"
+},
+"6gInUiajoxQ": {
+"label": "y",
+"item": "Sirius Springtime Sungrazer"
+},
+"33SaCt-33ck": {
+"label": "y",
+"item": "Stanley Furrow TC 2350"
+},
+"wyk4gF9j_3A": {
+"label": "m",
+"item": "Airboat shack"
+},
+"QD7ah6DBzrY": {
+"label": "y",
+"item": ""
+},
+"22bcx1HYvTI": {
+"label": "y",
+"item": "Shroom Trip Obstacle Course"
+},
+"0EkIH0n4WGU": {
+"label": "y",
+"item": "Gun Nut sniper"
+},
+"6cRGOtHOVyc": {
+"label": "y",
+"item": "Royal Ruby Emerus"
+},
+"u8NDbv4r7dI": {
+"label": "m",
+"item": ""
+},
+"rY8gkpC0B1Q": {
+"label": "y",
+"item": "Pawn Stash"
+},
+"QGjB9THucZQ": {
+"label": "y",
+"item": ""
+},
+"fO0JqUjoXy8": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"BgO5L1eEfZ8": {
+"label": "m",
+"item": "Pegassi Vitello"
+},
+"OZvs8uN9HGg": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"DBj48z0_RRw": {
+"label": "y",
+"item": "Valiant Tempesta"
+},
+"yQoUgabVJGE": {
+"label": "m",
+"item": "Declasse Yosemite 1500"
+},
+"ylS5_X8K8mQ": {
+"label": "m",
+"item": "BF Bandito"
+},
+"ZhA2UCyHrA0": {
+"label": "y",
+"item": "Granforma Zorrusso"
+},
+"4F-n3c6GH7E": {
+"label": "y",
+"item": "Bravado Banshee"
+},
+"8FZJCikRo4o": {
+"label": "m",
+"item": "Piccia Furia"
+},
+"BoACii9b0BI": {
+"label": "n",
+"item": ""
+},
+"KB09_yOjxFs": {
+"label": "n",
+"item": ""
+},
+"MxDy2PwM8Js": {
+"label": "n",
+"item": ""
+},
+"5g38A4ndvpM": {
+"label": "n",
+"item": ""
+},
+"8q35Fj74gjs": {
+"label": "n",
+"item": ""
+},
+"JMWbCSHkw-A": {
+"label": "n",
+"item": ""
+},
+"BoWdD7m18mk": {
+"label": "n",
+"item": ""
+},
+"OdyFPXm-9Sg": {
+"label": "m",
+"item": "Free tank"
+},
+"amGswVK7xho": {
+"label": "n",
+"item": ""
+},
+"l7ejVOGr4mY": {
+"label": "n",
+"item": ""
+},
+"ysumC1egaJo": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"Q1S4vTJVi2Q": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"ZwUx0uHnKW4": {
+"label": "m",
+"item": ""
+},
+"AK7sMp3sfec": {
+"label": "y",
+"item": "Piccia Furia"
+},
+"pw7ySR0xMng": {
+"label": "m",
+"item": ""
+},
+"apZyuqtODvk": {
+"label": "y",
+"item": "Declasse Bugstars Burrito"
+},
+"zhzKJfPtABw": {
+"label": "y",
+"item": "Jack Sheepe '99 Fieldmaster"
+},
+"HpIpWn1uHJ8": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"wTIHZshaSp0": {
+"label": "y",
+"item": "Vector"
+},
+"4z5oIHAUa44": {
+"label": "y",
+"item": "Osprey Erotic Journey"
+},
+"KsbdB6sD93I": {
+"label": "y",
+"item": "Maibatsu Caddy"
+},
+"K3maKVJpqAQ": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"87qNd_sq6eI": {
+"label": "y",
+"item": ""
+},
+"igoRc8Mu3VA": {
+"label": "y",
+"item": "Rolls Royce"
+},
+"ymEP0ZWu-WU": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"XVk6yurxEn8": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"yxeeEzxmu2k": {
+"label": "m",
+"item": "Legendary weapons"
+},
+"_Os55ZJTXps": {
+"label": "y",
+"item": ""
+},
+"fawwVNmro0s": {
+"label": "y",
+"item": "Icegem Diamonds & Watches"
+},
+"uuenpzGVzXs": {
+"label": "y",
+"item": ""
+},
+"corz_RXMSwo": {
+"label": "m",
+"item": "Luxury Watch"
+},
+"DchzvTtWzv8": {
+"label": "y",
+"item": "Unpacked Comshot 12"
+},
+"xSIIQk2cb4Y": {
+"label": "n",
+"item": ""
+},
+"OnDriuoLfdA": {
+"label": "y",
+"item": "Blanc & Giroux"
+},
+"s7tkxK4GJHA": {
+"label": "y",
+"item": "Tropical Manchez"
+},
+"S_Jyz0NbpBw": {
+"label": "y",
+"item": "Black Widow Emerus"
+},
+"fGf5zLPi_-w": {
+"label": "y",
+"item": "Bricks of cash"
+},
+"_-cP22WQuw4": {
+"label": "y",
+"item": ""
+},
+"N-fjWy5suVw": {
+"label": "y",
+"item": "Hidden robot loot"
+},
+"s2pOTGkFKno": {
+"label": "y",
+"item": ""
+},
+"OnaQ1Owfp3c": {
+"label": "y",
+"item": ""
+},
+"bCPbloyHM40": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"2bIcAGrpGck": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"YUGy4LwVhqE": {
+"label": "y",
+"item": "Pegassi Tempesta"
+},
+"BDYqlixHriQ": {
+"label": "m",
+"item": "Karin Futo"
+},
+"i_46vtP6-XM": {
+"label": "y",
+"item": "Ascot Paragon"
+},
+"jBUxBY81QQ4": {
+"label": "m",
+"item": "BF Bandito"
+},
+"Rdyi7C7o7Nk": {
+"label": "y",
+"item": "BF Bandito"
+},
+"RmSAlGfbS2w": {
+"label": "n",
+"item": ""
+},
+"1jdxJ7b4z7A": {
+"label": "n",
+"item": ""
+},
+"h9wHoiw5kVk": {
+"label": "n",
+"item": ""
+},
+"WeSPRFbKj0k": {
+"label": "n",
+"item": ""
+},
+"KlUCMuX2pRY": {
+"label": "n",
+"item": ""
+},
+"Nn9Kal122A4": {
+"label": "n",
+"item": ""
+},
+"FTpwo7CGRk0": {
+"label": "y",
+"item": "Vapid Stanier G2"
+},
+"YV2TBfeSFM0": {
+"label": "n",
+"item": ""
+},
+"V1dynPSRr74": {
+"label": "y",
+"item": "Hauners Rhino Tank"
+},
+"1WMIIyh3Yk8": {
+"label": "y",
+"item": "Tank"
+},
+"R0db2DILPSk": {
+"label": "y",
+"item": "Tank"
+},
+"__VBCjgERDk": {
+"label": "n",
+"item": ""
+},
+"I6Q6RtXJD40": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"5iUwG1liw3I": {
+"label": "y",
+"item": "Ocelot Jugular"
+},
+"JvOFoBldaN4": {
+"label": "y",
+"item": "Black Widow Emerus"
+},
+"tcaubqDPywY": {
+"label": "m",
+"item": ""
+},
+"q-acJHnA6Z4": {
+"label": "m",
+"item": ""
+},
+"RppL8LPfUOA": {
+"label": "y",
+"item": ""
+},
+"EQqwsf6uWeI": {
+"label": "y",
+"item": ""
+},
+"_rTIP4hkK5A": {
+"label": "y",
+"item": "Lev Volkov Basketball card"
+},
+"0-o-UEcRLJA": {
+"label": "m",
+"item": ""
+},
+"McotlhnLE9U": {
+"label": "m",
+"item": ""
+},
+"octPe7hvSIo": {
+"label": "y",
+"item": "Albany Cuban Hermes '50"
+},
+"-YzA9kzVJvc": {
+"label": "y",
+"item": ""
+},
+"E9wVtzwGdQ8": {
+"label": "y",
+"item": ""
+},
+"cnvWVO0PMhw": {
+"label": "y",
+"item": "Porsche 718 Cayman"
+},
+"gSZTdkOjT6s": {
+"label": "y",
+"item": "Grotti Itali RSX"
+},
+"Tw8Dbtvn--4": {
+"label": "y",
+"item": ""
+},
+"a8oTVDGEJJw": {
+"label": "y",
+"item": ""
+},
+"hz24wxXu96o": {
+"label": "y",
+"item": "Gold weapons"
+},
+"ebQc7B_icRk": {
+"label": "m",
+"item": ""
+},
+"RHSb8gVQhHc": {
+"label": "y",
+"item": "Shotguns"
+},
+"QvgDcCSE7G0": {
+"label": "y",
+"item": "Buntosaurus Bat"
+},
+"BXvjLlimjHU": {
+"label": "y",
+"item": "Gold weapons"
+},
+"aH77A9ufKuc": {
+"label": "y",
+"item": "Gold weapons"
+},
+"JtnMpxQl1qU": {
+"label": "y",
+"item": "Gold weapons"
+},
+"dipG0-ZuL9s": {
+"label": "m",
+"item": ""
+},
+"39UoFjyfPP0": {
+"label": "y",
+"item": "Suppressed weapons"
+},
+"ui54GHba2iE": {
+"label": "y",
+"item": "Legendary weapons"
+},
+"69-04awap5A": {
+"label": "y",
+"item": "Legendary guns"
+},
+"zfmKT-Rw4yA": {
+"label": "m",
+"item": "Scarface easter egg"
+},
+"SFTYZmF5atI": {
+"label": "y",
+"item": "Secret knife"
+},
+"V35b3XABHx0": {
+"label": "y",
+"item": "B&G Ark Royal Ashore watch"
+},
+"XuEFfkSTGHM": {
+"label": "n",
+"item": ""
+},
+"1ysg6B4VwCk": {
+"label": "y",
+"item": ""
+},
+"bR0bWiKwENg": {
+"label": "n",
+"item": ""
+},
+"z0P8dGbiQxk": {
+"label": "y",
+"item": "Grotti Cheetah"
+},
+"WhDxB0FvaGs": {
+"label": "m",
+"item": "PS2 Vice City easter egg"
+},
+"vM4vg3RNjQ0": {
+"label": "m",
+"item": "UFO easter egg"
+},
+"LHzkGkPcQ2s": {
+"label": "y",
+"item": "McLaren Senna GTR"
+},
+"TJByFKOGhD8": {
+"label": "y",
+"item": "Secret garage supercar"
+},
+"WpmUV2x8BH8": {
+"label": "y",
+"item": "UFO easter egg"
+},
+"5sbTQpBJo3A": {
+"label": "m",
+"item": ""
+},
+"JMUpiHFLMbs": {
+"label": "m",
+"item": ""
+},
+"8FZlnqPshxc": {
+"label": "y",
+"item": "Secret vault"
+},
+"xQqtkx4RMt8": {
+"label": "n",
+"item": ""
+},
+"sp8bgKNfqsA": {
+"label": "y",
+"item": "Hidden loot container"
+},
+"XgyqjniBCz8": {
+"label": "n",
+"item": ""
+},
+"LQv9mfHUitk": {
+"label": "y",
+"item": "Urca de Santa Sierra treasure"
+},
+"-OfrEeDU0uU": {
+"label": "y",
+"item": ""
+},
+"D9DYwGFPYA0": {
+"label": "m",
+"item": ""
+},
+"CmcT44qW-Pg": {
+"label": "m",
+"item": "Island bunker"
+},
+"FFMaUQlhNao": {
+"label": "y",
+"item": "Pink Pfister Growler"
+},
+"4pYQPOSxAlc": {
+"label": "y",
+"item": "Pink Pfister Growler"
+},
+"JdE_QdRr_MM": {
+"label": "y",
+"item": "Pfister Growler"
+},
+"NU_ztZPSVOY": {
+"label": "m",
+"item": "Pegassi Lustrous Toros"
+},
+"3pf7MUNQs9U": {
+"label": "y",
+"item": "Pegassi Vitello"
+},
+"IT_yUYEZMRM": {
+"label": "m",
+"item": "Declasse Vamos"
+},
+"ULSEGsq5SA4": {
+"label": "y",
+"item": "Gold Rush Tempesta"
+},
+"wsPcMoO9G2U": {
+"label": "m",
+"item": "Annis Hellion"
+},
+"4xOXdScWH4Y": {
+"label": "y",
+"item": "Muckspreader Bandito"
+},
+"VHElSUl5-yE": {
+"label": "n",
+"item": ""
+},
+"TYY3asLr7o4": {
+"label": "n",
+"item": ""
+},
+"r3afNUxq7_o": {
+"label": "n",
+"item": ""
+},
+"HneydeGF7NY": {
+"label": "n",
+"item": ""
+},
+"Yitwat3MU60": {
+"label": "n",
+"item": ""
+},
+"GT-tMtbvgYE": {
+"label": "n",
+"item": ""
+},
+"4ZhA6ysDKGQ": {
+"label": "n",
+"item": ""
+},
+"iY-nRHEJu7g": {
+"label": "n",
+"item": ""
+},
+"o86ASgBRNJM": {
+"label": "n",
+"item": ""
+},
+"L28EMhIMbpU": {
+"label": "n",
+"item": ""
+},
+"-xWm7_GLaS4": {
+"label": "n",
+"item": ""
+},
+"k0hYytrIfIw": {
+"label": "n",
+"item": ""
+},
+"yI9riD7UEfc": {
+"label": "n",
+"item": ""
+},
+"7fw40RU5-eI": {
+"label": "n",
+"item": ""
+},
+"vd9VB_jDoTI": {
+"label": "n",
+"item": ""
+},
+"NgM5tfDmuvM": {
+"label": "n",
+"item": ""
+},
+"a4cHiyyqbSo": {
+"label": "y",
+"item": "Fighter jet"
+},
+"FcSeGBaBQeI": {
+"label": "n",
+"item": ""
+},
+"4zRalRdMLaU": {
+"label": "n",
+"item": ""
+},
+"4jV10f9iOUs": {
+"label": "n",
+"item": ""
+},
+"n5stOjfTx2A": {
+"label": "n",
+"item": ""
+},
+"Bd88CZtu64g": {
+"label": "n",
+"item": ""
+},
+"7xwyQuDM6RQ": {
+"label": "n",
+"item": ""
+},
+"ZH5stO_3SN8": {
+"label": "n",
+"item": ""
+},
+"c9pPnr__kpk": {
+"label": "n",
+"item": ""
+},
+"w7C6x8CvIzc": {
+"label": "n",
+"item": ""
+},
+"_bWDPMchFiQ": {
+"label": "n",
+"item": ""
+},
+"WDwatroUniE": {
+"label": "n",
+"item": ""
+}
+}
+}

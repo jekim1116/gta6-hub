@@ -1,0 +1,26 @@
+{
+ "id": "4Ki_I6VuQzQ",
+ "summary_ko": "루모스 지구의 Bonnie & Clyde 장소를 지도에서 보여 준 뒤, 숲속 폐허 오두막에서 수집 카드와 ES18 The Guardian 권총, 낡은 차 트렁크의 W-10 Little Friend 기관단총을 얻는 과정을 보여 줍니다.",
+ "summary_en": "Shows the Bonnie & Clyde locations on the map in Lummox District, then a ruined shack in the woods where a collectible card, the ES18 The Guardian pistol and, in an old car trunk, the W-10 Little Friend submachine gun are found.",
+ "items": [
+  {"name": "ES18 The Guardian", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "W-10 Little Friend", "type_ko": "기관단총", "type_en": "Submachine gun"},
+  {"name": "Collectible card", "type_ko": "수집품", "type_en": "Collectible"}
+ ],
+ "facts": [
+  {"key": "weapon_type", "value": "ES18 The Guardian: Pistol", "value_ko": "ES18 The Guardian: 권총"},
+  {"key": "weapon_type", "value": "W-10 Little Friend: Submachine gun", "value_ko": "W-10 Little Friend: 기관단총"}
+ ],
+ "steps_ko": ["일시정지 지도에서 루모스 지구 오크칠로하 만 근처의 보라색 표시를 확인합니다.", "숲속 폐허의 구덩이 옆 나무 오두막으로 들어갑니다.", "바닥의 수집 카드를 줍습니다.", "바닥에 있는 ES18 The Guardian 권총을 얻습니다.", "낡은 차의 트렁크를 열어 W-10 Little Friend 기관단총을 얻습니다."],
+ "steps_en": ["Check the purple markers on the pause map near Okchiloha Bay in Lummox District.", "Enter the wooden shack beside the pit in the ruined woods.", "Pick up the collectible card on the floor.", "Take the ES18 The Guardian pistol on the floor.", "Open the old car's trunk and take the W-10 Little Friend submachine gun."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "일시정지 지도에서 Bonnie & Clyde 위치 표시", "en": "Pause map shows the Bonnie & Clyde locations"},
+  {"t": 10, "ko": "숲속 폐허 구덩이 앞", "en": "At the pit in the ruined woods"},
+  {"t": 20, "ko": "수집 카드 발견", "en": "Collectible card found"},
+  {"t": 34, "ko": "ES18 The Guardian 권총 획득 화면", "en": "ES18 The Guardian pistol prompt"},
+  {"t": 54, "ko": "신문 기사 'LOVEBIRDS STRIKE AGAIN'", "en": "Newspaper 'LOVEBIRDS STRIKE AGAIN'"},
+  {"t": 69, "ko": "트렁크에서 W-10 Little Friend", "en": "W-10 Little Friend in the trunk"}
+ ]
+}

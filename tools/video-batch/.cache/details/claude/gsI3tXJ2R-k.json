@@ -1,0 +1,9 @@
+{"id":"gsI3tXJ2R-k",
+"summary_ko":"Declasse Ambulance(Fast Pass EMS 도색)의 위치를 보여 주는 영상입니다. 일시정지 지도에서 Coconut Cove Ct 근처 서쪽 해안 지점을 표시하고, 차량 정보 카드를 보여 줍니다.",
+"summary_en":"Shows where to find the Declasse Ambulance in Fast Pass EMS livery. The pause map marks a spot near Coconut Cove Ct on the western coast, and the vehicle card is shown.",
+"items":[{"name":"Declasse Ambulance","type_ko":"구급차","type_en":"Ambulance"}],
+"facts":[{"key":"access","value":"Unlocked"},{"key":"security","value":"Deactivated","value_ko":"해제됨"},{"key":"tracker","value":"Standard"},{"key":"other","label_ko":"종류","label_en":"Type","value":"Emergency","uncertain":true}],
+"steps_ko":["지도를 열어 카프리 반도 서쪽 해안의 Coconut Cove Ct 근처로 갑니다.","표시된 지점에서 Fast Pass EMS 구급차를 찾습니다."],
+"steps_en":["Open the map and head to Coconut Cove Ct on the western coast of the Capri peninsula.","Find the Fast Pass EMS ambulance at the marked spot."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차량 정보 카드","en":"Vehicle card"},{"t":9,"ko":"일시정지 지도에서 Coconut Cove Ct 위치","en":"Pause map at Coconut Cove Ct"},{"t":15,"ko":"지도를 축소해 Gulf of Leonida 확인","en":"Map zoomed out to the Gulf of Leonida"},{"t":29,"ko":"접근 해제, 보안 해제 확인","en":"Access unlocked, security deactivated"}]}

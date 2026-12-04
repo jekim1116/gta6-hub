@@ -1,0 +1,12 @@
+{
+ "id": "GvLrkbWi6fU",
+ "summary_ko": "Lago Tallaloko 동쪽 호숫가에 주차된 Buccaneer 차량의 위치를 일시정지 지도와 게임 장면으로 보여 줍니다. 금색 핀스트라이프 도색의 진녹색 쿠페가 온실 천막 옆 마당에 서 있습니다.",
+ "summary_en": "Shows where a Buccaneer is parked on the east shore of Lago Tallaloko, with a pause map and gameplay. A dark green coupe with gold pinstripes sits in a yard next to greenhouse tents.",
+ "items": [{"name": "Buccaneer", "type_ko": "쿠페", "type_en": "Coupe"}],
+ "facts": [],
+ "steps_ko": ["지도에서 Lago Tallaloko 동쪽 호숫가의 차량 표시로 갑니다.", "온실 천막과 흰 탱크가 있는 자갈 마당에서 차량을 찾습니다."],
+ "steps_en": ["Go to the car marker on the east shore of Lago Tallaloko on the map.", "Find the car in the gravel yard with greenhouse tents and white tanks."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [{"t": 0, "ko": "일시정지 지도에서 위치 표시", "en": "Pause map shows the spot"}, {"t": 2, "ko": "마당에 주차된 차량", "en": "Car parked in the yard"}, {"t": 8, "ko": "Buccaneer 엠블럼 클로즈업", "en": "Close-up of the Buccaneer badge"}]
+}

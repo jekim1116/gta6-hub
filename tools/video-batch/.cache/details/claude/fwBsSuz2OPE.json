@@ -1,0 +1,9 @@
+{"id":"fwBsSuz2OPE",
+"summary_ko":"스쿠버 의뢰 중 금속 탐지기로 해저의 신호를 찾아 Gold Doubloons를 얻는 방법을 보여 줍니다. 지도나 위치는 나오지 않습니다.",
+"summary_en":"Shows how to find treasure during a scuba mission by locating a signal on the seabed with the metal detector and picking up Gold Doubloons. No map or location is shown.",
+"items":[{"name":"Gold Doubloons","type_ko":"수집품","type_en":"Collectible"}],
+"facts":[],
+"steps_ko":["잠수한 상태에서 L2 또는 R2를 누른 채 탐지기로 주변을 조준합니다.","신호를 찾으면 신호를 유지하며 가까이 헤엄칩니다.","Gold Doubloons를 획득합니다."],
+"steps_en":["While diving, hold L2 or R2 and aim the detector around.","When you find a signal, swim closer while maintaining it.","Pick up the Gold Doubloons."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"파트너 다이버와 잠수 중","en":"Diving with a partner diver"},{"t":29,"ko":"탐지기로 신호 찾기","en":"Aiming the detector for a signal"},{"t":35,"ko":"신호를 유지하며 접근","en":"Swim closer keeping the signal"},{"t":49,"ko":"Gold Doubloons 획득","en":"Gold Doubloons picked up"}]}

@@ -1,0 +1,10 @@
+{"id":"cnvWVO0PMhw",
+"summary_ko":"Vice Beach 남쪽 끝 주차장 2층에 서 있는 Pfister Hornet Growler를 얻는 방법을 보여 줍니다. Condatis 서비스 입구로 들어가 Clone Key로 키를 복제하거나 창문을 깨고 가져갑니다.",
+"summary_en":"Shows how to take a Pfister Hornet Growler parked on level 2 of a garage at the south end of Vice Beach. Enter through the Condatis service entrance, then clone the key or smash the window.",
+"items":[{"name":"Pfister Hornet Growler","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"access","value":"Key Cloner"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"Standard"},{"key":"sell_price","value":"$5,700"},{"key":"register_fee","value":"$29,450"}],
+"steps_ko":["일시정지 지도에서 Vice Beach 남쪽 끝의 표시 지점을 확인합니다.","Condatis Deliveries & Service Entrance로 주차장에 들어갑니다.","2층에서 금색 Growler를 찾습니다.","CLONE KEY로 키를 복제하거나 SMASH WINDOW로 창문을 깹니다."],
+"steps_en":["Check the marked spot at the south end of Vice Beach on the pause map.","Enter the garage by the Condatis Deliveries & Service Entrance.","Find the gold Growler on level 2.","Use CLONE KEY to clone the key, or SMASH WINDOW."],
+"tips_ko":["차량 정보에 경보 장치가 있다고 표시됩니다."],
+"tips_en":["The car card lists it as Alarmed."],
+"timeline":[{"t":7,"ko":"Growler 외관","en":"Growler exterior"},{"t":19,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":27,"ko":"Condatis 서비스 입구","en":"Condatis service entrance"},{"t":53,"ko":"차량 정보 카드","en":"Vehicle info card"},{"t":65,"ko":"Clone Key / Smash Window 선택","en":"Clone Key / Smash Window prompt"},{"t":76,"ko":"차를 타고 이동","en":"Driving away"}]}

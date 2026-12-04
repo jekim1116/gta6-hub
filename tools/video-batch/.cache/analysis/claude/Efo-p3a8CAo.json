@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Fallout shelter / bunker"],
+"shows_map":true,"map_scene_s":47,
+"area":"unknown (no district label legible near the bunker spot)",
+"landmarks":["Centro","Condomínio Tequesta"],
+"location_desc":"A graffiti-covered concrete bunker entrance in an overgrown area; the pause map at 47s shows the player's position in a green park/marsh area beside a coast and a road, with a gun-shop icon to the north-east. The 11s map shows a different spot near Centro / Condomínio Tequesta.",
+"map_position":"Player arrow with dashed ring inside a green area on the 47s map, south-west of a road and gun icon, north of shallow water and islets.",
+"how_to_get":"Walk into the bunker, find the blueprint room and the open safe, then open the floor hatch outdoors to enter the bunker.",
+"location_ko":"낙서가 가득한 콘크리트 벙커 입구. 47초 일시정지 지도에서 플레이어 위치가 해안과 도로 옆 초록 지대에 표시됩니다.",
+"how_to_get_ko":"벙커 입구로 들어가 설계도가 걸린 방과 열린 금고를 확인하고, 야외의 바닥 해치를 열어 벙커 안으로 들어갑니다.",
+"evidence":"0s graffiti bunker entrance (caption UM); 5s armoured vehicle inside; 11s and 16s pause map, Centro / Condomínio Tequesta labels; 21s blueprint 'FALLOUT SHELTER / BUNKER'; 40s open safe, prompt 'PISTOLA 1922 DO RUSSO' and 'FOTO'; 47s pause map with player in green area; 54s floor hatch opened (caption ENTRAR). The map shows the player position, not a waypoint, so the marker is uncertain.",
+"confidence":0.4}}

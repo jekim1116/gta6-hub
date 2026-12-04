@@ -1,0 +1,18 @@
+{
+ "id": "b7vz68HjbXY",
+ "summary_ko": "제목은 코드로 커스텀 스포츠카와 숨겨진 차고를 얻는다고 하지만, 영상에는 스포츠카 홍보 이미지와 게임 장면 몇 개만 나옵니다. 코드나 차고 위치는 확인되지 않습니다.",
+ "summary_en": "The title promises a code that unlocks a custom sports car and hidden garage, but the video only shows promo-style car artwork and a few game scenes. No code or garage location is shown.",
+ "items": [],
+ "facts": [],
+ "steps_ko": [],
+ "steps_en": [],
+ "tips_ko": ["지도에 보이는 표시는 Oldby Island의 AYOKA JEWELERS이며 차량과 관계가 없습니다."],
+ "tips_en": ["The marker on the pause map is AYOKA JEWELERS on Oldby Island, unrelated to a car."],
+ "timeline": [
+  {"t": 1, "ko": "배지가 있는 차량 홍보 이미지", "en": "Promo-style artwork of a badged car"},
+  {"t": 9, "ko": "번호판에 LEONIDA가 보이는 차량 앞부분", "en": "Car front with a LEONIDA plate"},
+  {"t": 19, "ko": "게임 속 휴대폰 홈 화면", "en": "In-game phone home screen"},
+  {"t": 38, "ko": "일시정지 지도 (Catalan, Dale County)", "en": "Pause map (Catalan, Dale County)"},
+  {"t": 49, "ko": "Oldby Island의 AYOKA JEWELERS 표시", "en": "AYOKA JEWELERS marker on Oldby Island"}
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   440,
+   400,
+   530,
+   560
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     198,
+     199,
+     233,
+     472
+    ]
+   },
+   {
+    "text": "town",
+    "box_2d": [
+     180,
+     861,
+     208,
+     997
+    ]
+   },
+   {
+    "text": "CASA GUA",
+    "box_2d": [
+     328,
+     759,
+     362,
+     996
+    ]
+   },
+   {
+    "text": "All key valu",
+    "box_2d": [
+     396,
+     732,
+     425,
+     996
+    ]
+   },
+   {
+    "text": "The Guardia B",
+    "box_2d": [
+     446,
+     651,
+     470,
+     996
+    ]
+   },
+   {
+    "text": "Cuba landmar",
+    "box_2d": [
+     487,
+     651,
+     513,
+     996
+    ]
+   },
+   {
+    "text": "78 ft-",
+    "box_2d": [
+     534,
+     395,
+     571,
+     563
+    ]
+   },
+   {
+    "text": "robberies.",
+    "box_2d": [
+     532,
+     651,
+     559,
+     901
+    ]
+   },
+   {
+    "text": "CASA GUARDIA LITTLE",
+    "box_2d": [
+     565,
+     134,
+     619,
+     866
+    ]
+   },
+   {
+    "text": "TAKE VALUE",
+    "box_2d": [
+     633,
+     651,
+     662,
+     866
+    ]
+   },
+   {
+    "text": "8",
+    "box_2d": [
+     696,
+     61,
+     728,
+     103
+    ]
+   },
+   {
+    "text": "INMITEI",
+    "box_2d": [
+     715,
+     724,
+     742,
+     866
+    ]
+   },
+   {
+    "text": "LUGIA",
+    "box_2d": [
+     713,
+     862,
+     739,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "canal neck top",
+    "screen": [
+     385,
+     162
+    ],
+    "map": [
+     467.2,
+     501.9
+    ]
+   },
+   {
+    "name": "pool south tip",
+    "screen": [
+     375,
+     102
+    ],
+    "map": [
+     463.8,
+     492.6
+    ]
+   },
+   {
+    "name": "canal lower bend",
+    "screen": [
+     656,
+     278
+    ],
+    "map": [
+     470.3,
+     512.8
+    ]
+   }
+  ]
+ }
+}

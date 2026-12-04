@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["red and white lowrider classic sedan with tail fins"],
+"shows_map":true,"map_scene_s":2,
+"area":"North Leonida County (near Lake Leonida)","landmarks":["North Leonida County","North Kelly County","Lake Tallaloko","Lake Leonida","Millport Basin","East Lummox County"],
+"location_desc":"A garage shown by a waypoint on the pause map, in North Leonida County just north of Lake Leonida; a car with fins is parked inside and later outside beside hay bales and tractors.",
+"map_position":"Waypoint pin sits at the North Leonida County label, just above Lake Leonida and southwest of Lake Tallaloko/Millport Basin.",
+"how_to_get":"Go to the marked garage, open the door and find the car inside; the video says it is free.",
+"location_ko":"일시정지 지도의 목적지 표시는 North Leonida County, Lake Leonida 바로 북쪽의 차고입니다.",
+"how_to_get_ko":"지도에 표시된 차고로 가서 문을 열면 안에 차가 있고, 영상은 무료라고 말합니다.",
+"evidence":"t0 caption 'Go to this garage on the map and you will find a free lowrider Chevrolet bel air muscle car' (real-world name from creator, not in-game); t2 pause map with Destination waypoint at North Leonida County near Lake Leonida; t5 garage door 39 ft from waypoint; t10 car inside garage; t14 car with Y CLOSE prompt; t18 car parked outside by hay bales and tractors. No in-game car name visible.",
+"confidence":0.6}}

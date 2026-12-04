@@ -1,0 +1,9 @@
+{"id":"o8pURSwuYaU",
+"summary_ko":"자막으로 지하 벙커 5곳을 차례로 소개합니다. 샤크투스 섬, 빅 파인 근처 IAA Black Site, 해믈릿 남쪽 버려진 시설, 발세로의 Antenna RV, 프램프턴 섬이며 일부는 문 코드와 내용물을 알려 줍니다. 지도는 나오지 않습니다.",
+"summary_en":"Captions walk through five underground bunkers: Sharktooth Island, the IAA Black Site near Big Pine, an abandoned site south of Hamlet, the Antenna RV in Balsero and Frampton Island, with door codes and contents for some. No map is shown.",
+"items":[{"name":"Sharktooth Island bunker","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"IAA Black Site","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Abandoned Site south of Hamlet","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Antenna RV","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Frampton Island bunker","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"count","value":"5 bunkers"},{"key":"access","value":"Sharktooth Island: door code 010317","uncertain":true},{"key":"access","value":"Frampton Island: code 3612","uncertain":true},{"key":"reward","value":"Antenna RV: free H-AT rocket launcher + 4 rockets","uncertain":true},{"key":"reward","value":"Abandoned Site south of Hamlet: permanent stat boosts","uncertain":true}],
+"steps_ko":[],"steps_en":[],
+"tips_ko":["프램프턴 섬 벙커는 자막상 전리품이 없습니다."],
+"tips_en":["The Frampton Island bunker has no loot, per the caption."],
+"timeline":[{"t":5,"ko":"벙커 1: 샤크투스 섬","en":"Bunker 1: Sharktooth Island"},{"t":15,"ko":"벙커 2: IAA Black Site","en":"Bunker 2: IAA Black Site"},{"t":24,"ko":"벙커 3: 해믈릿 남쪽 버려진 시설","en":"Bunker 3: Abandoned Site south of Hamlet"},{"t":30,"ko":"벙커 4: 발세로 Antenna RV","en":"Bunker 4: Antenna RV, Balsero"},{"t":36,"ko":"벙커 5: 프램프턴 섬","en":"Bunker 5: Frampton Island"}]}

@@ -1,0 +1,9 @@
+{"id":"OnDriuoLfdA",
+"summary_ko":"Blanc & Giroux 보석점의 위치와 내부를 보여 줍니다. 지도에서 Leaf Links 아래 보석 마커를 확인하고, 매장 안쪽 No Entry 문을 BREAK OPEN으로 여는 모습까지 나옵니다.",
+"summary_en":"Shows where the Blanc & Giroux jewelry store is and what it looks like inside. The pause map places the gem marker below Leaf Links, and the video ends at a No Entry door with a BREAK OPEN prompt.",
+"items":[{"name":"Blanc & Giroux","type_ko":"보석점","type_en":"Jewelry store"}],
+"facts":[{"key":"security","value":"Medium","value_ko":"중간"},{"key":"other","label_ko":"획득 가치","label_en":"Take value","value":"$14,000 - $25,000"}],
+"steps_ko":["지도에서 Leaf Links 아래, Stockyard 북쪽의 보석 마커를 찾습니다.","매장에 들어가 안쪽의 No Entry 문으로 갑니다.","BREAK OPEN 프롬프트로 문을 엽니다."],
+"steps_en":["Find the gem marker below Leaf Links, north of Stockyard.","Enter the store and go to the No Entry door at the back.","Use the BREAK OPEN prompt to open the door."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"Blanc & Giroux 매장 입구","en":"Blanc & Giroux storefront"},{"t":13,"ko":"지도 정보 카드: 보안, 획득 가치","en":"Map card: security and take value"},{"t":30,"ko":"지도에서 주변 지역 확인","en":"Map pan to surrounding areas"},{"t":50,"ko":"매장 내부","en":"Store interior"},{"t":89,"ko":"No Entry 문 BREAK OPEN","en":"No Entry door, BREAK OPEN"}]}

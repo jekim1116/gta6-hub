@@ -1,0 +1,95 @@
+{
+ "clip": [
+  25,
+  25
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 25,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   466,
+   468,
+   487,
+   507
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "HERE'S THE LOCATION",
+    "box_2d": [
+     127,
+     69,
+     172,
+     927
+    ]
+   },
+   {
+    "text": "DOLOS EXOTIC CAR RENTAL",
+    "box_2d": [
+     179,
+     134,
+     209,
+     874
+    ]
+   },
+   {
+    "text": "Si",
+    "box_2d": [
+     336,
+     981,
+     347,
+     996
+    ]
+   },
+   {
+    "text": "02/cl",
+    "box_2d": [
+     481,
+     460,
+     500,
+     513
+    ]
+   },
+   {
+    "text": "Marker",
+    "box_2d": [
+     481,
+     540,
+     491,
+     605
+    ]
+   },
+   {
+    "text": "REMOV",
+    "box_2d": [
+     625,
+     950,
+     636,
+     996
+    ]
+   },
+   {
+    "text": "SET DE",
+    "box_2d": [
+     644,
+     946,
+     655,
+     996
+    ]
+   },
+   {
+    "text": "HERE'S THE",
+    "box_2d": [
+     703,
+     356,
+     733,
+     648
+    ]
+   }
+  ]
+ }
+}

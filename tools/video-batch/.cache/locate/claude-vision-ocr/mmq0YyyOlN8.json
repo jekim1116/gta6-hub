@@ -1,0 +1,96 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   350,
+   575,
+   405,
+   640
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "BELPOINT ISLAND",
+    "box_2d": [
+     101,
+     92,
+     164,
+     839
+    ]
+   },
+   {
+    "text": "YACHT WRECK",
+    "box_2d": [
+     208,
+     88,
+     271,
+     713
+    ]
+   },
+   {
+    "text": "MAP: GTABASE",
+    "box_2d": [
+     735,
+     73,
+     748,
+     238
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "NE spit tip",
+    "screen": [
+     417,
+     517
+    ],
+    "map": [
+     263.9,
+     519.3
+    ]
+   },
+   {
+    "name": "SE point",
+    "screen": [
+     547,
+     606
+    ],
+    "map": [
+     267.0,
+     530.5
+    ]
+   },
+   {
+    "name": "lagoon hook tip",
+    "screen": [
+     469,
+     199
+    ],
+    "map": [
+     250.4,
+     523.4
+    ]
+   },
+   {
+    "name": "south coast bottom",
+    "screen": [
+     646,
+     407
+    ],
+    "map": [
+     257.2,
+     536.2
+    ]
+   }
+  ]
+ }
+}

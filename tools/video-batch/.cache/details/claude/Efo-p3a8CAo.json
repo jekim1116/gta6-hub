@@ -1,0 +1,9 @@
+{"id":"Efo-p3a8CAo",
+"summary_ko":"낙서로 뒤덮인 콘크리트 벙커 안을 둘러보는 영상입니다. 벙커 안의 장갑차, 'FALLOUT SHELTER / BUNKER' 설계도, 열린 금고를 보여 주고 마지막에 바닥 해치를 열어 들어갑니다.",
+"summary_en":"A look inside a graffiti-covered concrete bunker. It shows an armoured vehicle inside, a 'FALLOUT SHELTER / BUNKER' blueprint, an open safe, and finally a floor hatch being opened to enter.",
+"items":[{"name":"Fallout shelter / bunker","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"other","label_ko":"금고 속 물건","label_en":"Safe item","value":"PISTOLA 1922 DO RUSSO","uncertain":true}],
+"steps_ko":["낙서가 있는 콘크리트 벙커 입구로 들어갑니다.","설계도가 걸린 방과 열린 금고를 확인합니다.","야외의 바닥 해치를 열고 안으로 들어갑니다."],
+"steps_en":["Enter the graffiti-covered concrete bunker.","Check the blueprint room and the open safe.","Open the floor hatch outdoors and go in."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"벙커 입구","en":"Bunker entrance"},{"t":5,"ko":"벙커 안의 장갑차","en":"Armoured vehicle inside"},{"t":11,"ko":"일시정지 지도 (Centro, Condomínio Tequesta)","en":"Pause map (Centro, Condomínio Tequesta)"},{"t":21,"ko":"FALLOUT SHELTER / BUNKER 설계도","en":"FALLOUT SHELTER / BUNKER blueprint"},{"t":40,"ko":"열린 금고","en":"Open safe"},{"t":47,"ko":"일시정지 지도에 플레이어 위치","en":"Pause map with player position"},{"t":54,"ko":"바닥 해치 열기","en":"Opening the floor hatch"}]}

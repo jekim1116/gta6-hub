@@ -1,0 +1,12 @@
+{
+"id": "22bcx1HYvTI",
+"summary_ko": "주황색 열린 컨테이너 안의 버섯을 얻고 컨테이너 장애물 코스를 통과하는 과정을 보여 줍니다. 전원 스위치를 켜고 장애물을 올라 출구에서 물로 떨어진 뒤 계속 헤엄쳐 나갑니다. 지도나 지명은 나오지 않습니다.",
+"summary_en": "Shows how to take the shroom inside an orange open container and run the container obstacle course. You turn on the power, climb the obstacle, drop into the water at the exit and keep swimming. No map or place name is shown.",
+"items": [{"name": "Shroom Trip Obstacle Course", "type_ko": "이스터에그", "type_en": "Easter egg"}],
+"facts": [],
+"steps_ko": ["주황색 열린 컨테이너를 찾습니다.", "컨테이너 안에서 버섯을 얻습니다.", "문을 계속 지나 전원 스위치를 켭니다.", "중앙으로 나가는 길을 찾아 장애물을 끝까지 올라갑니다.", "출구를 보면 물로 떨어집니다.", "물에서 나온 뒤에도 계속 나아갑니다."],
+"steps_en": ["Find the orange open container.", "Take the shroom inside the container.", "Go through the doors until you find the power and turn the switch.", "Find your way out to the middle and climb the obstacle to the top.", "At the exit you fall down into the water.", "Once out, keep going."],
+"tips_ko": [],
+"tips_en": [],
+"timeline": [{"t": 0, "ko": "주황색 열린 컨테이너를 찾으라고 안내", "en": "Told to find the orange open container"}, {"t": 12, "ko": "컨테이너 안에서 버섯 발견", "en": "Shroom found inside the container"}, {"t": 38, "ko": "문을 지나 전원 스위치로", "en": "Through the doors to the power switch"}, {"t": 59, "ko": "중앙으로 나가는 길 찾기", "en": "Finding the way out to the middle"}, {"t": 70, "ko": "장애물을 끝까지 올라감", "en": "Climbing the obstacle to the top"}, {"t": 90, "ko": "출구에서 물로 떨어짐", "en": "Exit drops into the water"}, {"t": 108, "ko": "물속에서 계속 이동", "en": "Keep going in the water"}]
+}

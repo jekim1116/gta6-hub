@@ -1,0 +1,131 @@
+{
+ "clip": [
+  19,
+  19
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 19,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   650,
+   470,
+   692,
+   525
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "THIS COMPOUND",
+    "box_2d": [
+     304,
+     215,
+     334,
+     785
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     342,
+     203,
+     362,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     343,
+     441,
+     362,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     342,
+     540,
+     362,
+     621
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     342,
+     659,
+     362,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     343,
+     843,
+     360,
+     881
+    ]
+   },
+   {
+    "text": "Millport",
+    "box_2d": [
+     471,
+     816,
+     492,
+     954
+    ]
+   },
+   {
+    "text": "North Leonard County",
+    "box_2d": [
+     614,
+     322,
+     647,
+     927
+    ]
+   },
+   {
+    "text": "Kelly County",
+    "box_2d": [
+     655,
+     0,
+     688,
+     345
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     655,
+     605,
+     670,
+     762
+    ]
+   },
+   {
+    "text": "Lake Leonida",
+    "box_2d": [
+     767,
+     602,
+     782,
+     782
+    ]
+   },
+   {
+    "text": "Ambrodla",
+    "box_2d": [
+     931,
+     310,
+     948,
+     479
+    ]
+   }
+  ]
+ }
+}

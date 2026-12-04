@@ -1,0 +1,10 @@
+{"id":"SFTYZmF5atI",
+"summary_ko":"Saint Attaway 북쪽 바다의 상어 우리 근처에 Shark Knife가 숨겨져 있다고 알려 주는 쇼츠입니다. 지도에서는 Saint Attaway Islands 북쪽이라고만 하고 정확한 위치는 표시하지 않습니다.",
+"summary_en":"A short saying a Shark Knife is hidden at a shark cage in the sea north of Saint Attaway. The map only shows it is north of the Saint Attaway Islands label and does not pin the spot.",
+"items":[{"name":"Shark Knife","type_ko":"근접 무기","type_en":"Melee weapon","uncertain":true}],
+"facts":[{"key":"other","label_ko":"위치","label_en":"Location","value":"North of Saint Attaway Islands (not pinned)","value_ko":"Saint Attaway Islands 북쪽 (정확한 표시 없음)"}],
+"steps_ko":["Saint Attaway Islands 북쪽 바다로 갑니다.","물속으로 잠수합니다.","상어 우리를 찾아 Shark Knife를 찾습니다."],
+"steps_en":["Go to the sea north of the Saint Attaway Islands.","Dive down.","Find the shark cage and look for the Shark Knife."],
+"tips_ko":["잃어버렸다면 되찾을 수 있다고 영상이 말합니다(방법은 나오지 않음).","영상의 잠수·우리 장면은 게임 화면이 아닌 제작자의 일러스트입니다."],
+"tips_en":["The video says a lost knife can be gotten back (no method shown).","The dive and cage scenes are the creator's illustrations, not in-game footage."],
+"timeline":[{"t":4,"ko":"공식 지도, Saint Attaway 북쪽","en":"Official map, north of Saint Attaway"},{"t":6,"ko":"Saint Attaway Islands 북쪽, 핀 없음","en":"North of Saint Attaway Islands, not pinned"},{"t":10,"ko":"상어 우리 찾기","en":"Find the shark cage"},{"t":12,"ko":"Shark Knife","en":"The Shark Knife"},{"t":19,"ko":"잃어버렸을 때 되찾기","en":"Lost it? Get it back"}]}

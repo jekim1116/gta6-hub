@@ -1,0 +1,10 @@
+{"id":"-XVyZ4-8gdU",
+"summary_ko":"Vice City 다운타운 북쪽 끝의 칵테일 잔 아이콘 위치를 지도로 보여 주고, 그곳으로 이동하는 길을 따라갑니다. 도착 지점에는 'Vice City's sexiest nightclub'이라 적힌 Nine1Nine 광고판이 있습니다.",
+"summary_en":"The video shows a cocktail-glass marker at the north end of Downtown, Vice City on the map, then rides to it. A Nine1Nine billboard reading 'Vice City's sexiest nightclub' marks the spot.",
+"items":[{"name":"Nine1Nine nightclub","type_ko":"나이트클럽","type_en":"Nightclub"}],
+"facts":[],
+"steps_ko":["일시정지 지도에서 다운타운 북쪽 끝의 칵테일 잔 아이콘을 찾습니다.","아이콘으로 경로를 설정해 이동합니다.","Nine1Nine 광고판 근처에서 미니맵 경로가 끝납니다."],
+"steps_en":["Find the cocktail-glass icon at the north end of Downtown on the pause map.","Set a route to the icon and head there.","The minimap route ends near the Nine1Nine billboard."],
+"tips_ko":["영상 제목은 스트립 클럽이라고 하지만 화면에는 Nine1Nine 나이트클럽 간판만 나옵니다."],
+"tips_en":["The title says strip club, but the footage only shows the Nine1Nine nightclub sign."],
+"timeline":[{"t":7,"ko":"Nine1Nine 광고판과 미니맵 경로","en":"Nine1Nine billboard and minimap route"},{"t":33,"ko":"지도에서 다운타운 북쪽 끝의 칵테일 잔 아이콘","en":"Pause map: cocktail icon at north Downtown"},{"t":41,"ko":"Crosstown 남쪽으로 확대한 지도","en":"Zoomed map south of Crosstown"}]}

@@ -1,0 +1,9 @@
+{"id":"a2PXObRtCF0",
+"summary_ko":"영화 속 노란 픽업트럭과 닮은 노란색 Declasse Yosemite 1500을 보여 주는 영상입니다. 'Steal the Yosemite 1500' 목표와 견인차 압류 장면, 직결로 시동을 거는 장면이 나오지만 지도나 위치는 나오지 않습니다.",
+"summary_en":"The video shows a yellow Declasse Yosemite 1500 that resembles a pickup from a film. It shows the 'Steal the Yosemite 1500' objective, a tow truck repossessing it and the player hot-wiring it, but no map or location.",
+"items":[{"name":"Declasse Yosemite 1500","type_ko":"픽업트럭","type_en":"Pickup truck"}],
+"facts":[{"key":"mission","value":"Steal the Yosemite 1500"},{"key":"access","value":"Hot wire","value_ko":"직결 시동","uncertain":true}],
+"steps_ko":["'Steal the Yosemite 1500' 목표 지점으로 이동합니다.","견인차가 픽업을 싣는(압류) 장면이 나옵니다.","차를 가져가 직결로 시동을 겁니다."],
+"steps_en":["Go to the 'Steal the Yosemite 1500' objective location.","A tow truck loads the pickup (repossession).","Take the truck and hot-wire it."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"제목 화면과 영화 속 노란 트럭","en":"Title card and the film truck"},{"t":4,"ko":"Yosemite 픽업 후면의 NUTBUSTA 데칼","en":"NUTBUSTA decal on the Yosemite's rear"},{"t":14,"ko":"목표: Steal the Yosemite 1500","en":"Objective: Steal the Yosemite 1500"},{"t":18,"ko":"견인차에 실려 압류되는 픽업","en":"Pickup being repossessed by tow truck"},{"t":26,"ko":"직결로 시동 거는 장면","en":"Hot-wiring the pickup"},{"t":30,"ko":"번개 무늬 데칼의 노란 픽업","en":"Yellow pickup with lightning decal"}]}

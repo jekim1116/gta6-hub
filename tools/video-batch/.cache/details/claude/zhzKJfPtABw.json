@@ -1,0 +1,9 @@
+{"id":"zhzKJfPtABw",
+"summary_ko":"Jack Sheepe '99 Fieldmaster 트랙터의 위치를 보여 주는 영상입니다. North Mariana County의 Nehrling River와 Bobcat Bight 근처 꽃밭 옆 흙길에 있으며, 잠금이 풀려 있어 바로 탈 수 있습니다.",
+"summary_en":"Shows where to find the Jack Sheepe '99 Fieldmaster tractor. It sits on a dirt track beside a flower field near Nehrling River and Bobcat Bight in North Mariana County, unlocked and ready to enter.",
+"items":[{"name":"Jack Sheepe '99 Fieldmaster","type_ko":"트랙터","type_en":"Tractor"}],
+"facts":[{"key":"access","value":"Unlocked","value_ko":"잠금 해제"},{"key":"security","value":"None","value_ko":"없음"},{"key":"tracker","value":"None","value_ko":"없음"}],
+"steps_ko":["지도를 열어 Nehrling River 남서쪽, Bobcat Bight 동쪽 육지의 웨이포인트를 확인합니다.","고속도로 서편 꽃밭 옆 흙길로 갑니다.","잠금이 풀려 있는 트랙터에 탑니다."],
+"steps_en":["Open the map and find the waypoint southwest of Nehrling River, on the land east of Bobcat Bight.","Head to the dirt track beside the flower field west of the highway.","Enter the unlocked tractor."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차량 정보 카드: 접근 잠금 해제, 보안 없음, 추적기 없음","en":"Vehicle card: access unlocked, no security, no tracker"},{"t":19,"ko":"일시정지 지도에서 웨이포인트 위치 표시","en":"Pause map shows the waypoint"},{"t":27,"ko":"지도를 축소해 North Mariana County 위치 확인","en":"Map zoomed out to show North Mariana County"},{"t":57,"ko":"지도를 다시 보여 줌","en":"Map shown again"}]}

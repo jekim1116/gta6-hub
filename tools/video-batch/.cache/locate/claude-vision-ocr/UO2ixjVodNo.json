@@ -1,0 +1,185 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   492,
+   472,
+   523,
+   528
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "FOUNTANOFYOUI",
+    "box_2d": [
+     54,
+     130,
+     84,
+     866
+    ]
+   },
+   {
+    "text": "PERMANENT BUFE",
+    "box_2d": [
+     86,
+     130,
+     125,
+     866
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     198,
+     119,
+     209,
+     161
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     196,
+     207,
+     214,
+     398
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     196,
+     441,
+     213,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     196,
+     540,
+     213,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     196,
+     655,
+     214,
+     789
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     198,
+     835,
+     211,
+     874
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     332,
+     310,
+     364,
+     782
+    ]
+   },
+   {
+    "text": "sound",
+    "box_2d": [
+     347,
+     0,
+     362,
+     77
+    ]
+   },
+   {
+    "text": "West Vice-Dale C",
+    "box_2d": [
+     442,
+     571,
+     468,
+     996
+    ]
+   },
+   {
+    "text": "North Mariana Count",
+    "box_2d": [
+     549,
+     479,
+     580,
+     996
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     657,
+     364,
+     672,
+     479
+    ]
+   },
+   {
+    "text": "VICE DALE",
+    "box_2d": [
+     719,
+     161,
+     766,
+     502
+    ]
+   },
+   {
+    "text": "COUNTY",
+    "box_2d": [
+     720,
+     513,
+     761,
+     789
+    ]
+   },
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     767,
+     663,
+     797,
+     943
+    ]
+   },
+   {
+    "text": "IGAMING",
+    "box_2d": [
+     938,
+     866,
+     953,
+     946
+    ]
+   },
+   {
+    "text": "HOS",
+    "box_2d": [
+     922,
+     870,
+     940,
+     946
+    ]
+   }
+  ]
+ }
+}

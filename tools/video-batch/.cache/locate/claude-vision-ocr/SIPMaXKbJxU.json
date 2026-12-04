@@ -1,0 +1,240 @@
+{
+ "clip": [
+  51,
+  51
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 51,
+  "frame_w": 1280,
+  "frame_h": 668,
+  "marker": [
+   516,
+   490,
+   561,
+   514
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     41,
+     362,
+     70,
+     453
+    ]
+   },
+   {
+    "text": "MÁP",
+    "box_2d": [
+     41,
+     472,
+     74,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     41,
+     519,
+     70,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     41,
+     573,
+     70,
+     638
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     45,
+     662,
+     66,
+     677
+    ]
+   },
+   {
+    "text": "GTA VI",
+    "box_2d": [
+     136,
+     32,
+     187,
+     119
+    ]
+   },
+   {
+    "text": "TO WATSON BAY",
+    "box_2d": [
+     135,
+     383,
+     199,
+     612
+    ]
+   },
+   {
+    "text": "THE REWARD",
+    "box_2d": [
+     148,
+     754,
+     174,
+     836
+    ]
+   },
+   {
+    "text": "HIDDEN LOCATION GUIDE",
+    "box_2d": [
+     227,
+     34,
+     252,
+     181
+    ]
+   },
+   {
+    "text": "$67,000",
+    "box_2d": [
+     355,
+     754,
+     459,
+     927
+    ]
+   },
+   {
+    "text": "SECRET",
+    "box_2d": [
+     368,
+     32,
+     442,
+     203
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     455,
+     491,
+     496,
+     603
+    ]
+   },
+   {
+    "text": "LOOT",
+    "box_2d": [
+     463,
+     34,
+     550,
+     185
+    ]
+   },
+   {
+    "text": "IN LOOT",
+    "box_2d": [
+     467,
+     754,
+     504,
+     830
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     529,
+     547,
+     554,
+     625
+    ]
+   },
+   {
+    "text": "LOCATION",
+    "box_2d": [
+     573,
+     34,
+     634,
+     213
+    ]
+   },
+   {
+    "text": "W0 ft",
+    "box_2d": [
+     566,
+     485,
+     591,
+     519
+    ]
+   },
+   {
+    "text": "+ GOLD",
+    "box_2d": [
+     584,
+     747,
+     660,
+     888
+    ]
+   },
+   {
+    "text": "TICKET",
+    "box_2d": [
+     665,
+     754,
+     723,
+     884
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "strip NE tip",
+    "screen": [
+     437,
+     398
+    ],
+    "map": [
+     347.2,
+     614.9
+    ]
+   },
+   {
+    "name": "sand island top",
+    "screen": [
+     692,
+     435
+    ],
+    "map": [
+     351.5,
+     630.4
+    ]
+   },
+   {
+    "name": "sand island bottom",
+    "screen": [
+     808,
+     452
+    ],
+    "map": [
+     354.6,
+     637.6
+    ]
+   },
+   {
+    "name": "sand cluster",
+    "screen": [
+     898,
+     500
+    ],
+    "map": [
+     361.8,
+     643.5
+    ]
+   }
+  ]
+ }
+}

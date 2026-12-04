@@ -1,0 +1,77 @@
+{
+ "clip": [
+  11,
+  11
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 11,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   560,
+   665,
+   603,
+   705
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "FROM VICE CITY",
+    "box_2d": [
+     99,
+     88,
+     157,
+     732
+    ]
+   },
+   {
+    "text": "TO BOTH BUNKERS",
+    "box_2d": [
+     198,
+     84,
+     256,
+     820
+    ]
+   },
+   {
+    "text": "SHARKTOOTH",
+    "box_2d": [
+     276,
+     559,
+     297,
+     808
+    ]
+   },
+   {
+    "text": "JOSÉ • VICE CITY",
+    "box_2d": [
+     612,
+     414,
+     638,
+     808
+    ]
+   },
+   {
+    "text": "BIG PINE",
+    "box_2d": [
+     695,
+     34,
+     718,
+     234
+    ]
+   },
+   {
+    "text": "MAP: GTABASE",
+    "box_2d": [
+     735,
+     73,
+     750,
+     241
+    ]
+   }
+  ]
+ }
+}

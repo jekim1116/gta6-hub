@@ -1,0 +1,122 @@
+{
+ "clip": [
+  78,
+  78
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 78,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   477,
+   600,
+   523,
+   685
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "B",
+    "box_2d": [
+     39,
+     107,
+     58,
+     138
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     215,
+     60,
+     490
+    ]
+   },
+   {
+    "text": "MAР",
+    "box_2d": [
+     34,
+     556,
+     60,
+     640
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     705,
+     61,
+     816
+    ]
+   },
+   {
+    "text": "PROGR",
+    "box_2d": [
+     34,
+     881,
+     61,
+     996
+    ]
+   },
+   {
+    "text": "KARIN FUTO",
+    "box_2d": [
+     183,
+     387,
+     201,
+     613
+    ]
+   },
+   {
+    "text": "8",
+    "box_2d": [
+     272,
+     544,
+     287,
+     563
+    ]
+   },
+   {
+    "text": "Draper Island",
+    "box_2d": [
+     364,
+     111,
+     414,
+     502
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     570,
+     268,
+     598,
+     487
+    ]
+   },
+   {
+    "text": "Port Gellhori",
+    "box_2d": [
+     642,
+     544,
+     681,
+     996
+    ]
+   },
+   {
+    "text": "DRAPER",
+    "box_2d": [
+     744,
+     340,
+     784,
+     663
+    ]
+   }
+  ]
+ }
+}

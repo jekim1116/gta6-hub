@@ -1,0 +1,9 @@
+{"id":"cCSY3ZrqP7E",
+"summary_ko":"낡은 아치형 격납고 안에 세워진 군용 4륜구동 차량 Mammoth '92 Patriot을 보여 줍니다. 일시정지 지도에서는 Hamlet 남쪽 땅 위에 위치가 표시됩니다.",
+"summary_en":"Shows the Mammoth '92 Patriot, a military-style 4x4 parked in a derelict arched hangar. The pause map marks its spot south of Hamlet.",
+"items":[{"name":"Mammoth '92 Patriot","type_ko":"SUV","type_en":"SUV"}],
+"facts":[{"key":"access","value":"Key Cloner"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"sell_price","value":"$9,850"}],
+"steps_ko":["지도에서 Hamlet 남쪽, 활주로 모양 선이 있는 땅으로 갑니다.","낡은 아치형 격납고 안으로 들어갑니다.","CLONE KEY로 복제하거나 SMASH WINDOW로 창문을 깨고 탑승합니다."],
+"steps_en":["Go to the strip of land with a runway-like line south of Hamlet on the map.","Enter the derelict arched hangar.","Use CLONE KEY or SMASH WINDOW to get in."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":3,"ko":"차량 정보 카드 표시","en":"Vehicle card shown"},{"t":5,"ko":"CLONE KEY / SMASH WINDOW 선택지","en":"Clone key / smash window prompts"},{"t":7,"ko":"격납고 안 웨이포인트 216 ft","en":"Waypoint 216 ft inside hangar"},{"t":28,"ko":"일시정지 지도에서 위치 확인","en":"Pause map shows the location"}]}

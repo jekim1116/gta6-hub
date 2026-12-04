@@ -1,0 +1,266 @@
+{
+ "clip": [
+  33,
+  33
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 33,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   245,
+   448,
+   325,
+   476
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "3:27 pm",
+    "box_2d": [
+     33,
+     17,
+     62,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     65,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     34,
+     657,
+     61,
+     675
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     88,
+     278,
+     115,
+     349
+    ]
+   },
+   {
+    "text": "$O",
+    "box_2d": [
+     119,
+     940,
+     153,
+     963
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     299,
+     39
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     268,
+     765,
+     291,
+     869
+    ]
+   },
+   {
+    "text": "Little Cuba",
+    "box_2d": [
+     418,
+     282,
+     437,
+     362
+    ]
+   },
+   {
+    "text": "SUBURBAN",
+    "box_2d": [
+     429,
+     545,
+     460,
+     619
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     421,
+     720,
+     444,
+     823
+    ]
+   },
+   {
+    "text": "Datown Clothing store selling streetwear,",
+    "box_2d": [
+     459,
+     462,
+     532,
+     763
+    ]
+   },
+   {
+    "text": "Salton",
+    "box_2d": [
+     471,
+     159,
+     491,
+     207
+    ]
+   },
+   {
+    "text": "0.34mi",
+    "box_2d": [
+     513,
+     474,
+     540,
+     519
+    ]
+   },
+   {
+    "text": "footwear, and accessories.",
+    "box_2d": [
+     509,
+     547,
+     533,
+     718
+    ]
+   },
+   {
+    "text": "STYLE",
+    "box_2d": [
+     548,
+     545,
+     571,
+     578
+    ]
+   },
+   {
+    "text": "STREETWEAR",
+    "box_2d": [
+     548,
+     739,
+     571,
+     802
+    ]
+   },
+   {
+    "text": "Port Vice City",
+    "box_2d": [
+     709,
+     761,
+     732,
+     858
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     905,
+     778,
+     963
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     805,
+     918,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     854,
+     892,
+     878,
+     978
+    ]
+   },
+   {
+    "text": "Catalan Bay SET DESTINATION X",
+    "box_2d": [
+     896,
+     800,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "Tequesta Retreat",
+    "box_2d": [
+     931,
+     526,
+     958,
+     649
+    ]
+   },
+   {
+    "text": "Tequesta",
+    "box_2d": [
+     942,
+     371,
+     970,
+     438
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     950,
+     935,
+     973,
+     981
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Pixie Cut","Spiky Bun & Framing"],
+"shows_map":true,"map_scene_s":72,
+"area":"Vice Beach, Leonida","landmarks":["Vice Beach","Catalan Bay","Atlantic Ocean","LEONIDA"],
+"location_desc":"The video shows hairstyle magazine pickups for Lucia as a montage of pause-map shots. The Pixie Cut map shows a purple question-mark pin at the southern tip of Vice Beach.",
+"map_position":"Purple ? pin on the southern end of the Vice Beach strip, west of the beach and just above the Catalan Bay label, south of the player cursor.",
+"how_to_get":"Find the hairstyle magazine at the marked map location; a pause map shows the spot and a close-up shows a magazine on a glass table.",
+"location_ko":"비스 비치 남쪽 끝, 지도의 보라색 ? 표시 근처","how_to_get_ko":"지도에 표시된 위치에서 헤어스타일 잡지를 찾습니다. 유리 테이블 위의 잡지가 클로즈업으로 나옵니다.",
+"evidence":"t0 title card '7 SECRET LUCIA HAIRSTYLES'. t13 caption HAIRSTYLE Spiky Bun & Framing on Jason & Lucia map. t20 map labelled LEONIDA with pins. t27 first-person close-up of items on a glass table (magazine, unclear). t39 zoomed city map. t46 Vice Beach map with purple ? pin south of player. t72 caption HAIRSTYLE Pixie Cut LOCATION, same ? pin at Vice Beach south tip. t92 credit card: footage DPJ (CC BY). Only two of the seven hairstyles are named in the sampled stills; pin identity for the Pixie Cut is inferred from t72 layout.",
+"confidence":0.4}}

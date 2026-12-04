@@ -1,0 +1,10 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle", "items": ["Hornet Growler"], "shows_map": false, "map_scene_s": null,
+"area": "Ocean Beach (Vice Beach)", "landmarks": ["Ocean Beach", "Vice Beach", "Boardwalk", "curved building"],
+"location_desc": "South end of Ocean Beach, by the curved building; the car is in a garage on the 2nd floor (B2 sign shown).",
+"map_position": "No in-game map shown; only caption text and a street scene with a Boardwalk sign.",
+"how_to_get": "Go to the curved building at the south end of Ocean Beach, find the yellow and black Hornet Growler on the garage's 2nd floor, and scan it first; the caption calls it free and not a glitch.",
+"location_ko": "오션 비치(바이스 비치) 남쪽 끝, 곡선형 건물 옆 차고 2층.",
+"how_to_get_ko": "오션 비치 남쪽 끝의 곡선형 건물로 가서 차고 2층에서 노랑·검정 Hornet Growler를 찾고, 먼저 스캔합니다. 영상 자막은 무료이며 글리치가 아니라고 말합니다.",
+"evidence": "0s title card: Ocean Beach - Vice Beach, by the curved building south end, Hornet Growler yellow & black racer, garage 2nd floor, free standout not a glitch, 7.6 accel. 12-17s route caption south Ocean Beach curved building, Boardwalk sign. 21-27s garage B2, step 1 garage 2nd floor find it. 32s caption speed 6.6 accel 7.6 handling 7.0. 44-48s legit standout not a glitch scan first.",
+"confidence": 0.6}}

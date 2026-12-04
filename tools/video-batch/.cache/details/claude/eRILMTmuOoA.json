@@ -1,0 +1,13 @@
+{"id": "eRILMTmuOoA",
+"summary_ko": "오션 비치 남쪽 끝 곡선형 건물 옆 차고 2층에서 노랑·검정 Hornet Growler를 찾는 영상입니다. 자막은 무료이며 글리치가 아니라고 설명합니다.",
+"summary_en": "Shows where to find a yellow and black Hornet Growler on the 2nd floor of a garage by the curved building at the south end of Ocean Beach. Captions say it is free and not a glitch.",
+"items": [{"name": "Hornet Growler", "type_ko": "레이싱카", "type_en": "Racer"}],
+"facts": [
+ {"key": "other", "label_ko": "속도", "label_en": "Speed", "value": "6.6", "uncertain": true},
+ {"key": "other", "label_ko": "가속", "label_en": "Accel", "value": "7.6", "uncertain": true},
+ {"key": "other", "label_ko": "핸들링", "label_en": "Handling", "value": "7.0", "uncertain": true}],
+"steps_ko": ["오션 비치 남쪽으로 가서 곡선형 건물을 찾습니다.", "차고 2층에서 Hornet Growler를 찾습니다.", "먼저 스캔합니다."],
+"steps_en": ["Go to south Ocean Beach and find the curved building.", "Find the Hornet Growler on the garage's 2nd floor.", "Scan it first."],
+"tips_ko": ["자막은 글리치가 아닌 정상 습득이라고 말합니다."],
+"tips_en": ["Captions say it is legit, not a glitch."],
+"timeline": [{"t": 0, "ko": "제목 카드: 위치와 차량 소개", "en": "Title card with location and car"}, {"t": 12, "ko": "경로: 오션 비치 남쪽 곡선형 건물", "en": "Route to the curved building, south Ocean Beach"}, {"t": 21, "ko": "차고 B2, 2층에서 찾기", "en": "Garage B2, find it on the 2nd floor"}, {"t": 32, "ko": "능력치 자막", "en": "Stats caption"}, {"t": 44, "ko": "글리치 아님, 먼저 스캔", "en": "Not a glitch, scan first"}]}

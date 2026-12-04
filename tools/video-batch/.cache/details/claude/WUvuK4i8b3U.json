@@ -1,0 +1,10 @@
+{"id":"WUvuK4i8b3U",
+"summary_ko":"희귀 Donk 5대의 위치를 차례로 보여 주는 영상입니다. 정비소, 주택가, 스튜디오, Meli Melo Mini Market 앞, 도로변 순서로 각 차량이 나옵니다.",
+"summary_en":"Shows five rare Donk locations one after another: a garage, a house street, a studio, outside the Meli Melo Mini Market, and a roadside.",
+"items":[{"name":"Charred Toros","type_ko":"Donk","type_en":"Donk"},{"name":"Bourbon Windsor","type_ko":"Donk","type_en":"Donk"},{"name":"Peppermint Stanier","type_ko":"Donk","type_en":"Donk"},{"name":"Blue Silk Walton","type_ko":"Donk","type_en":"Donk"}],
+"facts":[{"key":"count","value":"5"},{"key":"mission","value":"Studio robbery (Bourbon Windsor)","uncertain":true}],
+"steps_ko":["1번: 'Engine Automobile Break' 간판이 있는 정비소의 빨간 쿠페.","2번: 속도 제한 15 표지판이 있는 주택가의 Charred Toros.","3번: 스튜디오 강도 장소의 Bourbon Windsor.","4번: Meli Melo Mini Market 앞의 Peppermint Stanier.","5번: 도로변에 서 있는 Blue Silk Walton."],
+"steps_en":["#1: red coupe in the garage with the 'Engine Automobile Break' sign.","#2: Charred Toros at the house on the street with a speed limit 15 sign.","#3: Bourbon Windsor at the studio robbery location.","#4: Peppermint Stanier outside the Meli Melo Mini Market.","#5: Blue Silk Walton parked on the street."],
+"tips_ko":["Peppermint Stanier에는 Slim Jim / Smash Window 안내가 표시됩니다."],
+"tips_en":["The Peppermint Stanier shows a Slim Jim / Smash Window prompt."],
+"timeline":[{"t":0,"ko":"희귀 Donk 5대 소개","en":"Intro: five rare Donks"},{"t":4,"ko":"1번 정비소","en":"#1 garage"},{"t":9,"ko":"일시정지 지도, 2번","en":"Pause map, #2"},{"t":12,"ko":"Charred Toros","en":"Charred Toros"},{"t":16,"ko":"Bourbon Windsor","en":"Bourbon Windsor"},{"t":19,"ko":"Peppermint Stanier","en":"Peppermint Stanier"},{"t":23,"ko":"Blue Silk Walton","en":"Blue Silk Walton"}]}

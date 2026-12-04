@@ -1,0 +1,9 @@
+{"id":"1zw-0uNVIPc",
+"summary_ko":"한 건물 안에서 Black Eagle Import M306 TMR Rifle과 Kalinga .50 Pistol 두 정을 얻는 방법을 보여 줍니다. 지게차로 팔레트를 옮겨 케이스의 소총을 얻고, 문 코드와 금고 코드로 권총을 얻습니다.",
+"summary_en":"Shows how to get two guns from one building: the Black Eagle Import M306 TMR Rifle and the Kalinga .50 Pistol. A forklift clears pallets to reach the rifle case, and a door code plus a safe code open the pistol.",
+"items":[{"name":"Black Eagle Import M306 TMR Rifle","type_ko":"저격소총","type_en":"Sniper rifle"},{"name":"Black Eagle Import Kalinga .50 Pistol","type_ko":"권총","type_en":"Pistol"}],
+"facts":[{"key":"access","value":"Door code 789987"},{"key":"access","value":"Safe code 031462"},{"key":"other","label_ko":"금고 내용물","label_en":"Safe contents","value":"Cash, Kalinga .50 Pistol"}],
+"steps_ko":["게이트 안쪽의 지게차로 팔레트 2개를 옮깁니다.","비집고 들어가 케이스의 M306 TMR Rifle을 얻습니다.","큰 박스 트럭 근처 키패드에 문 코드 789987을 입력합니다.","사무실 금고에 금고 코드 031462를 입력합니다.","금고에서 Kalinga .50 Pistol과 현금을 얻습니다."],
+"steps_en":["Use the forklift inside the gate to move 2 pallets.","Squeeze through and take the M306 TMR Rifle from the case.","Enter door code 789987 on the keypad near the big box truck.","Enter safe code 031462 on the office safe.","Take the Kalinga .50 Pistol and cash from the safe."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"금고 안의 Kalinga .50 Pistol과 현금","en":"Kalinga .50 Pistol and cash in the safe"},{"t":4,"ko":"케이스의 M306 TMR Rifle","en":"M306 TMR Rifle in the case"},{"t":9,"ko":"Black Eagle 박스 트럭과 직원","en":"Black Eagle box truck and staff member"},{"t":16,"ko":"지게차로 팔레트 2개 이동","en":"Forklift moves 2 pallets"},{"t":27,"ko":"문 코드 789987","en":"Door code 789987"},{"t":35,"ko":"금고 코드 031462 입력","en":"Safe code 031462 entry"}]}

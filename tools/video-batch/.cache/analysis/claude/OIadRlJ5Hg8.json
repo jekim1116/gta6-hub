@@ -1,0 +1,13 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["orange ATV"],
+"shows_map": true, "map_scene_s": 38,
+"area": "unknown (junkyard by a freeway overpass and a river; map labels not readable)",
+"landmarks": ["MUNICIPAL (wall sign)", "MAIBATSU (excavator)"],
+"location_desc": "Inside a locked orange shipping container in a scrapyard with wrecked cars, an excavator and a crane, next to an elevated road. The creator cuts the red padlock with an angle grinder and finds an orange ATV inside, then rides it out with a passenger.",
+"map_position": "Pause map at 38s shows the player arrow at the centre, on land just east of a river channel beside a curved road, with a yellow rooster-icon zone to the south-west; no place labels are readable.",
+"how_to_get": "Find the orange container in the scrapyard, cut the red lock with the angle grinder (hold R2), open it and take the ATV inside.",
+"location_ko": "고가도로 옆 폐차장의 주황색 컨테이너 안. 지도에서는 강줄기 동쪽 도로변에 플레이어 표시가 있음.",
+"how_to_get_ko": "폐차장에서 주황색 컨테이너를 찾아 앵글 그라인더(R2)로 빨간 자물쇠를 자르고 열면 안에 ATV가 있습니다.",
+"evidence": "3s container markings; 7s angle grinder cutting the red lock with R2 prompt, caption 'here's one you don't want to miss'; 10s caption 'look for the orange container'; 13s orange ATV inside container, caption 'check the map location at the end of this video'; 22s riding out, scrapyard with MAIBATSU excavator and MUNICIPAL sign; 32s and 38s pause map with player arrow, no waypoint; 42s riding in scrapyard.",
+"confidence": 0.5}}

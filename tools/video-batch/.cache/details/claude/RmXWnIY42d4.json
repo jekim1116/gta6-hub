@@ -1,0 +1,9 @@
+{"id":"RmXWnIY42d4",
+"summary_ko":"Acacia의 Hog Stars Garage에 있는 Devil's Rope Gauntlet을 얻는 방법을 보여 줍니다. 갱 은신처에서 갱단을 처리한 뒤 Moses에게 등록해야 차를 가질 수 있다고 합니다.",
+"summary_en":"Shows how to get the Devil's Rope Gauntlet at Hog Stars Garage in Acacia. The gang at the hideout must be cleared out, then the car is registered with Moses to keep it.",
+"items":[{"name":"Devil's Rope Gauntlet","type_ko":"머슬카","type_en":"Muscle car"}],
+"facts":[{"key":"contact","value":"Moses"},{"key":"other","label_ko":"위치","label_en":"Location","value":"Hog Stars Garage, Acacia"}],
+"steps_ko":["Acacia의 Hog Stars Garage로 갑니다.","먼저 장비를 갖춥니다.","건물 뒤쪽으로 몰래 접근합니다.","갱단을 처리합니다.","Moses에게 등록해 차를 보관합니다."],
+"steps_en":["Go to Hog Stars Garage in Acacia.","Gear up first.","Sneak round the back.","Clear out the gang.","Register the car with Moses to keep it."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":6,"ko":"Devil's Rope Gauntlet 공개","en":"Devil's Rope Gauntlet shown"},{"t":10,"ko":"지도에서 Hog Stars Garage, Acacia","en":"Map shows Hog Stars Garage, Acacia"},{"t":14,"ko":"갱 은신처, 장비 준비","en":"Gang hideout, gear up"},{"t":20,"ko":"갱단 처리","en":"Clear out the gang"},{"t":25,"ko":"Moses에게 등록","en":"Register with Moses"}]}

@@ -1,0 +1,10 @@
+{"id":"JuU35czxXCw",
+"summary_ko":"Capri의 Vela Rota Dr 근처 주차 건물에 세워진 Vapid Montagne의 위치를 보여 줍니다. 일시정지 지도에서 Capri 중앙이 현재 위치로 표시되고, 차량 정보 카드에서 접근과 보안 상태를 확인할 수 있습니다.",
+"summary_en":"Shows where a Vapid Montagne is parked in a parking garage in Capri near Vela Rota Dr. The pause map marks the spot in the middle of Capri, and the vehicle card shows its access and security status.",
+"items":[{"name":"Vapid Montagne","type_ko":"SUV","type_en":"SUV"}],
+"facts":[{"key":"sell_price","value":"$700"},{"key":"register_fee","value":"$2,650"},{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"None","value_ko":"없음"}],
+"steps_ko":["Capri로 갑니다.","Vela Rota Dr 근처 주차 건물에서 은색 Vapid Montagne을 찾습니다."],
+"steps_en":["Head to Capri.","Find the silver Vapid Montagne in the parking garage near Vela Rota Dr."],
+"tips_ko":["차량은 잠겨 있고 경보 장치가 있습니다."],
+"tips_en":["The vehicle is locked and alarmed."],
+"timeline":[{"t":0,"ko":"Vapid Montagne 정보 카드","en":"Vapid Montagne info card"},{"t":10,"ko":"주차 건물의 은색 SUV","en":"Silver SUV in the parking garage"},{"t":28,"ko":"지도에서 Capri 위치 표시","en":"Map shows the spot in Capri"},{"t":46,"ko":"정보 카드 다시 표시","en":"Info card shown again"}]}

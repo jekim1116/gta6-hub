@@ -1,0 +1,10 @@
+{"id":"xA0yA9I1OVw",
+"summary_ko":"영화 속 자동차를 닮은 초록색 차를 얻는 방법을 보여 주는 영상입니다. 일시정지 지도의 목적지 표시를 따라 작은 섬 근처 차고로 가서 문을 열면 차가 있고, 영구적으로 가질 수 있다고 설명합니다.",
+"summary_en":"The video shows how to get a green movie-style car. It follows a Destination waypoint on the pause map to a garage near a small island, opens the door to find the car, and says you can keep it permanently.",
+"items":[{"name":"Paul Walker's Fast & Furious car","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"other","label_ko":"번호판","label_en":"Plate","value":"ZZ 097","uncertain":true}],
+"steps_ko":["지도를 열고 목적지 표시(147 ft)를 확인합니다.","목적지 근처 차고의 옆문으로 갑니다.","문을 열고 안에 있는 차를 확인합니다."],
+"steps_en":["Open the map and find the Destination marker (147 ft).","Go to the side door of the garage near the marker.","Open the door and find the car inside."],
+"tips_ko":["영상은 이 차를 영구적으로 가질 수 있다고 말합니다."],
+"tips_en":["The video says you can keep the car permanently."],
+"timeline":[{"t":1,"ko":"초록색 차 소개","en":"Green car shown"},{"t":8,"ko":"일시정지 지도의 목적지 표시","en":"Pause map Destination waypoint"},{"t":25,"ko":"차고 문 앞","en":"At the garage door"},{"t":36,"ko":"차고 안의 차","en":"Car inside garage"},{"t":50,"ko":"영구 보유 언급","en":"Permanent ownership mentioned"}]}

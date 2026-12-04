@@ -1,0 +1,9 @@
+{"id":"S7_HczZk900",
+"summary_ko":"폰 문자로 LaPerle(Auntie's Place 옆)에서 코드를 입력해 차를 얻는 방법을 보여 줍니다. 노란색 Pfister Growler가 나오고, 영상 끝에는 붉은 래핑 차량이 차고 앞에 나옵니다.",
+"summary_en":"Shows a phone text pointing to LaPerle next to Auntie's Place, where a code gets you a car. A yellow Pfister Growler appears, and at the end a red liveried car shows up by a garage.",
+"items":[{"name":"Pfister Growler","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"access","value":"Code 92665 at LaPerle","uncertain":true},{"key":"contact","value":"Unknown (phone text)"}],
+"steps_ko":["폰의 Unknown 문자를 엽니다.","Auntie's Place 바로 옆 LaPerle로 갑니다.","코드 92665를 사용합니다."],
+"steps_en":["Open the text from Unknown on the phone.","Go to LaPerle right next to Auntie's Place.","Use the code 92665."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":5,"ko":"노란 Growler 주행","en":"Yellow Growler driving"},{"t":24,"ko":"문자에서 장소와 코드 안내","en":"Text gives place and code"},{"t":30,"ko":"Auntie's Place 뒤편 주차장에서 차 발견","en":"Car found in lot at Auntie's Place"},{"t":39,"ko":"분홍색 Growler, 고속도로 표지판","en":"Pink Growler under highway signs"},{"t":51,"ko":"차고 표시 옆 붉은 차량","en":"Red car by garage marker"}]}

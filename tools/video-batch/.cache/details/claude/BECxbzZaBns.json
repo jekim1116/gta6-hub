@@ -1,0 +1,10 @@
+{"id":"BECxbzZaBns",
+"summary_ko":"카프리의 주차장에 서 있는 빨간 Übermacht '85 Sentinel의 위치를 보여 줍니다. 차량 정보 카드와 일시정지 지도로 카프리 중심부임을 알려 줍니다.",
+"summary_en":"Shows where the red Übermacht '85 Sentinel is parked in a garage in Capri, with its vehicle card and a pause map of the area.",
+"items":[{"name":"Übermacht '85 Sentinel","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"sell_price","value":"$1,600"},{"key":"register_fee","value":"$6,000"},{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"None","value_ko":"없음"},{"key":"other","label_ko":"시대","label_en":"Era","value":"1980s Restored"},{"key":"other","label_ko":"차체 상태","label_en":"Body condition","value":"Top"}],
+"steps_ko":["일시정지 지도에서 카프리 마을 중심부, Tortoise Lake 서쪽으로 갑니다.","그곳 주차장에 빨간 '85 Sentinel이 서 있습니다."],
+"steps_en":["On the pause map, head to the middle of Capri, west of Tortoise Lake.","The red '85 Sentinel is parked in the garage there."],
+"tips_ko":["차량이 잠겨 있고 경보가 있습니다."],
+"tips_en":["The car is locked and alarmed."],
+"timeline":[{"t":0,"ko":"차량 정보 카드","en":"Vehicle card"},{"t":20,"ko":"종류와 상태 정보","en":"Type and condition info"},{"t":29,"ko":"카프리 일시정지 지도","en":"Capri pause map"},{"t":40,"ko":"축소한 전체 지도","en":"Zoomed-out map"},{"t":53,"ko":"휴대폰 화면","en":"Phone screen"}]}

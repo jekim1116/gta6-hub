@@ -1,0 +1,9 @@
+{"id":"9AE4eNqv9Yg",
+"summary_ko":"Lakeside Holiday Homes의 평범해 보이는 오두막 안에 의식 방이 숨겨져 있고, 여기서 Tallaloko Knife와 $62K 상당의 전리품을 얻을 수 있다고 소개합니다. 키패드를 통과해 들어갑니다.",
+"summary_en":"Shows an ordinary-looking cabin at Lakeside Holiday Homes hiding a ritual room, where the Tallaloko Knife and $62K of loot can be found. The way in is through a keypad.",
+"items":[{"name":"Tallaloko Knife","type_ko":"근접 무기","type_en":"Melee weapon"}],
+"facts":[{"key":"reward","value":"$62K loot","uncertain":true},{"key":"access","value":"Keypad","value_ko":"키패드"},{"key":"other","label_ko":"특징","label_en":"Feature","value":"Cannot be modified","value_ko":"개조 불가","uncertain":true}],
+"steps_ko":["Lakeside Holiday Homes의 오두막으로 갑니다.","키패드를 통해 안으로 들어갑니다.","촛불과 의식 문양이 있는 방에서 BREAK OPEN 프롬프트로 열어 칼을 얻습니다."],
+"steps_en":["Go to the cabin at Lakeside Holiday Homes.","Get inside through the keypad.","In the room with candles and ritual markings, use the BREAK OPEN prompt to get the knife."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"오두막과 의식 방 소개","en":"Cabin and ritual room intro"},{"t":16,"ko":"Lakeside Holiday Homes 언급","en":"Lakeside Holiday Homes named"},{"t":19,"ko":"키패드 언급","en":"Keypad mentioned"},{"t":24,"ko":"금색 손잡이 단검","en":"Gold-hilted dagger"},{"t":29,"ko":"BREAK OPEN 프롬프트","en":"BREAK OPEN prompt"}]}

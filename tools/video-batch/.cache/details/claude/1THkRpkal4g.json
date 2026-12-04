@@ -1,0 +1,9 @@
+{"id":"1THkRpkal4g",
+"summary_ko":"Hamlet의 Nova Auto Junkyard(M7 갱 아지트) 차고에 있는 금색 로우라이더를 가져와 $1,450 등록비만 내고 내 차로 만드는 방법을 보여 줍니다.",
+"summary_en":"Shows how to take the gold lowrider from the M7 gang's Nova Auto Junkyard in Hamlet and make it yours by paying only the $1,450 register fee.",
+"items":[{"name":"Golden Lowrider","type_ko":"로우라이더","type_en":"Lowrider"}],
+"facts":[{"key":"register_fee","value":"$1,450"},{"key":"other","label_ko":"장소","label_en":"Location","value":"Nova Auto Junkyard, Hamlet"}],
+"steps_ko":["지도에서 Hamlet의 Nova Auto Junkyard(M7 갱 아이콘)로 갑니다.","차고에서 금색 차를 가져갑니다.","서비스 메뉴에서 Register를 선택해 $1,450을 냅니다."],
+"steps_en":["Go to Nova Auto Junkyard in Hamlet (M7 gang icon on the map).","Take the gold car from the garage.","In the Services menu choose Register and pay $1,450."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"금색 로우라이더 소개","en":"Gold lowrider shown"},{"t":4,"ko":"지도에서 Nova Auto Junkyard, Hamlet 표시","en":"Pause map shows Nova Auto Junkyard, Hamlet"},{"t":6,"ko":"차고에서 차를 가져감","en":"Taking the car from the garage"},{"t":10,"ko":"Register $1,450 메뉴","en":"Register $1,450 menu"},{"t":12,"ko":"등록 후 주행","en":"Driving it after registering"}]}

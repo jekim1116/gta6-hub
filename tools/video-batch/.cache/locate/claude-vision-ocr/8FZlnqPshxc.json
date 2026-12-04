@@ -1,0 +1,104 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   603,
+   472,
+   620
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "DỤN",
+    "box_2d": [
+     73,
+     437,
+     95,
+     533
+    ]
+   },
+   {
+    "text": "TRESPAWN",
+    "box_2d": [
+     91,
+     437,
+     103,
+     567
+    ]
+   },
+   {
+    "text": "This Secret Vault is OP•",
+    "box_2d": [
+     129,
+     0,
+     175,
+     985
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     218,
+     180,
+     237,
+     391
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     216,
+     437,
+     235,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     216,
+     544,
+     235,
+     628
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     215,
+     667,
+     235,
+     809
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     218,
+     858,
+     235,
+     900
+    ]
+   },
+   {
+    "text": "go here",
+    "box_2d": [
+     269,
+     582,
+     328,
+     943
+    ]
+   }
+  ]
+ }
+}

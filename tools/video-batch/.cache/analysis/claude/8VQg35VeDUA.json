@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Vapid Marshall"],"shows_map":false,"map_scene_s":null,
+"area":"","landmarks":["Galerina St (street sign, uncertain)"],
+"location_desc":"The video shows a monster truck parked on a dirt lot beside a line of half-buried tires, with no map and no named district. A street sign reading Galerina St (blurry) appears at 12s.",
+"map_position":"",
+"how_to_get":"Walk up to the parked truck and hold the prompt to break in, as shown on screen; then drive it.",
+"location_ko":"타이어가 줄지어 놓인 흙길 공터에 세워져 있습니다. 지도는 나오지 않고, 12초에 흐릿한 Galerina St 표지판이 보입니다.",
+"how_to_get_ko":"주차된 트럭으로 걸어가 화면의 상호작용 키를 눌러 침입(BREAK IN)한 뒤 운전합니다.",
+"evidence":"0s caption FREE MONSTER TRUCK, player walks toward truck past a tire-lined lot. 2s prompt BREAK IN beside truck door. 4s caption IT'S THE VAPID. 6s caption A TIRE-LINED. 8s caption WALK UP TO, hold-R prompt ring over truck. 10s caption ITS HUGE WHEELS. 12s truck driving past street sign Galerina St (read from image, uncertain), tailgate reads MARSHALL. 19s truck overturned, LIKE if you didn't know this. Footage credit Nippton Games.",
+"confidence":0.6}}

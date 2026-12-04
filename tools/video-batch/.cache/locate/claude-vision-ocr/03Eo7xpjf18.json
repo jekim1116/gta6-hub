@@ -1,0 +1,140 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   523,
+   368,
+   547,
+   403
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "THIS IS A SECRET",
+    "box_2d": [
+     134,
+     165,
+     183,
+     851
+    ]
+   },
+   {
+    "text": "1:08 pm",
+    "box_2d": [
+     351,
+     11,
+     360,
+     69
+    ]
+   },
+   {
+    "text": "MAP. BRIEF PROGRESS",
+    "box_2d": [
+     351,
+     467,
+     360,
+     640
+    ]
+   },
+   {
+    "text": "R1.",
+    "box_2d": [
+     353,
+     640,
+     358,
+     674
+    ]
+   },
+   {
+    "text": "69a8.aB7 b)",
+    "box_2d": [
+     377,
+     893,
+     388,
+     985
+    ]
+   },
+   {
+    "text": "Grassrivers",
+    "box_2d": [
+     392,
+     199,
+     405,
+     330
+    ]
+   },
+   {
+    "text": "South Vice-Dale County",
+    "box_2d": [
+     414,
+     533,
+     427,
+     820
+    ]
+   },
+   {
+    "text": "Hamlet",
+    "box_2d": [
+     463,
+     533,
+     476,
+     628
+    ]
+   },
+   {
+    "text": "RECENTER @",
+    "box_2d": [
+     577,
+     904,
+     588,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW (R3",
+    "box_2d": [
+     593,
+     916,
+     603,
+     981
+    ]
+   },
+   {
+    "text": "ADD CARKER",
+    "box_2d": [
+     608,
+     889,
+     619,
+     981
+    ]
+   },
+   {
+    "text": "SET DGSTIRASTION &",
+    "box_2d": [
+     623,
+     870,
+     634,
+     981
+    ]
+   },
+   {
+    "text": "EXIe",
+    "box_2d": [
+     642,
+     935,
+     647,
+     977
+    ]
+   }
+  ]
+ }
+}

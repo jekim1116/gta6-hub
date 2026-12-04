@@ -1,0 +1,221 @@
+{
+ "clip": [
+  71,
+  71
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 71,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   480,
+   485,
+   520,
+   515
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "6:24 am",
+    "box_2d": [
+     34,
+     15,
+     58,
+     69
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     61,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "West Vice-Dale Coun",
+    "box_2d": [
+     115,
+     338,
+     161,
+     578
+    ]
+   },
+   {
+    "text": "FVICE DALE COUR15®",
+    "box_2d": [
+     115,
+     741,
+     188,
+     983
+    ]
+   },
+   {
+    "text": "North Mariana Co",
+    "box_2d": [
+     260,
+     293,
+     299,
+     509
+    ]
+   },
+   {
+    "text": "lan Bay",
+    "box_2d": [
+     299,
+     935,
+     318,
+     978
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     391,
+     269,
+     418,
+     321
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Grassriver",
+    "box_2d": [
+     531,
+     381,
+     576,
+     498
+    ]
+   },
+   {
+    "text": "uth Vice-Dale County",
+    "box_2d": [
+     567,
+     560,
+     609,
+     797
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     735,
+     300,
+     785,
+     502
+    ]
+   },
+   {
+    "text": "RECENTER Й",
+    "box_2d": [
+     755,
+     905,
+     782,
+     978
+    ]
+   },
+   {
+    "text": "3D VIEW R",
+    "box_2d": [
+     805,
+     916,
+     831,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     851,
+     890,
+     878,
+     966
+    ]
+   },
+   {
+    "text": "SET DESTINATION (A)",
+    "box_2d": [
+     900,
+     871,
+     923,
+     981
+    ]
+   },
+   {
+    "text": "Leonida Bay",
+    "box_2d": [
+     927,
+     284,
+     950,
+     360
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     935,
+     969,
+     978
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{"id":"N-fjWy5suVw",
+"summary_ko":"Salton의 Levelheaded Co. 건물 안에 있는 Domestobot을 찾아 락온 후 제스처를 하면 가슴 수납칸이 열려 Crowex Submerge watch, 마약, marked bills를 얻는다는 영상입니다. 위치는 가이드 제보라고 캡션이 밝힙니다.",
+"summary_en":"Find Domestobot in the Levelheaded Co. building in Salton, lock on and use the gesture so his chest compartment opens with a Crowex Submerge watch, narcotics and marked bills. The location is given as reported by guides.",
+"items":[{"name":"Domestobot","type_ko":"이스터에그","type_en":"Easter egg"},{"name":"Crowex Submerge watch","type_ko":"수집품","type_en":"Collectible"}],
+"facts":[{"key":"mission","value":"No mission needed","value_ko":"의뢰 불필요"},{"key":"reward","value":"Crowex Submerge watch, narcotics, marked bills"},{"key":"other","label_ko":"조작","label_en":"Gesture","value":"PS5: hold L2 + press R1; Xbox: hold LT + press RB"}],
+"steps_ko":["Salton의 Levelheaded Co. 건물로 갑니다. 고속도로 옆 Ammu-Nation 바로 남쪽입니다.","건물 뒤쪽으로 돌아 나무 팔레트 옆 회색 문으로 들어갑니다.","첫 방을 지나 금연 표지가 있는 흰 양문으로 갑니다.","Domestobot에게 락온한 뒤 제스처를 합니다(PS5: L2 + R1, Xbox: LT + RB).","열린 가슴에서 물건을 챙깁니다."],
+"steps_en":["Go to the Levelheaded Co. building in Salton, just south of the Ammu-Nation by the highway.","Walk around the back to the gray door by a wooden pallet.","Cross the first room to the white double doors with the no smoking sign.","Lock on to Domestobot and do the gesture (PS5: L2 + R1, Xbox: LT + RB).","Grab the loot from his open chest."],
+"tips_ko":["먼저 말을 걸어 보세요. 대사가 웃깁니다.","영상의 일부 화면은 AI 생성 이미지로 게임 화면이 아닙니다."],
+"tips_en":["Talk to him first; his lines are funny.","Some images in the video are AI-generated art, not in-game."],
+"timeline":[{"t":6,"ko":"위치 안내: Salton, Levelheaded Co. 건물","en":"Location: Levelheaded Co. building, Salton"},{"t":10,"ko":"건물 뒤쪽 경로","en":"Route around the back"},{"t":14,"ko":"먼저 대화하기","en":"Talk to him first"},{"t":18,"ko":"락온 후 제스처","en":"Lock on and gesture"},{"t":20,"ko":"안에 든 물건","en":"What is inside"}]}

@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Cocaine","Duke 1922 Pistol","white and light-blue liveried sports car"],
+"shows_map":true,"map_scene_s":1,
+"area":"beachfront next to a construction site (district name not shown)","landmarks":["SCOOP container","pier"],
+"location_desc":"A waypoint on the pause map sits on the beachfront by a pier; the player then climbs a construction-site fence and walks to a yellow SCOOP container and the waypoint.",
+"map_position":"Waypoint at the beach edge just left of the player icon, between the sand and a block of buildings, near a pier.",
+"how_to_get":"Follow the waypoint to the beach construction site, climb over the fence, reach the container area; a parked white and light-blue sports car's trunk holds Cocaine and a Duke 1922 Pistol.",
+"location_ko":"일시정지 지도에서 부두 근처 해변 쪽에 웨이포인트가 찍혀 있고, 공사장 울타리 안쪽 SCOOP 컨테이너 부근으로 이어집니다.",
+"how_to_get_ko":"웨이포인트를 따라 해변 공사장으로 가서 울타리를 넘고, 주차된 흰색·하늘색 스포츠카의 트렁크를 열어 Cocaine과 Duke 1922 Pistol을 확인합니다.",
+"evidence":"t1 pause map with waypoint and player icon near a pier; t5 climbing a fence with a 'JOIN THE ... NETWORK 1-999-CONTRCT' sign; t9 running along fence, SCOOP container, pier behind; t13/17 waypoint on construction site, worker nearby; t28 SCOOP container door; t40/47 open trunk of light-blue/white car, prompts COCAINE and DUKE 1922 PISTOL. Title claims free loot and a Nissan Skyline (title only; game name of the car not shown).",
+"confidence":0.45}}

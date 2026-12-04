@@ -1,0 +1,27 @@
+{
+  "model": "claude-local-keyframes",
+  "analyzed_at": "2026-12-04",
+  "result": {
+    "is_gta6": true,
+    "category": "vehicle",
+    "items": [
+      "Vapid Dominator GT"
+    ],
+    "shows_map": true,
+    "map_scene_s": 12,
+    "area": "Vice-Dale County (near Catalan Bay)",
+    "landmarks": [
+      "Catalan Bay",
+      "Harbor Key Loop",
+      "Port VC",
+      "Vice City"
+    ],
+    "location_desc": "A gated mansion near Catalan Bay in Vice-Dale County; the video walks to the front gate and enters the grounds, where the chrome car sits in a garage.",
+    "map_position": "The pause map puts the cursor on the southern end of the green strip below Catalan Key (south of Courtland Park / Gloriana Key), where the Overseas road narrows toward Corsair Key, in Vice-Dale County off the Vice City coast.",
+    "how_to_get": "Go to the front gate of the mansion, enter the grounds, reach the garage, then get in and drive out (step 4). The video says there are two choices at the car.",
+    "location_ko": "Vice-Dale County의 Catalan Bay 근처, 문이 달린 저택 안 차고에 숨겨져 있습니다.",
+    "how_to_get_ko": "저택 정문으로 가서 부지 안으로 들어가 차고의 차에 타고 몰고 나옵니다. 영상은 차 앞에서 두 가지 선택지가 있다고 합니다.",
+    "evidence": "0s caption: chrome Dominator GT, red soft top, hidden in a mansion. 7s: hidden in a gated mansion near Catalan Bay, red roof car in garage. 12s: LOCATION Vice-Dale County, pause map with cursor. 18s: STEP 1 to the front gate, enter the grounds. 28s: TWO CHOICES at the car. 35s: STEP 4 jump in and drive out, black chrome red wheels red soft top, Vapid Dominator GT, sign Harbor Key Loop / Port VC / Vice City. 40-45s: Pay 'N' Spray Salton stats screen (respray/repair/register), vehicle listed as Dominator GT.",
+    "confidence": 0.8
+  }
+}

@@ -1,0 +1,193 @@
+{
+ "clip": [
+  12,
+  12
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 12,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   484,
+   481,
+   508,
+   519
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "KEY LENTO",
+    "box_2d": [
+     241,
+     333,
+     272,
+     667
+    ]
+   },
+   {
+    "text": "9:10 am",
+    "box_2d": [
+     351,
+     11,
+     362,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     351,
+     360,
+     362,
+     456
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     351,
+     471,
+     362,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     351,
+     517,
+     362,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     351,
+     571,
+     362,
+     640
+    ]
+   },
+   {
+    "text": "594,703 0",
+    "box_2d": [
+     379,
+     904,
+     390,
+     985
+    ]
+   },
+   {
+    "text": "60 C",
+    "box_2d": [
+     390,
+     939,
+     401,
+     985
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     496,
+     544,
+     506,
+     625
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     579,
+     904,
+     593,
+     981
+    ]
+   },
+   {
+    "text": "2D VIEW R3",
+    "box_2d": [
+     595,
+     916,
+     606,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     610,
+     885,
+     621,
+     981
+    ]
+   },
+   {
+    "text": "REMOVE DESTINATION &",
+    "box_2d": [
+     625,
+     843,
+     636,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     640,
+     931,
+     651,
+     981
+    ]
+   },
+   {
+    "text": "VICE CITY UNFILTERED",
+    "box_2d": [
+     711,
+     272,
+     733,
+     720
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "bridge road junction",
+    "screen": [
+     487,
+     380
+    ],
+    "map": [
+     453.46,
+     680.19
+    ]
+   },
+   {
+    "name": "park NE tip at bridge road",
+    "screen": [
+     427,
+     569
+    ],
+    "map": [
+     457.55,
+     675.1
+    ]
+   },
+   {
+    "name": "WNW road meets highway",
+    "screen": [
+     437,
+     125
+    ],
+    "map": [
+     448.55,
+     677.53
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["MTL Pumper"],
+"shows_map":true,"map_scene_s":24,
+"area":"Capri, east of Tortoise Lake (Nehrling River on the map)","landmarks":["Tortoise Lake","Nehrling River","Capri"],
+"location_desc":"A fire station with an MTL Pumper parked in front of the Engine 2 bay. The pause map puts the player arrow just east of Capri, east of Tortoise Lake and next to the highway.",
+"map_position":"Player arrow with a parked-vehicle icon sits on the road east of Tortoise Lake, just west of the Nehrling River label; the red-shaded zone lies further east.",
+"how_to_get":"Go to the fire station and find the MTL Pumper in front of the bays. Its access is Locked, so it has to be unlocked first; security Alarmed.",
+"location_ko":"카프리 동쪽, 토터스 호수 옆 소방서 앞에 MTL Pumper가 서 있습니다. 일시정지 지도에서 플레이어 위치가 토터스 호수 동쪽 도로변입니다.",
+"how_to_get_ko":"소방서 앞에 주차된 MTL Pumper를 찾습니다. 접근 상태가 Locked(잠김)이고 보안은 Alarmed(경보)입니다.",
+"evidence":"0s: player runs toward a fire station with a red fire truck and a tow truck. 10-14s: vehicle info card MTL PUMPER, Type Emergency, Era 2000s Modern, Seats 5, Storage 4, Body Condition Top, Specialist None. 18s: Access Locked, Security Alarmed, Tracker Standard; truck reads Mariana County Fire Rescue M-11. 24s: pause map with arrow east of Tortoise Lake, label Nehrling River. 29-36s: zoomed out map, Gulf of Leonida, Capri Sound, South Kelly County, West Vice-Dale County, North Mariana County.",
+"confidence":0.7}}

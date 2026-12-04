@@ -1,0 +1,10 @@
+{"id":"kcuB9mr9GCE",
+"summary_ko":"북 레오나드 카운티의 레오니다 호수 북쪽에 있는 숨겨진 벙커 단지를 소개합니다. 벙커 안에 Dubsta로 보이는 SUV가 있고, 건초 더미와 흙더미를 넘어 들어갑니다.",
+"summary_en":"Shows a hidden bunker compound on the north shore of Lake Leonida in North Leonard County. A Dubsta-like SUV sits inside, reached by climbing over hay bales and dirt mounds.",
+"items":[{"name":"Dubsta","type_ko":"SUV","type_en":"SUV"}],
+"facts":[{"key":"other","label_ko":"위험","label_en":"Danger","value":"You might die","value_ko":"죽을 수 있음","uncertain":true}],
+"steps_ko":["지도에서 북 레오나드 카운티, 레오니다 호수 북쪽 해안의 목적지로 갑니다.","건초 더미를 타고 넘습니다.","흙더미 위를 지나 벙커로 갑니다."],
+"steps_en":["Go to the destination on the north shore of Lake Leonida in North Leonard County.","Climb over the hay bales.","Cross the dirt mounds to the bunker."],
+"tips_ko":["죽을 수 있으니 조심하라고 합니다."],
+"tips_en":["The creator warns you might die, so bring caution."],
+"timeline":[{"t":0,"ko":"벙커 안에 주차된 SUV","en":"SUV parked inside the bunker"},{"t":19,"ko":"일시정지 지도에 목적지 표시","en":"Pause map shows the destination"},{"t":25,"ko":"죽을 수 있다는 경고","en":"Warning that you might die"},{"t":31,"ko":"건초 더미 오르기","en":"Climbing the hay bales"},{"t":54,"ko":"흙더미 넘기","en":"Crossing the dirt mounds"}]}

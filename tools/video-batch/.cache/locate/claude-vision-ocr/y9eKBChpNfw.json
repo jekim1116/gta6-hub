@@ -1,0 +1,177 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   503,
+   444,
+   521,
+   483
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "MILLPORT.",
+    "box_2d": [
+     93,
+     197,
+     170,
+     818
+    ]
+   },
+   {
+    "text": "$13.31",
+    "box_2d": [
+     375,
+     943,
+     384,
+     996
+    ]
+   },
+   {
+    "text": "$18,09",
+    "box_2d": [
+     386,
+     943,
+     399,
+     996
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     504,
+     437,
+     522,
+     487
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     513,
+     513,
+     524,
+     617
+    ]
+   },
+   {
+    "text": "0.11 ml",
+    "box_2d": [
+     524,
+     444,
+     534,
+     487
+    ]
+   },
+   {
+    "text": "Millport Basin",
+    "box_2d": [
+     595,
+     728,
+     606,
+     831
+    ]
+   },
+   {
+    "text": "RECENTE",
+    "box_2d": [
+     595,
+     943,
+     606,
+     996
+    ]
+   },
+   {
+    "text": "Millport",
+    "box_2d": [
+     636,
+     161,
+     651,
+     264
+    ]
+   },
+   {
+    "text": "ADD MARKEI",
+    "box_2d": [
+     627,
+     927,
+     638,
+     996
+    ]
+   },
+   {
+    "text": "REMOVE DESTIMATIOI",
+    "box_2d": [
+     642,
+     876,
+     659,
+     998
+    ]
+   },
+   {
+    "text": "TIP + CLIP @dr.gamonomics",
+    "box_2d": [
+     924,
+     234,
+     951,
+     762
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "beach-block corner",
+    "screen": [
+     432,
+     407
+    ],
+    "map": [
+     487.8,
+     288.3
+    ]
+   },
+   {
+    "name": "road at block top-left",
+    "screen": [
+     451,
+     324
+    ],
+    "map": [
+     480.7,
+     289.1
+    ]
+   },
+   {
+    "name": "coast notch",
+    "screen": [
+     536,
+     556
+    ],
+    "map": [
+     487.2,
+     301.4
+    ]
+   },
+   {
+    "name": "oval top",
+    "screen": [
+     573,
+     444
+    ],
+    "map": [
+     489,
+     303.2
+    ]
+   }
+  ]
+ }
+}

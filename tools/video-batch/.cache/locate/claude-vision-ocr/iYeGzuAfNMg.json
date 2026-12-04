@@ -1,0 +1,59 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   312,
+   495,
+   344,
+   546
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAР",
+    "box_2d": [
+     34,
+     414,
+     60,
+     506
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     555,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   }
+  ]
+ }
+}

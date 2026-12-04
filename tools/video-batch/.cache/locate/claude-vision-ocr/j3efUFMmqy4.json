@@ -1,0 +1,122 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   430,
+   545,
+   560
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Watson Bay",
+    "box_2d": [
+     84,
+     214,
+     117,
+     529
+    ]
+   },
+   {
+    "text": "Pelican River",
+    "box_2d": [
+     103,
+     625,
+     123,
+     847
+    ]
+   },
+   {
+    "text": "Gullet I",
+    "box_2d": [
+     248,
+     866,
+     269,
+     996
+    ]
+   },
+   {
+    "text": "10p",
+    "box_2d": [
+     470,
+     414,
+     524,
+     590
+    ]
+   },
+   {
+    "text": "Wetman Bay",
+    "box_2d": [
+     519,
+     548,
+     546,
+     767
+    ]
+   },
+   {
+    "text": "Cc",
+    "box_2d": [
+     601,
+     954,
+     619,
+     996
+    ]
+   },
+   {
+    "text": "COME HERE",
+    "box_2d": [
+     786,
+     368,
+     821,
+     632
+    ]
+   }
+  ]
+ }
+}

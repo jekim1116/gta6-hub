@@ -1,0 +1,14 @@
+{"id":"DtltwulxHj0",
+"summary_ko":"카프리 해안 주택 진입로에 서 있는 Buckingham Gilf Windsor의 위치와 차량 정보를 보여 줍니다. 일시정지 지도에서 카프리 사운드 옆 웨이포인트로 위치를 표시합니다.",
+"summary_en":"Shows where the Buckingham Gilf Windsor is parked, in a driveway on the Capri waterfront, with its vehicle card. The pause map marks the spot with a waypoint beside Capri Sound.",
+"items":[{"name":"Buckingham Gilf Windsor","type_ko":"세단","type_en":"Sedan"}],
+"facts":[
+{"key":"access","value":"Key Cloner"},
+{"key":"security","value":"Alarmed","value_ko":"경보 장치"},
+{"key":"tracker","value":"Advanced","value_ko":"고급"},
+{"key":"sell_price","value":"$7,100"},
+{"key":"register_fee","value":"$31,650"}],
+"steps_ko":["지도에서 카프리 북서쪽 반도의 웨이포인트로 이동합니다.","해안 주택 진입로에 주차된 차를 찾습니다."],
+"steps_en":["Go to the waypoint on Capri's northwest peninsula on the map.","Find the car parked in the waterfront house driveway."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"진입로에서 웨이포인트 확인","en":"Waypoint seen at the driveway"},{"t":13,"ko":"Gilf Windsor 차량 정보","en":"Gilf Windsor vehicle card"},{"t":27,"ko":"비교용 다른 차량 정보","en":"Another vehicle card for comparison"},{"t":45,"ko":"일시정지 지도에서 카프리 위치","en":"Pause map shows the Capri spot"},{"t":53,"ko":"리어니다 만 쪽으로 축소한 지도","en":"Zoomed-out map toward the Gulf of Leonida"}]}

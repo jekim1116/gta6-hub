@@ -1,0 +1,9 @@
+{"id":"NnHk4yu8yvg",
+"summary_ko":"지도에 표시된 차고로 가면 무료 로우라이더 클래식 세단을 찾을 수 있다고 알려 주는 영상입니다. 차고는 North Leonida County, Lake Leonida 북쪽에 있고, 문을 열면 안에 차가 있으며 이후 밖으로 꺼낸 모습을 보여 줍니다.",
+"summary_en":"The video says that going to the garage marked on the map gets you a free lowrider classic sedan. The garage is in North Leonida County just north of Lake Leonida; the car sits inside and is later shown outside.",
+"items":[{"name":"red and white lowrider classic sedan","type_ko":"로우라이더 세단","type_en":"Lowrider sedan"}],
+"facts":[{"key":"buy_price","value":"Free","value_ko":"무료","uncertain":true}],
+"steps_ko":["일시정지 지도에서 North Leonida County의 Destination 표시를 확인합니다.","표시된 차고로 이동합니다.","차고 문을 열고 안의 차를 찾습니다."],
+"steps_en":["Check the Destination marker in North Leonida County on the pause map.","Go to the marked garage.","Open the garage door and find the car inside."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차고에 가면 무료 차량이 있다는 자막","en":"Caption: go to this garage for a free car"},{"t":2,"ko":"지도에서 목적지 위치 표시","en":"Pause map shows the destination"},{"t":5,"ko":"차고 문 앞 도착","en":"At the garage door"},{"t":10,"ko":"차고 안의 차","en":"Car inside the garage"},{"t":18,"ko":"차를 밖으로 꺼낸 모습","en":"Car parked outside"}]}

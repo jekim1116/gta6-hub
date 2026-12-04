@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Gold ticket","Hidden cabin loot"],
+"shows_map":true,"map_scene_s":51,
+"area":"Watson Bay","landmarks":["Watson Bay","Mile Z"],
+"location_desc":"A hidden cabin in a forested area near Watson Bay; the pause map destination waypoint sits just below the Watson Bay label.",
+"map_position":"Waypoint labelled Destination (170 ft) directly below the Watson Bay label, on the bay's land area.",
+"how_to_get":"Head out toward the destination marked at Watson Bay, reach the hidden cabin, and find the loot and gold ticket there. The video also shows in-game emails (Burg Industries, Zanda Burg) and safe code text, said to give the safe code.",
+"location_ko":"Watson Bay 근처 숲속의 숨겨진 오두막. 일시정지 지도의 목적지 표시가 Watson Bay 라벨 바로 아래에 있습니다.",
+"how_to_get_ko":"지도의 Watson Bay 목적지로 이동해 숨겨진 오두막을 찾고, 안에서 전리품과 gold ticket을 얻습니다. 영상은 게임 속 이메일에서 금고 코드를 얻는 과정도 보여 줍니다.",
+"evidence":"0s caption 'THIS HIDDEN CABIN' with arrow at a cabin; side panel '$67,000 IN LOOT + GOLD TICKET'. 8s helicopter over water near a buoy. 20s pause map 'Destination 3.64 mi', label 'Mile Z..'. 31s phone messages, 'new safe code 80085' (OCR, caption 'GIVES YOU SAFE'). 43s emails Burg Industries / Zanda Burg. 51s pause map, caption 'TO WATSON BAY', Watson Bay label with Destination waypoint 170 ft. 60s and 68s further messages/emails (Marcus Fielding, symbol table).",
+"confidence":0.6}}

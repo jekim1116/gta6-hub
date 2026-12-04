@@ -1,0 +1,104 @@
+{
+ "clip": [
+  15,
+  15
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 15,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   490,
+   480,
+   518,
+   506
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     250,
+     226,
+     261,
+     249
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     250,
+     284,
+     263,
+     418
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     250,
+     448,
+     263,
+     490
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     250,
+     521,
+     261,
+     575
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     250,
+     605,
+     261,
+     701
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     250,
+     736,
+     261,
+     759
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     351,
+     287,
+     364,
+     533
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     530,
+     299,
+     547,
+     479
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     683,
+     153,
+     696,
+     314
+    ]
+   }
+  ]
+ }
+}

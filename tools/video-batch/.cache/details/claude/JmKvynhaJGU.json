@@ -1,0 +1,9 @@
+{"id":"JmKvynhaJGU",
+"summary_ko":"Final Chapter MC 클럽하우스에서 튜닝된 차량을 얻을 수 있다고 보여 주는 영상입니다. 같은 건물에서 현금과 Final Chapter Shortstraw Shotgun도 얻을 수 있습니다.",
+"summary_en":"The video shows a Final Chapter MC clubhouse where a tuned car can be taken. The same building also has cash and the Final Chapter Shortstraw Shotgun.",
+"items":[{"name":"tuned camo-wrapped muscle car","type_ko":"스포츠카","type_en":"Sports car"},{"name":"Final Chapter Shortstraw Shotgun","type_ko":"샷건","type_en":"Shotgun"}],
+"facts":[{"key":"other","label_ko":"차량 이름","label_en":"Vehicle name","value":"tuned camo-wrapped muscle car","uncertain":true}],
+"steps_ko":["일시정지 지도에서 표시된 클럽하우스로 이동합니다.","건물 차고로 들어가 튜닝된 차량에 탑승합니다.","건물 안 탁자의 현금과 벽 진열대의 샷건도 챙깁니다."],
+"steps_en":["Head to the clubhouse marked on the pause map.","Enter the garage and get in the tuned car.","Also grab the cash on the table and the shotgun on the wall display."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"카모 래핑된 튜닝 차량","en":"Camo-wrapped tuned car"},{"t":6,"ko":"Final Chapter Shortstraw Shotgun 진열대","en":"Shortstraw Shotgun display"},{"t":12,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":24,"ko":"차고 안의 차량","en":"Car inside the garage"},{"t":36,"ko":"탁자 위 현금","en":"Cash on the table"}]}

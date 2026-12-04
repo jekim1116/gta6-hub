@@ -1,0 +1,9 @@
+{"id":"x8rX6flaF3I",
+"summary_ko":"작업자들이 있는 마당의 갈색 셔터 문을 열고 차고에 들어가 주황 줄무늬가 있는 픽업트럭을 찾는 영상입니다. 마지막에 일시정지 지도로 Vice-Dale County 남쪽 섬의 위치를 보여 줍니다.",
+"summary_en":"The video goes through a yard with workers, opens a brown roller door and finds a pickup truck with orange stripes in the garage. It ends with a pause map showing the spot on the southern island of Vice-Dale County.",
+"items":[{"name":"ThrillBilly pickup truck","type_ko":"픽업트럭","type_en":"Pickup truck"}],
+"facts":[{"key":"other","label_ko":"차량 이름","label_en":"Vehicle name","value":"ThrillBilly (title only)","uncertain":true}],
+"steps_ko":["지게차와 작업자가 있는 마당으로 갑니다.","갈색 셔터 문 앞에서 웅크려 문을 엽니다.","차고 안으로 들어가 픽업트럭을 확인합니다."],
+"steps_en":["Go to the yard with the forklift and workers.","Crouch at the brown roller door to open it.","Enter the garage and find the pickup truck."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"마당으로 이동","en":"Heading into the yard"},{"t":13,"ko":"셔터 문 앞","en":"At the roller door"},{"t":24,"ko":"차고 안의 픽업트럭","en":"Pickup inside the garage"},{"t":52,"ko":"일시정지 지도","en":"Pause map"}]}

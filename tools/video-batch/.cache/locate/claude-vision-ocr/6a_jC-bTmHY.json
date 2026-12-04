@@ -1,0 +1,132 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   508,
+   470,
+   533,
+   530
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     369,
+     73,
+     381,
+     345
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     369,
+     418,
+     381,
+     494
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     368,
+     567,
+     382,
+     671
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     369,
+     743,
+     381,
+     931
+    ]
+   },
+   {
+    "text": "Loet Link",
+    "box_2d": [
+     487,
+     659,
+     511,
+     920
+    ]
+   },
+   {
+    "text": "Riisalte",
+    "box_2d": [
+     644,
+     590,
+     657,
+     701
+    ]
+   },
+   {
+    "text": "→ Deeleamch",
+    "box_2d": [
+     644,
+     693,
+     659,
+     854
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Leaf Links west tip",
+    "screen": [
+     516,
+     389
+    ],
+    "map": [
+     517.8,
+     437.9
+    ]
+   },
+   {
+    "name": "Decor shore at causeway",
+    "screen": [
+     574,
+     389
+    ],
+    "map": [
+     515.9,
+     451.4
+    ]
+   },
+   {
+    "name": "strip island NE tip",
+    "screen": [
+     594,
+     569
+    ],
+    "map": [
+     522.4,
+     456.3
+    ]
+   },
+   {
+    "name": "strip island SW tip",
+    "screen": [
+     629,
+     403
+    ],
+    "map": [
+     518.0,
+     463.6
+    ]
+   }
+  ]
+ }
+}

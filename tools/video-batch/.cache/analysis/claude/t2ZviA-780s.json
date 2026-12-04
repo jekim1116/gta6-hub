@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Halloween-themed station wagon (dark blue with green glow trim, \"LET'S HAUNT!\" lettering)"],
+"shows_map": true, "map_scene_s": 9,
+"area": "Capri (Tortoise Lake is labelled on the map)", "landmarks": ["Tortoise Lake", "Capri"],
+"location_desc": "A decorated Halloween house with a skeleton on the roof; the car is parked in its driveway. The pause map puts the player marker in the Capri area south-east of Tortoise Lake.",
+"map_position": "Player arrow sits in the middle of Capri's street grid, below and slightly right of the Tortoise Lake label, west of the running track.",
+"how_to_get": "The video only shows the car parked in the driveway of the decorated house; no pickup steps are shown.",
+"location_ko": "해골이 지붕에 올라간 할로윈 장식 집의 진입로에 주차되어 있습니다. 일시정지 지도에서 플레이어 표시는 Tortoise Lake 남동쪽 Capri 지역에 있습니다.",
+"how_to_get_ko": "영상은 장식된 집 진입로에 서 있는 차만 보여 주며, 얻는 방법은 나오지 않습니다.",
+"evidence": "t0-2s: player walks past a Halloween-decorated house (caution tape, pumpkins). t4s: car rear with 'LET'S HAUNT!' lettering, plate OCR 'F09 72X' (uncertain). t6s: closer view of the car. t9s: pause map labelled Tortoise Lake, Capri, player arrow only. Title mentions Ghostbusters (film reference, creator's wording).",
+"confidence": 0.55}}

@@ -1,0 +1,16 @@
+{"id":"PeDQCm-Ae3U",
+"summary_ko":"Hyde Island의 'Saw' 함정 생존 사냥을 넘기면 Island Poacher FF-50 저격소총과 서쪽 보트하우스의 $20,000을 얻고, Salton의 Saber Shipping 금고 코드 1-1-2-2로 최대 $21,820을 받는다고 소개하는 슬라이드 영상입니다. 게임 화면이나 지도는 나오지 않습니다.",
+"summary_en":"Slide-style video saying that beating the Hyde Island 'Saw' trap survival hunt gives the Island Poacher FF-50 sniper and $20,000 from the west boathouse, and that code 1-1-2-2 opens the Saber Shipping safe in Salton for up to $21,820. No gameplay or map is shown.",
+"items":[{"name":"Island Poacher FF-50","type_ko":"저격소총","type_en":"Sniper rifle"},{"name":"Saber Shipping safe","type_ko":"금고","type_en":"Safe"}],
+"facts":[
+{"key":"weapon_type","value":"Sniper (FF-50 Island Poacher)","value_ko":"저격소총"},
+{"key":"reward","value":"$20,000 (west boathouse stash)"},
+{"key":"reward","value":"Up to $21,820 (Saber Shipping safe)"},
+{"key":"other","label_ko":"금고 코드","label_en":"Safe code","value":"1-1-2-2"},
+{"key":"requirement","value":"Kill K9 Caesar, then drop the night Hunter in Focus Mode","value_ko":"K9 Caesar 처치 후 Focus Mode로 밤의 Hunter 제압"},
+{"key":"other","label_ko":"사전 준비","label_en":"Before you start","value":"Bank your cash first"}],
+"steps_ko":["먼저 현금을 은행에 맡깁니다.","배를 타고 혼자 Hyde Island(Lummox County 북부)로 가거나, Grayson의 소파 위 낯선 사람을 도와 생존 사냥을 시작합니다.","불이 켜진 무기 은닉처를 이용해 K9 Caesar를 먼저 처치합니다.","Focus Mode로 밤의 Hunter를 쓰러뜨리면 FF-50 저격소총을 얻습니다.","폭탄 목걸이 사냥에서 살아남은 뒤 서쪽 보트하우스 은닉처에서 $20,000을 챙깁니다.","Salton의 Saber Shipping 2층 사무실 금고에 1-1-2-2를 입력합니다."],
+"steps_en":["Bank your cash first.","Boat solo to Hyde Island (north Lummox County), or help the couch stranger in Grayson to trigger the survival hunt.","Kill K9 Caesar first, using the lit weapon stashes.","Drop the night Hunter in Focus Mode to get the FF-50 sniper.","After surviving the bomb-collar hunt, loot the $20,000 from the west boathouse stash.","Enter code 1-1-2-2 at the Saber Shipping safe in the 2nd floor office in Salton."],
+"tips_ko":["영상은 Rock Paper Shotgun 등을 출처로 밝히며, 실제 게임 화면은 보여 주지 않습니다."],
+"tips_en":["The video cites Rock Paper Shotgun and others as sources and shows no actual gameplay."],
+"timeline":[{"t":0,"ko":"Saw 함정 소개 타이틀","en":"Saw trap title card"},{"t":5,"ko":"현금 먼저 맡기고 Hyde Island로 보트 이동","en":"Bank cash, boat to Hyde Island"},{"t":16,"ko":"FF-50, $20,000, 금고 코드 1-1-2-2 요약","en":"FF-50, $20,000 and safe code 1-1-2-2 summary"},{"t":28,"ko":"Salton Saber Shipping 2층 금고, $21,820","en":"Salton Saber Shipping 2nd floor safe, $21,820"}]}

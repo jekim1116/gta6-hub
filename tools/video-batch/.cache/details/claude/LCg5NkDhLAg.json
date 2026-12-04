@@ -1,0 +1,9 @@
+{"id":"LCg5NkDhLAg",
+"summary_ko":"Millport 근처 숨겨진 보관실을 보여 주는 영상입니다. 지도에서 Lake Tallaloko 옆 지점으로 가면 금색 Marabunta Grande Type 9 SMG와 방탄복, 수납 가방을 얻을 수 있다고 소개합니다.",
+"summary_en":"A short about a hidden stash room near Millport. The pause map points to a spot beside Lake Tallaloko, where a gold Marabunta Grande Type 9 SMG, body armor and stash bags are shown.",
+"items":[{"name":"Marabunta Grande Type 9 SMG","type_ko":"기관단총","type_en":"SMG"},{"name":"Body Armor","type_ko":"방탄복","type_en":"Body armor"},{"name":"Quarter Mile ES9 Pistol","type_ko":"권총","type_en":"Pistol"}],
+"facts":[{"key":"reward","value":"$40K","value_ko":"약 $40K 상당 (제목과 자막 기준)","uncertain":true}],
+"steps_ko":["Millport 근처, 지도의 Lake Tallaloko 옆 표시 지점으로 갑니다.","바로 아래에 있는 방으로 들어갑니다.","벽에서 Marabunta Grande Type 9 SMG와 방탄복을 챙깁니다.","수납 가방을 열어 내용물을 수집합니다."],
+"steps_en":["Go to the marked spot near Millport, beside Lake Tallaloko on the map.","Enter the room directly below.","Take the Marabunta Grande Type 9 SMG and body armor from the wall.","Open the stash bags and collect the contents."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"비밀 루팅 장소 소개, Millport 표지판","en":"Secret loot spot intro, Millport sign"},{"t":5,"ko":"Marabunta Grande Type 9 SMG 습득 프롬프트","en":"Marabunta Grande Type 9 SMG pickup prompt"},{"t":7,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":13,"ko":"바로 아래 방","en":"Room directly below"},{"t":16,"ko":"방탄복, Quarter Mile ES9 Pistol","en":"Body armor, Quarter Mile ES9 Pistol"},{"t":21,"ko":"수납 가방 수집","en":"Collecting stash bags"}]}

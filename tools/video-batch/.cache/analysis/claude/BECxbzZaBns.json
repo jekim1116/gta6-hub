@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Übermacht '85 Sentinel"],"shows_map":true,"map_scene_s":29,
+"area":"Capri, Capri Sound (South Kelly County)","landmarks":["Capri Sound","Tortoise Lake","Belpoint","Nehrling River","South Kelly County","Gulf of Leonida"],
+"location_desc":"The red '85 Sentinel sits in a parking garage; the pause map shows the player's own marker on the Capri peninsula, just west of Tortoise Lake.",
+"map_position":"Player marker in the middle of the Capri town island, left of Tortoise Lake, with Capri Sound to the west and Nehrling River to the south-east.",
+"how_to_get":"Go to the garage in Capri where the red car is parked; the car is locked and alarmed, so it needs a way to unlock it.",
+"location_ko":"카프리(Capri) 마을 중심부, Tortoise Lake 서쪽의 주차장 안에 있습니다.",
+"how_to_get_ko":"카프리의 주차장으로 가면 빨간 '85 Sentinel이 주차되어 있습니다. 잠겨 있고 경보가 달려 있습니다.",
+"evidence":"0s/10s/45s vehicle card: Übermacht '85 Sentinel, access LOCKED, security ALARMED, tracker NONE, sell value $1,600, cost to register $6,000. 20s card: type SPORT, era 1980s RESTORED, body condition TOP, specialist TUNER. 29s pause map: player marker in Capri near Tortoise Lake (labels Capri Sound, Belpoint, Nehrling River). 40s zoomed-out map, Gulf of Leonida. 53s phone Reminders screen.",
+"confidence":0.6}}

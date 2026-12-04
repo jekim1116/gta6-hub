@@ -1,0 +1,14 @@
+{"id":"YAvyed7SZC0",
+"summary_ko":"Port Gellhorn 남쪽의 폐업한 Kingpin Bowling 볼링장을 지도에서 보여 주고, 안에서 적을 처리한 뒤 금고에서 현금과 Duke 1922 Pistol을 얻는 과정을 보여 줍니다.",
+"summary_en":"Shows the abandoned Kingpin Bowling alley in southern Port Gellhorn on the map, then clearing it and taking cash and a Duke 1922 Pistol from the safe.",
+"items":[{"name":"Kingpin Bowling","type_ko":"강도 장소","type_en":"Heist location"},{"name":"Duke 1922 Pistol","type_ko":"권총","type_en":"Pistol"},{"name":"Gutterball Moreland 850","type_ko":"무기 변형","type_en":"Weapon variant","uncertain":true}],
+"facts":[
+{"key":"security","value":"HIGH","value_ko":"높음"},
+{"key":"reward","value":"$8,100 - $15,500","value_ko":"획득 가치 범위"},
+{"key":"other","label_ko":"금고 코드","label_en":"Safe code","value":"0300"},
+{"key":"contact","value":"Kolt & Associates"}],
+"steps_ko":["지도에서 Port Gellhorn 남쪽의 Kingpin Bowling 표시로 갑니다.","볼링장 안의 적을 처리합니다.","사무실의 금고를 열고 CASH와 DUKE 1922 PISTOL을 챙깁니다."],
+"steps_en":["Go to the Kingpin Bowling marker in southern Port Gellhorn on the map.","Clear the enemies inside the alley.","Open the office safe and take the CASH and the DUKE 1922 PISTOL."],
+"tips_ko":["지도 설명에 안전 코드 0300이 적혀 있습니다."],
+"tips_en":["The map description lists the safe code 0300."],
+"timeline":[{"t":13,"ko":"일시정지 지도에서 Kingpin Bowling 위치와 정보 확인","en":"Pause map shows Kingpin Bowling location and info"},{"t":37,"ko":"볼링장으로 진입","en":"Heading into the alley"},{"t":59,"ko":"두 번째 지도에서 핵심 귀중품 아이콘 표시","en":"Second map shows key valuables icons"},{"t":69,"ko":"내부 교전, Gutterball Moreland 850 획득 표시","en":"Interior fight, Gutterball Moreland 850 pickup shown"},{"t":95,"ko":"금고에서 현금과 Duke 1922 Pistol","en":"Safe shows cash and Duke 1922 Pistol"}]}

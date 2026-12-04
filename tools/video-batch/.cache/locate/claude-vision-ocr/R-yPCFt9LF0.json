@@ -1,0 +1,211 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   440,
+   481,
+   458,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "Car tip • Clip: DPJ",
+    "box_2d": [
+     142,
+     330,
+     164,
+     594
+    ]
+   },
+   {
+    "text": "10:53",
+    "box_2d": [
+     297,
+     0,
+     308,
+     38
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     297,
+     356,
+     308,
+     452
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     297,
+     467,
+     308,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     297,
+     513,
+     308,
+     640
+    ]
+   },
+   {
+    "text": "$158,569 b",
+    "box_2d": [
+     325,
+     897,
+     336,
+     992
+    ]
+   },
+   {
+    "text": "S0 C",
+    "box_2d": [
+     334,
+     946,
+     347,
+     992
+    ]
+   },
+   {
+    "text": "0.21 m",
+    "box_2d": [
+     455,
+     479,
+     466,
+     513
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     443,
+     544,
+     455,
+     625
+    ]
+   },
+   {
+    "text": "REGENTER E",
+    "box_2d": [
+     530,
+     912,
+     541,
+     992
+    ]
+   },
+   {
+    "text": "20 VIn T",
+    "box_2d": [
+     541,
+     923,
+     562,
+     996
+    ]
+   },
+   {
+    "text": "southof",
+    "box_2d": [
+     568,
+     279,
+     617,
+     659
+    ]
+   },
+   {
+    "text": "REMOVE DESTIMATION O",
+    "box_2d": [
+     571,
+     854,
+     589,
+     992
+    ]
+   },
+   {
+    "text": "1aR @",
+    "box_2d": [
+     560,
+     946,
+     571,
+     992
+    ]
+   },
+   {
+    "text": "DPJ",
+    "box_2d": [
+     588,
+     0,
+     610,
+     46
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     593,
+     943,
+     604,
+     992
+    ]
+   },
+   {
+    "text": "Port Gellhorn",
+    "box_2d": [
+     627,
+     172,
+     672,
+     755
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "hwy junction east branch",
+    "screen": [
+     458,
+     838
+    ],
+    "map": [
+     316.9,
+     435.5
+    ]
+   },
+   {
+    "name": "loop road apex",
+    "screen": [
+     565,
+     305
+    ],
+    "map": [
+     296.3,
+     459.3
+    ]
+   },
+   {
+    "name": "hwy fork top",
+    "screen": [
+     318,
+     740
+    ],
+    "map": [
+     315.5,
+     421
+    ]
+   }
+  ]
+ }
+}

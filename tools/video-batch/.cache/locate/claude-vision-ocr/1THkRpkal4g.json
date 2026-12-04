@@ -1,0 +1,59 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1918,
+  "marker": [
+   615,
+   426,
+   699,
+   574
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "NOVA AUTO JUNKY ARD",
+    "box_2d": [
+     364,
+     38,
+     405,
+     958
+    ]
+   },
+   {
+    "text": "HAMLET @M7 GANG KA ADDA",
+    "box_2d": [
+     403,
+     0,
+     435,
+     924
+    ]
+   },
+   {
+    "text": "M7",
+    "box_2d": [
+     647,
+     473,
+     670,
+     523
+    ]
+   },
+   {
+    "text": "-M7 gang",
+    "box_2d": [
+     703,
+     225,
+     747,
+     607
+    ]
+   }
+  ]
+ }
+}

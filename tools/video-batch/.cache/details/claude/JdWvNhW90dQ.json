@@ -1,0 +1,17 @@
+{
+ "id": "JdWvNhW90dQ",
+ "summary_ko": "금색으로 칠해진 희귀 슈퍼카 Gold Rush Tempesta의 위치를 보여 주는 영상입니다. Washington Beach 해안가 건물의 바다가 보이는 주차 구역에 세워져 있고, 일시정지 지도에서 위치를 확인할 수 있습니다.",
+ "summary_en": "Shows where the rare gold-painted supercar Gold Rush Tempesta is. It is parked in a sea-facing parking area of a beachfront building in Washington Beach, and the pause map shows the spot.",
+ "items": [{"name": "Gold Rush Tempesta", "type_ko": "슈퍼카", "type_en": "Supercar"}],
+ "facts": [],
+ "steps_ko": ["지도를 열어 Washington Beach 해안가 지점에 웨이포인트를 찍습니다.", "남은 거리(약 362 ft)를 따라 바다가 보이는 주차 구역으로 걸어갑니다.", "주차된 금색 차량을 찾습니다."],
+ "steps_en": ["Open the map and set a waypoint on the Washington Beach waterfront spot.", "Follow the distance counter (about 362 ft) to the sea-facing parking area.", "Find the parked gold car."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "금색 슈퍼카로 주차 구역을 지나감", "en": "Driving the gold supercar through the parking area"},
+  {"t": 12, "ko": "웨이포인트 357 ft, 바다 쪽 주차 구역", "en": "Waypoint 357 ft, sea-facing parking area"},
+  {"t": 18, "ko": "주차된 금색 차량 바로 옆 (362 ft)", "en": "Right beside the parked gold car (362 ft)"},
+  {"t": 42, "ko": "일시정지 지도에서 Washington Beach 위치 표시", "en": "Pause map marks the spot in Washington Beach"}
+ ]
+}

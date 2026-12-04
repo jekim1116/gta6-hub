@@ -1,0 +1,9 @@
+{"id":"1ENtJouRngU",
+"summary_ko":"Ocean Beach 북쪽 야구장 옆 컨테이너 적치장에 숨겨진 Benefactor Lagunen-Schafter를 찾는 영상입니다. 일시정지 지도로 위치를 보여 준 뒤 컨테이너 안의 차를 몰고 나옵니다.",
+"summary_en":"Shows a hidden Benefactor Lagunen-Schafter in a container yard beside a baseball field in northern Ocean Beach. The pause map marks the spot, then the car is driven out of a container.",
+"items":[{"name":"Benefactor Lagunen-Schafter","type_ko":"세단","type_en":"Sedan"}],
+"facts":[],
+"steps_ko":["지도에서 Ocean Beach 북쪽의 야구장 옆 녹지에 웨이포인트를 찍습니다.","컨테이너 적치장으로 걸어갑니다.","차가 들어 있는 컨테이너에서 차를 몰고 나옵니다."],
+"steps_en":["Set a waypoint on the green field in northern Ocean Beach, next to the baseball field.","Walk to the container yard.","Drive the car out of its container."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":3,"ko":"웨이포인트까지 69 m, 컨테이너 앞","en":"Waypoint 69 m away, by the containers"},{"t":15,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":20,"ko":"컨테이너를 따라 이동","en":"Walking along the containers"},{"t":42,"ko":"차 이름 Benefactor Lagunen-Schafter 표시","en":"Car name Benefactor Lagunen-Schafter shown"},{"t":47,"ko":"차를 몰고 나옴","en":"Driving the car out"}]}

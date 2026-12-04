@@ -1,0 +1,10 @@
+{"id":"0EkIH0n4WGU",
+"summary_ko":"Key Lento의 해변가 집 부엌에서 Gun Nut SMS-01 Sniper를 무료로 얻는 방법을 보여 줍니다. 지도의 목적지로 가서 바깥 계단을 올라가면 케이스에 들어 있습니다. 무기는 무작위로 나옵니다.",
+"summary_en":"Shows how to get the Gun Nut SMS-01 Sniper for free from the kitchen of a beachfront house on Key Lento. Go to the marked destination, climb the outside stairs and take it from the case. It is a random spawn.",
+"items":[{"name":"Gun Nut SMS-01 Sniper","type_ko":"저격소총","type_en":"Sniper rifle"}],
+"facts":[{"key":"other","label_ko":"등장 방식","label_en":"Spawn","value":"Random spawn","value_ko":"무작위 등장"}],
+"steps_ko":["지도에서 Key Lento 해안 도로 옆 목적지로 갑니다.","집 바깥 계단을 올라갑니다.","부엌 카운터의 열린 케이스에서 Gun Nut SMS-01 Sniper를 가져옵니다."],
+"steps_en":["Go to the destination beside the coast road on Key Lento.","Climb the outside stairs of the house.","Take the Gun Nut SMS-01 Sniper from the open case on the kitchen counter."],
+"tips_ko":["집주인이 소리치지만 싸울 필요는 없습니다."],
+"tips_en":["The owner shouts at you but you do not have to fight him."],
+"timeline":[{"t":0,"ko":"무료 저격소총 소개","en":"Free sniper intro"},{"t":5,"ko":"일시정지 지도에 Key Lento 목적지 표시","en":"Pause map shows the destination on Key Lento"},{"t":11,"ko":"위층으로 올라감","en":"Heading upstairs"},{"t":16,"ko":"Gun Nut SMS-01 Sniper 케이스 발견","en":"Gun Nut SMS-01 Sniper case found"},{"t":34,"ko":"무작위로 등장한다고 설명","en":"Says it is a random spawn"}]}

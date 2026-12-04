@@ -1,0 +1,95 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   705,
+   785,
+   785,
+   855
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     73,
+     60,
+     352
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     418,
+     60,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     567,
+     60,
+     678
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     743,
+     61,
+     935
+    ]
+   },
+   {
+    "text": "Rockridge",
+    "box_2d": [
+     202,
+     414,
+     231,
+     644
+    ]
+   },
+   {
+    "text": "Little Eba",
+    "box_2d": [
+     657,
+     433,
+     697,
+     709
+    ]
+   },
+   {
+    "text": "LITTLE CUBA",
+    "box_2d": [
+     690,
+     325,
+     738,
+     675
+    ]
+   },
+   {
+    "text": "VICE CITY",
+    "box_2d": [
+     763,
+     368,
+     811,
+     640
+    ]
+   }
+  ]
+ }
+}

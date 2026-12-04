@@ -1,0 +1,22 @@
+{"id": "Ye0JOC8U14A",
+ "summary_ko": "항구 컨테이너 구역에서 Progen Black Widow Emerus를 찾는 영상입니다. 지도의 목적지로 이동해 컨테이너가 쌓인 부두로 들어가 차량이 든 컨테이너를 열고, 차량 정보창을 보여 줍니다.",
+ "summary_en": "Shows finding the Progen Black Widow Emerus in a harbor container yard. The player heads to the map destination, enters the container dock, opens the container holding the car and shows its info card.",
+ "items": [{"name": "Progen Black Widow Emerus", "type_ko": "슈퍼카", "type_en": "Supercar"}],
+ "facts": [
+  {"key": "sell_price", "value": "$30,000"},
+  {"key": "register_fee", "value": "$29,900"},
+  {"key": "access", "value": "Unlocked", "value_ko": "해제됨"},
+  {"key": "security", "value": "Deactivated", "value_ko": "비활성화"},
+  {"key": "tracker", "value": "None", "value_ko": "없음"}
+ ],
+ "steps_ko": ["일시정지 지도에서 목적지 표시를 확인합니다.", "항구 부두로 이동합니다.", "BOXTRAX 컨테이너 구역으로 들어갑니다.", "차량이 든 컨테이너를 엽니다."],
+ "steps_en": ["Check the destination marker on the pause map.", "Go to the harbor dock.", "Enter the BOXTRAX container yard.", "Open the container holding the car."],
+ "tips_ko": ["컨테이너 구역에는 경비 차량과 경비원이 있습니다."],
+ "tips_en": ["The container yard has a security SUV and guards."],
+ "timeline": [
+  {"t": 8, "ko": "일시정지 지도의 목적지 표시", "en": "Pause map destination marker"},
+  {"t": 17, "ko": "부두 도착", "en": "Arriving at the dock"},
+  {"t": 35, "ko": "E26 표지 근처 경비원", "en": "Guards near the E26 marker"},
+  {"t": 47, "ko": "BOXTRAX 컨테이너 사이 경비 차량", "en": "Security SUV among BOXTRAX containers"},
+  {"t": 65, "ko": "컨테이너 안 차량과 정보창", "en": "Car inside the container with info card"}
+ ]}

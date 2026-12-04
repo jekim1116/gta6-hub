@@ -1,0 +1,10 @@
+{"id":"pdfSxWnX8sU",
+"summary_ko":"Neptune Circle의 The Mansion Garage에서 Progen Royal Ruby Emerus를 무료로 얻는 방법을 보여 줍니다. 문을 먼저 연 뒤 스캔 정보를 확인하고 집으로 몰고 가면 됩니다.",
+"summary_en":"Shows how to get the Progen Royal Ruby Emerus for free at The Mansion Garage in Neptune Circle. Open the gate first, check the scan card, then drive it home.",
+"items":[{"name":"Progen Royal Ruby Emerus","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[{"key":"sell_price","value":"$33,000"},{"key":"register_fee","value":"$29,900"},{"key":"access","value":"Unlocked","value_ko":"잠금 해제"},{"key":"security","value":"Deactivated","value_ko":"해제됨"},{"key":"tracker","value":"None","value_ko":"없음"},{"key":"other","label_ko":"시리즈","label_en":"Series","value":"Zero Down, car three of eight","uncertain":true}],
+"steps_ko":["Neptune Circle의 The Mansion Garage로 갑니다.","먼저 문을 엽니다.","Progen Royal Ruby Emerus를 스캔해 정보를 확인합니다.","집으로 몰고 가 메인 차량으로 삼습니다."],
+"steps_en":["Go to The Mansion Garage at Neptune Circle.","Open the gate first.","Scan the Progen Royal Ruby Emerus to see its info.","Drive it home and make it your main car."],
+"tips_ko":["스캔 결과 추적기가 없다고 나옵니다."],
+"tips_en":["The scan shows no tracker."],
+"timeline":[{"t":2,"ko":"Zero Down 시리즈 세 번째 차량 소개","en":"Zero Down, car three of eight"},{"t":5,"ko":"일시정지 지도에서 Neptune Circle의 The Mansion Garage 표시","en":"Pause map shows The Mansion Garage at Neptune Circle"},{"t":10,"ko":"문을 먼저 열라고 안내","en":"Open the gate first"},{"t":19,"ko":"스캔 화면: 판매가 $33,000, 등록비 $29,900","en":"Scan card: sells $33,000, register $29,900"},{"t":27,"ko":"집으로 몰고 가 메인 차량으로","en":"Drive it home as your main car"}]}

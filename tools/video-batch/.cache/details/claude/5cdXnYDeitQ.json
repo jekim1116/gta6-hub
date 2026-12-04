@@ -1,0 +1,92 @@
+{
+ "id": "5cdXnYDeitQ",
+ "summary_ko": "Moses의 차량 훔치기 의뢰에서 차량을 배달하면 차고에서 Moses' Gift로 Moses' Sultan(Unique Street Racer)을 받을 수 있음을 보여 줍니다. 의뢰 중 Declasse Yosemite 1500, Annis Hellion, Western Nightblade 등이 등장하고, 일시정지 지도는 훔칠 Karin Futo의 위치(Draper Island 근처)를 표시합니다.",
+ "summary_en": "Shows that delivering stolen vehicles in Moses' job lets you collect Moses' Gift, a unique Street Racer Moses' Sultan, from a garage. Declasse Yosemite 1500, Annis Hellion and Western Nightblade appear along the way, and the pause map marks where the Karin Futo to steal is, near Draper Island.",
+ "items": [
+  {
+   "name": "Karin Futo",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car",
+   "uncertain": true
+  },
+  {
+   "name": "Moses' Sultan",
+   "type_ko": "스트리트 레이서",
+   "type_en": "Street racer"
+  },
+  {
+   "name": "Declasse Yosemite 1500",
+   "type_ko": "픽업트럭",
+   "type_en": "Pickup truck"
+  },
+  {
+   "name": "Annis Hellion",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  },
+  {
+   "name": "Western Nightblade",
+   "type_ko": "오토바이",
+   "type_en": "Motorcycle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "Moses' Sultan (Unique Street Racer)"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  },
+  {
+   "key": "mission",
+   "value": "Steal vehicles for Moses",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Karin Futo 'Steal vehicles for Moses' 표시로 이동합니다.",
+  "Moses를 위해 차량을 훔쳐 배달합니다.",
+  "차고에서 Moses' Gift를 받습니다."
+ ],
+ "steps_en": [
+  "Go to the Karin Futo 'Steal vehicles for Moses' marker on the map.",
+  "Steal vehicles and deliver them for Moses.",
+  "Collect Moses' Gift at the garage."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 7,
+   "ko": "Moses' Gift: Moses' Sultan 수령",
+   "en": "Collect Moses' Gift: Moses' Sultan"
+  },
+  {
+   "t": 33,
+   "ko": "Declasse Yosemite 1500",
+   "en": "Declasse Yosemite 1500"
+  },
+  {
+   "t": 64,
+   "ko": "Annis Hellion",
+   "en": "Annis Hellion"
+  },
+  {
+   "t": 78,
+   "ko": "지도에서 Karin Futo 위치 표시 (Draper Island 부근)",
+   "en": "Pause map marks the Karin Futo spot near Draper Island"
+  },
+  {
+   "t": 94,
+   "ko": "Steal vehicles for Moses 의뢰",
+   "en": "Steal vehicles for Moses job"
+  },
+  {
+   "t": 130,
+   "ko": "Western Nightblade",
+   "en": "Western Nightblade"
+  }
+ ]
+}

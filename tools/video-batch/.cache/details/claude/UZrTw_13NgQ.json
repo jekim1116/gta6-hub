@@ -1,0 +1,9 @@
+{"id":"UZrTw_13NgQ",
+"summary_ko":"차고에 주차된 Progen Seaspray Emerus를 보여 주고, 일시정지 지도에서 Capri Sound 반도 마을의 위치를 표시합니다.",
+"summary_en":"Shows the Progen Seaspray Emerus parked in a garage and a pause map marking the spot in the Capri Sound peninsula town.",
+"items":[{"name":"Progen Seaspray Emerus","type_ko":"슈퍼카","type_en":"Super"}],
+"facts":[{"key":"other","label_ko":"좌석","label_en":"Seats","value":"2"},{"key":"other","label_ko":"전문 분야","label_en":"Specialist","value":"Luxury"},{"key":"other","label_ko":"시대","label_en":"Era","value":"2010s Current"},{"key":"other","label_ko":"차체 상태","label_en":"Body condition","value":"Top"}],
+"steps_ko":["차고에 주차된 차량을 확인합니다.","일시정지 지도에서 Capri Sound 반도 마을의 표시를 확인합니다."],
+"steps_en":["Find the car parked in the garage.","Check the marker on the pause map in the Capri Sound peninsula town."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차고의 차량","en":"Car in the garage"},{"t":7,"ko":"휴대폰 화면","en":"Phone home screen"},{"t":20,"ko":"차량 정보 화면","en":"Vehicle info card"},{"t":52,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"}]}

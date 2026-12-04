@@ -1,0 +1,20 @@
+{
+ "id": "-ASfqjISaT0",
+ "summary_ko": "Ocean Beach에 있는 Rococo Rich 보석 가게의 위치를 보여 줍니다. 가게 외관과 내부를 둘러보고, 일시정지 지도에서 Ocean Beach 거리의 위치를 확인합니다.",
+ "summary_en": "Shows where the Rococo Rich jewelry store is in Ocean Beach. It walks through the storefront and interior, then checks the spot on the pause map.",
+ "items": [{"name": "Rococo Rich", "type_ko": "보석 가게", "type_en": "Jewelry store"}],
+ "facts": [
+  {"key": "other", "label_ko": "지역", "label_en": "Area", "value": "Ocean Beach"},
+  {"key": "other", "label_ko": "맞은편 가게", "label_en": "Across the street", "value": "CALLUS"}
+ ],
+ "steps_ko": ["Ocean Beach 거리의 Rococo Rich 보석 가게로 갑니다.", "유리문으로 들어갑니다.", "카운터의 직원에게 인사할 수 있습니다."],
+ "steps_en": ["Go to the Rococo Rich jewelry store on the Ocean Beach street.", "Enter through the glass door.", "You can greet the staff member at the counter."],
+ "tips_ko": ["문을 나서면 맞은편에 CALLUS 매장이 보입니다."],
+ "tips_en": ["Leaving the door, the CALLUS shop is across the street."],
+ "timeline": [
+  {"t": 6, "ko": "가게 외관과 문 앞 아이콘", "en": "Storefront and door icon"},
+  {"t": 41, "ko": "내부 카운터, 직원에게 인사 프롬프트", "en": "Interior counter, greet staff prompt"},
+  {"t": 60, "ko": "문 밖 CALLUS 매장, Ocean Beach 표시", "en": "CALLUS shop outside, Ocean Beach caption"},
+  {"t": 80, "ko": "지도에서 초록 반지 아이콘 위치", "en": "Green ring icon on the map"}
+ ]
+}

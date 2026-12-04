@@ -1,0 +1,9 @@
+{"id":"8VQg35VeDUA",
+"summary_ko":"타이어가 줄지어 놓인 공터에 세워진 Vapid Marshall 몬스터 트럭을 보여 줍니다. 트럭으로 걸어가 침입(BREAK IN)하면 무료로 얻을 수 있다고 소개하지만, 지도나 지역 이름은 나오지 않습니다.",
+"summary_en":"Shows the Vapid Marshall monster truck parked in a tire-lined lot. It says you can get it for free by walking up and breaking in, but no map or district name is shown.",
+"items":[{"name":"Vapid Marshall","type_ko":"몬스터 트럭","type_en":"Monster truck"}],
+"facts":[{"key":"access","value":"Break in","value_ko":"침입(BREAK IN)"},{"key":"other","label_ko":"근처 표지판","label_en":"Nearby street sign","value":"Galerina St","uncertain":true}],
+"steps_ko":["타이어가 줄지어 놓인 흙길 공터로 갑니다.","주차된 트럭으로 걸어갑니다.","화면의 상호작용 키를 눌러 침입합니다."],
+"steps_en":["Go to the dirt lot lined with tires.","Walk up to the parked truck.","Use the on-screen prompt to break in."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"무료 몬스터 트럭 소개, 공터로 걸어감","en":"Free monster truck intro, walking through the lot"},{"t":2,"ko":"BREAK IN 프롬프트","en":"BREAK IN prompt"},{"t":4,"ko":"Vapid로 소개","en":"Named as the Vapid"},{"t":8,"ko":"트럭에 다가가 상호작용","en":"Walking up and interacting with the truck"},{"t":12,"ko":"Galerina St 표지판 옆을 주행","en":"Driving past a Galerina St sign"}]}

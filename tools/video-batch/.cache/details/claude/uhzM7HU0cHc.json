@@ -1,0 +1,17 @@
+{"id":"uhzM7HU0cHc",
+"summary_ko":"빨간 Declasse '67 Yosemite의 위치를 보여 주는 영상입니다. 일시정지 지도에서 Gellhorn 해안, Wild Hog Point 남쪽 트랙 부지에 웨이포인트가 찍혀 있고, 그 앞 정비소 주차장에 트럭이 서 있습니다. 끝부분에 Vapid Guardian TX2와 '56 Slamvan 정보 카드도 잠깐 나옵니다.",
+"summary_en":"Shows where to find a red Declasse '67 Yosemite. The pause map puts a waypoint on the track grounds south of Wild Hog Point on the Gellhorn coast, and the truck is parked in the lot outside a garage there. Info cards for the Vapid Guardian TX2 and '56 Slamvan appear briefly at the end.",
+"items":[{"name":"Declasse '67 Yosemite","type_ko":"픽업트럭","type_en":"Pickup truck"},{"name":"Vapid Guardian TX2","type_ko":"차량","type_en":"Vehicle"},{"name":"Vapid '56 Slamvan","type_ko":"차량","type_en":"Vehicle"}],
+"facts":[
+{"key":"access","value":"Declasse '67 Yosemite: Unlocked","value_ko":"잠금 해제"},
+{"key":"security","value":"Declasse '67 Yosemite: Deactivated","value_ko":"비활성화"},
+{"key":"tracker","value":"Declasse '67 Yosemite: None","value_ko":"없음"},
+{"key":"sell_price","value":"Declasse '67 Yosemite: $1,700"},
+{"key":"register_fee","value":"Declasse '67 Yosemite: $6,250"},
+{"key":"sell_price","value":"Vapid '56 Slamvan: $4,750"},
+{"key":"register_fee","value":"Vapid '56 Slamvan: $17,500"}],
+"steps_ko":["일시정지 지도에서 Wild Hog Point 남쪽, Gellhorn 해안의 트랙 부지에 찍힌 웨이포인트를 확인합니다.","웨이포인트로 이동합니다.","Grease Nation Motor Oil 정비소 앞 주차장에서 빨간 Yosemite를 찾습니다."],
+"steps_en":["On the pause map, find the waypoint on the track grounds on the Gellhorn coast, south of Wild Hog Point.","Travel to the waypoint.","Look for the red Yosemite in the lot outside the Grease Nation Motor Oil garage."],
+"tips_ko":["Yosemite는 잠금 해제 상태라 바로 탈 수 있습니다."],
+"tips_en":["The Yosemite shows Unlocked, so it can be entered right away."],
+"timeline":[{"t":0,"ko":"Yosemite 차량 정보 카드","en":"Yosemite vehicle info card"},{"t":12,"ko":"일시정지 지도에서 위치 확인","en":"Pause map shows the spot"},{"t":18,"ko":"확대한 지도의 웨이포인트","en":"Zoomed map with the waypoint"},{"t":29,"ko":"정비소 앞 트럭 다시 확인","en":"Truck outside the garage again"},{"t":38,"ko":"Vapid Guardian TX2 카드","en":"Vapid Guardian TX2 card"},{"t":48,"ko":"Vapid '56 Slamvan 카드","en":"Vapid '56 Slamvan card"}]}

@@ -1,0 +1,18 @@
+{"id":"cvmjN4ra8wU",
+"summary_ko":"Watson Bay의 한 주택 앞에 주차된 Osprey Driveshaft Journey 밴의 위치와 정보를 보여 줍니다. 바로 옆에 Vapid '98 Stanier도 함께 나옵니다.",
+"summary_en":"Shows the Osprey Driveshaft Journey van parked outside a house in Watson Bay, with its vehicle card. A Vapid '98 Stanier is parked next to it.",
+"items":[{"name":"Osprey Driveshaft Journey","type_ko":"밴","type_en":"Van"},{"name":"Vapid '98 Stanier","type_ko":"자동차","type_en":"Car"}],
+"facts":[
+{"key":"access","value":"Osprey Driveshaft Journey: Locked","value_ko":"잠김"},
+{"key":"security","value":"Osprey Driveshaft Journey: None","value_ko":"없음"},
+{"key":"tracker","value":"Osprey Driveshaft Journey: None","value_ko":"없음"},
+{"key":"other","label_ko":"좌석 / 보관함","label_en":"Seats / Storage","value":"Osprey Driveshaft Journey: 6 / 10"},
+{"key":"other","label_ko":"차체 상태","label_en":"Body condition","value":"Osprey Driveshaft Journey: Poor","value_ko":"나쁨"},
+{"key":"sell_price","value":"Vapid '98 Stanier: $950"},
+{"key":"register_fee","value":"Vapid '98 Stanier: $3,400"},
+{"key":"security","value":"Vapid '98 Stanier: Alarmed","value_ko":"경보 장치"}],
+"steps_ko":["지도에서 Watson Bay 북쪽, Pelican River 서쪽 지역으로 갑니다.","2층 주택 앞 자갈 진입로에서 밴을 찾습니다."],
+"steps_en":["Go to the northern part of Watson Bay, west of Pelican River on the map.","Find the van on the gravel drive in front of the two-storey house."],
+"tips_ko":["밴은 잠겨 있고, 옆의 Vapid '98 Stanier는 경보 장치가 있습니다."],
+"tips_en":["The van is locked, and the Vapid '98 Stanier beside it is alarmed."],
+"timeline":[{"t":0,"ko":"Osprey Driveshaft Journey 차량 정보","en":"Osprey Driveshaft Journey vehicle card"},{"t":13,"ko":"옆의 Vapid '98 Stanier 정보","en":"Neighbouring Vapid '98 Stanier card"},{"t":28,"ko":"일시정지 지도에서 Watson Bay 위치","en":"Pause map shows Watson Bay spot"},{"t":43,"ko":"확대한 지도","en":"Zoomed map"},{"t":49,"ko":"밴 정보 다시 표시","en":"Van card again"}]}

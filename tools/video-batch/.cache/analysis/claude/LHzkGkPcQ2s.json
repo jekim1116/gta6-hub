@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Progen Black Widow Emerus"],
+"shows_map":true,"map_scene_s":4,
+"area":"Port Vice City container yard, north-east waterfront by Catalan Bay","landmarks":["Catalan Bay"],
+"location_desc":"A marker is set on a dockside container yard beside a moored cargo ship. The player walks to an orange SCOOP container among stacked containers and breaks in; inside is a supercar.",
+"map_position":"Marker sits in a flat paved container yard next to the waterfront with a cargo ship; zoomed in. The flat t0 map shows the player on the Port Vice City peninsula (Catalan Bay label below it), matched to our map by coastline.",
+"how_to_get":"Set a marker at the dock container yard, walk to the orange SCOOP container, use the BREAK IN prompt, and the car is inside.",
+"location_ko":"항구 컨테이너 부지, 정박한 화물선 옆에 표시된 지점입니다. 지역 이름은 화면에 나오지 않습니다.",
+"how_to_get_ko":"지도에서 표시한 컨테이너 부지로 가서 주황색 SCOOP 컨테이너의 BREAK IN 버튼으로 열면 안에 차가 있습니다.",
+"evidence":"t0 pause map, Vice City / Catalan Bay labels; t4 marker 13 m on dock yard beside a cargo ship; t8-10 player runs to orange SCOOP container, prompt BREAK IN (container no. PCNU 623405 read by OCR); t27 car inside container, HUD reads PROGEN BLACK WIDOW EMERUS. Title says McLaren Senna GTR (real-world name, creator's title only).",
+"confidence":0.7}}

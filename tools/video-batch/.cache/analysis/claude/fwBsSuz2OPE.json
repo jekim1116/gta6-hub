@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Gold Doubloons"],
+"shows_map": false, "map_scene_s": null,
+"area": "", "landmarks": [],
+"location_desc": "Underwater dive site with a sunken wreck on the seabed; no map or place name is shown.",
+"map_position": "",
+"how_to_get": "Dive and hold L2 or R2 to aim the metal detector around until you locate a signal, then swim closer while maintaining the signal; the pickup shows + Gold Doubloons.",
+"location_ko": "해저 난파선 잔해가 있는 잠수 지점이며, 지도나 지명은 영상에 나오지 않습니다.",
+"how_to_get_ko": "잠수 후 L2 또는 R2를 누른 채 금속 탐지기로 주변을 조준해 신호를 찾고, 신호를 유지하며 가까이 헤엄치면 Gold Doubloons를 얻습니다.",
+"evidence": "t0-17 diving with a partner diver, no map; t29 and t41 prompt 'Hold L2 or R2 and aim around until you locate a signal' with detector showing red light; t35 prompt 'Swim closer while maintaining the signal'; t49 pickup '+ Gold Doubloons'.",
+"confidence": 0.6}}

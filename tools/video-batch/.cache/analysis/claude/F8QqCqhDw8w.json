@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Bravado Driveshaft Gauntlet"],
+"shows_map": true, "map_scene_s": 26,
+"area": "Grayson", "landmarks": ["Grayson", "San Malo Bay", "Grayson Assembly"],
+"location_desc": "A rusty, supercharged muscle car is parked under a wooden lean-to beside a brown wooden shed in Grayson, on the San Malo Bay coast. The player runs to it on foot from the road.",
+"map_position": "The player arrow sits just right of the Grayson label on the coastal strip along San Malo Bay, near the shed.",
+"how_to_get": "Drive to the shed in Grayson, run around to the lean-to, and take the parked car (plate DAY TWO); a hijack prompt appears. The video then drives it away.",
+"location_ko": "San Malo Bay 해안의 Grayson 지역, 갈색 목조 창고 옆 지붕 아래에 주차되어 있습니다.",
+"how_to_get_ko": "Grayson의 목조 창고까지 간 뒤 옆 지붕 아래에 세워진 차(번호판 DAY TWO)를 타고 갑니다.",
+"evidence": "t12 red Declasse driven past a 'This is Boomshine Country' billboard; t19 on foot at the shed; t26 pause map shows player at Grayson by San Malo Bay; t33 rusty supercharged car under the lean-to, plate DAY TWO; t44 get-in prompt, car named BRAVADO DRIVESHAFT GAUNTLET; t53 driving it, Grayson Assembly sign; t89 Patreon credits.",
+"confidence": 0.7}}

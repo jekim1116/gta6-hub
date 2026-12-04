@@ -1,0 +1,139 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   407,
+   494,
+   450
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "gaand theFbautyI",
+    "box_2d": [
+     6,
+     11,
+     89,
+     989
+    ]
+   },
+   {
+    "text": "JASON E LUCIA",
+    "box_2d": [
+     121,
+     0,
+     142,
+     203
+    ]
+   },
+   {
+    "text": "МАРА",
+    "box_2d": [
+     121,
+     253,
+     142,
+     337
+    ]
+   },
+   {
+    "text": "REGISTRO",
+    "box_2d": [
+     120,
+     387,
+     140,
+     529
+    ]
+   },
+   {
+    "text": "PROGRESSO",
+    "box_2d": [
+     120,
+     574,
+     143,
+     747
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     121,
+     797,
+     142,
+     854
+    ]
+   },
+   {
+    "text": "Lago Tallaloko",
+    "box_2d": [
+     476,
+     23,
+     498,
+     245
+    ]
+   },
+   {
+    "text": "Millport",
+    "box_2d": [
+     817,
+     364,
+     843,
+     525
+    ]
+   },
+   {
+    "text": "SUBSCRIBED",
+    "box_2d": [
+     916,
+     203,
+     955,
+     636
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "highway east bulge",
+    "screen": [
+     588,
+     755
+    ],
+    "map": [
+     481.75,
+     296.5
+    ]
+   },
+   {
+    "name": "beach south tip",
+    "screen": [
+     365,
+     870
+    ],
+    "map": [
+     488.0,
+     287.0
+    ]
+   },
+   {
+    "name": "highway bend by Millport",
+    "screen": [
+     859,
+     435
+    ],
+    "map": [
+     470.75,
+     318.5
+    ]
+   }
+  ]
+ }
+}

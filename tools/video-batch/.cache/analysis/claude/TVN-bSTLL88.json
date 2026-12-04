@@ -1,0 +1,10 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret","items":["Domestobot"],"shows_map":true,"map_scene_s":1,
+"area":"industrial waterfront district (name not shown)","landmarks":[],
+"location_desc":"A storage room in an industrial warehouse; the opening pause map shows the player's arrow beside a highway in a waterfront industrial area, then the player walks along a warehouse wall and goes inside.",
+"map_position":"Player arrow on an elevated highway among warehouses, close to the waterfront; no labels readable.",
+"how_to_get":"Enter the warehouse storage room, talk to the Domestobot robot, then use the prompt to take the marked bills; a hammer prompt (L1) is shown in the room.",
+"location_ko":"항만 인근 공업 지역의 창고 안 보관실. 영상 처음 지도에는 고속도로 옆 플레이어 위치만 표시됩니다.",
+"how_to_get_ko":"창고 보관실로 들어가 Domestobot 로봇에게 말을 걸면 '비밀 칸'이 열리고, 표시된 지폐를 가져갈 수 있습니다.",
+"evidence":"t1 pause map shows only the player arrow near a highway; t4 outdoors by a warehouse wall; t8 subtitle 'Domestobot lebt, um zu dienen'; t18 subtitle 'Benutzerdefiniertes Handsignal bestätigt. Geheimfach: Akt(iviert)'; t29 pickup prompt 'MARKIERTE SCHEINE' (marked bills); t32 'Stromsparmodus: Aktiviert' with L1 HAMMER prompt. Title says robot stash.",
+"confidence":0.6}}

@@ -1,0 +1,134 @@
+{
+ "clip": [
+  9,
+  9
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 9,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   455,
+   525,
+   545
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     73,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     567,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "•",
+    "box_2d": [
+     323,
+     375,
+     336,
+     395
+    ]
+   },
+   {
+    "text": "Tortoise Lake",
+    "box_2d": [
+     334,
+     487,
+     356,
+     728
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "track",
+    "screen": [
+     609,
+     718
+    ],
+    "map": [
+     313.2,
+     519.9
+    ]
+   },
+   {
+    "name": "lake",
+    "screen": [
+     359,
+     639
+    ],
+    "map": [
+     309.7,
+     504.2
+    ]
+   },
+   {
+    "name": "spit tip",
+    "screen": [
+     659,
+     278
+    ],
+    "map": [
+     298.1,
+     523.3
+    ]
+   },
+   {
+    "name": "south tip",
+    "screen": [
+     771,
+     602
+    ],
+    "map": [
+     310.8,
+     530
+    ]
+   },
+   {
+    "name": "beach end",
+    "screen": [
+     167,
+     796
+    ],
+    "map": [
+     316.4,
+     491.6
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "clip": [
+  46,
+  46
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 46,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   465,
+   395,
+   510,
+   440
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     73,
+     60,
+     352
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     418,
+     60,
+     506
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     567,
+     60,
+     682
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     939
+    ]
+   },
+   {
+    "text": "Vice Beach®",
+    "box_2d": [
+     95,
+     65,
+     142,
+     556
+    ]
+   },
+   {
+    "text": "AL",
+    "box_2d": [
+     134,
+     943,
+     153,
+     996
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "causeway east end",
+    "screen": [
+     383,
+     384
+    ],
+    "map": [
+     560.5,
+     508.6
+    ]
+   },
+   {
+    "name": "beach green strip south end",
+    "screen": [
+     388,
+     585
+    ],
+    "map": [
+     573.8,
+     509.0
+    ]
+   },
+   {
+    "name": "beach green strip north end",
+    "screen": [
+     208,
+     634
+    ],
+    "map": [
+     579.2,
+     484.2
+    ]
+   }
+  ]
+ }
+}

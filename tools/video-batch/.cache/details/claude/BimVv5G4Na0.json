@@ -1,0 +1,10 @@
+{"id":"BimVv5G4Na0",
+"summary_ko":"주황색 Vapid Citrus Ganado가 있는 위치를 일시정지 지도로 보여 줍니다. Nehrling River와 Pigeon Plum Rd 근처 채석장 옆 길가에 있으며, 창문을 깨고 탑니다.",
+"summary_en":"Shows where to find an orange Vapid Citrus Ganado on the pause map. It sits by a roadside near a quarry close to the Nehrling River and Pigeon Plum Rd, and you smash the window to take it.",
+"items":[{"name":"Vapid Citrus Ganado","type_ko":"픽업트럭","type_en":"Pickup truck"}],
+"facts":[{"key":"sell_price","value":"$1,800"},{"key":"register_fee","value":"$6,500"},{"key":"access","value":"Smash window","value_ko":"창문 깨기"}],
+"steps_ko":["지도에서 Nehrling River와 Pigeon Plum Rd 근처 표시 지점으로 갑니다.","채석장 옆 길가 흙길에 주차된 주황색 Citrus Ganado를 찾습니다.","SMASH WINDOW 프롬프트로 창문을 깨고 탑니다."],
+"steps_en":["Head to the marked spot near the Nehrling River and Pigeon Plum Rd.","Find the orange Citrus Ganado parked on the dirt by the roadside next to the quarry.","Use the SMASH WINDOW prompt to break the window and get in."],
+"tips_ko":["Pay 'N' Spray - Grassrivers가 근처에 있고 Vapid '70 Ganado에 관심이 있다고 표시됩니다."],
+"tips_en":["The Pay 'N' Spray - Grassrivers is nearby and is shown as interested in the Vapid '70 Ganado."],
+"timeline":[{"t":14,"ko":"일시정지 지도에서 위치 확인","en":"Pause map shows the area"},{"t":37,"ko":"SMASH WINDOW 프롬프트","en":"Smash window prompt"},{"t":44,"ko":"Vapid Citrus Ganado 이름 표시","en":"Vapid Citrus Ganado name card"},{"t":56,"ko":"Pay 'N' Spray 판매가와 등록비","en":"Pay 'N' Spray sell value and registration fee"}]}

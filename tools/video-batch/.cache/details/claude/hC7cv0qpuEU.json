@@ -1,0 +1,9 @@
+{"id":"hC7cv0qpuEU",
+"summary_ko":"노란 목조 주택에 들어가 현관 테이블의 리볼버, 침실의 방탄복, 주방의 저격소총을 챙기고 차 트렁크에 보관하는 모습을 보여 줍니다. 집의 정확한 위치는 영상에 나오지 않습니다.",
+"summary_en":"Shows looting a yellow wooden house: a revolver on the hall table, body armor in the bedroom and a sniper rifle in the kitchen, then storing the weapons in a car trunk. The exact location of the house is not shown.",
+"items":[{"name":"Revolver","type_ko":"권총","type_en":"Handgun"},{"name":"Body armor","type_ko":"방탄복","type_en":"Armor"},{"name":"Sniper rifle","type_ko":"저격소총","type_en":"Sniper rifle"}],
+"facts":[{"key":"other","label_ko":"트렁크 보관","label_en":"Trunk storage","value":"STORAGE (2/4)"}],
+"steps_ko":["웨이포인트를 따라 노란색 집으로 이동합니다.","옆문으로 들어가 현관 테이블에서 리볼버를 챙깁니다.","침실에서 방탄복을 입습니다.","주방에서 저격소총 케이스를 엽니다.","차 트렁크에 무기를 보관합니다."],
+"steps_en":["Follow the waypoint to the yellow house.","Enter by the side door and take the revolver from the hall table.","Put on the body armor in the bedroom.","Open the sniper rifle case in the kitchen.","Store the weapons in the car trunk."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":6,"ko":"웨이포인트 106m 앞의 집으로 이동","en":"Driving to the house, waypoint 106 m away"},{"t":12,"ko":"집 문 앞","en":"At the house door"},{"t":17,"ko":"현관 테이블의 리볼버","en":"Revolver on the hall table"},{"t":19,"ko":"침실의 방탄복","en":"Body armor in the bedroom"},{"t":22,"ko":"주방의 저격소총","en":"Sniper rifle in the kitchen"},{"t":26,"ko":"차 트렁크 보관","en":"Storing weapons in the trunk"}]}

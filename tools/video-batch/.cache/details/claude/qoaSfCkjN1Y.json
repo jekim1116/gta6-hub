@@ -1,0 +1,9 @@
+{"id":"qoaSfCkjN1Y",
+"summary_ko":"무료 소음 저격소총을 창고 팔레트 뒤에서 얻는 방법을 보여 줍니다. 지도에서 위치를 확인한 뒤 Karin Lifta 지게차로 팔레트를 옮기면 Black Eagle Import M306 TMR을 얻을 수 있습니다.",
+"summary_en":"Shows how to get a free silenced sniper rifle hidden behind pallets in a warehouse. After checking the map, move the pallets with a Karin Lifta forklift to reach the Black Eagle Import M306 TMR.",
+"items":[{"name":"Black Eagle Import M306 TMR","type_ko":"저격소총","type_en":"Sniper rifle"}],
+"facts":[{"key":"weapon_type","value":"Marksman Elite Rifle","value_ko":"마크스맨 엘리트 라이플"}],
+"steps_ko":["일시정지 지도에서 Mariana County 쪽 무기 핀 위치를 확인합니다.","창고 안으로 들어가 Karin Lifta 지게차에 탑니다.","지게차로 팔레트를 옮깁니다.","팔레트 뒤에서 무기를 얻습니다."],
+"steps_en":["Check the weapon pin on the pause map near Mariana County.","Enter the warehouse and get on the Karin Lifta forklift.","Move the pallets with the forklift.","Pick up the weapon behind the pallets."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"무기 보관함에서 Black Eagle Import M306 TMR 확인","en":"Weapon locker shows the Black Eagle Import M306 TMR"},{"t":12,"ko":"일시정지 지도, Mariana County","en":"Pause map over Mariana County"},{"t":17,"ko":"확대한 지도에 무기 핀 표시","en":"Zoomed map with weapon pin"},{"t":29,"ko":"Karin Lifta 지게차","en":"Karin Lifta forklift"}]}

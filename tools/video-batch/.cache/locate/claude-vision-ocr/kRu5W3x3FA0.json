@@ -1,0 +1,197 @@
+{
+ "clip": [
+  76,
+  76
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 76,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   478,
+   500,
+   512,
+   560
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     61,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     32,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     32,
+     563,
+     58,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     59,
+     931
+    ]
+   },
+   {
+    "text": "West Vice",
+    "box_2d": [
+     85,
+     647,
+     124,
+     996
+    ]
+   },
+   {
+    "text": "nel tieien",
+    "box_2d": [
+     160,
+     16,
+     218,
+     148
+    ]
+   },
+   {
+    "text": "North Mariana",
+    "box_2d": [
+     282,
+     498,
+     317,
+     996
+    ]
+   },
+   {
+    "text": "Tola Bay",
+    "box_2d": [
+     462,
+     210,
+     488,
+     376
+    ]
+   },
+   {
+    "text": "(0)",
+    "box_2d": [
+     478,
+     456,
+     513,
+     563
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     651,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "247 ft",
+    "box_2d": [
+     526,
+     464,
+     545,
+     552
+    ]
+   },
+   {
+    "text": "HEAD OUT",
+    "box_2d": [
+     612,
+     318,
+     649,
+     686
+    ]
+   },
+   {
+    "text": "Grassr",
+    "box_2d": [
+     663,
+     735,
+     703,
+     996
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "spit tip",
+    "screen": [
+     836,
+     597
+    ],
+    "map": [
+     347.2,
+     614.2
+    ]
+   },
+   {
+    "name": "airport strip",
+    "screen": [
+     695,
+     431
+    ],
+    "map": [
+     330.4,
+     588.8
+    ]
+   },
+   {
+    "name": "highway bend",
+    "screen": [
+     443,
+     519
+    ],
+    "map": [
+     338.4,
+     556.8
+    ]
+   },
+   {
+    "name": "industrial bar",
+    "screen": [
+     396,
+     630
+    ],
+    "map": [
+     346.4,
+     547.1
+    ]
+   },
+   {
+    "name": "highway fork",
+    "screen": [
+     232,
+     194
+    ],
+    "map": [
+     329,
+     549.3
+    ]
+   }
+  ]
+ }
+}

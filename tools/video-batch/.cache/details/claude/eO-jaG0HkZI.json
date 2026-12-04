@@ -1,0 +1,10 @@
+{"id":"eO-jaG0HkZI",
+"summary_ko":"전술·밀리터리 스타일 옷을 파는 상점들을 순서대로 보여 줍니다. Key Lento의 Chuck's Tackle, Vice City의 Dr Froogal, Stockyard의 Iron & Oak을 지도로 짚고, Big Shots 전술 장비 복장과 바지, 탱크톱 등을 소개합니다.",
+"summary_en":"Shows a run of shops selling tactical and military-style clothing. The pause map points to Chuck's Tackle on Key Lento, Dr Froogal in Vice City and Iron & Oak in Stockyard, with the Big Shots tactical gear outfit, pants and tank tops shown.",
+"items":[{"name":"Big Shots tactical gear outfit","type_ko":"의상","type_en":"Outfit"},{"name":"Tank tops","type_ko":"의상","type_en":"Clothing"}],
+"facts":[{"key":"other","label_ko":"탱크톱 색상 수","label_en":"Tank top colors","value":"3 (earthy green, ...)","value_ko":"3가지 (어두운 녹색 등)","uncertain":true},{"key":"other","label_ko":"바지 색","label_en":"Pants colors","value":"Charcoal gray with a lighter gray-tan pattern","value_ko":"차콜 그레이, 밝은 회색 탄 무늬","uncertain":true}],
+"steps_ko":["Key Lento의 Chuck's Tackle로 가서 Big Shots 전술 장비 복장을 찾습니다.","Vice City의 Dr Froogal(빈티지 의류점)을 방문합니다.","Vice City 북쪽 Stockyard의 Iron & Oak도 들러 봅니다."],
+"steps_en":["Go to Chuck's Tackle on Key Lento for the Big Shots tactical gear outfit.","Visit Dr Froogal, the vintage clothing store in Vice City.","Also stop by Iron & Oak in Stockyard on the northern side of Vice City."],
+"tips_ko":["첫 전술 복장 매장이 Chuck's Tackle인지는 영상에서 분명하지 않습니다."],
+"tips_en":["The video does not clearly say the first tactical-outfit shop is Chuck's Tackle."],
+"timeline":[{"t":0,"ko":"전술 조끼 차림 캐릭터 소개","en":"Character in tactical vest intro"},{"t":14,"ko":"Big Shots 전술 장비 복장 마네킹","en":"Big Shots tactical gear outfit mannequin"},{"t":33,"ko":"지도에서 Chuck's Tackle (Key Lento)","en":"Map: Chuck's Tackle on Key Lento"},{"t":44,"ko":"지도에서 Dr Froogal","en":"Map: Dr Froogal"},{"t":55,"ko":"차콜 회색 바지","en":"Charcoal gray pants"},{"t":69,"ko":"탱크톱 진열","en":"Tank tops rack"},{"t":98,"ko":"지도에서 Iron & Oak (Stockyard)","en":"Map: Iron & Oak in Stockyard"}]}

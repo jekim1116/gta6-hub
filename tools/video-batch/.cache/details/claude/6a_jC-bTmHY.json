@@ -1,0 +1,9 @@
+{"id":"6a_jC-bTmHY",
+"summary_ko":"Leaf Links 섬으로 보이는 저택 진입로에서 흰색 컨버터블과 은색 쿠페를 보여 줍니다. 차를 얻는 방법은 나오지 않고 위치만 소개합니다.",
+"summary_en":"Shows a white convertible and a silver coupe parked at a mansion driveway that the pause map places on the Leaf Links island. How to obtain them is not shown.",
+"items":[{"name":"white luxury convertible","type_ko":"컨버터블","type_en":"Convertible"},{"name":"silver luxury coupe","type_ko":"쿠페","type_en":"Coupe"}],
+"facts":[],
+"steps_ko":["지도에서 Leaf Links 섬을 찾습니다.","저택 진입로로 들어갑니다.","분수 옆 흰색 컨버터블과 차고 앞 은색 쿠페를 확인합니다."],
+"steps_en":["Find the Leaf Links island on the map.","Enter the mansion driveway.","Check the white convertible by the fountain and the silver coupe by the garage."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":6,"ko":"일시정지 지도: Leaf Links 섬에 플레이어 표시","en":"Pause map: player on Leaf Links"},{"t":22,"ko":"분수 옆 흰색 컨버터블","en":"White convertible by the fountain"},{"t":34,"ko":"차고 앞 은색 쿠페","en":"Silver coupe at the garage"}]}

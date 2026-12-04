@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Benefactor Schuetzen"],
+"shows_map":false,"map_scene_s":null,
+"area":"Vespucci Island","landmarks":["Vespucci Island","Catalan Island"],
+"location_desc":"The video says to check the gated villa driveways around Vespucci Island; a captioned overlay graphic (not an in-game map) marks a spot on Vespucci Island, next to Catalan Island, with the note 'Spawn may vary'.",
+"map_position":"Overlay infographic pin at the north end of the Vespucci Island road loop; not a pause map.",
+"how_to_get":"Creator says players claim you can just take it; check gated villa driveways around Vespucci Island. If it is not there, come back later. Creator says he would scratch it before leaving.",
+"location_ko":"Vespucci Island 주변 게이트 달린 빌라 진입로 (스폰은 달라질 수 있음).",
+"how_to_get_ko":"Vespucci Island 주변 게이트 빌라 진입로를 확인합니다. 없으면 나중에 다시 와 보라고 합니다.",
+"evidence":"0s-5s: caption 'wait GTA 6 has a Maybach', 'BENEFACTOR SCHUTZEN' with an ILLUSTRATION-labelled image, narration 'it's called the Benefactor Schuetzen' and 'players say you can just take it'. 8s-11s: overlay 'CHECK THE GATED VILLA DRIVEWAYS', island graphic labelled CATALAN ISLAND / VESPUCCI ISLAND, 'SPAWN MAY VARY'; caption 'it's not there, try coming back later'. 15s: 'I'd probably scratch it before leaving the...'. The car image is labelled illustration; the Maybach name is the creator's real-world comparison.",
+"confidence":0.5}}

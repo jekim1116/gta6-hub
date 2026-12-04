@@ -1,0 +1,112 @@
+{
+ "clip": [
+  2,
+  2
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 2,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   471,
+   449,
+   526,
+   551
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     32,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "МАР",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     61,
+     675
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     32,
+     739,
+     60,
+     931
+    ]
+   },
+   {
+    "text": "Drape",
+    "box_2d": [
+     282,
+     839,
+     319,
+     996
+    ]
+   },
+   {
+    "text": "HEAD TO",
+    "box_2d": [
+     717,
+     356,
+     755,
+     644
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "SW island corner",
+    "screen": [
+     440,
+     218
+    ],
+    "map": [
+     261.3,
+     364.7
+    ]
+   },
+   {
+    "name": "dock end bend",
+    "screen": [
+     604,
+     676
+    ],
+    "map": [
+     268.7,
+     370.6
+    ]
+   },
+   {
+    "name": "west edge mid",
+    "screen": [
+     323,
+     389
+    ],
+    "map": [
+     263.7,
+     359.6
+    ]
+   }
+  ]
+ }
+}

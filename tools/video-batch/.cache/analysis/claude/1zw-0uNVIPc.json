@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"weapon",
+"items":["Black Eagle Import M306 TMR Rifle","Black Eagle Import Kalinga .50 Pistol"],
+"shows_map":false,"map_scene_s":null,
+"area":"unknown","landmarks":["Black Eagle"],
+"location_desc":"A Black Eagle weapons warehouse/office building; the video never names the place or shows a pause map. Inside a gated cage area is a case with the M306 TMR Rifle; behind a keypad door in the office is a safe holding the Kalinga .50 Pistol.",
+"map_position":"not shown",
+"how_to_get":"Inside the gate, move 2 pallets with a forklift and squeeze through to the cage to take the M306 TMR Rifle from the case. For gun number two, enter door code 789987 on the keypad near the big box truck, then enter safe code 031462 on the office safe to get the Kalinga .50 Pistol and cash.",
+"location_ko":"Black Eagle 무기 창고 건물 내부. 영상에 장소 이름이나 일시정지 지도는 나오지 않습니다.",
+"how_to_get_ko":"게이트 안쪽에서 지게차로 팔레트 2개를 옮기고 비집고 들어가 케이스의 M306 TMR Rifle을 얻습니다. 두 번째 총은 큰 박스 트럭 근처 키패드에 문 코드 789987을 입력하고, 사무실 금고에 금고 코드 031462를 입력하면 Kalinga .50 Pistol과 현금이 있습니다.",
+"evidence":"t0 safe open, prompts CASH and BLACK EAGLE IMPORT KALINGA .50 PISTOL; t4/t21 case with prompt BLACK EAGLE IMPORT M306 TMR RIFLE, caption 'M306 DMR suppressed sniper' (title says legendary; creator's 'DMR' wording only here); t9 Black Eagle box truck 'FIREPOWER IS THE HIGHER POWER', staff member ROB/THREATEN prompt; t16 caption FORKLIFT move 2 pallets, Karin forklift; t27/t31 caption 789987 door code, keypad entry; t35 caption 031462 safe code, ENTER CODE prompt, +Pistol Ammo. Footage credit Astrosive.",
+"confidence":0.8}}

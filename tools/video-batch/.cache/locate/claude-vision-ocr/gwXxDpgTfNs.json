@@ -1,0 +1,213 @@
+{
+ "clip": [
+  6,
+  6
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 6,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   600,
+   485,
+   626
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "REDHOT HUSTLER",
+    "box_2d": [
+     241,
+     345,
+     269,
+     651
+    ]
+   },
+   {
+    "text": "4.50 pm",
+    "box_2d": [
+     351,
+     15,
+     362,
+     73
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     351,
+     372,
+     362,
+     475
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     351,
+     487,
+     362,
+     517
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     351,
+     536,
+     362,
+     579
+    ]
+   },
+   {
+    "text": "PROGRESS c",
+    "box_2d": [
+     351,
+     586,
+     362,
+     705
+    ]
+   },
+   {
+    "text": "=-1DP3Og)",
+    "box_2d": [
+     375,
+     7,
+     529,
+     59
+    ]
+   },
+   {
+    "text": "S40,406",
+    "box_2d": [
+     379,
+     931,
+     390,
+     996
+    ]
+   },
+   {
+    "text": "99385",
+    "box_2d": [
+     390,
+     943,
+     403,
+     996
+    ]
+   },
+   {
+    "text": "sa,az0",
+    "box_2d": [
+     403,
+     946,
+     416,
+     996
+    ]
+   },
+   {
+    "text": "soint",
+    "box_2d": [
+     519,
+     46,
+     530,
+     84
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     588,
+     939,
+     599,
+     996
+    ]
+   },
+   {
+    "text": "3D VIEW",
+    "box_2d": [
+     606,
+     950,
+     616,
+     996
+    ]
+   },
+   {
+    "text": "SEN UESUINASIOUI",
+    "box_2d": [
+     636,
+     904,
+     647,
+     996
+    ]
+   },
+   {
+    "text": "ADDHARKER",
+    "box_2d": [
+     621,
+     923,
+     631,
+     996
+    ]
+   },
+   {
+    "text": "in Capri.",
+    "box_2d": [
+     700,
+     398,
+     737,
+     602
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Tortoise Lake centre",
+    "screen": [
+     450.5,
+     722
+    ],
+    "map": [
+     310.1,
+     503.8
+    ]
+   },
+   {
+    "name": "beach south tip",
+    "screen": [
+     565,
+     611
+    ],
+    "map": [
+     299.3,
+     523
+    ]
+   },
+   {
+    "name": "beach north start",
+    "screen": [
+     476.6,
+     430.6
+    ],
+    "map": [
+     283.1,
+     508.2
+    ]
+   },
+   {
+    "name": "stadium track",
+    "screen": [
+     549.5,
+     759
+    ],
+    "map": [
+     313.2,
+     520.3
+    ]
+   }
+  ]
+ }
+}

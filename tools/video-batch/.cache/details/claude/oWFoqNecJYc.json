@@ -1,0 +1,9 @@
+{"id":"oWFoqNecJYc",
+"summary_ko":"Declasse '72 Tulip의 위치를 보여 주는 짧은 영상입니다. 차량 정보창에 이어 일시정지 지도에서 Key Lento 섬 북동쪽에 표시된 지점을 보여 줍니다.",
+"summary_en":"A short video showing where to find the Declasse '72 Tulip. It shows the vehicle card, then a pause map marking a spot on the north-east of Key Lento.",
+"items":[{"name":"Declasse '72 Tulip","type_ko":"머슬카","type_en":"Muscle car"}],
+"facts":[{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"None","value_ko":"없음"},{"key":"sell_price","value":"$2,550"},{"key":"register_fee","value":"$9,400"},{"key":"other","label_ko":"시대","label_en":"Era","value":"1970s Restored"}],
+"steps_ko":["지도를 열어 Mariana County의 Key Lento 섬을 찾습니다.","Gambit Bay 동쪽, 섬 북동쪽에 표시된 지점으로 갑니다."],
+"steps_en":["Open the map and find Key Lento in Mariana County.","Head to the marked spot on the island's north-east, east of Gambit Bay."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차량 정보창: 접근, 보안, 판매가, 등록비","en":"Vehicle card: access, security, sell value, register cost"},{"t":8,"ko":"종류 Muscle, 1970s Restored","en":"Type Muscle, 1970s Restored"},{"t":12,"ko":"차량 모습","en":"Car shown in the dark"},{"t":16,"ko":"일시정지 지도에서 Key Lento 북동쪽 표시","en":"Pause map marks north-east Key Lento"},{"t":24,"ko":"Mariana County 전체 지도","en":"Zoomed-out Mariana County map"},{"t":36,"ko":"차량 정보창 다시 표시","en":"Vehicle card shown again"}]}

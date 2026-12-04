@@ -1,0 +1,9 @@
+{"id":"sp8bgKNfqsA",
+"summary_ko":"작은 섬의 컨테이너 부지에서 놓치기 쉬운 숨겨진 전리품 컨테이너를 보여 줍니다. 열린 컨테이너 안 무기 선반 위쪽에 녹색 상자가 있고, 자막은 무제한 탄약을 언급합니다.",
+"summary_en":"Shows an easy-to-miss hidden loot container in a container yard on a small island. A green crate sits on a high shelf inside an open container with weapon racks, and captions mention unlimited ammo.",
+"items":[{"name":"Hidden loot container","type_ko":"이스터에그","type_en":"Hidden loot spot"}],
+"facts":[{"key":"other","label_ko":"탄약","label_en":"Ammo","value":"Unlimited ammo","value_ko":"무제한 탄약","uncertain":true}],
+"steps_ko":["지도에서 항구 옆 작은 섬으로 갑니다.","섬 남동쪽 끝의 컨테이너 부지 주변을 둘러봅니다.","무기 선반이 있는 컨테이너 안쪽 높은 선반의 녹색 상자를 확인합니다."],
+"steps_en":["Go to the small island next to the port on the map.","Look around the container yard at the island's southeast tip.","Check the green crate on the high shelf inside the container with weapon racks."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"무기 선반이 있는 열린 컨테이너","en":"Open container with weapon racks"},{"t":4,"ko":"위쪽 선반의 녹색 상자","en":"Green crate on the top shelf"},{"t":10,"ko":"자막: 무제한 탄약","en":"Caption: unlimited ammo"},{"t":13,"ko":"일시정지 지도에서 작은 섬 위치 표시","en":"Pause map shows the small island spot"},{"t":16,"ko":"컨테이너 부지 주변 둘러보기","en":"Looking around the container yard"}]}

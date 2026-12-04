@@ -1,0 +1,9 @@
+{"id":"Z8JkZrIw5j4",
+"summary_ko":"Gellhorn 동쪽 웨이포인트에서 시작해 알 방, 제한 구역 문, 외계인 시신이 있는 방을 거쳐 최대 집중력·스태미나·체력이 오르는 비밀 업그레이드를 보여 줍니다.",
+"summary_en":"Starting from a waypoint east of Gellhorn, the video goes through an egg chamber and a restricted door to an alien body room, ending with max focus, stamina and health increases.",
+"items":[{"name":"Alien easter egg","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"reward","value":"Max focus, stamina and health increased"},{"key":"access","value":"ENTER CODE panel at a restricted area door"}],
+"steps_ko":["Gellhorn 동쪽 언덕의 웨이포인트로 갑니다.","쓰러진 사람을 돕습니다.","알이 가득한 방에서 지구본과 상호작용합니다.","제한 구역 문에서 코드를 입력합니다.","외계인이 있는 방을 확인하면 능력치 증가 알림이 뜹니다."],
+"steps_en":["Go to the waypoint in the hills east of Gellhorn.","Help the collapsed person.","Interact with the globe in the egg chamber.","Enter the code at the restricted area door.","After the alien room, the stat increase notice appears."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":1,"ko":"일시정지 지도에서 Gellhorn 동쪽 위치 표시","en":"Pause map shows the spot east of Gellhorn"},{"t":13,"ko":"쓰러진 사람에게 말을 거는 장면","en":"Checking on a collapsed person"},{"t":25,"ko":"알이 가득한 방","en":"Chamber full of eggs"},{"t":32,"ko":"지구본 상호작용","en":"Globe interaction prompt"},{"t":59,"ko":"제한 구역 코드 입력 패널","en":"Restricted area code panel"},{"t":74,"ko":"외계인 시신","en":"Alien body on a table"},{"t":85,"ko":"최대 집중력·스태미나·체력 증가","en":"Max focus, stamina and health increased"}]}

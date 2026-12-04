@@ -1,0 +1,10 @@
+{"id":"9iEEV0P_Icw",
+"summary_ko":"쇼핑몰 안에 있는 보석점 Skala Diamonds의 위치를 보여 주는 영상입니다. 통로를 따라 매장으로 들어가 내부 진열대를 보여 주고, 일시정지 지도에서 Waning Sands 남쪽 쇼핑몰 단지에 위치를 표시합니다.",
+"summary_en":"The video shows where the Skala Diamonds jewelry store is inside a shopping mall. It walks the covered walkway to the storefront, shows the display cases inside, and finishes on a pause map with the mall south of Waning Sands.",
+"items":[{"name":"Skala Diamonds","type_ko":"보석점","type_en":"Jewelry store"}],
+"facts":[{"key":"other","label_ko":"쇼핑몰","label_en":"Mall","value":"Evergreen Shopping Mall","value_ko":"제목 기준","uncertain":true}],
+"steps_ko":["쇼핑몰 광장(Food Hall, Papa Pretzels 근처)에서 시작합니다.","Bunditos 앞 지붕 덮인 통로를 따라 걷습니다.","Heaven Scent 매장을 지나 Skala Diamonds 매장으로 갑니다.","문의 반지 아이콘을 확인하고 안으로 들어갑니다."],
+"steps_en":["Start in the mall plaza near the Food Hall and Papa Pretzels.","Walk along the covered walkway past Bunditos.","Pass the Heaven Scent shop and head to the Skala Diamonds storefront.","Look for the ring icon on the door and go inside."],
+"tips_ko":["매장 안에는 경비원이 서 있습니다."],
+"tips_en":["A security guard stands inside the store."],
+"timeline":[{"t":0,"ko":"쇼핑몰 광장 (Papa Pretzels, Food Hall)","en":"Mall plaza (Papa Pretzels, Food Hall)"},{"t":8,"ko":"Bunditos 앞 통로","en":"Walkway by Bunditos"},{"t":18,"ko":"Skala Diamonds 매장 입구","en":"Skala Diamonds storefront"},{"t":26,"ko":"매장 내부, 경비원","en":"Inside the store, guard present"},{"t":34,"ko":"진열대","en":"Display counters"},{"t":72,"ko":"Heaven Scent 매장 앞","en":"Outside Heaven Scent"},{"t":84,"ko":"일시정지 지도에서 위치 표시","en":"Pause map shows the spot"},{"t":92,"ko":"축소 지도 (Leonard County)","en":"Zoomed-out map (Leonard County)"}]}

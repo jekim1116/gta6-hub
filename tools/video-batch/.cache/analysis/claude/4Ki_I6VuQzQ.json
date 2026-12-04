@@ -1,0 +1,28 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "secret",
+  "items": [
+   "ES18 The Guardian pistol",
+   "W-10 Little Friend submachine gun",
+   "Collectible card"
+  ],
+  "shows_map": true,
+  "map_scene_s": 0,
+  "area": "Moreau, Lummox County (Okchiloha Bay coast)",
+  "landmarks": [
+   "Okchiloha Bay",
+   "Rio Moreau",
+   "Distrito Lummox"
+  ],
+  "location_desc": "The pause map opens on the north-western part of Lummox District near Okchiloha Bay, with purple Bonnie & Clyde markers; the video then walks into a ruined wooden shack in the woods where a collectible card, a pistol and a submachine gun are found.",
+  "map_position": "Purple target marker just north of the main highway on the Moreau peninsula near the Okchiloha Bay coast, west of the Rio Moreau inlet; a second marker lies further south-east beside a lake.",
+  "how_to_get": "Follow the map to the marked area, go into the wooded ruin with the pit and wooden shack, pick up the collectible card, then pick up the pistol on the floor and open the old car trunk for the submachine gun.",
+  "location_ko": "루모스 지구(남서쪽) 오크칠로하 만 근처 숲속 폐가",
+  "how_to_get_ko": "지도에 표시된 곳으로 가서 숲속 폐허의 나무 오두막에 들어가 수집 카드를 줍고, 바닥의 권총과 낡은 차 트렁크 안의 기관단총을 얻습니다.",
+  "evidence": "0s pause map with Okchiloha Bay, Rio Moreau, Distrito Lummox labels and purple markers; 5-10s Jason and Lucia reach a ruined shack with a pit; 20s prompt 'CARTA COLECIONAVEL' (collectible card); 34s weapon prompt 'PISTOLA ES18 THE GUARDIAN'; 54s newspaper 'LOVEBIRDS STRIKE AGAIN' about the pair; 69s open trunk with prompt 'SUBMETRALHADORA W-10 LITTLE FRIEND'. Which marker is the exact spot is not certain.",
+  "confidence": 0.55
+ }
+}

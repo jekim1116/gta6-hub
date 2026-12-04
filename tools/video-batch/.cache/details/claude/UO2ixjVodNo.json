@@ -1,0 +1,10 @@
+{"id":"UO2ixjVodNo",
+"summary_ko":"Vice-Dale County의 한 공원에 있는 Fountain of Youth를 소개합니다. 지도에서 위치를 보여 준 뒤 분수대와 상호작용하면 체력, 스태미나, 집중 버프가 붙는 모습을 보여 줍니다.",
+"summary_en":"Shows the Fountain of Youth in a park in Vice-Dale County. After the pause map marks the spot, interacting with the fountain applies Health, Stamina and Focus buffs.",
+"items":[{"name":"Fountain of Youth","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"reward","value":"Health, Stamina, Focus buffs"},{"key":"other","label_ko":"지속","label_en":"Duration","value":"Permanent","uncertain":true}],
+"steps_ko":["일시정지 지도에서 Vice-Dale County 해안 마을의 표시 지점으로 갑니다.","공원의 정자 아래 분수대로 걸어갑니다.","분수대와 상호작용해 버프를 받습니다."],
+"steps_en":["Go to the marked spot in the coastal town of Vice-Dale County on the pause map.","Walk to the fountain under the gazebo in the park.","Interact with the fountain to get the buffs."],
+"tips_ko":["영상 속 자막에 경찰을 조심하라는 말이 나옵니다."],
+"tips_en":["A caption in the video warns that cops will be on point."],
+"timeline":[{"t":6,"ko":"체력 버프 표시","en":"Health buffed shown"},{"t":12,"ko":"일시정지 지도에서 위치 확대","en":"Pause map zooms to the spot"},{"t":16,"ko":"Vice-Dale County 지도 라벨","en":"Vice-Dale County map labels"},{"t":24,"ko":"공원 정자로 걸어감","en":"Walking to the gazebo"},{"t":28,"ko":"분수대 사용","en":"Using the fountain"},{"t":34,"ko":"체력, 스태미나, 집중 버프","en":"Health, Stamina, Focus buffed"}]}

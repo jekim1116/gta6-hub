@@ -1,0 +1,95 @@
+{
+ "clip": [
+  21,
+  21
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 21,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   430,
+   545,
+   570
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     36,
+     54,
+     65,
+     345
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     37,
+     414,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     37,
+     567,
+     62,
+     709
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     724,
+     65,
+     950
+    ]
+   },
+   {
+    "text": "Sout",
+    "box_2d": [
+     134,
+     839,
+     168,
+     996
+    ]
+   },
+   {
+    "text": "Draper Bay",
+    "box_2d": [
+     553,
+     544,
+     582,
+     755
+    ]
+   },
+   {
+    "text": "Port •GEBD",
+    "box_2d": [
+     594,
+     682,
+     630,
+     996
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     841,
+     261,
+     862,
+     613
+    ]
+   }
+  ]
+ }
+}

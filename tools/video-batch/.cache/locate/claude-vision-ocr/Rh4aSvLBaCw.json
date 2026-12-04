@@ -1,0 +1,220 @@
+{
+ "clip": [
+  47,
+  47
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 47,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   463,
+   487,
+   519,
+   513
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "8:45 pm",
+    "box_2d": [
+     38,
+     17,
+     69,
+     84
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     34,
+     319,
+     57,
+     332
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     356,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     69,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     65,
+     558
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     575,
+     65,
+     644
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     666,
+     61,
+     681
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     322,
+     45,
+     349,
+     147
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     398,
+     631,
+     441,
+     851
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     421,
+     341,
+     444,
+     418
+    ]
+   },
+   {
+    "text": "West Vice-Dale",
+    "box_2d": [
+     624,
+     815,
+     663,
+     998
+    ]
+   },
+   {
+    "text": "RECENTER -L3",
+    "box_2d": [
+     700,
+     881,
+     740,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     758,
+     897,
+     797,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     820,
+     862,
+     858,
+     978
+    ]
+   },
+   {
+    "text": "North Mabeshatoo unt)",
+    "box_2d": [
+     858,
+     763,
+     908,
+     998
+    ]
+   },
+   {
+    "text": "WEST CAPRI",
+    "box_2d": [
+     873,
+     416,
+     920,
+     584
+    ]
+   },
+   {
+    "text": "SET DESTINATIOT",
+    "box_2d": [
+     885,
+     843,
+     912,
+     946
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     939,
+     920,
+     977,
+     978
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "stadium oval",
+    "screen": [
+     718,
+     620
+    ],
+    "map": [
+     313.1,
+     520.3
+    ]
+   },
+   {
+    "name": "Capri lake",
+    "screen": [
+     565,
+     604
+    ],
+    "map": [
+     310.4,
+     503.8
+    ]
+   },
+   {
+    "name": "island west tip",
+    "screen": [
+     546,
+     452
+    ],
+    "map": [
+     278.6,
+     501.4
+    ]
+   }
+  ]
+ }
+}

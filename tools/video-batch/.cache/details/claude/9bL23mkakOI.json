@@ -1,0 +1,9 @@
+{"id":"9bL23mkakOI",
+"summary_ko":"Karin Contender를 Gloriana Key의 Vice-Dale County Water and Sewage 시설 근처에서 찾는 영상입니다. 지도 핀 위치, 셔터 안쪽, 정비소 개조 화면을 보여 줍니다.",
+"summary_en":"Shows where to find the Karin Contender near the Vice-Dale County Water and Sewage facility on Gloriana Key, then its shop customisation screens.",
+"items":[{"name":"Karin Contender","type_ko":"트럭","type_en":"Truck"}],
+"facts":[{"key":"other","label_ko":"견인 장치","label_en":"Ball Tow Hitch","value":"$562","uncertain":true},{"key":"other","label_ko":"소유 상태","label_en":"Ownership","value":"Not owned"}],
+"steps_ko":["지도에서 Gloriana Key 서쪽의 핀 위치로 갑니다.","Vice-Dale County Water and Sewage 건물의 셔터를 엽니다."],
+"steps_en":["Go to the pin on the west side of Gloriana Key on the map.","Open the shutter of the Vice-Dale County Water and Sewage building."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":4,"ko":"지도에서 Gloriana Key 핀 표시","en":"Map shows pin on Gloriana Key"},{"t":28,"ko":"Vice-Dale County Water and Sewage 셔터","en":"Vice-Dale County Water and Sewage shutter"},{"t":57,"ko":"One Eyed Willie's 개조 메뉴","en":"One Eyed Willie's customisation"},{"t":88,"ko":"변속기 업그레이드 화면","en":"Transmission upgrade screen"},{"t":97,"ko":"Ball Tow Hitch, Not owned","en":"Ball Tow Hitch, Not owned"}]}

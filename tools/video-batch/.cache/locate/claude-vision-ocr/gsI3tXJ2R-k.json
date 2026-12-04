@@ -1,0 +1,237 @@
+{
+ "clip": [
+  19,
+  19
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 19,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   580,
+   395,
+   607,
+   418
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "10:40 am",
+    "box_2d": [
+     34,
+     15,
+     57,
+     73
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     65,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     34,
+     519,
+     57,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "505,910",
+    "box_2d": [
+     107,
+     901,
+     153,
+     961
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     157,
+     940,
+     184,
+     961
+    ]
+   },
+   {
+    "text": "LEONIDA",
+    "box_2d": [
+     245,
+     651,
+     314,
+     914
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     418,
+     123,
+     441,
+     222
+    ]
+   },
+   {
+    "text": "RECENTER i",
+    "box_2d": [
+     755,
+     905,
+     782,
+     981
+    ]
+   },
+   {
+    "text": "3D VỊIEI",
+    "box_2d": [
+     805,
+     916,
+     828,
+     955
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     850,
+     890,
+     878,
+     978
+    ]
+   },
+   {
+    "text": "SET DESTINATION A",
+    "box_2d": [
+     896,
+     866,
+     927,
+     981
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     945,
+     929,
+     974,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Tortoise Lake",
+    "screen": [
+     581,
+     478
+    ],
+    "map": [
+     309.9,
+     504.0
+    ]
+   },
+   {
+    "name": "peninsula NW hook tip",
+    "screen": [
+     505,
+     400
+    ],
+    "map": [
+     284,
+     488.6
+    ]
+   },
+   {
+    "name": "peninsula west tip",
+    "screen": [
+     568,
+     386
+    ],
+    "map": [
+     278.5,
+     501.9
+    ]
+   },
+   {
+    "name": "beach strip start",
+    "screen": [
+     605,
+     400
+    ],
+    "map": [
+     283.0,
+     508.2
+    ]
+   },
+   {
+    "name": "oval track",
+    "screen": [
+     669,
+     488
+    ],
+    "map": [
+     313.2,
+     520.1
+    ]
+   },
+   {
+    "name": "north beach tip",
+    "screen": [
+     514,
+     492
+    ],
+    "map": [
+     316.4,
+     491.7
+    ]
+   },
+   {
+    "name": "peninsula south tip",
+    "screen": [
+     716,
+     478
+    ],
+    "map": [
+     308,
+     528.3
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{"id":"bLoxMuQfibE",
+"summary_ko":"해변에 주차된 그래피티 밴 Bravado Acid Youga를 보여 주고 차량 정보 카드를 확인합니다. 일시정지 지도에서 사우스 켈리 카운티, 카프리 북쪽 해변이 위치로 표시됩니다.",
+"summary_en":"Shows the graffiti-covered Bravado Acid Youga van parked on a beach and its vehicle card. The pause map places it on the beach north of Capri in South Kelly County.",
+"items":[{"name":"Bravado Acid Youga","type_ko":"밴","type_en":"Van"}],
+"facts":[
+{"key":"sell_price","value":"$2,900"},
+{"key":"register_fee","value":"$10,650"},
+{"key":"access","value":"Unlocked","value_ko":"잠금 해제"},
+{"key":"security","value":"None","value_ko":"없음"},
+{"key":"tracker","value":"None","value_ko":"없음"},
+{"key":"other","label_ko":"종류","label_en":"Type","value":"Van","value_ko":"밴"},
+{"key":"other","label_ko":"시대","label_en":"Era","value":"1970s Classic"},
+{"key":"other","label_ko":"수납 공간","label_en":"Storage","value":"10"},
+{"key":"other","label_ko":"차체 상태","label_en":"Body condition","value":"Average","value_ko":"보통"}],
+"steps_ko":["지도에서 사우스 켈리 카운티의 카프리 북쪽 해변으로 갑니다.","해변에 주차된 그래피티 밴을 찾습니다."],
+"steps_en":["Go to the beach north of Capri in South Kelly County on the map.","Look for the graffiti van parked on the beach."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차량 카드: Bravado Acid Youga, 판매가와 등록비","en":"Vehicle card: Bravado Acid Youga, sell value and register cost"},{"t":3,"ko":"종류 밴, 1970s Classic, 수납 공간 10","en":"Type van, 1970s Classic, storage 10"},{"t":6,"ko":"해변에 주차된 밴의 옆면","en":"Side of the van parked on the beach"},{"t":15,"ko":"일시정지 지도에서 카프리 북쪽 해변 확인","en":"Pause map shows the beach north of Capri"},{"t":33,"ko":"축소한 지도로 주변 지역 확인","en":"Zoomed-out map shows the surrounding area"}]}

@@ -1,0 +1,25 @@
+{
+ "id": "KsbdB6sD93I",
+ "summary_ko": "Watson Bay 북동쪽 반도에 주차된 Maibatsu Caddy 골프 카트의 위치를 일시정지 지도로 보여 줍니다. 웨이포인트를 따라가면 자갈 주차장에 카트 두 대가 있습니다.",
+ "summary_en": "Shows where the Maibatsu Caddy golf carts are parked on the northeast peninsula of Watson Bay, using the pause map. Follow the waypoint to a gravel lot with two carts.",
+ "items": [{"name": "Maibatsu Caddy", "type_ko": "유틸리티 차량", "type_en": "Utility vehicle"}],
+ "facts": [
+  {"key": "access", "value": "Locked", "value_ko": "잠김"},
+  {"key": "security", "value": "None", "value_ko": "없음"},
+  {"key": "tracker", "value": "None", "value_ko": "없음"},
+  {"key": "other", "label_ko": "좌석", "label_en": "Seats", "value": "2"},
+  {"key": "other", "label_ko": "수납", "label_en": "Storage", "value": "4"},
+  {"key": "other", "label_ko": "차량 상태", "label_en": "Body condition", "value": "Poor", "value_ko": "나쁨"}
+ ],
+ "steps_ko": ["지도에서 Watson Bay 북동쪽 반도의 웨이포인트를 확인합니다.", "웨이포인트까지 이동합니다.", "자갈 주차장에 세워진 골프 카트로 걸어갑니다."],
+ "steps_en": ["Check the waypoint on the northeast peninsula of Watson Bay on the map.", "Travel to the waypoint.", "Walk to the golf carts parked on the gravel lot."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "Maibatsu Caddy 차량 정보", "en": "Maibatsu Caddy vehicle info"},
+  {"t": 13, "ko": "일시정지 지도에서 Watson Bay 위치", "en": "Pause map shows Watson Bay spot"},
+  {"t": 28, "ko": "축소한 지도로 주변 지역 확인", "en": "Zoomed-out map shows the surrounding area"},
+  {"t": 34, "ko": "접근 Locked, 보안 없음, 추적기 없음", "en": "Access Locked, no security, no tracker"},
+  {"t": 52, "ko": "웨이포인트까지 90 ft", "en": "90 ft to the waypoint"}
+ ]
+}

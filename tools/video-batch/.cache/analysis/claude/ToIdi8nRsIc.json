@@ -1,0 +1,10 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "weapon", "items": ["Flasher Flare Gun"],
+"shows_map": false, "map_scene_s": null,
+"area": "Manatee Motel", "landmarks": ["Manatee Motel"],
+"location_desc": "Inside a room of the Manatee Motel, reached by driving along a road with a waypoint and passing the motel sign.",
+"map_position": "No pause map shown; only the compass waypoint distance (0.47 mi, 0.28 mi, 0.26 mi) on the way to the motel.",
+"how_to_get": "Drive to the Manatee Motel following the waypoint, enter the room, and pick up the Flasher Flare Gun from the shelf next to a First Aid Kit.",
+"location_ko": "Manatee Motel 안의 객실 선반 위에 있습니다.", "how_to_get_ko": "웨이포인트를 따라 Manatee Motel로 가서 객실에 들어가면, First Aid Kit 옆 선반에서 Flasher Flare Gun을 주울 수 있습니다.",
+"evidence": "0s caption FREE FLARE GUN; 3s caption THE MANATEE, waypoint 0.47 mi; 5s Manatee Motel sign, 0.28 mi; 9s caption GOTCHA at a motel room door; 13s location banner Manatee Motel; 17s pickup prompts FIRST AID KIT and LB FLASHER FLARE GUN.",
+"confidence": 0.85}}

@@ -1,0 +1,211 @@
+{
+ "clip": [
+  37,
+  37
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 37,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   468,
+   484,
+   532,
+   516
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "8:37 am",
+    "box_2d": [
+     38,
+     15,
+     58,
+     67
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     61,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     573,
+     62,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "Gulf of Leonida",
+    "box_2d": [
+     149,
+     116,
+     172,
+     216
+    ]
+   },
+   {
+    "text": "+",
+    "box_2d": [
+     169,
+     54,
+     203,
+     73
+    ]
+   },
+   {
+    "text": "$92,946",
+    "box_2d": [
+     187,
+     901,
+     219,
+     963
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     226,
+     940,
+     257,
+     961
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     905,
+     778,
+     961
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     805,
+     916,
+     828,
+     961
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     854,
+     890,
+     878,
+     978
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     961
+    ]
+   },
+   {
+    "text": "MARIANA COUNTY",
+    "box_2d": [
+     943,
+     504,
+     993,
+     718
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     935,
+     969,
+     963
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Bobcat spit north tip",
+    "screen": [
+     447,
+     401
+    ],
+    "map": [
+     286.3,
+     530.3
+    ]
+   },
+   {
+    "name": "Bobcat Key south tip",
+    "screen": [
+     875,
+     573
+    ],
+    "map": [
+     345.7,
+     613.9
+    ]
+   },
+   {
+    "name": "Henry J Edwards airstrip",
+    "screen": [
+     769,
+     531
+    ],
+    "map": [
+     329.1,
+     589.2
+    ]
+   }
+  ]
+ }
+}

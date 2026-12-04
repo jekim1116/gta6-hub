@@ -1,0 +1,104 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   468,
+   513,
+   528
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     206,
+     716,
+     245,
+     997
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     491,
+     648,
+     513,
+     881
+    ]
+   },
+   {
+    "text": "43 ft",
+    "box_2d": [
+     521,
+     460,
+     545,
+     540
+    ]
+   },
+   {
+    "text": "In the starting",
+    "box_2d": [
+     677,
+     222,
+     729,
+     774
+    ]
+   },
+   {
+    "text": "-1-",
+    "box_2d": [
+     987,
+     674,
+     998,
+     713
+    ]
+   }
+  ]
+ }
+}

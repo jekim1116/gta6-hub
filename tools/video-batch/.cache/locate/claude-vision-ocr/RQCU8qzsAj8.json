@@ -1,0 +1,114 @@
+{
+ "clip": [
+  21,
+  21
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 21,
+  "frame_w": 720,
+  "frame_h": 1280,
+  "marker": [
+   500,
+   478,
+   550,
+   520
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     61,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     735,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "LUMMOX COUNTY",
+    "box_2d": [
+     802,
+     195,
+     849,
+     793
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "hook tip",
+    "screen": [
+     537,
+     956
+    ],
+    "map": [
+     460.9,
+     228.7
+    ]
+   },
+   {
+    "name": "hook top peak",
+    "screen": [
+     494,
+     847
+    ],
+    "map": [
+     447.4,
+     221.3
+    ]
+   },
+   {
+    "name": "sand arc top end",
+    "screen": [
+     512,
+     817
+    ],
+    "map": [
+     445.7,
+     225.1
+    ]
+   },
+   {
+    "name": "sand arc lower end",
+    "screen": [
+     598,
+     711
+    ],
+    "map": [
+     432.0,
+     234.2
+    ]
+   }
+  ]
+ }
+}

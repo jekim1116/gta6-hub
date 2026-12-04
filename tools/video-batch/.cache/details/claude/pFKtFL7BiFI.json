@@ -1,0 +1,9 @@
+{"id":"pFKtFL7BiFI",
+"summary_ko":"가장 빠른 차 TOP 5를 소개하는 쇼츠로, 여러 슈퍼카 주행 장면과 두 곳의 목적지 지도(Starfish Island, Links 골프장 옆)를 보여 줍니다. 차량 이름은 Pegassi 외에는 화면에서 읽히지 않습니다.",
+"summary_en":"A short on the top 5 fastest cars, showing several supercars being driven and two destination maps (Starfish Island and next to the Links golf course). Only the Pegassi name is readable on screen.",
+"items":[{"name":"Pegassi gold supercar","type_ko":"슈퍼카","type_en":"Supercar"},{"name":"Red supercar","type_ko":"슈퍼카","type_en":"Supercar"},{"name":"Purple supercar","type_ko":"슈퍼카","type_en":"Supercar"},{"name":"Red hypercar","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[{"key":"other","label_ko":"평점","label_en":"Rating","value":"9.3/10","uncertain":true}],
+"steps_ko":["첫 번째 지도에서 Starfish Island 북동쪽 목적지 표시로 갑니다.","두 번째 지도에서 Links 골프장 옆 목적지 표시로 갑니다."],
+"steps_en":["Head to the destination waypoint on the north-east of Starfish Island on the first map.","Head to the waypoint next to the Links golf course on the second map."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":3,"ko":"일시정지 지도: Starfish Island 목적지 (0.95 mi)","en":"Pause map: Starfish Island destination (0.95 mi)"},{"t":10,"ko":"빨간 슈퍼카 주행","en":"Red supercar driving"},{"t":33,"ko":"Pegassi 금색 슈퍼카","en":"Pegassi gold supercar"},{"t":39,"ko":"일시정지 지도: Links 옆 목적지 (1.18 mi)","en":"Pause map: waypoint by Links (1.18 mi)"},{"t":45,"ko":"Mariposa Ave에서 주행","en":"Driving on Mariposa Ave"},{"t":53,"ko":"보라색 슈퍼카 주행","en":"Purple supercar driving"},{"t":62,"ko":"빨간 하이퍼카, 9.3/10 자막","en":"Red hypercar, caption 9.3/10"}]}

@@ -1,0 +1,10 @@
+{"id":"kXdUQE9GzPI",
+"summary_ko":"차고 안에 숨겨져 있다는 차를 보여 줍니다. 정보 카드에는 Vapid Dominator GT로 표시되며, 키를 복제한 뒤 차고를 열고 꺼내는 장면이 나옵니다. 위치를 알 수 있는 지도는 나오지 않습니다.",
+"summary_en":"Shows a car said to be hidden in a garage. The info card reads Vapid Dominator GT, and the video shows cloning the key and then opening the garage. No map showing the location appears.",
+"items":[{"name":"Vapid Dominator GT","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"sell_price","value":"$2,950"},{"key":"register_fee","value":"$10,750"},{"key":"access","value":"Key Cloner"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"Standard"}],
+"steps_ko":["차고 안에 있는 차에 다가갑니다.","Key Cloner로 키를 복제합니다.","키를 복제한 뒤 차고 문을 열고 차를 꺼냅니다."],
+"steps_en":["Approach the car in the garage.","Clone its key with the Key Cloner.","After cloning the key, open the garage and take the car out."],
+"tips_ko":["영상 속 자막이 잘려 해금 조건은 확인되지 않습니다."],
+"tips_en":["The caption about what unlocks it is cut off, so the condition is not confirmed."],
+"timeline":[{"t":0,"ko":"차를 소개","en":"Car introduced"},{"t":17,"ko":"차고 안의 차","en":"Car in the garage"},{"t":30,"ko":"Vapid Dominator GT 정보 카드","en":"Vapid Dominator GT info card"},{"t":35,"ko":"키 복제 후 차고 문이 열림","en":"Garage open after key cloning"}]}

@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle","items":["Benefactor Lagunen-Schafter"],
+"shows_map":true,"map_scene_s":15,
+"area":"Ocean Beach","landmarks":["Ocean Beach","Starfish Island","Rialto Islands","Casanova Island","Vespucci Island","Salton Memorial Island"],
+"location_desc":"A shipping-container yard next to a baseball field at the northern edge of Ocean Beach; the waypoint is 69 m away on the pause map.",
+"map_position":"Waypoint sits on the green park/field patch just north of the Ocean Beach label, east of the water channel by Salton Memorial Island.",
+"how_to_get":"Walk to the container yard by the field, open the container with the car inside, and drive it out.",
+"location_ko":"Ocean Beach 북쪽, 야구장 옆 컨테이너 적치장에 있습니다. 일시정지 지도의 웨이포인트가 약 69 m 거리입니다.",
+"how_to_get_ko":"야구장 옆 컨테이너 적치장으로 가서 차가 들어 있는 컨테이너를 열고 차를 몰고 나옵니다.",
+"evidence":"t3 character by containers, waypoint 69 m; t8/t15 pause map with waypoint on green field north of Ocean Beach (labels Rialto Islands, Starfish Island, Salton Memorial Island); t20 walking along containers; t28/t36 container data plate close-up (captions); t42 car roof with Gutsprung logo, HUD name BENEFACTOR LAGUNEN-SCHAFTER; t47 teal car driving out, Forst Wheels rear-window banner, plate TURBO. Title calls it a custom Mercedes-AMG (real-world name, evidence only).",
+"confidence":0.8}}

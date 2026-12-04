@@ -1,0 +1,21 @@
+{
+ "id": "4xOXdScWH4Y",
+ "summary_ko": "Hamlet 폐차장의 잠긴 SCOOP 컨테이너를 뜯고 들어가면 BF Muckspreader Bandito 버기를 얻을 수 있다는 영상입니다.",
+ "summary_en": "Shows breaking into a locked SCOOP container in the Hamlet junkyard to find the BF Muckspreader Bandito buggy inside.",
+ "items": [{"name": "BF Muckspreader Bandito", "type_ko": "버기", "type_en": "Buggy"}],
+ "facts": [
+  {"key": "other", "label_ko": "평점", "label_en": "Rating", "value": "713"},
+  {"key": "other", "label_ko": "설명", "label_en": "Description", "value": "Heavily customized '77 BF Bandito with massive tires and extra thrust", "value_ko": "'77 BF Bandito를 크게 개조한 차량. 거대한 타이어와 추가 추력"}
+ ],
+ "steps_ko": ["Hamlet 폐차장으로 갑니다.", "잠긴 노란색 SCOOP 컨테이너에서 BREAK IN을 선택합니다.", "RT를 눌러 자물쇠를 끊습니다.", "컨테이너 문을 열면 안에 버기가 있습니다."],
+ "steps_en": ["Go to the Hamlet junkyard.", "At the locked yellow SCOOP container, choose BREAK IN.", "Hold RT to cut the lock.", "Open the container doors; the buggy is inside."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "폐차장 전경, 잠긴 컨테이너 소개", "en": "Junkyard overview, locked container introduced"},
+  {"t": 6, "ko": "SCOOP 컨테이너의 BREAK IN 프롬프트", "en": "BREAK IN prompt on the SCOOP container"},
+  {"t": 13, "ko": "자물쇠를 끊는 장면", "en": "Cutting the lock"},
+  {"t": 18, "ko": "컨테이너 안의 Muckspreader Bandito", "en": "Muckspreader Bandito inside the container"},
+  {"t": 22, "ko": "차량 정보 화면 (Hamlet 폐차장에서 발견)", "en": "Vehicle page (found in Hamlet junkyard)"}
+ ]
+}

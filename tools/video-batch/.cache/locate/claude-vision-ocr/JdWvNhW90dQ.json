@@ -1,0 +1,157 @@
+{
+ "clip": [
+  42,
+  42
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 42,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   495,
+   474,
+   516,
+   507
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "GOLD RUSH TEMPESTA - RARE",
+    "box_2d": [
+     88,
+     34,
+     119,
+     950
+    ]
+   },
+   {
+    "text": "GOLD CAR LOCATION!",
+    "box_2d": [
+     129,
+     115,
+     157,
+     782
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     250,
+     199,
+     263,
+     230
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     248,
+     264,
+     265,
+     418
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     248,
+     448,
+     265,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     250,
+     529,
+     265,
+     594
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     248,
+     625,
+     265,
+     732
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     248,
+     766,
+     265,
+     801
+    ]
+   },
+   {
+    "text": "-eaf Links",
+    "box_2d": [
+     489,
+     0,
+     500,
+     115
+    ]
+   },
+   {
+    "text": "Washington Befsh",
+    "box_2d": [
+     612,
+     414,
+     634,
+     659
+    ]
+   },
+   {
+    "text": "Share & Subscribe",
+    "box_2d": [
+     838,
+     134,
+     894,
+     866
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "beach north tip",
+    "screen": [
+     398,
+     412
+    ],
+    "map": [
+     562.7,
+     420.7
+    ]
+   },
+   {
+    "name": "beach east bulge tip",
+    "screen": [
+     589,
+     731
+    ],
+    "map": [
+     581.6,
+     446.8
+    ]
+   },
+   {
+    "name": "road end by canal",
+    "screen": [
+     677,
+     380
+    ],
+    "map": [
+     558.1,
+     457.8
+    ]
+   }
+  ]
+ }
+}

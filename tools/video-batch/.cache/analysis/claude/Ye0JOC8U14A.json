@@ -1,0 +1,25 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "Progen Black Widow Emerus"
+  ],
+  "shows_map": true,
+  "map_scene_s": 8,
+  "area": "Port Vice City waterfront, near the east end of the Waxman Island bridge",
+  "landmarks": [
+   "BOXTRAX",
+   "E26"
+  ],
+  "location_desc": "A container yard at a harbor dock with BOXTRAX containers; the Emerus sits inside an open shipping container. The pause map shows a Destination waypoint (1.71 mi) on the waterfront at a marina next to a bridge, south of a downtown-like block.",
+  "map_position": "Destination waypoint on the east shore just south of a marina, below the east landing of the bridge that comes from the west.",
+  "how_to_get": "Head to the waypoint at the harbor, go into the container yard past the guards, and open the container holding the car; the car's info card shows access Unlocked.",
+  "location_ko": "항구 컨테이너 부두에 있는 BOXTRAX 컨테이너 안에 차량이 있습니다. 일시정지 지도에는 다리 옆 마리나의 해안가에 목적지 표시(1.71 mi)가 찍혀 있습니다.",
+  "how_to_get_ko": "지도의 목적지로 이동해 항구 컨테이너 구역으로 들어가 경비를 지나, 차량이 들어 있는 컨테이너를 엽니다. 차량 정보창에는 접근 '해제됨'으로 표시됩니다.",
+  "evidence": "t8 pause map with Destination waypoint 1.71 mi, caption HEAD; t17 dock at dusk, caption ONCE; t35 sign E26, caption BEFORE, guards near trucks; t47 BOXTRAX containers and a security SUV with armed player; t54 container info (shipping data, OCR noisy); t65 open container with car silhouette, card PROGEN BLACK WIDOW EMERUS: Access Unlocked, Security Deactivated, Tracker None, Sell Value $30,000, Cost to Register $29,900, caption $30K.",
+  "confidence": 0.7
+ }
+}

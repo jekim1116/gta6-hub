@@ -1,0 +1,9 @@
+{"id":"ToIdi8nRsIc",
+"summary_ko":"Manatee Motel로 가서 객실 안 선반에서 Flasher Flare Gun을 무료로 얻는 방법을 보여 줍니다. 웨이포인트를 따라 모텔 앞까지 운전한 뒤 안으로 들어갑니다.",
+"summary_en":"Shows how to get a free Flasher Flare Gun from a shelf in a room at the Manatee Motel. You drive to the motel by waypoint and walk inside.",
+"items":[{"name":"Flasher Flare Gun","type_ko":"신호탄 권총","type_en":"Flare gun"}],
+"facts":[{"key":"other","label_ko":"위치","label_en":"Location","value":"Manatee Motel"}],
+"steps_ko":["웨이포인트를 따라 Manatee Motel로 운전합니다.","모텔 객실로 들어갑니다.","First Aid Kit 옆 선반에서 Flasher Flare Gun을 줍습니다."],
+"steps_en":["Drive to the Manatee Motel by waypoint.","Enter a motel room.","Pick up the Flasher Flare Gun from the shelf next to the First Aid Kit."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":3,"ko":"웨이포인트까지 0.47 mi","en":"Waypoint 0.47 mi away"},{"t":5,"ko":"Manatee Motel 간판","en":"Manatee Motel sign"},{"t":13,"ko":"Manatee Motel 위치 표시","en":"Manatee Motel location banner"},{"t":17,"ko":"Flasher Flare Gun 획득 표시","en":"Flasher Flare Gun pickup prompt"}]}

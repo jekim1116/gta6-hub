@@ -1,0 +1,113 @@
+{
+ "clip": [
+  32,
+  32
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 32,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   580,
+   440,
+   600,
+   470
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "BEFORE YOU",
+    "box_2d": [
+     297,
+     291,
+     330,
+     709
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     338,
+     203,
+     358,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     338,
+     441,
+     358,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     338,
+     540,
+     358,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     338,
+     659,
+     358,
+     793
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     338,
+     843,
+     358,
+     881
+    ]
+   },
+   {
+    "text": "Casanova Island",
+    "box_2d": [
+     558,
+     678,
+     573,
+     923
+    ]
+   },
+   {
+    "text": "Vespucci Island",
+    "box_2d": [
+     603,
+     326,
+     623,
+     567
+    ]
+   },
+   {
+    "text": "Gatalan Islano",
+    "box_2d": [
+     636,
+     0,
+     662,
+     222
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     789,
+     563,
+     804,
+     904
+    ]
+   }
+  ]
+ }
+}

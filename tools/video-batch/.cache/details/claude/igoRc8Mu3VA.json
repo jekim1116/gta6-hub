@@ -1,0 +1,9 @@
+{"id":"igoRc8Mu3VA",
+"summary_ko":"지도에서 Lucia의 Robbery Opportunity로 표시된 영화 스튜디오에 들어가, 무대 위의 금색 컨버터블과 현금 가방, 무기를 챙기는 영상입니다.",
+"summary_en":"The video enters a film studio flagged on the map as a Lucia Robbery Opportunity, showing a gold convertible on a stage plus cash bags and weapons.",
+"items":[{"name":"gold convertible","type_ko":"컨버터블","type_en":"Convertible"},{"name":"Throttler Verro Longarm","type_ko":"무기","type_en":"Weapon"}],
+"facts":[{"key":"mission","value":"Robbery Opportunity"},{"key":"contact","value":"Lucia"},{"key":"other","label_ko":"소총 탄약","label_en":"Rifle ammo","value":"25 / 115","uncertain":true}],
+"steps_ko":["지도에서 Robbery Opportunity 표시를 확인합니다.","스튜디오 유리문으로 들어갑니다.","뒤쪽 방과 보관실을 지나 현금 가방을 챙깁니다.","무기 휠에서 얻은 무기를 확인합니다."],
+"steps_en":["Check the Robbery Opportunity marker on the map.","Enter the studio through the glass doors.","Go through the back rooms and storage area and take the cash bag.","Check the weapon wheel for the guns you got."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"스튜디오 무대의 금색 컨버터블","en":"Gold convertible on the studio stage"},{"t":27,"ko":"지도의 Robbery Opportunity 표시","en":"Robbery Opportunity on the map"},{"t":41,"ko":"유리문으로 진입","en":"Entering through glass doors"},{"t":69,"ko":"바닥의 현금과 보관 구역","en":"Cash and storage area"},{"t":111,"ko":"무기 휠","en":"Weapon wheel"}]}

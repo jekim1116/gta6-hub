@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Paul Walker's car (green and blue tuner coupe with Terada Tires livery)"],
+"shows_map":true,"map_scene_s":32,
+"area":"Vespucci Island","landmarks":["Vespucci Island","Catalan Island","Casanova Island","Salton Memorial Island","Vice-Dale County"],
+"location_desc":"A waypoint on Vespucci Island, at a gated house whose garage holds the green and blue car.",
+"map_position":"Waypoint pin in the northern half of Vespucci Island, east of Catalan Island, west of Casanova Island.",
+"how_to_get":"Go to the marked house on Vespucci Island, get past the gate, and break into the garage car with Slim Jim or Smash Window, then drive it out.",
+"location_ko":"Vespucci Island의 웨이포인트 위치, 차고에 초록·파랑 차량이 있는 문 달린 집입니다.",
+"how_to_get_ko":"Vespucci Island의 표시된 집으로 가서 문을 통과해 차고의 차량을 Slim Jim 또는 Smash Window로 열고 타고 나옵니다.",
+"evidence":"0s green and blue coupe with Terada Tires decal, caption 'YOU CAN FIND'. 20s pause map, caption 'ALL THE WAY UP', Vice-Dale County label. 32s zoomed map with waypoint on Vespucci Island (labels Casanova, Vespucci, Catalan, Salton Memorial Island). 42s 'THIS GATE' at a house gate with waypoint marker. 51s 'CAN BREAK INTO'. 64s 'PAUL WALKER'S' in garage with prompts Slim Jim / Smash Window. 75s 'LOSE ALL YOUR' (likely wanted level) and car driving out of the driveway.",
+"confidence":0.8}}

@@ -1,0 +1,176 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   538,
+   538,
+   566,
+   584
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "STARFISH ISLAND",
+    "box_2d": [
+     138,
+     92,
+     194,
+     904
+    ]
+   },
+   {
+    "text": "Vice City",
+    "box_2d": [
+     212,
+     351,
+     282,
+     652
+    ]
+   },
+   {
+    "text": "L1",
+    "box_2d": [
+     330,
+     295,
+     341,
+     322
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     328,
+     356,
+     341,
+     490
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     328,
+     517,
+     341,
+     563
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     330,
+     590,
+     341,
+     644
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     327,
+     674,
+     341,
+     770
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     330,
+     801,
+     341,
+     828
+    ]
+   },
+   {
+    "text": "O LOCATION",
+    "box_2d": [
+     358,
+     27,
+     371,
+     161
+    ]
+   },
+   {
+    "text": "STARFISH ISLAND",
+    "box_2d": [
+     373,
+     23,
+     399,
+     307
+    ]
+   },
+   {
+    "text": "VICE CITY • THEN AND NOW",
+    "box_2d": [
+     399,
+     27,
+     412,
+     299
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     457,
+     517,
+     468,
+     674
+    ]
+   },
+   {
+    "text": "®ocean B",
+    "box_2d": [
+     446,
+     885,
+     462,
+     996
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     530,
+     433,
+     543,
+     609
+    ]
+   },
+   {
+    "text": "Downtown",
+    "box_2d": [
+     554,
+     46,
+     560,
+     157
+    ]
+   },
+   {
+    "text": "Footage • Puzzle Knows• youtube.com/watch?v=wz-epXhcKOs",
+    "box_2d": [
+     640,
+     84,
+     659,
+     923
+    ]
+   },
+   {
+    "text": "GO TO STARFISH",
+    "box_2d": [
+     679,
+     272,
+     707,
+     728
+    ]
+   }
+  ]
+ }
+}

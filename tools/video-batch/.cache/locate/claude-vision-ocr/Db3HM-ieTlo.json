@@ -1,0 +1,77 @@
+{
+ "clip": [
+  0,
+  0
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 0,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   180,
+   615,
+   215,
+   660
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "GTA 6 SECRET CAR",
+    "box_2d": [
+     54,
+     84,
+     73,
+     383
+    ]
+   },
+   {
+    "text": "MAP: SOUND4SOUND STUDIO",
+    "box_2d": [
+     86,
+     73,
+     108,
+     648
+    ]
+   },
+   {
+    "text": "STOCKYARD • NORTH VICE CITY",
+    "box_2d": [
+     116,
+     73,
+     134,
+     494
+    ]
+   },
+   {
+    "text": "SOUND 4SOUND STUDIO",
+    "box_2d": [
+     271,
+     456,
+     287,
+     774
+    ]
+   },
+   {
+    "text": "Want one of the rarest luxury rides in",
+    "box_2d": [
+     746,
+     65,
+     778,
+     935
+    ]
+   },
+   {
+    "text": "GTA 6 completely FREE?",
+    "box_2d": [
+     780,
+     211,
+     813,
+     793
+    ]
+   }
+  ]
+ }
+}

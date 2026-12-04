@@ -1,0 +1,292 @@
+{
+ "clip": [
+  28,
+  28
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 28,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   465,
+   488,
+   492,
+   502
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "6:30 pm",
+    "box_2d": [
+     34,
+     17,
+     61,
+     71
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     38,
+     323,
+     57,
+     341
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     519,
+     57,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     63,
+     636
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$85,918",
+    "box_2d": [
+     118,
+     901,
+     154,
+     963
+    ]
+   },
+   {
+    "text": "Wild Hog Point",
+    "box_2d": [
+     180,
+     321,
+     211,
+     416
+    ]
+   },
+   {
+    "text": "H",
+    "box_2d": [
+     276,
+     19,
+     303,
+     37
+    ]
+   },
+   {
+    "text": "Sandbars",
+    "box_2d": [
+     264,
+     65,
+     311,
+     123
+    ]
+   },
+   {
+    "text": "Borrachero Sound",
+    "box_2d": [
+     344,
+     226,
+     368,
+     341
+    ]
+   },
+   {
+    "text": "Emeralé",
+    "box_2d": [
+     364,
+     948,
+     395,
+     998
+    ]
+   },
+   {
+    "text": "F",
+    "box_2d": [
+     429,
+     19,
+     460,
+     39
+    ]
+   },
+   {
+    "text": "Crude Islands",
+    "box_2d": [
+     464,
+     177,
+     487,
+     263
+    ]
+   },
+   {
+    "text": "Gellhorn",
+    "box_2d": [
+     502,
+     614,
+     536,
+     670
+    ]
+   },
+   {
+    "text": "Y9",
+    "box_2d": [
+     533,
+     19,
+     567,
+     37
+    ]
+   },
+   {
+    "text": "Emerald River",
+    "box_2d": [
+     594,
+     851,
+     621,
+     931
+    ]
+   },
+   {
+    "text": "RECENTER I",
+    "box_2d": [
+     754,
+     903,
+     786,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW R",
+    "box_2d": [
+     799,
+     916,
+     833,
+     981
+    ]
+   },
+   {
+    "text": "onida",
+    "box_2d": [
+     808,
+     0,
+     831,
+     37
+    ]
+   },
+   {
+    "text": "ADD MARKER X",
+    "box_2d": [
+     851,
+     890,
+     878,
+     978
+    ]
+   },
+   {
+    "text": "South Kelly County",
+    "box_2d": [
+     889,
+     580,
+     931,
+     806
+    ]
+   },
+   {
+    "text": "Capri Sound",
+    "box_2d": [
+     916,
+     256,
+     939,
+     336
+    ]
+   },
+   {
+    "text": "SET DESTINATION A",
+    "box_2d": [
+     900,
+     866,
+     927,
+     978
+    ]
+   },
+   {
+    "text": "EXIT B",
+    "box_2d": [
+     946,
+     933,
+     977,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "coast bend SW",
+    "screen": [
+     556,
+     383
+    ],
+    "map": [
+     280.6,
+     450
+    ]
+   },
+   {
+    "name": "road junction N",
+    "screen": [
+     421,
+     579
+    ],
+    "map": [
+     317,
+     435.2
+    ]
+   },
+   {
+    "name": "Wild Hog sand tip",
+    "screen": [
+     329,
+     386
+    ],
+    "map": [
+     279,
+     424.8
+    ]
+   }
+  ]
+ }
+}

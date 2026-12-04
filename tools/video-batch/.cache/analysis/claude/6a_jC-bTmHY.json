@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["white luxury convertible","silver luxury coupe"],
+"shows_map":true,"map_scene_s":6,
+"area":"Leaf Links","landmarks":["Leaf Links","Rialto Islands","Bayside","Stockyard"],
+"location_desc":"A walled mansion estate with a fountain courtyard and a garage; the pause map shows the player's arrow on the Leaf Links island.",
+"map_position":"Player arrow inside the white outlined Leaf Links island, east of the Bayside/Stockyard area and north of Rialto Islands.",
+"how_to_get":"Walk into the mansion driveway: a white convertible is parked by the fountain and a silver coupe by the garage. The video does not show how to take or unlock them.",
+"location_ko":"분수 안뜰과 차고가 있는 담장 두른 저택입니다. 일시정지 지도에서 플레이어 화살표가 Leaf Links 섬 안에 있습니다.",
+"how_to_get_ko":"저택 진입로로 들어가면 분수 옆에 흰색 컨버터블, 차고 앞에 은색 쿠페가 세워져 있습니다. 차를 얻는 방법은 영상에 나오지 않습니다.",
+"evidence":"t6 pause map (MAP tab, Jason & Lucia): arrow in Leaf Links, labels Rialto Islands, Bayside, Stockyard. t0-16 gated driveway with mailboxes. t22 white convertible by fountain. t28 Jason checks phone beside it. t34 silver coupe at garage. Title (not game text) names Rolls Royce and Bentley; no in-game names shown.",
+"confidence":0.5}}

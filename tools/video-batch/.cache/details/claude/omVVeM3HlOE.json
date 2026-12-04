@@ -1,0 +1,9 @@
+{"id":"omVVeM3HlOE",
+"summary_ko":"Gellhorn Raceway 피트 구역에 주차된 Bravado '07 Buffalo의 위치를 보여 줍니다. 일시정지 지도로 서킷 위치를 확인한 뒤 차량 정보 카드를 보여 줍니다.",
+"summary_en":"Shows where the Bravado '07 Buffalo is parked in the Gellhorn Raceway paddock, using the pause map and then the vehicle info card.",
+"items":[{"name":"Bravado '07 Buffalo","type_ko":"레이스카","type_en":"Race car"}],
+"facts":[{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"None","value_ko":"없음"},{"key":"tracker","value":"None","value_ko":"없음"},{"key":"sell_price","value":"$2,025"},{"key":"register_fee","value":"$8,000"}],
+"steps_ko":["지도에서 사우스 켈리 카운티의 Gellhorn Raceway로 갑니다.","피트 구역의 팀 트럭 옆에 주차된 차량을 찾습니다."],
+"steps_en":["Go to Gellhorn Raceway in South Kelly County on the map.","Find the car parked beside the team trucks in the paddock."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"차량 정보 카드","en":"Vehicle info card"},{"t":17,"ko":"일시정지 지도 (Leonida)","en":"Pause map, Leonida overview"},{"t":28,"ko":"Gellhorn과 South Kelly County 확인","en":"Gellhorn and South Kelly County labels"},{"t":34,"ko":"Gellhorn Raceway 확대 지도와 웨이포인트","en":"Zoomed map with waypoint at Gellhorn Raceway"},{"t":40,"ko":"차량 옆모습","en":"Side view of the car"}]}

@@ -1,0 +1,20 @@
+{
+ "id": "yfvXnuY5YrU",
+ "summary_ko": "Capri Sound의 작은 섬 차고에서 빨간 '74 Vamos를 훔쳐 Watkins Auto Parts에서 파는 과정을 보여 줍니다. 일시정지 지도로 차고 위치를 알려 줍니다.",
+ "summary_en": "Shows stealing a red '74 Vamos from a garage on a small island in Capri Sound and selling it at Watkins Auto Parts. A pause map shows the garage location.",
+ "items": [{"name": "Declasse '74 Vamos", "type_ko": "머슬카", "type_en": "Muscle car"}],
+ "facts": [
+  {"key": "sell_price", "value": "$1,195"},
+  {"key": "access", "value": "Break In, Slim Jim / Smash Window", "value_ko": "차고 침입, 슬림짐 또는 창문 깨기"}
+ ],
+ "steps_ko": ["지도에서 Capri Sound의 작은 섬(Capri 북서쪽)으로 갑니다.", "차고 문에서 BREAK IN을 합니다.", "안에 있는 빨간 차를 Slim Jim 또는 Smash Window로 엽니다.", "차를 몰고 나와 Watkins Auto Parts에서 판매합니다."],
+ "steps_en": ["Go to the small island in Capri Sound on the map (north-west of Capri).", "Use BREAK IN on the garage door.", "Open the red car inside with Slim Jim or Smash Window.", "Drive it out and sell it at Watkins Auto Parts."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 12, "ko": "차고 문 BREAK IN", "en": "Break in at the garage door"},
+  {"t": 32, "ko": "일시정지 지도에 차고 위치 표시", "en": "Pause map shows the garage spot"},
+  {"t": 42, "ko": "Slim Jim / Smash Window 선택", "en": "Slim Jim / Smash Window prompt"},
+  {"t": 76, "ko": "Watkins Auto Parts 판매 화면, +$1,195", "en": "Sell screen at Watkins Auto Parts, +$1,195"}
+ ]
+}

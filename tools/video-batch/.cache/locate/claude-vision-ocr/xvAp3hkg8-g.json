@@ -1,0 +1,148 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   435,
+   350,
+   453,
+   384
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "LB",
+    "box_2d": [
+     153,
+     65,
+     168,
+     103
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     151,
+     149,
+     172,
+     383
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     151,
+     429,
+     170,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     151,
+     548,
+     170,
+     648
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     150,
+     651,
+     173,
+     836
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     153,
+     889,
+     168,
+     931
+    ]
+   },
+   {
+    "text": "KELLY COUNTY",
+    "box_2d": [
+     278,
+     498,
+     317,
+     927
+    ]
+   },
+   {
+    "text": "LE",
+    "box_2d": [
+     459,
+     828,
+     509,
+     981
+    ]
+   },
+   {
+    "text": "Gellhorn Intl.",
+    "box_2d": [
+     793,
+     226,
+     836,
+     759
+    ]
+   },
+   {
+    "text": "Raceway",
+    "box_2d": [
+     850,
+     245,
+     889,
+     614
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "road junction east branch",
+    "screen": [
+     437.5,
+     467.6
+    ],
+    "map": [
+     317.3,
+     435.3
+    ]
+   },
+   {
+    "name": "pad road NE end",
+    "screen": [
+     410,
+     389
+    ],
+    "map": [
+     305.2,
+     426.8
+    ]
+   },
+   {
+    "name": "inlet east tip",
+    "screen": [
+     351.6,
+     400
+    ],
+    "map": [
+     308,
+     414
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   472,
+   474,
+   495,
+   508
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     153,
+     80,
+     170,
+     123
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     153,
+     172,
+     172,
+     383
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     153,
+     433,
+     172,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     153,
+     548,
+     172,
+     628
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     153,
+     678,
+     172,
+     824
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     153,
+     874,
+     170,
+     923
+    ]
+   },
+   {
+    "text": "Belpoint",
+    "box_2d": [
+     396,
+     279,
+     419,
+     418
+    ]
+   },
+   {
+    "text": "ISLAND",
+    "box_2d": [
+     641,
+     364,
+     684,
+     629
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "sand north tip",
+    "screen": [
+     440,
+     757
+    ],
+    "map": [
+     263.9,
+     519.4
+    ]
+   },
+   {
+    "name": "hook west tip",
+    "screen": [
+     487,
+     463
+    ],
+    "map": [
+     251.3,
+     523.6
+    ]
+   },
+   {
+    "name": "east coast corner",
+    "screen": [
+     568,
+     838
+    ],
+    "map": [
+     267.9,
+     530.3
+    ]
+   },
+   {
+    "name": "sand south tip",
+    "screen": [
+     654,
+     690
+    ],
+    "map": [
+     260.1,
+     536.2
+    ]
+   }
+  ]
+ }
+}

@@ -798,7 +798,8 @@
    -45.410792
   ],
   "source_urls": [
-   "https://www.youtube.com/watch?v=3BIggvXOMPY"
+   "https://www.youtube.com/watch?v=3BIggvXOMPY",
+   "https://www.youtube.com/watch?v=fv3f50FZNBw"
   ],
   "description": null,
   "ai_unreviewed": true,
@@ -1350,7 +1351,8 @@
    25.958045
   ],
   "source_urls": [
-   "https://www.youtube.com/watch?v=_fPVWEwmpcI"
+   "https://www.youtube.com/watch?v=_fPVWEwmpcI",
+   "https://www.youtube.com/watch?v=i6sbWOsAQXw"
   ],
   "description": null,
   "ai_unreviewed": true,
@@ -2048,6 +2050,25 @@
   "created_at": "2026-12-04"
  },
  {
+  "id": "ai-novak-laurent-argonaut-3",
+  "name": "Novak Laurent Argonaut",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 459.1,
+  "y": 577.2,
+  "ll": [
+   -18.597656,
+   -22.333817
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=aipfYPnT9O0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "aipfYPnT9O0",
+  "created_at": "2026-12-04"
+ },
+ {
   "id": "ai-rare-sports-car",
   "name": "Rare Sports Car",
   "group": "vehicles",
@@ -2599,7 +2620,8 @@
    -44.640518
   ],
   "source_urls": [
-   "https://www.youtube.com/watch?v=-5ZvTEmdK2A"
+   "https://www.youtube.com/watch?v=-5ZvTEmdK2A",
+   "https://www.youtube.com/watch?v=j3efUFMmqy4"
   ],
   "description": null,
   "ai_unreviewed": true,
@@ -2984,6 +3006,2305 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "xASL_aDK_J8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-cold-war-556-assault-rifle",
+  "name": "Cold War 556 Assault Rifle",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 339.4,
+  "y": 562.4,
+  "ll": [
+   -60.679688,
+   -17.442896
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=kRu5W3x3FA0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "kRu5W3x3FA0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-big-shots-tactical-gear-outfit",
+  "name": "Big Shots tactical gear outfit",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 451.3,
+  "y": 685.6,
+  "ll": [
+   -21.339844,
+   -51.965931
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=eO-jaG0HkZI"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "eO-jaG0HkZI",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-tuned-camo-wrapped-muscle-car",
+  "name": "tuned camo-wrapped muscle car",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 450.5,
+  "y": 591.7,
+  "ll": [
+   -21.621094,
+   -26.965163
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=JmKvynhaJGU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "JmKvynhaJGU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-paul-walker-s-fast-furious-car-green-coupe-with-vb",
+  "name": "Paul Walker's Fast & Furious car (green coupe with VB hood graphic, Dorbs and Terada Tires decals)",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 531.4,
+  "y": 472.6,
+  "ll": [
+   6.820313,
+   13.718574
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=xA0yA9I1OVw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "xA0yA9I1OVw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-alien-easter-egg-alien-body-in-a-restricted-underg",
+  "name": "Alien easter egg (alien body in a restricted underground room)",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 340.2,
+  "y": 407.2,
+  "ll": [
+   -60.398438,
+   34.539143
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Z8JkZrIw5j4"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Z8JkZrIw5j4",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-karin-futo-2",
+  "name": "Karin Futo",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 300.5,
+  "y": 374.1,
+  "ll": [
+   -74.355469,
+   43.554918
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=5cdXnYDeitQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "5cdXnYDeitQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-flame-painted-custom-coupe-car-collector",
+  "name": "flame-painted custom coupe (Car Collector)",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 266,
+  "y": 366.4,
+  "ll": [
+   -86.484375,
+   45.484784
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=X1y24jLWg-s"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "X1y24jLWg-s",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-dubsta",
+  "name": "Dubsta",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 432,
+  "y": 347.4,
+  "ll": [
+   -28.125,
+   49.973836
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=kcuB9mr9GCE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "kcuB9mr9GCE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-nine1nine-nightclub",
+  "name": "Nine1Nine nightclub",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 493.3,
+  "y": 501.1,
+  "ll": [
+   -6.574219,
+   3.829178
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=-XVyZ4-8gdU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "-XVyZ4-8gdU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-secret-cabin",
+  "name": "Secret cabin",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 454.1,
+  "y": 296.7,
+  "ll": [
+   -20.355469,
+   60.117429
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=HRKcFgROfDM"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "HRKcFgROfDM",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-red-supercar",
+  "name": "red supercar",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 540.7,
+  "y": 495.9,
+  "ll": [
+   10.089844,
+   5.650972
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=pFKtFL7BiFI"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "pFKtFL7BiFI",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-maibatsu-97-penumbra-ff",
+  "name": "Maibatsu '97 Penumbra FF",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 532.5,
+  "y": 475.7,
+  "ll": [
+   7.207031,
+   12.65749
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=g6pNfpij-JE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "g6pNfpij-JE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-paul-walker-s-car-green-and-blue-tuner-coupe-with-",
+  "name": "Paul Walker's car (green and blue tuner coupe with Terada Tires livery)",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 530.3,
+  "y": 475.6,
+  "ll": [
+   6.433594,
+   12.691789
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=jt71BM2dKJc"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "jt71BM2dKJc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-truffade-thrax",
+  "name": "Truffade Thrax",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 479.6,
+  "y": 502.8,
+  "ll": [
+   -11.390625,
+   3.232659
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=OkOlElWAI4k"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "OkOlElWAI4k",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-74-vamos-2",
+  "name": "Declasse '74 Vamos",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 311.6,
+  "y": 430.2,
+  "ll": [
+   -70.453125,
+   27.621247
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=JQ4N2fXEIvE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "JQ4N2fXEIvE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-driveshaft-gauntlet",
+  "name": "Bravado Driveshaft Gauntlet",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 355,
+  "y": 298.8,
+  "ll": [
+   -55.195313,
+   59.74754
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=F8QqCqhDw8w"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "F8QqCqhDw8w",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-kingpin-bowling",
+  "name": "Kingpin Bowling",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 313.9,
+  "y": 419.3,
+  "ll": [
+   -69.644531,
+   30.962537
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=YAvyed7SZC0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "YAvyed7SZC0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-74-vamos",
+  "name": "'74 Vamos",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 282.9,
+  "y": 490.8,
+  "ll": [
+   -80.542969,
+   7.432194
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=yfvXnuY5YrU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "yfvXnuY5YrU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-sea-sparrow",
+  "name": "Sea Sparrow",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 396.8,
+  "y": 651.2,
+  "ll": [
+   -40.5,
+   -43.885225
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=ggutLwNFrP4"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "ggutLwNFrP4",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-buccaneer",
+  "name": "Buccaneer",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 474.3,
+  "y": 292.4,
+  "ll": [
+   -13.253906,
+   60.862033
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=GvLrkbWi6fU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "GvLrkbWi6fU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-gold-rush-tempesta",
+  "name": "Gold Rush Tempesta",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 566.2,
+  "y": 435.6,
+  "ll": [
+   19.054688,
+   25.926431
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=JdWvNhW90dQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "JdWvNhW90dQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-shark-knife",
+  "name": "Shark Knife",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 414,
+  "y": 225.6,
+  "ll": [
+   -34.453125,
+   70.425023
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=RQCU8qzsAj8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "RQCU8qzsAj8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-copperheads-gauntlet",
+  "name": "Copperheads Gauntlet",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 436.3,
+  "y": 384.7,
+  "ll": [
+   -26.613281,
+   40.793851
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=4PFDiiNB9uk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "4PFDiiNB9uk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-low-point-nipper-38-pistol-2",
+  "name": "Low Point Nipper .38 Pistol",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 483.9,
+  "y": 512.2,
+  "ll": [
+   -9.878906,
+   -0.070312
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=LfpqpLJEA2U"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "LfpqpLJEA2U",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-message-in-a-bottle",
+  "name": "Message in a bottle",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 393.7,
+  "y": 695.9,
+  "ll": [
+   -41.589844,
+   -54.141845
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=DImuizq6il8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "DImuizq6il8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-private-jet",
+  "name": "Private jet",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 465.2,
+  "y": 404.9,
+  "ll": [
+   -16.453125,
+   35.20254
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=KueG6WgSUSA"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "KueG6WgSUSA",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-halloween-themed-station-wagon-dark-blue-with-gree",
+  "name": "Halloween-themed station wagon (dark blue with green glow trim, \"LET'S HAUNT!\" lettering)",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 305.8,
+  "y": 512.8,
+  "ll": [
+   -72.492188,
+   -0.281249
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=t2ZviA-780s"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "t2ZviA-780s",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-the-assassin",
+  "name": "The Assassin",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 340.2,
+  "y": 725.8,
+  "ll": [
+   -60.398438,
+   -59.853644
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=SCeGodGz9co"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "SCeGodGz9co",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-kit-car",
+  "name": "Kit car",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 542.2,
+  "y": 474.2,
+  "ll": [
+   10.617188,
+   13.171492
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=bznFIo06JJk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "bznFIo06JJk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-dominator-gt",
+  "name": "Vapid Dominator GT",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 503.3,
+  "y": 597.4,
+  "ll": [
+   -3.058594,
+   -28.736837
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=8e37a1-FgVw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "8e37a1-FgVw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-progen-royal-ruby-emerus",
+  "name": "Progen Royal Ruby Emerus",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 528.9,
+  "y": 473.5,
+  "ll": [
+   5.941406,
+   13.410994
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=TgkHgD2BUT0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "TgkHgD2BUT0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-progen-black-widow-emerus",
+  "name": "Progen Black Widow Emerus",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 559.7,
+  "y": 517.5,
+  "ll": [
+   16.769531,
+   -1.933227
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Ye0JOC8U14A"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Ye0JOC8U14A",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-golden-gun",
+  "name": "Golden gun",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 432.1,
+  "y": 467,
+  "ll": [
+   -28.089844,
+   15.623037
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=q8_vxvJbkQQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "q8_vxvJbkQQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-casa-guardia",
+  "name": "Casa Guardia",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 477.3,
+  "y": 503.2,
+  "ll": [
+   -12.199219,
+   3.092248
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=7lKiRrzMGTc"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "7lKiRrzMGTc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-tommy-s-armory-container",
+  "name": "Tommy's armory container",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 533.9,
+  "y": 512,
+  "ll": [
+   7.699219,
+   0
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=GaoyyRH9jDo"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "GaoyyRH9jDo",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-karin-contender",
+  "name": "Karin Contender",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 529.2,
+  "y": 558.2,
+  "ll": [
+   6.046875,
+   -16.028919
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=9bL23mkakOI"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "9bL23mkakOI",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-fountain-of-youth",
+  "name": "Fountain of Youth",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 337.1,
+  "y": 536.9,
+  "ll": [
+   -61.488281,
+   -8.720046
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=UO2ixjVodNo"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "UO2ixjVodNo",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-big-cat-furia",
+  "name": "Big Cat Furia",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 542.1,
+  "y": 492.4,
+  "ll": [
+   10.582031,
+   6.874074
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=aVr9reJILMU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "aVr9reJILMU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-monster-trucks",
+  "name": "Monster trucks",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 397.4,
+  "y": 632.7,
+  "ll": [
+   -40.289063,
+   -39.014062
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=03Eo7xpjf18"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "03Eo7xpjf18",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-gold-g-wagon",
+  "name": "Gold G-Wagon",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 534.5,
+  "y": 493.6,
+  "ll": [
+   7.910156,
+   6.455051
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=FIl_E6vJvVw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "FIl_E6vJvVw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-72-tulip",
+  "name": "Declasse '72 Tulip",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 450.5,
+  "y": 687,
+  "ll": [
+   -21.621094,
+   -52.268157
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=oWFoqNecJYc"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "oWFoqNecJYc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-san4san-hideout-safe-2-illegal-sneaker-trade-in-dr",
+  "name": "San4San hideout safe 2 (Illegal Sneaker Trade, In Drip Drops)",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 480.1,
+  "y": 466.2,
+  "ll": [
+   -11.214844,
+   15.893716
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=vUmc7EjtQW0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "vUmc7EjtQW0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-thrillbilly-pickup-truck",
+  "name": "ThrillBilly pickup truck",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 511.5,
+  "y": 560.3,
+  "ll": [
+   -0.175781,
+   -16.737219
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=x8rX6flaF3I"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "x8rX6flaF3I",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-big-cat-battista",
+  "name": "Big Cat Battista",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 540.6,
+  "y": 497.3,
+  "ll": [
+   10.054688,
+   5.160975
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=hgPwprrePDw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "hgPwprrePDw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-red-hot-hustler",
+  "name": "Red Hot Hustler",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 299.8,
+  "y": 507.2,
+  "ll": [
+   -74.601563,
+   1.687256
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=gwXxDpgTfNs"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "gwXxDpgTfNs",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-annis-drifter-elegy",
+  "name": "Annis Drifter Elegy",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 301,
+  "y": 433.9,
+  "ll": [
+   -74.179688,
+   26.462705
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=R-yPCFt9LF0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "R-yPCFt9LF0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-mojito-tempesta",
+  "name": "Mojito Tempesta",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 502,
+  "y": 552,
+  "ll": [
+   -3.515625,
+   -13.923404
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=j5BD9o8ZYb0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "j5BD9o8ZYb0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-pixie-cut",
+  "name": "Pixie Cut",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 562.3,
+  "y": 522.4,
+  "ll": [
+   17.683594,
+   -3.653771
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Tz9DpanHnAQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Tz9DpanHnAQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rainbow-bezel-gold-watch",
+  "name": "rainbow-bezel gold watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 538.7,
+  "y": 468.1,
+  "ll": [
+   9.386719,
+   15.25027
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=B7uIG_7y_es"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "B7uIG_7y_es",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-purple-supercar-ultra-luxe-found-in-a-container",
+  "name": "purple supercar (Ultra-Luxe, found in a container)",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 518.5,
+  "y": 504.3,
+  "ll": [
+   2.285156,
+   2.706025
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=4r_Q5uOWMhc"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "4r_Q5uOWMhc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-es18-the-guardian-pistol",
+  "name": "ES18 The Guardian pistol",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 408.8,
+  "y": 273.3,
+  "ll": [
+   -36.28125,
+   63.968247
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=4Ki_I6VuQzQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "4Ki_I6VuQzQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-blue-axanthic-iguana",
+  "name": "Blue Axanthic Iguana",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 308.8,
+  "y": 559.3,
+  "ll": [
+   -71.4375,
+   -16.400255
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=48g8CGWg3Cw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "48g8CGWg3Cw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-drift-skyline",
+  "name": "Drift Skyline",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 302.9,
+  "y": 436.4,
+  "ll": [
+   -73.511719,
+   25.673216
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=xvAp3hkg8-g"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "xvAp3hkg8-g",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-dead-whale",
+  "name": "Dead Whale",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 288.4,
+  "y": 475.1,
+  "ll": [
+   -78.609375,
+   12.863218
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=AX-39Qht2Vo"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "AX-39Qht2Vo",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-yacht-wreck-safe",
+  "name": "Yacht Wreck safe",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 267,
+  "y": 516.8,
+  "ll": [
+   -86.132813,
+   -1.687256
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=mmq0YyyOlN8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "mmq0YyyOlN8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-lummox-county-sheriff-pickup",
+  "name": "Lummox County Sheriff pickup",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 455.4,
+  "y": 314,
+  "ll": [
+   -19.898438,
+   56.944974
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=bLcXdqjRfG0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "bLcXdqjRfG0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-golf-course",
+  "name": "Golf course",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 380.3,
+  "y": 399.9,
+  "ll": [
+   -46.300781,
+   36.626109
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=QFezphqkK7g"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "QFezphqkK7g",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-dominator-asp",
+  "name": "Vapid Dominator ASP",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 312.2,
+  "y": 432.2,
+  "ll": [
+   -70.242188,
+   26.996492
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=v4z6WmlqAOU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "v4z6WmlqAOU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-u-bermacht-glitterbomb-apoc",
+  "name": "Übermacht Glitterbomb APOC",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 473.3,
+  "y": 430.9,
+  "ll": [
+   -13.605469,
+   27.402983
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=aeapgwYXz6g"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "aeapgwYXz6g",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-gallivanter-big-shot-baller-std",
+  "name": "Gallivanter Big Shot Baller - STD",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 569.9,
+  "y": 443.6,
+  "ll": [
+   20.355469,
+   23.370497
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=PU4kXD3GEWo"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "PU4kXD3GEWo",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rusty-project-sports-coupe",
+  "name": "rusty project sports coupe",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 492.1,
+  "y": 475.4,
+  "ll": [
+   -6.996094,
+   12.760375
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=PX5jt0xiXVg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "PX5jt0xiXVg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-victoria-lee-jeweler",
+  "name": "Victoria Lee Jeweler",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 304.7,
+  "y": 500.8,
+  "ll": [
+   -72.878906,
+   3.934404
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=KB6UwMmMiZ0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "KB6UwMmMiZ0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-imponte-soaring-phoenix",
+  "name": "Imponte Soaring Phoenix",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 361.6,
+  "y": 615.6,
+  "ll": [
+   -52.875,
+   -34.190903
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=qPRyAOsuG7Q"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "qPRyAOsuG7Q",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-gold-ticket",
+  "name": "Gold ticket",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 360.5,
+  "y": 621.8,
+  "ll": [
+   -53.261719,
+   -35.97445
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=SIPMaXKbJxU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "SIPMaXKbJxU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-19-buffalo",
+  "name": "Bravado '19 Buffalo",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 305.3,
+  "y": 433.8,
+  "ll": [
+   -72.667969,
+   26.494174
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=ZjHpl_JpcjY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "ZjHpl_JpcjY",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-western-driveshaft-sovereign",
+  "name": "Western Driveshaft Sovereign",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 301.9,
+  "y": 489.2,
+  "ll": [
+   -73.863281,
+   7.989606
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=rvRoD0uVkvE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "rvRoD0uVkvE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-white-luxury-convertible",
+  "name": "white luxury convertible",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 530.8,
+  "y": 439.1,
+  "ll": [
+   6.609375,
+   24.814659
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=6a_jC-bTmHY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "6a_jC-bTmHY",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crown-jewels",
+  "name": "Crown Jewels",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 425.1,
+  "y": 492.1,
+  "ll": [
+   -30.550781,
+   6.978773
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=OHsu6rW88SA"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "OHsu6rW88SA",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-skala",
+  "name": "Skala",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 508.2,
+  "y": 395.6,
+  "ll": [
+   -1.335938,
+   37.829745
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=9iEEV0P_Icw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "9iEEV0P_Icw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-imponte-77-phoenix",
+  "name": "Imponte '77 Phoenix",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 303.4,
+  "y": 436.2,
+  "ll": [
+   -73.335938,
+   25.736571
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=M8alhNGvL18"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "M8alhNGvL18",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-u-bermacht-85-sentinel",
+  "name": "Übermacht '85 Sentinel",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 308.7,
+  "y": 503.7,
+  "ll": [
+   -71.472656,
+   2.916708
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=BECxbzZaBns"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "BECxbzZaBns",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-invetero-64-coquette",
+  "name": "Invetero '64 Coquette",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 281.6,
+  "y": 498.2,
+  "ll": [
+   -81,
+   4.845775
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=09J_cih1O2s"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "09J_cih1O2s",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-rocket-slamvan",
+  "name": "Vapid Rocket Slamvan",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 395.7,
+  "y": 619.2,
+  "ll": [
+   -40.886719,
+   -35.231262
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=K7pPUfm-OYQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "K7pPUfm-OYQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rococo-rich",
+  "name": "Rococo Rich",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 573.7,
+  "y": 494.6,
+  "ll": [
+   21.691406,
+   6.105599
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=-ASfqjISaT0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "-ASfqjISaT0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-key-lento",
+  "name": "Key Lento",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 456.2,
+  "y": 679.4,
+  "ll": [
+   -19.617188,
+   -50.602765
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=RnbxU24Dn7s"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "RnbxU24Dn7s",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-hamlet-warehouse-stash",
+  "name": "Hamlet Warehouse stash",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 457.5,
+  "y": 603.8,
+  "ll": [
+   -19.160156,
+   -30.690833
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Ltro0q1hfl0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Ltro0q1hfl0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-07-buffalo",
+  "name": "Bravado '07 Buffalo",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 301.3,
+  "y": 444,
+  "ll": [
+   -74.074219,
+   23.241346
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=omVVeM3HlOE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "omVVeM3HlOE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-hidden-yacht-treasure",
+  "name": "Hidden yacht treasure",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 251.6,
+  "y": 522.5,
+  "ll": [
+   -91.546875,
+   -3.688855
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=aTk9h3l8OR8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "aTk9h3l8OR8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-elven-queen-youga",
+  "name": "Bravado Elven Queen Youga",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 301,
+  "y": 488.5,
+  "ll": [
+   -74.179688,
+   8.233237
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=uSKW_z1HA9g"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "uSKW_z1HA9g",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-citrus-ganado",
+  "name": "Vapid Citrus Ganado",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 334.8,
+  "y": 518.1,
+  "ll": [
+   -62.296875,
+   -2.144031
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=BimVv5G4Na0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "BimVv5G4Na0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-jackals-caracara",
+  "name": "Vapid Jackals Caracara",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 315.7,
+  "y": 520.5,
+  "ll": [
+   -69.011719,
+   -2.986927
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=xhY9x_yQXxY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "xhY9x_yQXxY",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-marabunta-grande-type-9-smg",
+  "name": "Marabunta Grande Type 9 SMG",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 474.1,
+  "y": 294.6,
+  "ll": [
+   -13.324219,
+   60.483209
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=LCg5NkDhLAg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "LCg5NkDhLAg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-32-hustler",
+  "name": "Vapid '32 Hustler",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 302.8,
+  "y": 447.9,
+  "ll": [
+   -73.546875,
+   21.975651
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=8XtqfVMuqL8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "8XtqfVMuqL8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-kowalski",
+  "name": "Kowalski",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 513.5,
+  "y": 387.2,
+  "ll": [
+   0.527344,
+   40.125131
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=r7tOVIWO2og"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "r7tOVIWO2og",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-classic-hot-rod",
+  "name": "Classic Hot Rod",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 271.9,
+  "y": 377.7,
+  "ll": [
+   -84.410156,
+   42.630726
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=XKFQDFO6E8c"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "XKFQDFO6E8c",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-red-hot-hustler",
+  "name": "Vapid Red Hot Hustler",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 289,
+  "y": 512.7,
+  "ll": [
+   -78.398438,
+   -0.246093
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=UbbzIFFdq6k"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "UbbzIFFdq6k",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-red-and-white-lowrider-classic-sedan-with-tail-fin",
+  "name": "red and white lowrider classic sedan with tail fins",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 433.7,
+  "y": 338.4,
+  "ll": [
+   -27.527344,
+   51.965931
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=NnHk4yu8yvg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "NnHk4yu8yvg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-acid-youga",
+  "name": "Bravado Acid Youga",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 300.9,
+  "y": 490.9,
+  "ll": [
+   -74.214844,
+   7.397332
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=bLoxMuQfibE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "bLoxMuQfibE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-donovan-banks-co",
+  "name": "Donovan Banks & Co.",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 478.4,
+  "y": 572,
+  "ll": [
+   -11.8125,
+   -20.632784
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=ojc6ed1Uysg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "ojc6ed1Uysg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-mammoth-92-patriot",
+  "name": "Mammoth '92 Patriot",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 429.7,
+  "y": 646.9,
+  "ll": [
+   -28.933594,
+   -42.785726
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=cCSY3ZrqP7E"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "cCSY3ZrqP7E",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-bullion-gauntlet",
+  "name": "Bravado Bullion Gauntlet",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 491.4,
+  "y": 297.2,
+  "ll": [
+   -7.242188,
+   60.029734
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=y9eKBChpNfw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "y9eKBChpNfw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-pegassi-splattered-vitello",
+  "name": "Pegassi Splattered Vitello",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 289,
+  "y": 496,
+  "ll": [
+   -78.398438,
+   5.615986
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Rh4aSvLBaCw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Rh4aSvLBaCw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-ruiner",
+  "name": "Ruiner",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 446.6,
+  "y": 687.4,
+  "ll": [
+   -22.992188,
+   -52.354132
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=AUA4A21OFkk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "AUA4A21OFkk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-maibatsu-royal-sanchez",
+  "name": "Maibatsu Royal Sanchez",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 394.3,
+  "y": 587,
+  "ll": [
+   -41.378906,
+   -25.482951
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=P2IwCzHN5f4"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "P2IwCzHN5f4",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-western-peacock-sovereign",
+  "name": "Western Peacock Sovereign",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 319.8,
+  "y": 539.9,
+  "ll": [
+   -67.570313,
+   -9.761032
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=j_jMcFCyKE4"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "j_jMcFCyKE4",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-sirius-61-sungrazer",
+  "name": "Sirius '61 Sungrazer",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 369.4,
+  "y": 613,
+  "ll": [
+   -50.132813,
+   -33.431441
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=2AjMCOk5NWQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "2AjMCOk5NWQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-64-mamba-gt",
+  "name": "Declasse '64 Mamba GT",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 317.5,
+  "y": 438,
+  "ll": [
+   -68.378906,
+   25.165173
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Qo86LW3DlL0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Qo86LW3DlL0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-benefactor-lagunen-schafter",
+  "name": "Benefactor Lagunen-Schafter",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 563.8,
+  "y": 484.3,
+  "ll": [
+   18.210937,
+   9.69173
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=1ENtJouRngU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "1ENtJouRngU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-invetero-enforcer-coquette",
+  "name": "Invetero Enforcer Coquette",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 295.8,
+  "y": 517.4,
+  "ll": [
+   -76.007813,
+   -1.89809
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=jaoPlKqQBLY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "jaoPlKqQBLY",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-brute-cherry-popper-boxville",
+  "name": "Brute Cherry Popper Boxville",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 388.4,
+  "y": 594.8,
+  "ll": [
+   -43.453125,
+   -27.932298
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=FbmuUBkicCg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "FbmuUBkicCg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-montagne",
+  "name": "Vapid Montagne",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 309.4,
+  "y": 509.5,
+  "ll": [
+   -71.226563,
+   0.878872
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=JuU35czxXCw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "JuU35czxXCw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-osprey-driveshaft-journey",
+  "name": "Osprey Driveshaft Journey",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 373.7,
+  "y": 613.2,
+  "ll": [
+   -48.621094,
+   -33.4901
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=cvmjN4ra8wU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "cvmjN4ra8wU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-mtl-pumper",
+  "name": "MTL Pumper",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 314.6,
+  "y": 509.3,
+  "ll": [
+   -69.398437,
+   0.949175
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=-arJ6F8hnRo"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "-arJ6F8hnRo",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-55-bobcat-500",
+  "name": "Declasse '55 Bobcat 500",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 330.1,
+  "y": 532.5,
+  "ll": [
+   -63.949219,
+   -7.188101
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=fQlR3qaoEd8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "fQlR3qaoEd8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-king-of-swing-youga",
+  "name": "Bravado King of Swing Youga",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 388.3,
+  "y": 613.9,
+  "ll": [
+   -43.488281,
+   -33.695095
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Nd0Y-BFfaeg"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Nd0Y-BFfaeg",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-ambulance",
+  "name": "Declasse Ambulance",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 285.7,
+  "y": 506,
+  "ll": [
+   -79.558594,
+   2.108899
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=gsI3tXJ2R-k"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "gsI3tXJ2R-k",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-dominator",
+  "name": "Vapid Dominator",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 313.3,
+  "y": 438.4,
+  "ll": [
+   -69.855469,
+   25.037829
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=saifyEHb9gs"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "saifyEHb9gs",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-vapid-56-slamvan",
+  "name": "Vapid '56 Slamvan",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 302.1,
+  "y": 447.9,
+  "ll": [
+   -73.792969,
+   21.975651
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=_ZvFyFlMHek"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "_ZvFyFlMHek",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-declasse-67-yosemite",
+  "name": "Declasse '67 Yosemite",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 302.6,
+  "y": 447.4,
+  "ll": [
+   -73.617187,
+   22.138567
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=uhzM7HU0cHc"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "uhzM7HU0cHc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-buckingham-gilf-windsor",
+  "name": "Buckingham Gilf Windsor",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 280.6,
+  "y": 495.1,
+  "ll": [
+   -81.351562,
+   5.930787
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=DtltwulxHj0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "DtltwulxHj0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-progen-seaspray-emerus",
+  "name": "Progen Seaspray Emerus",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 284.9,
+  "y": 504.6,
+  "ll": [
+   -79.839844,
+   2.600669
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=UZrTw_13NgQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "UZrTw_13NgQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-sirius-springtime-sungrazer",
+  "name": "Sirius Springtime Sungrazer",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 297.8,
+  "y": 507.5,
+  "ll": [
+   -75.304688,
+   1.58183
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=6gInUiajoxQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "6gInUiajoxQ",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-stanley-furrow-tc-2350",
+  "name": "Stanley Furrow TC 2350",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 324.1,
+  "y": 545.1,
+  "ll": [
+   -66.058594,
+   -11.557533
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=33SaCt-33ck"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "33SaCt-33ck",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-pawn-stash",
+  "name": "Pawn Stash",
+  "group": "secrets",
+  "kind": "treasure",
+  "x": 494.7,
+  "y": 463.6,
+  "ll": [
+   -6.082031,
+   16.770883
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=rY8gkpC0B1Q"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "rY8gkpC0B1Q",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-jack-sheepe-99-fieldmaster",
+  "name": "Jack Sheepe '99 Fieldmaster",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 322.9,
+  "y": 539.8,
+  "ll": [
+   -66.480469,
+   -9.726383
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=zhzKJfPtABw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "zhzKJfPtABw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-annis-elegy",
+  "name": "Annis Elegy",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 522.1,
+  "y": 400.8,
+  "ll": [
+   3.550781,
+   36.37176
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=wTIHZshaSp0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "wTIHZshaSp0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-osprey-erotic-journey",
+  "name": "Osprey Erotic Journey",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 388.7,
+  "y": 613.1,
+  "ll": [
+   -43.347656,
+   -33.460776
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=4z5oIHAUa44"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "4z5oIHAUa44",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-blanc-giroux",
+  "name": "Blanc & Giroux",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 505.1,
+  "y": 444,
+  "ll": [
+   -2.425781,
+   23.241346
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=OnDriuoLfdA"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "OnDriuoLfdA",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-lev-volkov-silver-basketball-card",
+  "name": "Lev Volkov (Silver) basketball card",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 283.2,
+  "y": 495.6,
+  "ll": [
+   -80.4375,
+   5.755919
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=_rTIP4hkK5A"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "_rTIP4hkK5A",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-pfister-hornet-growler",
+  "name": "Pfister Hornet Growler",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 580.7,
+  "y": 520.9,
+  "ll": [
+   24.152344,
+   -3.127352
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=cnvWVO0PMhw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "cnvWVO0PMhw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-progen-black-widow-emerus-2",
+  "name": "Progen Black Widow Emerus",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 551,
+  "y": 526.1,
+  "ll": [
+   13.710938,
+   -4.950859
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=LHzkGkPcQ2s"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "LHzkGkPcQ2s",
   "created_at": "2026-12-04"
  }
 ]

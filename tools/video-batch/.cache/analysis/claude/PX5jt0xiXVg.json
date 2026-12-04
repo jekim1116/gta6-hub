@@ -1,0 +1,28 @@
+{
+ "model": "claude-local-keyframes",
+ "analyzed_at": "2026-12-04",
+ "result": {
+  "is_gta6": true,
+  "category": "vehicle",
+  "items": [
+   "rusty project sports coupe"
+  ],
+  "shows_map": true,
+  "map_scene_s": 19,
+  "area": "Crosstown, Vice-Dale County",
+  "landmarks": [
+   "Vice-Dale County",
+   "Atlantic Ocean",
+   "247 - BAYSIDE",
+   "NE 14th St",
+   "Crosstown"
+  ],
+  "location_desc": "A rusty project sports coupe sits in a yard of wrecks behind buildings in Crosstown; the pause map places a destination pin in the Vice-Dale County city area, near a 247 - Bayside supermarket.",
+  "map_position": "Destination pin sits in the dense city grid on the coast side of Vice-Dale County, just beside the 247 - Bayside store icon (0.19 mi away at t19, 111 ft at t28).",
+  "how_to_get": "Go to the marked yard, load the rusty car onto the flatbed trailer, then drive it away.",
+  "location_ko": "Crosstown의 건물 뒤 폐차장 같은 마당에 있으며, 지도에서는 247 - BAYSIDE 상점 바로 근처에 목적지 핀이 찍혀 있습니다.",
+  "how_to_get_ko": "표시된 마당으로 가서 녹슨 차를 트레일러에 싣고 운반합니다.",
+  "evidence": "Video title says \"Nissan Skyline GTR Project Car\". t0-12 rusty project cars in a junk yard, woman pushes one onto a flatbed trailer; t19 pause map Destination pin in Vice-Dale County, Atlantic Ocean label; t28 zoomed map with 247 - BAYSIDE tooltip near the pin; t43 caption Crosstown while driving the car at night; t52/t61 map again with 247 - BAYSIDE.",
+  "confidence": 0.55
+ }
+}

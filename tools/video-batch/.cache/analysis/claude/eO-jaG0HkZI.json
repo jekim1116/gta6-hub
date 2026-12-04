@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"other",
+"items":["Big Shots tactical gear outfit","tactical pants (charcoal gray with lighter gray-tan pattern)","tank tops (three colors, earthy green shown)"],
+"shows_map":true,"map_scene_s":33,
+"area":"Key Lento (Chuck's Tackle); Vice City (Dr Froogal, Iron & Oak in Stockyard)",
+"landmarks":["Shoeless Keys","Gambit Bay","Key Lento","Chuck's Tackle","Dr Froogal","Vice City","Iron & Oak","Stockyard","Decor District","Bayside"],
+"location_desc":"The video visits several shops: a tactical-gear store (Chuck's Tackle, Ammu-Nation, on Key Lento), Dr Froogal (vintage clothing store) in Vice City, and Iron & Oak (Ammu-Nation) in Stockyard on the northern side of Vice City. The first shop interior (Big Shots tactical gear outfit) is probably Chuck's Tackle, shown next on the map, but this is not stated clearly.",
+"map_position":"At 33s the Chuck's Tackle gun-shop pin sits on the Key Lento island, north-central part, near the bridge road, south of Shoeless Keys and east of Gambit Bay.",
+"how_to_get":"Visit the clothing/tactical shops shown on the pause map and browse their racks (e.g. tank tops prompt at one shop).",
+"location_ko":"영상은 여러 상점을 소개합니다. Key Lento의 Chuck's Tackle(Ammu-Nation), Vice City의 Dr Froogal(빈티지 의류점), Vice City 북쪽 Stockyard의 Iron & Oak(Ammu-Nation)입니다. Big Shots 전술 장비 복장이 있는 첫 매장은 Chuck's Tackle로 보이지만 확실하지 않습니다.",
+"how_to_get_ko":"일시정지 지도에 표시된 상점에 들어가 진열대에서 옷을 고릅니다.",
+"evidence":"0s caption 'Do you want to dress like a professional criminal' (character in tactical vest). 14s store with TREADE.. sign, caption 'Here you'll find the Big Shots tactical gear outfit'. 33s map Chuck's Tackle (Ammu-Nation) near Key Lento, caption 'tackle and shot in the key'. 44s map Dr Froogal vintage store, caption 'Next is Dr Froogals'. 55s caption 'charcoal gray, and a lighter gray tan pattern' on pants. 69s prompt TANK TOPS, 'tank tops in three colors earthy green'. 82s caption 'Here you can find the one hole' (accessories store, unclear). 98s map Iron & Oak, Stockyard, Decor District/Bayside labels, caption 'on the northern side of Vice City, right...'.",
+"confidence":0.5}}

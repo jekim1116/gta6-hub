@@ -1,0 +1,86 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   452,
+   366,
+   472,
+   400
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     69,
+     60,
+     349
+    ]
+   },
+   {
+    "text": "МAР",
+    "box_2d": [
+     34,
+     414,
+     60,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     563,
+     60,
+     674
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     34,
+     739,
+     61,
+     931
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     93,
+     510,
+     114,
+     996
+    ]
+   },
+   {
+    "text": "STARFISH ISLAND.",
+    "box_2d": [
+     693,
+     110,
+     748,
+     898
+    ]
+   },
+   {
+    "text": "Footage: Insider Gaming",
+    "box_2d": [
+     813,
+     326,
+     832,
+     670
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret","items":["Tallaloko Knife"],
+"shows_map":false,"map_scene_s":null,
+"area":"Lakeside Holiday Homes","landmarks":["Lakeside Holiday Homes"],
+"location_desc":"A cabin at Lakeside Holiday Homes; inside, an attic-like room with candles, a ritual circle drawn on the floor, a projector screen and a keypad.",
+"map_position":"No pause map shown; only a small minimap edge is visible.",
+"how_to_get":"Inside the cabin, go through the keypad, find the ritual room with candles and break open the item to get the Tallaloko Knife.",
+"location_ko":"Lakeside Holiday Homes의 한 오두막 안. 촛불과 바닥의 의식 문양, 영사 스크린이 있는 방입니다.",
+"how_to_get_ko":"오두막 안의 키패드를 통과해 촛불이 켜진 의식 방에서 Tallaloko Knife를 획득합니다. 화면에는 'BREAK OPEN' 프롬프트가 나옵니다.",
+"evidence":"t0 caption: ordinary cabin hides a rare knife and $62K loot, there is a ritual; t5/t8/t13/t16/t19 pickup prompt TALLALOKO KNIFE; t16 caption LAKESIDE HOLIDAY HOMES; t19 caption through this keypad; t24 caption a gold-hilted dagger; t29 BREAK OPEN prompt, caption so you can't modify it. Title code 7304 unverified. OpusClip is a watermark.",
+"confidence":0.6}}

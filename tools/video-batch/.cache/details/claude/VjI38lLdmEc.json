@@ -1,0 +1,10 @@
+{"id":"VjI38lLdmEc",
+"summary_ko":"숲 바닥에 숨겨진 해치와 나무에 달린 키패드, 안쪽의 무기고를 보여 주는 영상입니다. 캡션은 안에 리스폰되는 공짜 탱크가 있다고 하지만, 지도나 지역 이름은 나오지 않고 화면도 실제 게임 장면인지 확실하지 않습니다.",
+"summary_en":"The video shows a hatch hidden in a forest floor, a keypad on a tree and an armory inside. A caption says a free tank respawns there, but no map or region is shown and the footage may not be real gameplay.",
+"items":[{"name":"IAA Black Site","type_ko":"이스터에그","type_en":"Easter egg"}],
+"facts":[{"key":"other","label_ko":"보상","label_en":"Reward","value":"A free tank (respawns)","value_ko":"공짜 탱크 (리스폰)","uncertain":true}],
+"steps_ko":["숲 바닥의 해치를 찾습니다.","나무에 달린 키패드를 사용합니다.","웅크려 기어서 계속 안으로 들어갑니다."],
+"steps_en":["Find the hatch in the forest floor.","Use the keypad on a tree.","Crouch and crawl to keep going inside."],
+"tips_ko":["입구 근처에 'Danger / Authorized personnel only' 표지판이 있습니다."],
+"tips_en":["A 'Danger / Authorized personnel only' sign marks the way in."],
+"timeline":[{"t":0,"ko":"숲 바닥의 해치","en":"Hatch in the forest floor"},{"t":15,"ko":"나무에 달린 키패드","en":"Keypad on a tree"},{"t":34,"ko":"웅크려 기어서 이동","en":"Crouch and crawl"},{"t":49,"ko":"무기고와 리스폰되는 탱크","en":"Armory and respawning tank"}]}

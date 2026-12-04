@@ -1,0 +1,10 @@
+{"id":"GaoyyRH9jDo",
+"summary_ko":"Starfish Island의 옛 저택 근처 주황색 SCOOP 컨테이너 안에 개조된 무기가 가득한 무기고가 있다는 영상입니다. 컨테이너를 열면 저격총, 샷건, 런처 등이 벽에 걸려 있고, 경찰이 오기 전에 서둘러 챙기라고 합니다.",
+"summary_en":"Shows a weapon armory inside an orange SCOOP container near the old mansion on Starfish Island. Opening it reveals a wall of customized weapons (sniper, shotgun, launcher), and the video says to grab everything quickly before cops arrive.",
+"items":[{"name":"Deever Tech DSG SMG","type_ko":"기관단총","type_en":"SMG"}],
+"facts":[{"key":"access","value":"Bring the grinder","value_ko":"그라인더를 가져가기","uncertain":true}],
+"steps_ko":["지도에서 Starfish Island로 갑니다.","옛 저택 근처의 주황색 SCOOP 컨테이너를 찾습니다.","그라인더를 가져가 컨테이너를 엽니다.","벽의 무기를 모두 챙기고 경찰이 오기 전에 빠져나옵니다."],
+"steps_en":["Go to Starfish Island on the map.","Find the orange SCOOP container near the old mansion.","Bring the grinder and open the container.","Grab the weapons on the wall and leave before the cops arrive."],
+"tips_ko":["경찰이 곧 오므로 서두르라고 합니다."],
+"tips_en":["Cops arrive soon, so be quick."],
+"timeline":[{"t":0,"ko":"Tommy's armory 소개","en":"Tommy's armory intro"},{"t":7,"ko":"일시정지 지도에서 Starfish Island 표시","en":"Pause map shows Starfish Island"},{"t":19,"ko":"주황색 SCOOP 컨테이너","en":"Orange SCOOP container"},{"t":24,"ko":"개조 무기 벽, Deever Tech DSG SMG","en":"Weapon wall, Deever Tech DSG SMG"},{"t":37,"ko":"경찰 접근 경고","en":"Cops incoming warning"}]}

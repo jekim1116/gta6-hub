@@ -1,0 +1,131 @@
+{
+ "clip": [
+  27,
+  27
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 27,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   516,
+   468,
+   544,
+   535
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "Hidden ROLLS ROYCE",
+    "box_2d": [
+     121,
+     115,
+     153,
+     870
+    ]
+   },
+   {
+    "text": "Cash and guns",
+    "box_2d": [
+     161,
+     268,
+     201,
+     755
+    ]
+   },
+   {
+    "text": "location in GTA6!!!",
+    "box_2d": [
+     203,
+     115,
+     237,
+     736
+    ]
+   },
+   {
+    "text": "ROBBERY OPPORTUNITY",
+    "box_2d": [
+     494,
+     655,
+     513,
+     966
+    ]
+   },
+   {
+    "text": "S",
+    "box_2d": [
+     522,
+     483,
+     541,
+     525
+    ]
+   },
+   {
+    "text": "You overheard a conversation",
+    "box_2d": [
+     521,
+     598,
+     537,
+     996
+    ]
+   },
+   {
+    "text": "209 гt",
+    "box_2d": [
+     547,
+     437,
+     582,
+     544
+    ]
+   },
+   {
+    "text": "gang operations outside this r",
+    "box_2d": [
+     545,
+     598,
+     562,
+     996
+    ]
+   },
+   {
+    "text": "studio.",
+    "box_2d": [
+     569,
+     598,
+     584,
+     686
+    ]
+   },
+   {
+    "text": "O MEET LUCIA AT LOCATION @!",
+    "box_2d": [
+     606,
+     594,
+     627,
+     939
+    ]
+   },
+   {
+    "text": "GTA VI",
+    "box_2d": [
+     876,
+     792,
+     907,
+     966
+    ]
+   },
+   {
+    "text": "CLIPS",
+    "box_2d": [
+     905,
+     835,
+     922,
+     923
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["gold convertible (color-shifting paint) in a film studio", "Throttler Verro Longarm"],
+"shows_map": true, "map_scene_s": 27,
+"area": "unknown (no readable district name)", "landmarks": [],
+"location_desc": "A film-studio building flagged on the map as a Robbery Opportunity (Lucia). Inside, a gold convertible sits on a stage, with cash bags and guns elsewhere in the building.",
+"map_position": "Pin with an S icon and '209 ft' beside a highway interchange, near a green park at the left edge; no readable labels.",
+"how_to_get": "Go to the Robbery Opportunity location, enter the studio through the glass doors, and carry the loot bags past the stage and storage rooms; the weapon wheel at the end shows the guns gained.",
+"location_ko": "지도에서 Lucia의 'Robbery Opportunity'로 표시된 영화 스튜디오 건물입니다. 지도의 라벨은 읽을 수 없습니다.",
+"how_to_get_ko": "Robbery Opportunity 위치의 스튜디오로 들어가 유리문과 보관실을 지나 현금 가방을 챙기고, 스튜디오 무대에 있는 금색 컨버터블을 확인합니다.",
+"evidence": "t0 gold convertible on a studio stage, player carrying a duffel bag, title caption says 'Hidden ROLLS ROYCE' (creator's real-world brand). t27 pause map: 'ROBBERY OPPORTUNITY - You overheard a conversation ... gang operations outside this ... studio. MEET LUCIA AT LOCATION', pin with '209 ft'. t41 glass doors, t55 back room, t69 kitchen-like table and floor cash, t83 studio with cases, t97 stairwell. t111 weapon wheel: Throttler Verro Longarm, rifle 25/115, shotgun 4/72.",
+"confidence": 0.5}}

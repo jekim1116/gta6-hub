@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Casa Guardia", "Sticky Bomb", "Watch"],
+"shows_map": true, "map_scene_s": 5,
+"area": "Rockridge", "landmarks": ["Rockridge", "Casa Guardia Little", "Saber Shipping"],
+"location_desc": "The Casa Guardia Little robbery spot, a Cuba landmark of the Guardia Brothers, shown on the pause map south of the Rockridge label. The video then shows a safe, a sticky bomb and a watch on the upstairs desk.",
+"map_position": "Rooster-icon marker with a 78 ft distance label, below and right of the Rockridge label, beside the canal/coast on its right side and a highway to the east.",
+"how_to_get": "Rob Casa Guardia Little: guards patrol everywhere, a safe is opened with bombs beside it, and a watch and a sticky bomb sit on the upstairs desk. The title says a free nitrous car is included.",
+"location_ko": "Rockridge 라벨 남쪽, Casa Guardia Little 강도 장소 (일시정지 지도에서 수탉 아이콘으로 표시)",
+"how_to_get_ko": "Casa Guardia Little을 털면 됩니다. 경비병이 곳곳을 순찰하고, 금고 옆에 폭탄이 있으며, 2층 책상에 Watch와 Sticky Bomb이 놓여 있습니다. 제목에 따르면 니트로 차량도 무료로 얻습니다.",
+"evidence": "0s caption '4 PRIZES + NITROUS CAR' over an orange striped car with green underglow; 5s pause map with Casa Guardia Little pin, 'Guardia Brothers ... Cuba landmark ... robberies' panel, 78 ft; 9s weapon wheel 'DOES NOT COUNT'; 13s 'GUARDS PATROL EVERYWHERE'; 17s 'GUARDIA BROTHERS FRA... ASSAULT'; 25s handwritten map 'AT SABER SHIPPING' (Oficina 1122, Botas 8046); 30s 'BOMBS SIT BESIDE' a safe; 35s 'STICKY BOMB' and 'WATCH' prompts 'ON THE UPSTAIRS DESK'.",
+"confidence": 0.6}}

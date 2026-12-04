@@ -1,0 +1,10 @@
+{"id":"Qo86LW3DlL0",
+"summary_ko":"Gellhorn의 레이스 트랙 피트 구역에서 Declasse '64 Mamba GT를 찾는 영상입니다. 일시정지 지도에 위치가 표시되고, 차량 정보 카드에는 접근이 Locked로 나옵니다.",
+"summary_en":"Shows where to find the Declasse '64 Mamba GT at the race track pit area in Gellhorn. The pause map marks the spot and the info card lists access as Locked.",
+"items":[{"name":"Declasse '64 Mamba GT","type_ko":"레이싱 차량","type_en":"Race car"}],
+"facts":[{"key":"sell_price","value":"$5,700"},{"key":"register_fee","value":"$29,500"},{"key":"access","value":"Locked","value_ko":"잠김"},{"key":"security","value":"None","value_ko":"없음"},{"key":"tracker","value":"Advanced"}],
+"steps_ko":["일시정지 지도에서 Gellhorn 붉은 구역 위쪽의 표시를 확인합니다.","그 위치의 레이스 트랙 피트 구역으로 갑니다.","파란색 43번 Declasse '64 Mamba GT를 찾습니다."],
+"steps_en":["On the pause map, find the marker at the top of the Gellhorn red zone.","Go to the race track pit area at that spot.","Find the blue number 43 Declasse '64 Mamba GT."],
+"tips_ko":["이곳 NPC가 레이스에 왔다면 마셜 Beau를 만나라고 말합니다."],
+"tips_en":["An NPC there says to see the marshal, Beau, if you are here to race."],
+"timeline":[{"t":0,"ko":"차량 정보 카드와 피트 구역","en":"Car info card at the pit area"},{"t":12,"ko":"지도에서 Gellhorn 위치 표시","en":"Pause map marks the Gellhorn spot"},{"t":34,"ko":"차량 정보 카드 다시 표시","en":"Info card shown again"},{"t":46,"ko":"레이스 관련 대사","en":"Race-related dialogue"}]}

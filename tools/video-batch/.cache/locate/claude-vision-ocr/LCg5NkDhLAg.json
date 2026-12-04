@@ -1,0 +1,122 @@
+{
+ "clip": [
+  7,
+  7
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 7,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   482,
+   468,
+   518,
+   532
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     140,
+     165,
+     162,
+     379
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     140,
+     433,
+     159,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     140,
+     548,
+     162,
+     831
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     140,
+     889,
+     159,
+     931
+    ]
+   },
+   {
+    "text": "oreau River",
+    "box_2d": [
+     273,
+     0,
+     293,
+     176
+    ]
+   },
+   {
+    "text": "East Lummox County",
+    "box_2d": [
+     362,
+     115,
+     401,
+     778
+    ]
+   },
+   {
+    "text": "Lake Tallalpho",
+    "box_2d": [
+     481,
+     303,
+     511,
+     536
+    ]
+   },
+   {
+    "text": "Millport Basin",
+    "box_2d": [
+     576,
+     789,
+     601,
+     997
+    ]
+   },
+   {
+    "text": "rth Leonard County",
+    "box_2d": [
+     733,
+     0,
+     767,
+     559
+    ]
+   },
+   {
+    "text": "HEAD OVER TO",
+    "box_2d": [
+     797,
+     203,
+     836,
+     793
+    ]
+   },
+   {
+    "text": "Clip: Nfxce Gta (FB)",
+    "box_2d": [
+     959,
+     23,
+     979,
+     330
+    ]
+   }
+  ]
+ }
+}

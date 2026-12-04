@@ -1,0 +1,203 @@
+{
+ "clip": [
+  22,
+  22
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 22,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   455,
+   480,
+   482,
+   520
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "DOM'S CHEVELLE",
+    "box_2d": [
+     166,
+     199,
+     203,
+     801
+    ]
+   },
+   {
+    "text": "Declasse '74 Vamos",
+    "box_2d": [
+     224,
+     349,
+     244,
+     651
+    ]
+   },
+   {
+    "text": "miwam",
+    "box_2d": [
+     325,
+     11,
+     330,
+     69
+    ]
+   },
+   {
+    "text": "WehWx",
+    "box_2d": [
+     325,
+     360,
+     330,
+     452
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     323,
+     467,
+     332,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     321,
+     517,
+     332,
+     559
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     323,
+     567,
+     332,
+     636
+    ]
+   },
+   {
+    "text": "ВOIDOIOEI",
+    "box_2d": [
+     349,
+     8,
+     496,
+     46
+    ]
+   },
+   {
+    "text": "S5,803 6",
+    "box_2d": [
+     349,
+     912,
+     360,
+     985
+    ]
+   },
+   {
+    "text": "S248 *",
+    "box_2d": [
+     360,
+     923,
+     373,
+     981
+    ]
+   },
+   {
+    "text": "1.11",
+    "box_2d": [
+     375,
+     931,
+     379,
+     977
+    ]
+   },
+   {
+    "text": "REOERTER t",
+    "box_2d": [
+     549,
+     904,
+     563,
+     985
+    ]
+   },
+   {
+    "text": "2D VIEW TR",
+    "box_2d": [
+     567,
+     916,
+     576,
+     981
+    ]
+   },
+   {
+    "text": "SEU BESWINETIONC",
+    "box_2d": [
+     599,
+     870,
+     606,
+     977
+    ]
+   },
+   {
+    "text": "AOO MARKER O",
+    "box_2d": [
+     580,
+     889,
+     591,
+     985
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     612,
+     935,
+     623,
+     981
+    ]
+   },
+   {
+    "text": "Clip: Maka91Productions",
+    "box_2d": [
+     636,
+     15,
+     651,
+     307
+    ]
+   },
+   {
+    "text": "@TheLeonidaDetour",
+    "box_2d": [
+     664,
+     318,
+     687,
+     686
+    ]
+   },
+   {
+    "text": "locked in a mansion garage",
+    "box_2d": [
+     697,
+     195,
+     733,
+     805
+    ]
+   },
+   {
+    "text": "on this private island.",
+    "box_2d": [
+     735,
+     264,
+     767,
+     743
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{"id":"jaoPlKqQBLY",
+"summary_ko":"카프리 경찰서 앞 잔디밭의 좌대 위에 전시된 Invetero Enforcer Coquette를 보여 주는 영상입니다. 차량 정보 화면과 일시정지 지도로 카프리 위치를 확인합니다.",
+"summary_en":"The video shows an Invetero Enforcer Coquette on display on a plinth in front of the Capri Police Department, with its info card and a pause map placing it in Capri.",
+"items":[{"name":"Invetero Enforcer Coquette","type_ko":"스포츠카","type_en":"Sport car"}],
+"facts":[{"key":"other","label_ko":"좌석","label_en":"Seats","value":"2"},{"key":"other","label_ko":"수납","label_en":"Storage","value":"2"},{"key":"other","label_ko":"시대","label_en":"Era","value":"2020s Current"},{"key":"other","label_ko":"차체 상태","label_en":"Body condition","value":"Top"}],
+"steps_ko":["지도에서 카프리(Capri) 섬으로 갑니다.","Capri Police Department 건물 앞 잔디밭으로 갑니다.","좌대 위에 전시된 차량을 찾습니다."],
+"steps_en":["Go to Capri island on the map.","Head to the lawn in front of the Capri Police Department.","Find the car displayed on the plinth."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"경찰서 앞 좌대의 차량에 접근","en":"Approaching the car on the plinth"},{"t":10,"ko":"차량 정보 화면 표시","en":"Vehicle info card shown"},{"t":31,"ko":"일시정지 지도에서 카프리 위치 확인","en":"Pause map shows Capri"}]}

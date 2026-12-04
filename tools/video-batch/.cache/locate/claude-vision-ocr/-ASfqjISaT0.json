@@ -1,0 +1,230 @@
+{
+ "clip": [
+  80,
+  80
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 80,
+  "frame_w": 1920,
+  "frame_h": 1080,
+  "marker": [
+   438,
+   430,
+   476,
+   458
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "9:17 am",
+    "box_2d": [
+     34,
+     15,
+     57,
+     65
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     362,
+     66,
+     450
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     470,
+     65,
+     500
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     517,
+     65,
+     554
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     33,
+     573,
+     67,
+     636
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     38,
+     659,
+     57,
+     675
+    ]
+   },
+   {
+    "text": "$B,177 6 nti",
+    "box_2d": [
+     118,
+     909,
+     154,
+     998
+    ]
+   },
+   {
+    "text": "50",
+    "box_2d": [
+     157,
+     940,
+     188,
+     963
+    ]
+   },
+   {
+    "text": "norial Island",
+    "box_2d": [
+     260,
+     45,
+     284,
+     131
+    ]
+   },
+   {
+    "text": "GABRIEL WEXLER",
+    "box_2d": [
+     406,
+     545,
+     437,
+     653
+    ]
+   },
+   {
+    "text": "Popular beauty salon offering the best",
+    "box_2d": [
+     448,
+     547,
+     475,
+     797
+    ]
+   },
+   {
+    "text": "in day-to-night styling.",
+    "box_2d": [
+     487,
+     545,
+     513,
+     687
+    ]
+   },
+   {
+    "text": "STYLE",
+    "box_2d": [
+     529,
+     545,
+     548,
+     578
+    ]
+   },
+   {
+    "text": "BEAUTY SALON",
+    "box_2d": [
+     528,
+     731,
+     552,
+     802
+    ]
+   },
+   {
+    "text": "Ocean Leach",
+    "box_2d": [
+     555,
+     403,
+     590,
+     502
+    ]
+   },
+   {
+    "text": "FEATURES",
+    "box_2d": [
+     571,
+     545,
+     594,
+     595
+    ]
+   },
+   {
+    "text": "tarfish Island",
+    "box_2d": [
+     582,
+     0,
+     613,
+     93
+    ]
+   },
+   {
+    "text": "RECENTER",
+    "box_2d": [
+     759,
+     905,
+     778,
+     961
+    ]
+   },
+   {
+    "text": "L3",
+    "box_2d": [
+     759,
+     966,
+     778,
+     978
+    ]
+   },
+   {
+    "text": "2D VIEW",
+    "box_2d": [
+     805,
+     918,
+     828,
+     961
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     854,
+     892,
+     878,
+     961
+    ]
+   },
+   {
+    "text": "SET DESTINATION",
+    "box_2d": [
+     900,
+     871,
+     923,
+     961
+    ]
+   },
+   {
+    "text": "EXIT",
+    "box_2d": [
+     950,
+     933,
+     977,
+     961
+    ]
+   }
+  ]
+ }
+}

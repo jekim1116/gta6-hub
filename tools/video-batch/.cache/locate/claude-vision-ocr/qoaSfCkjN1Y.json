@@ -1,0 +1,194 @@
+{
+ "clip": [
+  17,
+  17
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 17,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   524,
+   553,
+   541,
+   569
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "@seventysevenclips",
+    "box_2d": [
+     151,
+     57,
+     168,
+     349
+    ]
+   },
+   {
+    "text": "Best free silenced sniper",
+    "box_2d": [
+     192,
+     54,
+     222,
+     816
+    ]
+   },
+   {
+    "text": "in GTA 6 is behind pallets",
+    "box_2d": [
+     233,
+     50,
+     265,
+     835
+    ]
+   },
+   {
+    "text": "9:05 am",
+    "box_2d": [
+     375,
+     11,
+     386,
+     73
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     375,
+     356,
+     384,
+     456
+    ]
+   },
+   {
+    "text": "MAr BRitr",
+    "box_2d": [
+     377,
+     464,
+     384,
+     556
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     375,
+     567,
+     384,
+     640
+    ]
+   },
+   {
+    "text": "BI",
+    "box_2d": [
+     373,
+     648,
+     386,
+     682
+    ]
+   },
+   {
+    "text": "$5,112 b)",
+    "box_2d": [
+     400,
+     912,
+     412,
+     985
+    ]
+   },
+   {
+    "text": "$59 e",
+    "box_2d": [
+     414,
+     931,
+     422,
+     985
+    ]
+   },
+   {
+    "text": "RECENTER C3",
+    "box_2d": [
+     603,
+     904,
+     614,
+     985
+    ]
+   },
+   {
+    "text": "2D VIEW B3",
+    "box_2d": [
+     619,
+     916,
+     629,
+     981
+    ]
+   },
+   {
+    "text": "ADD MARKER",
+    "box_2d": [
+     636,
+     889,
+     642,
+     977
+    ]
+   },
+   {
+    "text": "ARE",
+    "box_2d": [
+     651,
+     65,
+     662,
+     111
+    ]
+   },
+   {
+    "text": "SET DESTINATION &",
+    "box_2d": [
+     649,
+     870,
+     659,
+     981
+    ]
+   },
+   {
+    "text": "-SR-120 ml",
+    "box_2d": [
+     661,
+     69,
+     672,
+     138
+    ]
+   },
+   {
+    "text": "°X",
+    "box_2d": [
+     666,
+     257,
+     677,
+     291
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     664,
+     935,
+     675,
+     981
+    ]
+   },
+   {
+    "text": "via Arekkz Gaming on YouTube",
+    "box_2d": [
+     888,
+     299,
+     905,
+     701
+    ]
+   }
+  ]
+ }
+}

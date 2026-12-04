@@ -1,0 +1,122 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   484,
+   472,
+   516,
+   528
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "LB",
+    "box_2d": [
+     207,
+     138,
+     222,
+     180
+    ]
+   },
+   {
+    "text": "in JASON & LUCIA",
+    "box_2d": [
+     205,
+     195,
+     233,
+     402
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     207,
+     441,
+     224,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     205,
+     536,
+     222,
+     609
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     206,
+     647,
+     225,
+     774
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     209,
+     820,
+     220,
+     851
+    ]
+   },
+   {
+    "text": "ntic Island",
+    "box_2d": [
+     265,
+     0,
+     282,
+     142
+    ]
+   },
+   {
+    "text": "COME",
+    "box_2d": [
+     336,
+     341,
+     390,
+     659
+    ]
+   },
+   {
+    "text": "Washington Island",
+    "box_2d": [
+     640,
+     444,
+     662,
+     701
+    ]
+   },
+   {
+    "text": "Penmarch Isle",
+    "box_2d": [
+     739,
+     103,
+     756,
+     307
+    ]
+   },
+   {
+    "text": "Washington Bea",
+    "box_2d": [
+     746,
+     743,
+     765,
+     996
+    ]
+   }
+  ]
+ }
+}

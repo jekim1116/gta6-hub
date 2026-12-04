@@ -1,0 +1,188 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   475,
+   475,
+   515,
+   545
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     153,
+     84,
+     166,
+     119
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     151,
+     176,
+     170,
+     383
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     151,
+     425,
+     170,
+     494
+    ]
+   },
+   {
+    "text": "BRIEFD",
+    "box_2d": [
+     149,
+     544,
+     188,
+     659
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     151,
+     678,
+     170,
+     824
+    ]
+   },
+   {
+    "text": "R1",
+    "box_2d": [
+     153,
+     881,
+     168,
+     923
+    ]
+   },
+   {
+    "text": "e aueierao",
+    "box_2d": [
+     491,
+     330,
+     521,
+     442
+    ]
+   },
+   {
+    "text": "18",
+    "box_2d": [
+     485,
+     467,
+     513,
+     536
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     494,
+     609,
+     511,
+     789
+    ]
+   },
+   {
+    "text": "each",
+    "box_2d": [
+     480,
+     797,
+     517,
+     950
+    ]
+   },
+   {
+    "text": "TA7 ft",
+    "box_2d": [
+     513,
+     471,
+     534,
+     544
+    ]
+   },
+   {
+    "text": "BIO",
+    "box_2d": [
+     793,
+     943,
+     804,
+     977
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Starfish west tip",
+    "screen": [
+     677,
+     505
+    ],
+    "map": [
+     530.2,
+     500
+    ]
+   },
+   {
+    "name": "Starfish east tip",
+    "screen": [
+     654,
+     693
+    ],
+    "map": [
+     545.8,
+     496
+    ]
+   },
+   {
+    "name": "Starfish top",
+    "screen": [
+     622,
+     602
+    ],
+    "map": [
+     540.4,
+     491.8
+    ]
+   },
+   {
+    "name": "Starfish bottom",
+    "screen": [
+     714,
+     546
+    ],
+    "map": [
+     535.2,
+     505.4
+    ]
+   },
+   {
+    "name": "beach west end",
+    "screen": [
+     646,
+     335
+    ],
+    "map": [
+     516.4,
+     495.2
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Imponte Soaring Phoenix"],
+"shows_map": true, "map_scene_s": 99,
+"area": "Watson Bay, Grassrivers (South Vice-Dale County)", "landmarks": ["Watson Bay", "Grassrivers", "Hamlet", "Tola Bay", "Leonida Bay", "Gambit Bay"],
+"location_desc": "A yellow Imponte Soaring Phoenix sits locked inside a wooden garage/shed in the Watson Bay settlement, west of Hamlet, near a delivery truck and an excavator lot.",
+"map_position": "Player cursor sits in the middle of the Watson Bay outlined area on the coast, west of Hamlet and south of the Grassrivers label.",
+"how_to_get": "Go to the shed in Watson Bay. The car is locked (access LOCKED). Use the Jack Sheepe B3000 Excavator nearby to open the garage, then use Slim Jim or Smash Window on the car.",
+"location_ko": "Watson Bay 마을의 나무 창고 안에 노란색 Imponte Soaring Phoenix가 잠겨 있습니다. Hamlet 서쪽 해안 쪽입니다.",
+"how_to_get_ko": "Watson Bay의 창고로 갑니다. 차는 잠겨 있고, 근처의 Jack Sheepe B3000 Excavator를 이용해 접근한 뒤 Slim Jim 또는 창문 깨기로 차에 탑니다.",
+"evidence": "t2: vehicle card IMPONTE SOARING PHOENIX, access LOCKED, security NONE, tracker NONE, sell value $3,250, cost to register $11,900, car seen through a shed window. t14: pause map, cursor in Watson Bay area (Tola Bay, Grassrivers, Hamlet labels). t23: on foot toward the shed. t36: JACK SHEEPE B3000 EXCAVATOR. t45-54: excavator with CLOSE CLAW / MOVE ARM prompts, moving it by the shed. t81: yellow car in garage with SLIM JIM / SMASH WINDOW prompts. t99: pause map, Watson Bay label read. Excavator use to open the garage is inferred from the sequence, not stated.",
+"confidence": 0.75}}

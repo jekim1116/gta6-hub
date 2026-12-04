@@ -1,0 +1,9 @@
+{"id":"4r_Q5uOWMhc",
+"summary_ko":"Chatfield 야적장의 컨테이너 안에서 보라색 슈퍼카를 얻는 모습을 보여 줍니다. 제목은 실제 자동차를 언급하지만 게임 속 차량 이름은 영상에 나오지 않습니다. 일시정지 지도에는 Waxman Island의 Lucia 위치가 표시됩니다.",
+"summary_en":"Shows getting a purple supercar from a container at a Chatfield yard. The title names a real-world car, but the game name of the car is not shown. The pause map shows Lucia's position on Waxman Island.",
+"items":[{"name":"purple supercar (Ultra-Luxe)","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[{"key":"other","label_ko":"울트라 럭스 진행도","label_en":"Ultra-Luxe progress","value":"4 / 19"},{"key":"other","label_ko":"알림","label_en":"Notice","value":"Key Valuables Found"}],
+"steps_ko":["Waxman Island 근처 Chatfield 야적장으로 갑니다.","주변 인물을 처리합니다.","노란색으로 강조된 슈퍼카가 있는 컨테이너를 엽니다."],
+"steps_en":["Go to the Chatfield yard near Waxman Island.","Deal with the people around.","Open the container with the yellow-highlighted supercar."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"제목 화면","en":"Title card"},{"t":5,"ko":"지도에서 Lucia 위치(Waxman Island)","en":"Map shows Lucia on Waxman Island"},{"t":12,"ko":"Chatfield 야적장","en":"Chatfield yard"},{"t":30,"ko":"컨테이너 안 차량 강조","en":"Car in container highlighted"},{"t":36,"ko":"보라색 슈퍼카, Ultra-Luxe 4/19","en":"Purple supercar, Ultra-Luxe 4/19"}]}

@@ -1,0 +1,103 @@
+{
+ "clip": [
+  5,
+  5
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 5,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   430,
+   535,
+   500
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "GTA 6 SECRET #35",
+    "box_2d": [
+     47,
+     287,
+     71,
+     713
+    ]
+   },
+   {
+    "text": "Gameplay: @uLunarGaming",
+    "box_2d": [
+     78,
+     310,
+     99,
+     690
+    ]
+   },
+   {
+    "text": "Boundary Rd",
+    "box_2d": [
+     200,
+     345,
+     233,
+     663
+    ]
+   },
+   {
+    "text": "off Boundary",
+    "box_2d": [
+     574,
+     245,
+     627,
+     774
+    ]
+   },
+   {
+    "text": "Road®",
+    "box_2d": [
+     625,
+     391,
+     668,
+     621
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "runway north end",
+    "screen": [
+     34,
+     509
+    ],
+    "map": [
+     426.7,
+     645.8
+    ]
+   },
+   {
+    "name": "runway south end",
+    "screen": [
+     578,
+     509
+    ],
+    "map": [
+     426.7,
+     658
+    ]
+   },
+   {
+    "name": "east coast bend by runway",
+    "screen": [
+     339,
+     712
+    ],
+    "map": [
+     427.8,
+     654.2
+    ]
+   }
+  ]
+ }
+}

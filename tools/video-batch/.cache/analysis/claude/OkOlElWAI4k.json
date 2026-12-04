@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Truffade Thrax"],
+"shows_map":true,"map_scene_s":14,
+"area":"Vice-Dale County","landmarks":["Vice-Dale County","Leonida","Rosy Palms Tree Surgeon"],
+"location_desc":"A pause map shows Vice-Dale County; the creator then shows a night approach to a gated house where a Rosy Palms Tree Surgeon pickup is parked, and a garage with the blue supercar in front of it.",
+"map_position":"A dashed cursor ring sits on the mainland just west of the bay, above the VICE-DALE COUNTY label, near the Little Cuba / Vice City road junctions on our map.",
+"how_to_get":"The video says the car is free from Vice-Dale County, behind gates. It shows the Rosy Palms Tree Surgeon pickup and its phone number 1-999-056-9456, a woman beside the truck, and later a phone with Notifications and Reminders. Exact steps are narrated but not legible in the stills.",
+"location_ko":"Vice-Dale County의 문이 달린 집 차고. 영상은 Rosy Palms Tree Surgeon 픽업트럭이 서 있는 곳을 보여 줍니다.",
+"how_to_get_ko":"영상은 Vice-Dale County에서 무료로 얻는다고 말하며, Rosy Palms Tree Surgeon 픽업트럭과 전화번호 1-999-056-9456, 휴대폰 알림 화면을 보여 줍니다. 구체적 순서는 화면 자막만으로는 확인되지 않습니다.",
+"evidence":"t0 caption 'TO GET THE FREE' over a blue supercar in front of a garage with a white pickup. t7 vehicle screen: TRUFFADE ANDREW NODE'S THRAX, Access Unlocked, Security Deactivated, Tracker None, Sell Value $1,000,000, Cost to Register $70,000. t14 caption 'FROM VICE DALE COUNTY' over pause map. t22 caption 'GATES.' night, Rosy Palms pickup, waypoint 148 ft. t35 woman next to pickup. t41 'YOU HAVE'. t50 phone notifications/reminders. Title says Bugatti Divo (real-world name, creator only); the game name shown is Truffade Thrax.",
+"confidence":0.55}}

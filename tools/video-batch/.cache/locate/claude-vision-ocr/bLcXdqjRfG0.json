@@ -1,0 +1,204 @@
+{
+ "clip": [
+  16,
+  16
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 16,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   480,
+   485,
+   505,
+   515
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "6:46 am",
+    "box_2d": [
+     351,
+     15,
+     362,
+     69
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     351,
+     356,
+     362,
+     456
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     351,
+     460,
+     362,
+     502
+    ]
+   },
+   {
+    "text": "BRIEF PROGRESS",
+    "box_2d": [
+     351,
+     513,
+     362,
+     640
+    ]
+   },
+   {
+    "text": "$1,685,394 b",
+    "box_2d": [
+     379,
+     881,
+     390,
+     985
+    ]
+   },
+   {
+    "text": "=*1DOIOS",
+    "box_2d": [
+     390,
+     11,
+     522,
+     46
+    ]
+   },
+   {
+    "text": "SD C",
+    "box_2d": [
+     390,
+     939,
+     401,
+     985
+    ]
+   },
+   {
+    "text": "LUMMOX COUNTY",
+    "box_2d": [
+     438,
+     261,
+     455,
+     471
+    ]
+   },
+   {
+    "text": "LEONARD COUNTY",
+    "box_2d": [
+     591,
+     471,
+     608,
+     674
+    ]
+   },
+   {
+    "text": "RECENTER B",
+    "box_2d": [
+     580,
+     904,
+     593,
+     981
+    ]
+   },
+   {
+    "text": "3D VIEW R3",
+    "box_2d": [
+     597,
+     916,
+     604,
+     977
+    ]
+   },
+   {
+    "text": "ADD MARKER O",
+    "box_2d": [
+     610,
+     889,
+     621,
+     981
+    ]
+   },
+   {
+    "text": "KELL? COUNTY",
+    "box_2d": [
+     627,
+     107,
+     644,
+     276
+    ]
+   },
+   {
+    "text": "SET DESTINATION &",
+    "box_2d": [
+     625,
+     866,
+     636,
+     981
+    ]
+   },
+   {
+    "text": "EXIT O",
+    "box_2d": [
+     640,
+     931,
+     651,
+     981
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "Lake Tallaloko",
+    "screen": [
+     461,
+     519
+    ],
+    "map": [
+     463.4,
+     294
+    ]
+   },
+   {
+    "name": "island north tip",
+    "screen": [
+     487,
+     727
+    ],
+    "map": [
+     532,
+     309
+    ]
+   },
+   {
+    "name": "island south end",
+    "screen": [
+     547,
+     694
+    ],
+    "map": [
+     521.5,
+     347.2
+    ]
+   },
+   {
+    "name": "Lake Leonida centre",
+    "screen": [
+     575,
+     486
+    ],
+    "map": [
+     451,
+     366.8
+    ]
+   }
+  ]
+ }
+}

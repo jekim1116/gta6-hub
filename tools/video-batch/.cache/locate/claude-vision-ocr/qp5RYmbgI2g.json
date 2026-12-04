@@ -1,0 +1,194 @@
+{
+ "clip": [
+  4,
+  4
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 4,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   385,
+   550,
+   425,
+   590
+  ],
+  "marker_kind": "blip",
+  "labels": [
+   {
+    "text": "67",
+    "box_2d": [
+     71,
+     54,
+     110,
+     134
+    ]
+   },
+   {
+    "text": "CHANNEL",
+    "box_2d": [
+     63,
+     169,
+     75,
+     261
+    ]
+   },
+   {
+    "text": "LIVE • VICE CITY",
+    "box_2d": [
+     65,
+     751,
+     82,
+     954
+    ]
+   },
+   {
+    "text": "LEONIDA NEWS",
+    "box_2d": [
+     80,
+     165,
+     99,
+     383
+    ]
+   },
+   {
+    "text": "GTA 6 PARODY",
+    "box_2d": [
+     126,
+     38,
+     145,
+     180
+    ]
+   },
+   {
+    "text": "1:07 pm",
+    "box_2d": [
+     237,
+     15,
+     248,
+     80
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     237,
+     414,
+     246,
+     517
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     237,
+     540,
+     248,
+     571
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     235,
+     594,
+     246,
+     636
+    ]
+   },
+   {
+    "text": "kulhheo",
+    "box_2d": [
+     239,
+     655,
+     244,
+     724
+    ]
+   },
+   {
+    "text": "+-",
+    "box_2d": [
+     284,
+     61,
+     295,
+     88
+    ]
+   },
+   {
+    "text": "LUMMOX COUNTY",
+    "box_2d": [
+     338,
+     674,
+     367,
+     923
+    ]
+   },
+   {
+    "text": "ueI2",
+    "box_2d": [
+     403,
+     621,
+     407,
+     663
+    ]
+   },
+   {
+    "text": "LEONA",
+    "box_2d": [
+     521,
+     919,
+     541,
+     996
+    ]
+   },
+   {
+    "text": "DEEP IN THE",
+    "box_2d": [
+     668,
+     383,
+     694,
+     617
+    ]
+   },
+   {
+    "text": "Clip: @xGarbett",
+    "box_2d": [
+     698,
+     805,
+     714,
+     969
+    ]
+   },
+   {
+    "text": "BREAKING",
+    "box_2d": [
+     747,
+     11,
+     765,
+     146
+    ]
+   },
+   {
+    "text": "SECRET GNOME VILLAGE + FREE GNOME TATTOO",
+    "box_2d": [
+     746,
+     172,
+     772,
+     969
+    ]
+   },
+   {
+    "text": "LIP: @XGARBETT • SECRET GNOME VILLAGE + FREE GNOME TATTOO • CHANNEL 67 LEON",
+    "box_2d": [
+     799,
+     0,
+     817,
+     996
+    ]
+   }
+  ]
+ }
+}

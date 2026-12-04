@@ -1,0 +1,16 @@
+{
+ "id": "FIl_E6vJvVw",
+ "summary_ko": "스타피시 아일랜드의 저택 차고에 금색 G-Wagon 두 대와 금색 제트스키 두 대가 주차되어 있다고 보여 줍니다. 보트나 택시로 가서 키를 복제하면 됩니다.",
+ "summary_en": "Shows a Starfish Island mansion whose garage holds two gold G-Wagons and two gold jet skis. Reach it by boat or taxi, then clone the key.",
+ "items": [{"name": "Gold G-Wagon", "type_ko": "SUV", "type_en": "SUV"}, {"name": "Gold jet ski", "type_ko": "제트스키", "type_en": "Jet ski"}],
+ "facts": [
+  {"key": "count", "value": "Gold G-Wagon: 2"},
+  {"key": "count", "value": "Gold jet ski: 2"},
+  {"key": "access", "value": "Clone the key", "value_ko": "키 복제"}
+ ],
+ "steps_ko": ["지도에서 스타피시 아일랜드의 핀 위치로 갑니다.", "보트로 들어가거나 택시를 탑니다.", "저택(Leaf Links, Cream Mansion)의 차고로 들어갑니다.", "키를 복제합니다."],
+ "steps_en": ["Go to the pin on Starfish Island on the map.", "Boat in, or take a taxi.", "Enter the garage of the mansion (Leaf Links, Cream Mansion).", "Clone the key."],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [{"t": 5, "ko": "금색 G-Wagon 두 대 소개", "en": "Two gold G-Wagons introduced"}, {"t": 8, "ko": "일시정지 지도에서 스타피시 아일랜드 위치", "en": "Pause map shows Starfish Island spot"}, {"t": 12, "ko": "차고에 주차된 금색 차량", "en": "Gold vehicle parked in garage"}, {"t": 15, "ko": "금색 제트스키 두 대", "en": "Two gold jet skis"}, {"t": 18, "ko": "보트나 택시로 이동", "en": "Boat in or take a taxi"}, {"t": 22, "ko": "Leaf Links, Cream Mansion", "en": "Leaf Links, Cream Mansion"}, {"t": 26, "ko": "키 복제", "en": "Clone the key"}]
+}

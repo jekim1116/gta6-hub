@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Maibatsu Caddy"],
+"shows_map": true, "map_scene_s": 17,
+"area": "Watson Bay (Grassrivers)", "landmarks": ["Watson Bay", "Pelican River", "Gullet Marsh", "Grassrivers", "Hamlet", "Leonida Bay"],
+"location_desc": "On the northeast side of the Watson Bay settlement, near the road that leads east out of town; two golf carts sit parked on a gravel lot by a stilt house at night.",
+"map_position": "Cyan waypoint just south-east of the player icon on the northeast peninsula of Watson Bay, inside the white Watson Bay outline, west of the Kk marker.",
+"how_to_get": "Go to the waypoint on the Watson Bay peninsula and walk to the parked golf carts; the vehicle info panel shows Maibatsu Caddy with access Locked, no security, no tracker.",
+"location_ko": "Watson Bay 북동쪽 반도, 마을에서 동쪽으로 나가는 도로 근처의 자갈 주차장입니다. 밤에 골프 카트 두 대가 세워져 있습니다.",
+"how_to_get_ko": "Watson Bay 반도의 웨이포인트로 가서 주차된 골프 카트로 걸어갑니다. 차량 정보창에 Maibatsu Caddy, 접근 Locked, 보안 없음, 추적기 없음이 표시됩니다.",
+"evidence": "0s/7s vehicle panel MAIBATSU CADDY, type UTILITY, era 2000s MODERN, body condition POOR; 13s pause map Watson Bay, Pelican River, Gullet Marsh with cyan waypoint at player; 17s zoomed 2D map; 21s 3D view; 28s zoomed-out map with Grassrivers, South Vice-Dale County, Hamlet, Leonida Bay; 34s panel ACCESS LOCKED, SECURITY NONE, TRACKER NONE; 0s-7s panel seats 2, storage 4; 52s walking toward waypoint, 90 ft.",
+"confidence": 0.8}}

@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Shroom Trip Obstacle Course"],
+"shows_map": false, "map_scene_s": null,
+"area": "unknown (no map shown)", "landmarks": [],
+"location_desc": "A construction-site area at dusk with an orange open shipping container; the video never shows a map or names a place.",
+"map_position": "not shown",
+"how_to_get": "Find the orange open container, take the shroom inside, then run the container obstacle course: go through doors to the power switch, find the way to the middle, climb the obstacle to the top, reach the exit and drop into the water, then keep swimming out.",
+"location_ko": "해 질 무렵 공사장 같은 곳의 주황색 열린 컨테이너. 영상에 지도나 지명은 나오지 않습니다.",
+"how_to_get_ko": "주황색 열린 컨테이너를 찾아 안의 버섯을 얻은 뒤, 문을 지나 전원 스위치를 켜고, 중앙으로 나가 장애물을 끝까지 올라 출구에서 물로 떨어진 다음 계속 헤엄쳐 나갑니다.",
+"evidence": "t0 caption 'You'll need to find this orange open container' (construction site at dusk); t12 caption 'once in the container, you'll find the shroom', prompt 'Y ???'; t38 'go through the doors till you find the power and turn the switch'; t59 'find your way out to the middle'; t70 'go up this obstacle all the way to the top'; t90 'once you see this exit, you'll fall down to the water'; t108 'once you're out, keep going', DIVE/SURFACE prompts. No pause map.",
+"confidence": 0.6}}

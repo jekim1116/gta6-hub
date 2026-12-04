@@ -1,0 +1,13 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["Enduro","Buggy","Vapid Stanier '55","Shitzu Squalo","'95 Grotti Cheetah"],
+"shows_map":true,"map_scene_s":7,
+"area":"Florida Keys (Jason's house, approximate); Kelly County (Thrillbilly Mud Club); Washington Beach",
+"landmarks":["Thrillbilly Mud Club","Washington Beach canal dock","Pegassi Residences building"],
+"location_desc":"Enduro: map pin near Jason's house in the Keys, marked as approximate. Buggy: Thrillbilly Mud Club in Kelly County. Stanier: preorder bonus, chapter 3. Squalo: Washington Beach canal dock, chapter 4. Cheetah: Pegassi Residences building, chapter 4.",
+"map_position":"Enduro pin sits on the long thin island chain of the Keys, in its northern part, just south of the bridge from the mainland.",
+"how_to_get":"Enduro and Buggy are found at the pinned map spots. Vapid Stanier '55 comes from the preorder; its table row says to collect it in the Garage, Exploration section of the map index, chapter 3. Shitzu Squalo is at the Washington Beach canal dock, Personal section of the map index, chapter 4. '95 Grotti Cheetah is at the Pegassi Residences building, Exploration section, chapter 4.",
+"location_ko":"Enduro는 키스 제도의 제이슨 집 근처(대략적 위치), Buggy는 켈리 카운티의 Thrillbilly Mud Club, Squalo는 워싱턴 비치 운하 부두, Cheetah는 Pegassi Residences 건물입니다.",
+"how_to_get_ko":"Enduro와 Buggy는 지도에 표시된 위치에서 찾습니다. Vapid Stanier '55는 사전 예약 보너스로 3장에서 얻고, Shitzu Squalo는 4장의 워싱턴 비치 운하 부두(지도 색인의 개인 항목), '95 Grotti Cheetah는 4장의 Pegassi Residences 건물(지도 색인의 탐험 항목)에 있습니다.",
+"evidence":"t7 pause map pin 'ДОМ ДЖЕЙСОНА / КИС ПРИМЕРНО' (Enduro, fan map GTADB). t12 pin 'THRILLBILLY MUD CLUB / ОКРУГ КЕЛЛИ' (Buggy). t15 card 'Vapid Stanier '55', car 3/5, preorder, chapter 3. t19 table: '55 Vapid Stanier & Garage, Chapter 3, Exploration section of the map index. t23 card Shitzu Squalo, car 4/5, chapter 4, boat at the dock. t26 table: Shitzu Squalo, Chapter 4, Washington Beach canal dock, Personal section; '95 Grotti Cheetah, Pegassi Residences building, Exploration section. t3 Squalo hull with Shitzu logo. Map is a fan map, not the in-game one.",
+"confidence":0.7}}

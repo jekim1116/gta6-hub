@@ -1,0 +1,140 @@
+{
+ "clip": [
+  33,
+  33
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 33,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   490,
+   512,
+   530
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     28,
+     65,
+     56,
+     345
+    ]
+   },
+   {
+    "text": "MAР",
+    "box_2d": [
+     28,
+     414,
+     54,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     28,
+     563,
+     54,
+     693
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     28,
+     739,
+     54,
+     935
+    ]
+   },
+   {
+    "text": "Shoeless Keys",
+    "box_2d": [
+     228,
+     257,
+     252,
+     540
+    ]
+   },
+   {
+    "text": "Gambit Bay",
+    "box_2d": [
+     385,
+     88,
+     415,
+     326
+    ]
+   },
+   {
+    "text": "CHUCK'S TACKLE",
+    "box_2d": [
+     403,
+     648,
+     433,
+     996
+    ]
+   },
+   {
+    "text": "Ammu-Nation dis",
+    "box_2d": [
+     450,
+     651,
+     472,
+     996
+    ]
+   },
+   {
+    "text": "guns, mods, amm",
+    "box_2d": [
+     487,
+     648,
+     513,
+     996
+    ]
+   },
+   {
+    "text": "24 ft",
+    "box_2d": [
+     515,
+     460,
+     537,
+     536
+    ]
+   },
+   {
+    "text": "INVENTORY",
+    "box_2d": [
+     527,
+     647,
+     553,
+     824
+    ]
+   },
+   {
+    "text": "tackle and shot in the,key",
+    "box_2d": [
+     558,
+     188,
+     599,
+     812
+    ]
+   },
+   {
+    "text": "Key Lento",
+    "box_2d": [
+     695,
+     111,
+     736,
+     422
+    ]
+   }
+  ]
+ }
+}

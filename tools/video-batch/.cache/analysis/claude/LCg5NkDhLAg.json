@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Marabunta Grande Type 9 SMG","Body Armor","Quarter Mile ES9 Pistol"],
+"shows_map":true,"map_scene_s":7,
+"area":"East Lummox County / Millport Basin","landmarks":["East Lummox County","Lake Tallaloko","Millport Basin","North Leonard County","Moreau River","Millport"],
+"location_desc":"A hidden loot room near Millport; the pause map marks a spot beside Lake Tallaloko in East Lummox County, west of Millport Basin.",
+"map_position":"Cursor circle sits just right of the 'Lake Tallaloko' label, north of the airfield-like grey area, inland of the east coast road.",
+"how_to_get":"Head to the marked spot near Millport, go into the room directly below, and take the gold-trimmed Marabunta Grande Type 9 SMG from the wall, plus body armor and the stash bags (weed shown filling up).",
+"location_ko":"Millport 근처의 숨겨진 보관실로, 일시정지 지도에서는 East Lummox County의 Lake Tallaloko 바로 옆, Millport Basin 서쪽에 표시됩니다.",
+"how_to_get_ko":"Millport 근처 표시 지점으로 가서 바로 아래에 있는 방으로 들어간 뒤, 벽에 걸린 금색 Marabunta Grande Type 9 SMG와 방탄복, 수납 가방을 챙깁니다.",
+"evidence":"t0 caption 'A SECRET LOOT SPOT WORTH $40K', waypoint 3.02 mi; Millport road sign. t5 pickup prompt 'MARABUNTA GRANDE TYPE 9 SMG' (gold), caption 'TEC-9' (creator's real-world name), Body Armor on wall. t7 pause map, cursor near Lake Tallaloko, labels East Lummox County, Millport Basin, North Leonard County, caption 'HEAD OVER TO'. t13 'DIRECTLY BELOW'. t16 Body Armor, 'QUARTER MILE ES9 PISTOL'. t19-21 WEED (FULL) 'AND COLLECT / WILL FILL UP'. t25 caption: Near Millport hides nearly $40K in stash bags, plus a Legendary TEC-9.",
+"confidence":0.6}}

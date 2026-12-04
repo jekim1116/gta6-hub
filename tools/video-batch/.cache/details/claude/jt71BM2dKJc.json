@@ -1,0 +1,10 @@
+{"id":"jt71BM2dKJc",
+"summary_ko":"Paul Walker의 차로 불리는 초록·파랑 튜닝 쿠페를 Vespucci Island의 한 집 차고에서 얻는 방법을 보여 줍니다. 지도에서 웨이포인트 위치를 확인하고, 문을 지나 차고 안의 차를 Slim Jim 또는 Smash Window로 엽니다.",
+"summary_en":"Shows how to get the green and blue tuner coupe called Paul Walker's car from a house garage on Vespucci Island. The pause map shows the waypoint, then the car in the garage is opened with Slim Jim or Smash Window.",
+"items":[{"name":"Paul Walker's car (green and blue coupe)","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"access","value":"Slim Jim / Smash Window"}],
+"steps_ko":["일시정지 지도에서 Vespucci Island의 웨이포인트로 갑니다.","표시된 집의 문 앞으로 갑니다.","차고 안의 초록·파랑 차량으로 갑니다.","Slim Jim 또는 Smash Window로 차량을 엽니다."],
+"steps_en":["Open the pause map and go to the waypoint on Vespucci Island.","Go to the gate of the marked house.","Reach the green and blue car in the garage.","Open the car with Slim Jim or Smash Window."],
+"tips_ko":["차를 가지고 나오면 수배 단계를 잃는다는 자막이 나옵니다(확인 필요)."],
+"tips_en":["A caption mentions losing something after taking the car, likely the wanted level (uncertain)."],
+"timeline":[{"t":0,"ko":"초록·파랑 차량 소개","en":"The green and blue car shown"},{"t":20,"ko":"일시정지 지도","en":"Pause map"},{"t":32,"ko":"Vespucci Island 웨이포인트","en":"Waypoint on Vespucci Island"},{"t":42,"ko":"집 문 앞","en":"House gate"},{"t":64,"ko":"차고에서 Slim Jim / Smash Window","en":"Garage, Slim Jim / Smash Window prompts"},{"t":75,"ko":"차를 몰고 나옴","en":"Driving the car out"}]}

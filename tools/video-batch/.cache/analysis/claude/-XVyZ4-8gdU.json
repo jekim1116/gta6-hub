@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "secret",
+"items": ["Nine1Nine nightclub"],
+"shows_map": true, "map_scene_s": 33,
+"area": "Downtown, Vice City", "landmarks": ["Downtown", "Crosstown", "Rockridge", "Little Cuba", "Panos Plaza", "Port Vice City"],
+"location_desc": "A cocktail-glass marker sits at the northern end of the lit Downtown block, near Crosstown. On the street a Nine1Nine billboard reads 'Vice City's sexiest nightclub'.",
+"map_position": "Cocktail-glass pin north of the Downtown label and the clothing-store marker, south of Crosstown, west of Starfish Island and Waxman Island.",
+"how_to_get": "Set the route to the cocktail-glass marker in Downtown and ride there; the minimap route shows 0.12 mi left at the Nine1Nine billboard.",
+"location_ko": "Vice City 다운타운 북쪽 끝, Crosstown 바로 남쪽의 칵테일 잔 아이콘 위치입니다.",
+"how_to_get_ko": "지도에서 다운타운의 칵테일 잔 아이콘으로 경로를 설정하고 이동하면 Nine1Nine 광고판 근처에 도착합니다.",
+"evidence": "0s title card Vice City; 7s Nine1Nine billboard 'Vice City's sexiest nightclub', Hotbox scooter, minimap route 0.12 mi to cocktail icon; 15s, 11s approach; 33s pause map with cocktail pin in Downtown north end (clothing store 0.34mi below); 41s zoomed map with pin south of Crosstown. Title says strip club; the video itself only shows Nine1Nine nightclub signage.",
+"confidence": 0.6}}

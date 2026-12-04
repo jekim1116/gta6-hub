@@ -1,0 +1,114 @@
+{
+ "clip": [
+  8,
+  8
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 8,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   470,
+   540,
+   510,
+   610
+  ],
+  "marker_kind": "pin",
+  "labels": [
+   {
+    "text": "AMBROSIA",
+    "box_2d": [
+     155,
+     410,
+     172,
+     586
+    ]
+   },
+   {
+    "text": "La",
+    "box_2d": [
+     172,
+     939,
+     194,
+     996
+    ]
+   },
+   {
+    "text": "Ambrosia",
+    "box_2d": [
+     575,
+     180,
+     612,
+     506
+    ]
+   },
+   {
+    "text": "in northeast",
+    "box_2d": [
+     713,
+     287,
+     746,
+     716
+    ]
+   },
+   {
+    "text": "@vicecityevidence",
+    "box_2d": [
+     774,
+     54,
+     789,
+     330
+    ]
+   }
+  ],
+  "ctrl": [
+   {
+    "name": "creek mouth",
+    "screen": [
+     237,
+     574
+    ],
+    "map": [
+     431.4,
+     363.4
+    ]
+   },
+   {
+    "name": "canal junction S of lake",
+    "screen": [
+     599,
+     681
+    ],
+    "map": [
+     445.4,
+     391.2
+    ]
+   },
+   {
+    "name": "road-creek crossing",
+    "screen": [
+     208,
+     407
+    ],
+    "map": [
+     428.2,
+     363.0
+    ]
+   },
+   {
+    "name": "Ambrosia label",
+    "screen": [
+     592,
+     343
+    ],
+    "map": [
+     426.7,
+     395.0
+    ]
+   }
+  ]
+ }
+}

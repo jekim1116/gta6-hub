@@ -1,0 +1,10 @@
+{"id":"fhgQzfp7ldA",
+"summary_ko":"Dolos Exotic Car Rental 주차장에 있는 Progen Honeycomb Emerus의 위치를 보여 줍니다. 키 복제나 창문 파괴로 얻을 수 있고, 마지막에 지도로 위치를 알려 줍니다.",
+"summary_en":"Shows where the Progen Honeycomb Emerus sits at the Dolos Exotic Car Rental lot. It can be taken by cloning the key or smashing the window, and the pause map at the end shows the location.",
+"items":[{"name":"Progen Honeycomb Emerus","type_ko":"슈퍼카","type_en":"Supercar"}],
+"facts":[{"key":"access","value":"Key Cloner"},{"key":"security","value":"Alarmed","value_ko":"경보 장치"},{"key":"tracker","value":"Advanced"},{"key":"sell_price","value":"$9,350"},{"key":"register_fee","value":"$59,900"}],
+"steps_ko":["Dolos Exotic Car Rental 주차장으로 갑니다.","Honeycomb Emerus에 다가가 CLONE KEY 또는 SMASH WINDOW를 선택합니다."],
+"steps_en":["Go to the Dolos Exotic Car Rental lot.","Approach the Honeycomb Emerus and choose CLONE KEY or SMASH WINDOW."],
+"tips_ko":["경보 장치가 있으니 주의하세요."],
+"tips_en":["The car is alarmed, so watch out."],
+"timeline":[{"t":0,"ko":"Honeycomb Emerus 위치 소개","en":"Intro: where to find the Honeycomb Emerus"},{"t":11,"ko":"차량 정보 카드와 Dolos Exotic Car Rental","en":"Vehicle card at Dolos Exotic Car Rental"},{"t":14,"ko":"CLONE KEY / SMASH WINDOW 선택지","en":"CLONE KEY / SMASH WINDOW options"},{"t":25,"ko":"일시정지 지도에 위치 표시","en":"Pause map shows the location"}]}

@@ -1,0 +1,10 @@
+{"id":"4PFDiiNB9uk",
+"summary_ko":"Copperheads Gauntlet 비밀 차량(#4)이 Ambrosia 북동쪽 차고 안에 있다는 영상입니다. 일시정지 지도로 위치를 보여 주고, 진입로를 지나 잠긴 차고 문 앞에서 웅크리면 차가 보입니다.",
+"summary_en":"Secret car #4, the Copperheads Gauntlet, sits in a garage in northeast Ambrosia. The pause map shows the spot, and crouching at the locked garage door at the end of the driveway reveals the car.",
+"items":[{"name":"Copperheads Gauntlet","type_ko":"머슬카","type_en":"Muscle car"}],
+"facts":[{"key":"security","value":"Locked, no alarm","value_ko":"잠김, 경보 없음"}],
+"steps_ko":["지도에서 Ambrosia 북동쪽, Lake Leonida 호숫가 쪽으로 갑니다.","주택 진입로를 따라 올라갑니다.","잠긴 차고 문 앞에서 웅크립니다.","차가 바로 안에 있습니다."],
+"steps_en":["Go to northeast Ambrosia, toward the Lake Leonida shore.","Run up the house driveway.","Crouch at the locked garage door.","The car is right inside."],
+"tips_ko":["차고는 잠겨 있지만 경보는 없습니다."],
+"tips_en":["The garage is locked but has no alarm."],
+"timeline":[{"t":0,"ko":"Copperheads Gauntlet 소개","en":"Copperheads Gauntlet title"},{"t":2,"ko":"Copperheads 도색 머슬카와 Lake Leonida 표지판","en":"Copperheads-liveried muscle car by Lake Leonida sign"},{"t":8,"ko":"지도에서 Ambrosia 북동쪽 위치 표시","en":"Pause map shows northeast Ambrosia"},{"t":10,"ko":"진입로로 이동","en":"Up the driveway"},{"t":12,"ko":"잠긴 차고 문, 경보 없음","en":"Locked garage door, no alarm"},{"t":15,"ko":"차고 안의 차","en":"Car inside the garage"}]}

@@ -1,0 +1,149 @@
+{
+ "clip": [
+  3,
+  3
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 3,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   400,
+   478,
+   425,
+   520
+  ],
+  "marker_kind": "waypoint",
+  "labels": [
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     99,
+     207,
+     119,
+     395
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     99,
+     441,
+     119,
+     498
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     99,
+     540,
+     116,
+     617
+    ]
+   },
+   {
+    "text": "PROGRESS",
+    "box_2d": [
+     99,
+     659,
+     119,
+     789
+    ]
+   },
+   {
+    "text": "LB",
+    "box_2d": [
+     101,
+     119,
+     114,
+     161
+    ]
+   },
+   {
+    "text": "RB",
+    "box_2d": [
+     101,
+     839,
+     114,
+     874
+    ]
+   },
+   {
+    "text": "nd",
+    "box_2d": [
+     140,
+     0,
+     159,
+     38
+    ]
+   },
+   {
+    "text": "WHERE TO",
+    "box_2d": [
+     183,
+     280,
+     233,
+     724
+    ]
+   },
+   {
+    "text": "Salton Memorial Island",
+    "box_2d": [
+     261,
+     226,
+     278,
+     563
+    ]
+   },
+   {
+    "text": "O)",
+    "box_2d": [
+     403,
+     479,
+     425,
+     540
+    ]
+   },
+   {
+    "text": "Destination",
+    "box_2d": [
+     407,
+     602,
+     420,
+     759
+    ]
+   },
+   {
+    "text": "0.95 mi",
+    "box_2d": [
+     431,
+     460,
+     448,
+     540
+    ]
+   },
+   {
+    "text": "Starfish Island",
+    "box_2d": [
+     463,
+     253,
+     504,
+     506
+    ]
+   },
+   {
+    "text": "Waxman Island",
+    "box_2d": [
+     627,
+     115,
+     647,
+     341
+    ]
+   }
+  ]
+ }
+}

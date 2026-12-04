@@ -1,0 +1,11 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "vehicle",
+"items": ["Karin Contender"], "shows_map": true, "map_scene_s": 4,
+"area": "Gloriana Key", "landmarks": ["Gloriana Key", "Catalan Key", "Tequesta Retreat", "Catalan Bay", "Vice-Dale County Water and Sewage"],
+"location_desc": "A teal pin sits on the western part of Gloriana Key, in the island's water-treatment complex; a sign in the next scene reads Vice-Dale County Water and Sewage and the creator opens a roller shutter.",
+"map_position": "Pin on the northwest part of Gloriana Key, above the label Gloriana Key, east of Tequesta Retreat and Catalan Key, south of Catalan Bay",
+"how_to_get": "Go to the marked spot on Gloriana Key and open the roller shutter of the Vice-Dale County Water and Sewage building to find the Contender; the vehicle is then modded in a shop (Jason's Contender) and listed as Not owned with a Buy option.",
+"location_ko": "Gloriana Key 섬 서쪽, 수처리 시설 단지에 지도 핀이 찍혀 있습니다.",
+"how_to_get_ko": "Gloriana Key의 표시된 위치로 가서 Vice-Dale County Water and Sewage 건물의 셔터를 열면 Contender가 있습니다. 이후 정비소에서 Jason's Contender를 개조하는 장면이 나옵니다.",
+"evidence": "t4 pause map with teal pin on Gloriana Key (8:08 pm); t28 Vice-Dale County Water and Sewage sign and shutter; t38 zoomed map (8:16 pm); t57-t71 One Eyed Willie's customisation, Jason's Contender; t88 transmission upgrade level 2; t97 Karin badge, Ball Tow Hitch, Not owned, BUY; t110 outro. Title says best heist truck.",
+"confidence": 0.6}}

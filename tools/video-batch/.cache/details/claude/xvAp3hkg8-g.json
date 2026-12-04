@@ -1,0 +1,9 @@
+{"id":"xvAp3hkg8-g",
+"summary_ko":"Kelly County의 Gellhorn Intl. Raceway에서 뒤쪽 작업장 차고에 있는 드리프트 Skyline을 가져오는 방법을 보여 줍니다. 지도로 위치를 보여 준 뒤 작업장으로 달려가 차고 문을 열고 차를 몰고 나옵니다.",
+"summary_en":"Shows where to get the drift Skyline: at Gellhorn Intl. Raceway in Kelly County, inside the back workshop garage. The pause map shows the spot, then the player runs to the workshop, opens the garage door and drives the car out.",
+"items":[{"name":"Drift Skyline","type_ko":"스포츠카","type_en":"Sports car"}],
+"facts":[{"key":"register_fee","value":"$14,250","uncertain":true},{"key":"other","label_ko":"NOS","label_en":"NOS","value":"Equipped (per title)","uncertain":true}],
+"steps_ko":["지도에서 Kelly County의 Gellhorn Intl. Raceway로 갑니다.","뒤쪽 작업장(back workshop)으로 달려갑니다.","차고 문을 열고 차를 몰고 나옵니다."],
+"steps_en":["Go to Gellhorn Intl. Raceway in Kelly County on the map.","Run around to the back workshop.","Open the garage door and roll the car out."],
+"tips_ko":[],"tips_en":[],
+"timeline":[{"t":0,"ko":"드리프트 Skyline 소개","en":"Drift Skyline shown"},{"t":4,"ko":"지도에서 Gellhorn Intl. Raceway 표시","en":"Pause map shows Gellhorn Intl. Raceway"},{"t":8,"ko":"확대 지도에서 웨이포인트 위치","en":"Zoomed map shows the waypoint"},{"t":16,"ko":"뒤쪽 작업장으로 달려감","en":"Run to the back workshop"},{"t":33,"ko":"차고 문을 열고 출발","en":"Open the garage door and roll out"}]}

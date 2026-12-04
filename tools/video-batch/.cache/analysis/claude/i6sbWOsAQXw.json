@@ -1,0 +1,12 @@
+{"model": "claude-local-keyframes", "analyzed_at": "2026-12-04", "result": {
+"is_gta6": true, "category": "weapon",
+"items": ["Internal Affairs FF-SR Sniper", "FIB SM-69 Sniper"],
+"shows_map": true, "map_scene_s": 5,
+"area": "Washington Island", "landmarks": ["Washington Island", "Penmarch Isle", "Washington Beach"],
+"location_desc": "A rooftop on the north part of Washington Island; the pause map cursor sits on the island's built-up area above the Washington Island label, near a helipad.",
+"map_position": "Cursor on the northern, built-up part of Washington Island, north-west of the Washington Island label and east of Penmarch Isle; a second zoomed map shows it beside a helipad icon.",
+"how_to_get": "Go to the rooftop marked on the map; sniper rifles lie on the roof, with a dead man by one of them, and are picked up with the LB prompt.",
+"location_ko": "워싱턴 섬 북쪽 시가지의 옥상입니다. 일시정지 지도의 커서가 Washington Island 표기 위쪽 건물 밀집 지역에 있습니다.",
+"how_to_get_ko": "지도에 표시된 옥상으로 가면 저격소총이 놓여 있고, LB 버튼으로 줍습니다.",
+"evidence": "0s: pickup prompt 'INTERNAL AFFAIRS FF-SR SNIPER' on a red-lit rooftop. 5s: pause map, cursor north of 'Washington Island' label, 'Penmarch Isle' and 'Washington Bea(ch)' visible. 23s: zoomed map with helipad icon beside cursor. 28s: second 'INTERNAL AFFAIRS FF-SR SNIPER' prompt. 36s and 46s: 'FIB SM-69 SNIPER' prompt beside a dead man on a roof. Title claims 3 legendary snipers; only two names are readable, the third is not shown.",
+"confidence": 0.6}}

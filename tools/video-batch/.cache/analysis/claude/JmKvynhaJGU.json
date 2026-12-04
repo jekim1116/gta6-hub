@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"vehicle",
+"items":["tuned camo-wrapped muscle car","Final Chapter Shortstraw Shotgun"],
+"shows_map":true,"map_scene_s":12,
+"area":"Vice-Dale County, between Bluegrass and Southside, north of Hamlet and the swamp (Mariana County label at left)","landmarks":["Akery Inn","Final Chapter MC (Ambrosia)","VICE-DALE C..."],
+"location_desc":"A Final Chapter MC clubhouse building (garage with the tuned car, bar room, card table, vest display with the shotgun); the pause map cursor marks the building.",
+"map_position":"Cursor ring on open land just west of the grey Southside district, south-west of the Vice-Dale label, matched by terrain (Boone Speedway, highway to the southern keys, sand strip).",
+"how_to_get":"Head to the marked clubhouse, go inside the garage and jump into the tuned car; the same building also has cash on a table and the Final Chapter Shortstraw Shotgun on the wall display.",
+"location_ko":"일시정지 지도에서 커서로 표시한 Final Chapter MC 클럽하우스 건물. 차고 안에 튜닝된 차량이 있습니다.",
+"how_to_get_ko":"지도에 표시된 클럽하우스로 가서 차고에 들어가 튜닝된 차량에 탑승합니다. 같은 건물에서 탁자 위 현금과 벽 진열대의 Final Chapter Shortstraw Shotgun도 얻을 수 있습니다.",
+"evidence":"0s: camo-wrapped muscle car outside by Akery Inn, caption 'YOU CAN GET A'. 6s: Final Chapter vest display, prompt 'FINAL CHAPTER SHORTSTRAW SHOTGUN'. 12s: pause map, cursor, caption 'ON THE MAP HEAD'. 17s: approaching building, caption 'HERE YOU CAN'. 24s: garage with the car, 'CAN JUMP INSIDE'. 29s: bar room, 'YOU CAN'. 36s: card table, prompt CASH, 'THIS BUILDING'. 41s: shotgun again, 'SHORT STRAW'. Dodge name is from the title only.",
+"confidence":0.5}}

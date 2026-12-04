@@ -1,0 +1,12 @@
+{"model":"claude-local-keyframes","analyzed_at":"2026-12-04","result":{
+"is_gta6":true,"category":"secret",
+"items":["Hidden loot container"],
+"shows_map":true,"map_scene_s":13,
+"area":"small island with a port","landmarks":[],
+"location_desc":"A shipping container yard on a small island at the edge of a port; the pause map shows the marker at the island's southeast shore beside a docked cargo ship.",
+"map_position":"On the island's southeast tip, at the end of the loop road next to the moored cargo ship.",
+"how_to_get":"Go to the small island and look around the container area; the container with a weapon rack inside holds a green crate on a high shelf, and the captions mention unlimited ammo.",
+"location_ko":"항구 옆 작은 섬의 컨테이너 부지. 일시정지 지도에서 섬 남동쪽 끝, 정박한 화물선 옆에 표시됩니다.",
+"how_to_get_ko":"작은 섬으로 가서 컨테이너 주변을 둘러보면 됩니다. 무기 선반이 있는 컨테이너 안쪽 높은 선반에 녹색 상자가 있습니다.",
+"evidence":"t0 caption 'hidden loot container', open orange container with weapon racks; t4 caption 'ONE CONTAINER', green crate on top shelf; t7 caption 'OF STICKY'; t10 caption 'UNLIMITED AMMO'; t13 pause map, caption 'SMALL ISLAND', marker at island southeast tip beside cargo ship; t16 'LOOK AROUND', container yard; t19 'THERE'S ONE'; t22 'SO YOU'LL'. Only frames to 22s were kept; the rest is uncovered.",
+"confidence":0.45}}

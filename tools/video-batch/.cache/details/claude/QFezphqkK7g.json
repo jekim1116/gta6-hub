@@ -1,0 +1,10 @@
+{"id":"QFezphqkK7g",
+"summary_ko":"Kelly County의 골프 코스 위치를 지도에서 보여 주고, 클럽을 집고 공을 놓고 스윙하는 조작을 단계별로 안내합니다.",
+"summary_en":"Shows the golf course location in Kelly County on the pause map, then walks through picking up a club, placing the ball and swinging.",
+"items":[{"name":"Golf course","type_ko":"골프 코스","type_en":"Golf course"}],
+"facts":[{"key":"other","label_ko":"클럽 종류","label_en":"Clubs","value":"Driver, Irons, Wedge, Putter"}],
+"steps_ko":["Kelly County의 골프 코스로 갑니다.","L1을 눌러 골프 클럽을 집습니다.","L2를 눌러 공을 내려놓습니다.","십자키로 클럽을 고릅니다.","R2를 누르고 있다가 표시에 맞춰 놓아 스윙합니다."],
+"steps_en":["Head to the golf course in Kelly County.","Press L1 to grab the golf club.","Press L2 to set the ball down.","Choose a club with the D-Pad.","Hold R2 to charge and release on the mark to swing."],
+"tips_ko":["R3로 궤적을, R1로 거리 측정기를 볼 수 있습니다."],
+"tips_en":["R3 views the trajectory and R1 opens the range finder."],
+"timeline":[{"t":3,"ko":"Kelly County 골프 코스로 이동 안내","en":"Head to the course in Kelly County"},{"t":7,"ko":"지도에서 골프 코스 위치","en":"Pause map shows the course"},{"t":11,"ko":"L1로 클럽 집기","en":"Pick up club with L1"},{"t":21,"ko":"L2로 공 놓기","en":"Place ball with L2"},{"t":26,"ko":"클럽 선택","en":"Choose club"},{"t":38,"ko":"R2로 스윙","en":"Swing with R2"}]}

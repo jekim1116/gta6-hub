@@ -1,0 +1,77 @@
+{
+ "clip": [
+  10,
+  10
+ ],
+ "model": "claude-vision-ocr",
+ "located_at": "2026-12-04",
+ "result": {
+  "map_visible": true,
+  "t": 10,
+  "frame_w": 1080,
+  "frame_h": 1920,
+  "marker": [
+   475,
+   595,
+   525,
+   680
+  ],
+  "marker_kind": "cursor",
+  "labels": [
+   {
+    "text": "L1",
+    "box_2d": [
+     34,
+     84,
+     58,
+     134
+    ]
+   },
+   {
+    "text": "JASON & LUCIA",
+    "box_2d": [
+     34,
+     211,
+     60,
+     487
+    ]
+   },
+   {
+    "text": "MAP",
+    "box_2d": [
+     34,
+     552,
+     60,
+     636
+    ]
+   },
+   {
+    "text": "BRIEF",
+    "box_2d": [
+     34,
+     701,
+     60,
+     812
+    ]
+   },
+   {
+    "text": "PROGR",
+    "box_2d": [
+     34,
+     874,
+     60,
+     996
+    ]
+   },
+   {
+    "text": "Li",
+    "box_2d": [
+     200,
+     437,
+     308,
+     617
+    ]
+   }
+  ]
+ }
+}
