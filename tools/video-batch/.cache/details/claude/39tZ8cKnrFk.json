@@ -1,0 +1,60 @@
+{
+ "id": "39tZ8cKnrFk",
+ "summary_ko": "Grotti Itali RSX 위치 영상입니다. Gellhorn의 Gellhorn Raceway 바로 북쪽 모터스포츠 경기장 단지에 있으며, Wild Hog Point 동쪽 Borrachero Sound 해안 쪽입니다.",
+ "summary_en": "Shows where to find the Grotti Itali RSX: at the motorsports complex just north of Gellhorn Raceway in Gellhorn, on the Borrachero Sound shore east of Wild Hog Point.",
+ "items": [
+  {
+   "name": "Grotti Itali RSX",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Unlocked",
+   "value_ko": "잠금 없음"
+  },
+  {
+   "key": "security",
+   "value": "Deactivated",
+   "value_ko": "해제됨"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  }
+ ],
+ "steps_ko": [
+  "Kelly County Gellhorn의 Gellhorn Raceway로 갑니다.",
+  "Raceway 바로 북쪽 경주장 단지에서 Itali RSX를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to Gellhorn Raceway in Gellhorn, Kelly County.",
+  "Find the Itali RSX at the racing complex just north of the raceway."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "경주장 간판",
+   "en": "Racing signage"
+  },
+  {
+   "t": 36,
+   "ko": "GROTTI ITALI RSX 정보 카드",
+   "en": "GROTTI ITALI RSX info card"
+  },
+  {
+   "t": 42,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 49,
+   "ko": "축소한 지도에 Kelly County",
+   "en": "Zoomed-out map shows Kelly County"
+  }
+ ]
+}

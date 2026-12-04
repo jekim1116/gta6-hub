@@ -1,0 +1,77 @@
+{
+ "id": "Bg_JV5Mp8fM",
+ "summary_ko": "Randy's Wish List의 Piccia Furia 위치 영상입니다. Vice City 중심부 Nine1Nine 클럽 앞 발레 주차장에 높은 확률로 등장합니다.",
+ "summary_en": "Shows where to find the Piccia Furia for Randy's Wish List: it has a high chance to spawn in the valet car park outside the Nine1Nine club in central Vice City.",
+ "items": [
+  {
+   "name": "Piccia Furia",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$9,850"
+  },
+  {
+   "key": "register_fee",
+   "value": "$66,250"
+  },
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "Vice City 중심부(Downtown 근처)의 Nine1Nine 클럽으로 갑니다.",
+  "'VALET PARKING ONLY' 주차장에서 Piccia Furia를 찾습니다.",
+  "Clone Key 또는 Smash Window로 차에 탑니다."
+ ],
+ "steps_en": [
+  "Go to the Nine1Nine club in central Vice City, near Downtown.",
+  "Look for the Piccia Furia in the 'VALET PARKING ONLY' car park.",
+  "Get in with Clone Key or Smash Window."
+ ],
+ "tips_ko": [
+  "차가 없으면 저장한 뒤 나타날 때까지 저장을 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If it is not there, save, then reload the save until it is."
+ ],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "일시정지 지도에서 Vice City 중심부 확대",
+   "en": "Pause map zooms on central Vice City"
+  },
+  {
+   "t": 16,
+   "ko": "Nine1Nine 앞 주차장 등장 확률 안내",
+   "en": "Text: high chance to spawn outside Nine1Nine"
+  },
+  {
+   "t": 31,
+   "ko": "차량 정보 카드(판매가·등록비)",
+   "en": "Vehicle card with sell value and register fee"
+  },
+  {
+   "t": 38,
+   "ko": "VALET PARKING ONLY 표지와 Clone Key / Smash Window 안내",
+   "en": "VALET PARKING ONLY signs and Clone Key / Smash Window prompts"
+  }
+ ]
+}

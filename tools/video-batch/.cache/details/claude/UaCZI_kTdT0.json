@@ -1,0 +1,82 @@
+{
+ "id": "UaCZI_kTdT0",
+ "summary_ko": "South Vice-Dale County Peacock Estates의 고급 주택에 있는 고유 Street Racer 차량 Granforma Tsunami Zorrusso 위치입니다. Key Cloner가 필요하며 Chapter 3 미션 'Clonin' Keys, Makin' Gs'에서 해금된다고 안내합니다.",
+ "summary_en": "Shows the one-of-a-kind Street Racer Granforma Tsunami Zorrusso at a luxury residence in Peacock Estates, South Vice-Dale County. It needs the Key Cloner, which unlocks in the Chapter 3 mission 'Clonin' Keys, Makin' Gs'.",
+ "items": [
+  {
+   "name": "Granforma Tsunami Zorrusso",
+   "type_ko": "스트리트 레이서",
+   "type_en": "Street racer"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "requirement",
+   "value": "Key Cloner (unlocks in Chapter 3 mission 'Clonin' Keys, Makin' Gs')",
+   "value_ko": "Key Cloner 필요 (Chapter 3 미션 'Clonin' Keys, Makin' Gs'에서 해금)"
+  },
+  {
+   "key": "mission",
+   "value": "Clonin' Keys, Makin' Gs"
+  },
+  {
+   "key": "other",
+   "value": "Standout vehicle",
+   "label_ko": "분류",
+   "label_en": "Class",
+   "value_ko": "스탠드아웃 차량"
+  }
+ ],
+ "steps_ko": [
+  "Chapter 3 미션 'Clonin' Keys, Makin' Gs'를 끝내 Key Cloner를 해금합니다.",
+  "지도에서 Peacock Estates(Peacock Bay·Catalan Key 근처)의 목적지로 갑니다.",
+  "고급 주택에 있는 Tsunami Zorrusso의 키를 복제(Clone Key)하거나 창문을 깨고(Smash Window) 탑니다."
+ ],
+ "steps_en": [
+  "Finish the Chapter 3 mission 'Clonin' Keys, Makin' Gs' to unlock the Key Cloner.",
+  "Go to the destination in Peacock Estates (near Peacock Bay and Catalan Key).",
+  "Clone the key or smash the window of the Tsunami Zorrusso at the luxury residence."
+ ],
+ "tips_ko": [
+  "스탠드아웃 차량이라 개조하면 일부 고유 파츠를 다시 장착할 수 없습니다."
+ ],
+ "tips_en": [
+  "It is a standout vehicle: some unique parts cannot be reapplied once you modify it."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도와 안내: Key Cloner 필요, Chapter 3 미션에서 해금",
+   "en": "Map and note: needs Key Cloner, unlocks in Chapter 3 mission"
+  },
+  {
+   "t": 14,
+   "ko": "목적지 주변 Peacock Bay·Catalan Key 표기",
+   "en": "Peacock Bay and Catalan Key labels around the destination"
+  },
+  {
+   "t": 51,
+   "ko": "Clone Key / Smash Window",
+   "en": "Clone Key / Smash Window"
+  },
+  {
+   "t": 56,
+   "ko": "Street Racer GRANFORMA TSUNAMI ZORRUSSO",
+   "en": "Street Racer GRANFORMA TSUNAMI ZORRUSSO"
+  },
+  {
+   "t": 59,
+   "ko": "차량 설명: Peacock Estates의 고급 주택",
+   "en": "Vehicle entry: luxury residence in Peacock Estates"
+  },
+  {
+   "t": 72,
+   "ko": "'You've found a standout vehicle'",
+   "en": "'You've found a standout vehicle'"
+  }
+ ]
+}

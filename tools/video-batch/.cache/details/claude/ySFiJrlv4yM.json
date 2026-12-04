@@ -1,0 +1,76 @@
+{
+ "id": "ySFiJrlv4yM",
+ "summary_ko": "Key Lento 북서쪽, Gambit Bay 근처 Peach Palm Dr의 주택가에 세워진 Annis '95 Hellion 위치입니다. 차량 정보 카드에 잠금·경보 상태와 판매가·등록비가 나옵니다.",
+ "summary_en": "Shows the Annis '95 Hellion parked in a residential street on Peach Palm Dr, north-west Key Lento near Gambit Bay. The vehicle card shows lock/alarm status, sell value and registration cost.",
+ "items": [
+  {
+   "name": "Annis '95 Hellion",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Locked",
+   "value_ko": "잠김"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "sell_price",
+   "value": "$550"
+  },
+  {
+   "key": "register_fee",
+   "value": "$4,400"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Mariana County의 Key Lento 북부로 갑니다.",
+  "Gambit Bay 쪽 서해안의 Peach Palm Dr에 커서를 맞춥니다.",
+  "주택 앞 진입로에 흰색 Hellion이 세워져 있습니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to northern Key Lento in Mariana County.",
+  "Put the cursor on Peach Palm Dr on the west shore facing Gambit Bay.",
+  "The white Hellion is parked in a house driveway."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "차량 정보 카드 (Locked / Alarmed / None, $550 / $4,400)",
+   "en": "Vehicle card (Locked / Alarmed / None, $550 / $4,400)"
+  },
+  {
+   "t": 10,
+   "ko": "지도 커서가 Peach Palm Dr에",
+   "en": "Map cursor on Peach Palm Dr"
+  },
+  {
+   "t": 13,
+   "ko": "Key Lento와 Gambit Bay 표기",
+   "en": "Key Lento and Gambit Bay labels"
+  },
+  {
+   "t": 14,
+   "ko": "축소 지도: Mariana County, Leonida Straits",
+   "en": "Zoomed-out map: Mariana County, Leonida Straits"
+  },
+  {
+   "t": 34,
+   "ko": "차량 정보 카드 다시 표시",
+   "en": "Vehicle card again"
+  }
+ ]
+}

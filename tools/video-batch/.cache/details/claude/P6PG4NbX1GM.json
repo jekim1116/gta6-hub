@@ -1,0 +1,117 @@
+{
+ "id": "P6PG4NbX1GM",
+ "summary_ko": "능력치를 영구히 올려 주는 이스터에그 5가지를 카드로 정리한 쇼츠입니다. Alien Abduction, The Hell Hole, Kyle's Strawberry, The Parkour Trip, The Final Flush의 위치·조건·보상을 보여 줍니다.",
+ "summary_en": "A short summarising five easter eggs that permanently raise your stats: Alien Abduction, The Hell Hole, Kyle's Strawberry, The Parkour Trip and The Final Flush, with location, conditions and reward for each.",
+ "items": [
+  {
+   "name": "Alien Abduction",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Hell Hole",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Kyle's Strawberry",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Parkour Trip",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Final Flush",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "Alien Abduction: all stats (max health, stamina, focus)",
+   "value_ko": "Alien Abduction: 모든 능력치(최대 체력·스태미나·집중력)"
+  },
+  {
+   "key": "reward",
+   "value": "The Hell Hole: max health",
+   "value_ko": "The Hell Hole: 최대 체력"
+  },
+  {
+   "key": "reward",
+   "value": "Kyle's Strawberry: max stamina",
+   "value_ko": "Kyle's Strawberry: 최대 스태미나"
+  },
+  {
+   "key": "reward",
+   "value": "The Parkour Trip: max stamina",
+   "value_ko": "The Parkour Trip: 최대 스태미나"
+  },
+  {
+   "key": "reward",
+   "value": "The Final Flush: max stamina",
+   "value_ko": "The Final Flush: 최대 스태미나"
+  },
+  {
+   "key": "spawn_time",
+   "value": "Alien Abduction: 1-4 AM",
+   "value_ko": "Alien Abduction: 새벽 1~4시"
+  },
+  {
+   "key": "spawn_time",
+   "value": "The Hell Hole: open at night only",
+   "value_ko": "The Hell Hole: 밤에만 열림"
+  }
+ ],
+ "steps_ko": [
+  "Alien Abduction: 새벽 1~4시에 Port Gellhorn 동쪽 시골길에서 깜빡이는 차를 찾고 UFO를 따라가 벙커의 외계인을 풀어 줍니다.",
+  "The Hell Hole: 밤에만 열리는 Gellhorn의 장소에서 메탈헤드들과 파티한 뒤 왕좌의 악마를 이깁니다.",
+  "Kyle's Strawberry: Starlet Motel의 'Pilot Wanted' 전단(McKittrick Farm, Ask for Kyle)을 보고 Kyle의 농약 살포 일을 합니다.",
+  "The Parkour Trip: East Lummox County Lake Tallaloko에서 노란 상자 속 눈 상자를 찾고 파쿠르를 합니다.",
+  "The Final Flush: Corsair Key 화장실 전단에 TRUTH로 답장하고, 추적기를 따라 하수 처리장으로 갑니다."
+ ],
+ "steps_en": [
+  "Alien Abduction: between 1 and 4 AM, find the flickering car on the country road east of Port Gellhorn, follow the UFO and free the alien from the bunker.",
+  "The Hell Hole: at the Gellhorn spot that opens only at night, party with the metalheads and beat the demon on his throne.",
+  "Kyle's Strawberry: read the 'Pilot Wanted' flyer at the Starlet Motel (McKittrick Farm, Ask for Kyle) and do Kyle's crop-dusting job.",
+  "The Parkour Trip: at Lake Tallaloko, East Lummox County, find the eye box in the yellow crate and do the parkour.",
+  "The Final Flush: reply TRUTH to the Corsair Key toilet flyer, then follow the tracker to the sewage plant."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도: Port Gellhorn 동쪽 'STARTS HERE'",
+   "en": "Map: 'STARTS HERE' east of Port Gellhorn"
+  },
+  {
+   "t": 10,
+   "ko": "ALIEN ABDUCTION 카드, 보상 ALL STATS",
+   "en": "ALIEN ABDUCTION card, reward ALL STATS"
+  },
+  {
+   "t": 12,
+   "ko": "THE HELL HOLE",
+   "en": "THE HELL HOLE"
+  },
+  {
+   "t": 17,
+   "ko": "KYLE'S STRAWBERRY: Pilot Wanted 전단",
+   "en": "KYLE'S STRAWBERRY: Pilot Wanted flyer"
+  },
+  {
+   "t": 21,
+   "ko": "THE PARKOUR TRIP",
+   "en": "THE PARKOUR TRIP"
+  },
+  {
+   "t": 27,
+   "ko": "THE FINAL FLUSH: 추적기 따라 하수 처리장으로",
+   "en": "THE FINAL FLUSH: follow the tracker to the sewage plant"
+  }
+ ]
+}

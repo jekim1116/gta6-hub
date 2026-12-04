@@ -1,0 +1,124 @@
+{
+ "id": "fWEXqN47fpY",
+ "summary_ko": "여러 전설·고유 무기를 소개합니다. Kingpin Bowling의 Gutterball Moreland 850, Pelican Flats 사냥 오두막의 Cruel Huntsman's SM-69와 Swamp Bait Akulus Revolver, Key Lento 상점의 Mahi Nipper .38, Leonida State Prison 근처 터널의 Convict Kalinga .50 등입니다.",
+ "summary_en": "Covers several legendary / unique weapons: the Gutterball Moreland 850 at Kingpin Bowling, the Cruel Huntsman's SM-69 and Swamp Bait Akulus Revolver at a Pelican Flats hunting shack, the Mahi Nipper .38 sold in Key Lento, the Convict Kalinga .50 in a tunnel near Leonida State Prison, and more.",
+ "items": [
+  {
+   "name": "Drug Mule KZ-59",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Gutterball Moreland 850",
+   "type_ko": "샷건",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Cruel Huntsman's SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Swamp Bait Akulus Revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "Mahi Nipper .38",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Convict Kalinga .50",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  }
+ ],
+ "facts": [
+  {
+   "key": "buy_price",
+   "value": "Mahi Nipper .38: about $1,044 (Chuck's Tackle & Shot)",
+   "value_ko": "Mahi Nipper .38: 약 $1,044 (Chuck's Tackle & Shot)",
+   "uncertain": true
+  },
+  {
+   "key": "other",
+   "value": "…RKNITE DRIFTER: $2,420",
+   "label_ko": "전용 변형 무기 가격",
+   "label_en": "Exclusive variant price",
+   "value_ko": "…RKNITE DRIFTER(이름 잘림): $2,420",
+   "uncertain": true
+  },
+  {
+   "key": "requirement",
+   "value": "Gutterball Moreland 850: after the Coffee Break robbery",
+   "value_ko": "Gutterball Moreland 850: Coffee Break 강도 이후"
+  }
+ ],
+ "steps_ko": [
+  "Port Gellhorn의 Kingpin Bowling 구석 당구대에서 Gutterball Moreland 850 펌프 샷건을 얻습니다(Coffee Break 강도 이후).",
+  "Pelican Flats(Gambit Bay 북서쪽, 활주로 서쪽)의 외딴 사냥 오두막으로 가서 창문에 낀 시체 아래의 Cruel Huntsman's SM-69를 줍습니다.",
+  "오두막 안에서 Swamp Bait Akulus Revolver를 줍습니다.",
+  "Key Lento의 Chuck's Tackle & Shot에서 Mahi Nipper .38을 삽니다.",
+  "Leonida State Prison 근처 터널에서 Convict Kalinga .50을 얻습니다."
+ ],
+ "steps_en": [
+  "Get the Gutterball Moreland 850 pump shotgun by the corner pool table at Kingpin Bowling, Port Gellhorn (after the Coffee Break robbery).",
+  "Go to the lonely hunting shack in Pelican Flats (north-west of Gambit Bay, west of the airstrip) and take the Cruel Huntsman's SM-69 from under the body stuck in the window.",
+  "Pick up the Swamp Bait Akulus Revolver inside the shack.",
+  "Buy the Mahi Nipper .38 at Chuck's Tackle & Shot in Key Lento.",
+  "Get the Convict Kalinga .50 in a tunnel near Leonida State Prison."
+ ],
+ "tips_ko": [
+  "고유 변형 무기는 사망하거나 체포돼도 해금 상태가 유지되고 Jason과 Lucia가 공유하며, 잃어버리면 무기 보관함에서 되찾을 수 있습니다.",
+  "변형 무기는 개조할 수 없습니다.",
+  "Ultimate Edition 리볼버는 Vercetti Estate에서 얻는다고 소개합니다."
+ ],
+ "tips_en": [
+  "Unique variants stay unlocked after being wasted or busted, are shared by Jason and Lucia, and can be recovered at a weapon locker if lost.",
+  "Variants cannot be modified.",
+  "The video says the Ultimate Edition revolvers come from the Vercetti Estate."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "Drug Mule KZ-59 카드",
+   "en": "Drug Mule KZ-59 card"
+  },
+  {
+   "t": 29,
+   "ko": "Kingpin Bowling의 Gutterball Moreland 850",
+   "en": "Gutterball Moreland 850 at Kingpin Bowling"
+  },
+  {
+   "t": 42,
+   "ko": "지도: Pelican Flats 목적지 0.99 mi",
+   "en": "Map: Pelican Flats destination 0.99 mi"
+  },
+  {
+   "t": 45,
+   "ko": "Cruel Huntsman's SM-69 Sniper 카드",
+   "en": "Cruel Huntsman's SM-69 Sniper card"
+  },
+  {
+   "t": 50,
+   "ko": "Swamp Bait Akulus Revolver",
+   "en": "Swamp Bait Akulus Revolver"
+  },
+  {
+   "t": 53,
+   "ko": "Key Lento Chuck's Tackle & Shot의 Mahi Nipper .38",
+   "en": "Mahi Nipper .38 at Chuck's Tackle & Shot, Key Lento"
+  },
+  {
+   "t": 73,
+   "ko": "전용 변형 무기 $2,420, 개조 불가",
+   "en": "Exclusive variant $2,420, cannot be modified"
+  },
+  {
+   "t": 80,
+   "ko": "지도: Leonida State Prison 근처 터널 (Convict Kalinga .50)",
+   "en": "Map: tunnel near Leonida State Prison (Convict Kalinga .50)"
+  }
+ ]
+}

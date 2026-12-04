@@ -1,0 +1,98 @@
+{
+ "id": "-8xOQqAL8Ck",
+ "summary_ko": "잘 알려지지 않은 무기 위치 4곳입니다. Little Cuba 북쪽 끝의 Low Point Nipper .38 Pistol, Key Lento 집 욕실의 Unpacked Comshot 12 Shotgun, Bobcat Bight 위쪽 해변 탱크 안의 Soldier's Combat Knife, Ambrosia 모텔 115호의 Stoner K17 MCD Pistol을 얻습니다.",
+ "summary_en": "Four lesser-known weapon spots: the Low Point Nipper .38 Pistol at the north edge of Little Cuba, the Unpacked Comshot 12 Shotgun in a Key Lento house bathroom, the Soldier's Combat Knife inside a tank on the beach above Bobcat Bight, and the Stoner K17 MCD Pistol in room 115 of an Ambrosia motel.",
+ "items": [
+  {
+   "name": "Low Point Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Unpacked Comshot 12 Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Soldier's Combat Knife",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "Stoner K17 MCD Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "모텔 방 번호",
+   "label_en": "Motel room",
+   "value": "115"
+  },
+  {
+   "key": "other",
+   "label_ko": "현금 코드",
+   "label_en": "Cash code",
+   "value": "4242"
+  },
+  {
+   "key": "count",
+   "value": "4"
+  }
+ ],
+ "steps_ko": [
+  "1번: 지도에서 Rockridge와 Little Cuba 사이, Little Cuba 북쪽 끝의 Lucia가 권총을 숨겨 둔 곳으로 가서 Low Point Nipper .38 Pistol을 줍습니다.",
+  "2번: Key Lento의 집으로 가서 계단을 올라가 문 뒤 욕실에서 Unpacked Comshot 12 Shotgun을 얻습니다.",
+  "3번: Bobcat Bight 위쪽(Marinara County) 해변의 탱크 안에서 Soldier's Combat Knife를 얻습니다.",
+  "4번: Ambrosia의 Florence & Co. 근처 모텔 115호에서 Stoner K17 MCD Pistol을 얻습니다.",
+  "코드 4242를 입력해 현금을 챙깁니다."
+ ],
+ "steps_en": [
+  "1: On the map, go to the north edge of Little Cuba (between Rockridge and Little Cuba), where Lucia stashed her pistol, and pick up the Low Point Nipper .38 Pistol.",
+  "2: At a house in Key Lento, go up the stairs to the bathroom behind the door for the Unpacked Comshot 12 Shotgun.",
+  "3: Get the Soldier's Combat Knife from inside a tank on the beach above Bobcat Bight (Marinara County).",
+  "4: Get the Stoner K17 MCD Pistol in room 115 of the motel near Florence & Co. in Ambrosia.",
+  "Enter code 4242 for cash."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "Lucia가 권총을 숨긴 곳 안내",
+   "en": "Where Lucia stashed her pistol"
+  },
+  {
+   "t": 6,
+   "ko": "지도의 Little Cuba 북쪽 끝",
+   "en": "North edge of Little Cuba on the map"
+  },
+  {
+   "t": 12,
+   "ko": "Low Point Nipper .38 Pistol 획득",
+   "en": "Low Point Nipper .38 Pistol pickup"
+  },
+  {
+   "t": 19,
+   "ko": "Key Lento 집의 산탄총",
+   "en": "Shotgun at the Key Lento house"
+  },
+  {
+   "t": 31,
+   "ko": "해변 탱크 안의 칼",
+   "en": "Knife inside the beach tank"
+  },
+  {
+   "t": 43,
+   "ko": "Ambrosia 모텔 115호",
+   "en": "Ambrosia motel room 115"
+  },
+  {
+   "t": 59,
+   "ko": "코드 4242로 현금",
+   "en": "Code 4242 for cash"
+  }
+ ]
+}

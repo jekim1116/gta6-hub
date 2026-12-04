@@ -1,0 +1,95 @@
+{
+ "id": "4RHl1gsqsp4",
+ "summary_ko": "GTA 6의 기묘한 이스터에그 5개를 소개하는 영상입니다. Belville의 인형과 Skittles 봉지로 가득 찬 집, GTA 5 Enhanced 이미지 속 Dream House, Mariana의 Bigfoot, Dexter 아파트 복제, 제트스키 위의 개를 보여 줍니다.",
+ "summary_en": "A rundown of five weird GTA 6 easter eggs: a Belville house packed with dolls and bags of Skittles, the Dream House from a GTA 5 Enhanced image, Bigfoot in Mariana, a replica of Dexter's apartment, and a dog on a jet ski.",
+ "items": [
+  {
+   "name": "House with dolls and bags of Skittles",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Dream House",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Bigfoot",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Dexter's apartment replica",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Dog on a jet ski",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "5"
+  }
+ ],
+ "steps_ko": [
+  "1번: 일시정지 지도에서 South Leonard County의 Belville(Ambrosia 남동쪽) 표시 집으로 가면 침실의 인형과 Skittles 봉지를 볼 수 있습니다.",
+  "2번: GTA 5 Enhanced 이미지에 숨겨져 있던 Dream House 간판이 있는 집을 찾습니다.",
+  "3번: Mariana에서 Bigfoot을 찾습니다.",
+  "4번: Washington Beach(Vice-Dale County)의 Dexter 아파트 복제를 찾습니다.",
+  "5번: 뒤편에 정박한 제트스키 위의 개를 찾습니다."
+ ],
+ "steps_en": [
+  "1: Go to the marked house in Belville, South Leonard County (south-east of Ambrosia) to find dolls in the bedroom and bags of Skittles.",
+  "2: Find the house with the Dream House sign that was hidden in a GTA 5 Enhanced image.",
+  "3: Look for Bigfoot in Mariana.",
+  "4: Find the Dexter apartment replica in Washington Beach (Vice-Dale County).",
+  "5: Find the dog on the jet ski docked out back."
+ ],
+ "tips_ko": [
+  "Dexter의 칼은 아파트 옥상에서 찾을 수 있습니다."
+ ],
+ "tips_en": [
+  "Dexter's knife can be found on the roof."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "기묘한 이스터에그 5개 소개",
+   "en": "Intro: five weirdest easter eggs"
+  },
+  {
+   "t": 6,
+   "ko": "인형과 Skittles가 가득한 집",
+   "en": "House packed with dolls and Skittles"
+  },
+  {
+   "t": 9,
+   "ko": "지도의 Belville 위치",
+   "en": "Belville spot on the map"
+  },
+  {
+   "t": 16,
+   "ko": "Dream House",
+   "en": "Dream House"
+  },
+  {
+   "t": 22,
+   "ko": "Mariana의 Bigfoot",
+   "en": "Bigfoot in Mariana"
+  },
+  {
+   "t": 34,
+   "ko": "Dexter 아파트 복제",
+   "en": "Dexter apartment replica"
+  },
+  {
+   "t": 41,
+   "ko": "제트스키 위의 개",
+   "en": "Dog on a jet ski"
+  }
+ ]
+}

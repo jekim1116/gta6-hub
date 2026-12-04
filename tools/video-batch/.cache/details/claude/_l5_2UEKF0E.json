@@ -1,0 +1,72 @@
+{
+ "id": "_l5_2UEKF0E",
+ "summary_ko": "Randy's Wish List의 Pegassi Vitello를 훔치는 영상입니다. 차량은 Leonard County Waning Sands의 대서양 해안, Flamingo Pkwy 근처 빌라에 있습니다.",
+ "summary_en": "Shows how to steal the Pegassi Vitello for Randy's Wish List. It is at a villa in Waning Sands, Leonard County, on the Atlantic coast near Flamingo Pkwy.",
+ "items": [
+  {
+   "name": "Pegassi Vitello",
+   "type_ko": "슈퍼카",
+   "type_en": "Supercar"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$17,150"
+  },
+  {
+   "key": "access",
+   "value": "Clone Key / Smash Window",
+   "value_ko": "키 복제 또는 창문 깨기"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Randy's Wish List의 'Steal the Pegassi Vitello from the villa in Waning Sands' 목표를 확인합니다.",
+  "Leonard County Waning Sands, Flamingo Pkwy 근처 해안의 빌라로 갑니다.",
+  "Break In 메뉴에서 Clone Key 또는 Smash Window를 골라 차에 탑니다.",
+  "Randy에게 차량을 가져다주면 의뢰가 끝납니다."
+ ],
+ "steps_en": [
+  "On the pause map, check the Randy's Wish List objective 'Steal the Pegassi Vitello from the villa in Waning Sands'.",
+  "Go to the villa on the coast near Flamingo Pkwy in Waning Sands, Leonard County.",
+  "Use Break In and pick Clone Key or Smash Window to get in.",
+  "Deliver the car to Randy to finish the job."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "지도에 Randy's Wish List 목표와 차량 위치",
+   "en": "Map shows the Randy's Wish List objective and car blip"
+  },
+  {
+   "t": 16,
+   "ko": "확대한 지도",
+   "en": "Zoomed-in map"
+  },
+  {
+   "t": 86,
+   "ko": "Break In: Clone Key / Smash Window 안내",
+   "en": "Break In prompts: Clone Key / Smash Window"
+  },
+  {
+   "t": 98,
+   "ko": "Pegassi Vitello 탑승, Randy에게 가져가라는 안내",
+   "en": "In the Pegassi Vitello; 'Take this vehicle to Randy'"
+  },
+  {
+   "t": 124,
+   "ko": "배달 목표와 판매가 $17,150",
+   "en": "Delivery objective with sell value $17,150"
+  }
+ ]
+}

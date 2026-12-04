@@ -1,0 +1,86 @@
+{
+ "id": "R4mmjSkN6zQ",
+ "summary_ko": "Randy's Wish List의 Pegassi Tempesta 위치와 훔치는 방법을 단계별로 설명하는 영상입니다. 차량은 East Lummox County Tallaloko Resort의 Angler's Retreat 표지판 옆 진입로에 있습니다.",
+ "summary_en": "Step-by-step guide to finding and stealing the Pegassi Tempesta for Randy's Wish List. It is in the driveway by the Angler's Retreat sign at the Tallaloko Resort in East Lummox County.",
+ "items": [
+  {
+   "name": "Pegassi Tempesta",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$16,300"
+  },
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Tallaloko Resort에 있는 Randy의 핀에 웨이포인트를 찍습니다.",
+  "경비가 있는 정문을 피해 돌다리 아래로 물을 건너갑니다.",
+  "오두막들을 지나 도로를 따라 Angler's Retreat 표지판까지 갑니다.",
+  "진입로의 차량을 스캔한 뒤 Key Cloner로 키를 복제합니다.",
+  "속도를 유지하며 Leonida Auto World의 Randy 차고로 가져갑니다."
+ ],
+ "steps_en": [
+  "Set a waypoint on Randy's pin at the Tallaloko Resort.",
+  "Skip the guarded front gate by wading under the stone bridge.",
+  "Follow the road past the cabins to the Angler's Retreat sign.",
+  "Scan the car in the driveway and clone the key with the Key Cloner.",
+  "Keep your speed up and deliver it to Randy's garage at Leonida Auto World."
+ ],
+ "tips_ko": [
+  "영상 설명에 따르면 차량을 손상 없이 배달하면 $10,000 보너스가 있습니다."
+ ],
+ "tips_en": [
+  "The narration says there is a $10,000 bonus if you deliver it undamaged."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "Tallaloko Resort에 주차되어 있다는 설명",
+   "en": "Narration: parked at the Tallaloko Resort"
+  },
+  {
+   "t": 6,
+   "ko": "지도의 Randy's Wish List 카드와 차량 핀",
+   "en": "Map shows the Randy's Wish List card and pin"
+  },
+  {
+   "t": 20,
+   "ko": "Angler's Retreat 표지판 옆 진입로",
+   "en": "Driveway by the Angler's Retreat sign"
+  },
+  {
+   "t": 40,
+   "ko": "배달 카드, 판매가 $16,300",
+   "en": "Delivery card, sell value $16,300"
+  },
+  {
+   "t": 42,
+   "ko": "Leonida Auto World의 Randy 차고",
+   "en": "Randy's garage at Leonida Auto World"
+  }
+ ]
+}

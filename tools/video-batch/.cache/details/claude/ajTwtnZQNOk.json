@@ -1,0 +1,77 @@
+{
+ "id": "ajTwtnZQNOk",
+ "summary_ko": "커스텀 파란색 Granforma Tsunami Zorrusso를 얻는 영상입니다. Peacock Estates 섬 남동쪽 끝 대문 있는 저택의 차고 안에 있으며, 차고 문을 직접 들어 올려 들어갑니다.",
+ "summary_en": "Shows how to get a custom blue Granforma Tsunami Zorrusso. It sits in the garage of a gated mansion near the south-eastern tip of the Peacock Estates island; lift the garage door by hand to reach it.",
+ "items": [
+  {
+   "name": "Granforma Tsunami Zorrusso",
+   "type_ko": "슈퍼카",
+   "type_en": "Supercar"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced",
+   "value_ko": "고급"
+  },
+  {
+   "key": "sell_price",
+   "value": "$23,375"
+  },
+  {
+   "key": "register_fee",
+   "value": "$87,400"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Peacock Estates 섬의 표시 지점으로 갑니다.",
+  "저택 대문을 지나 들어갑니다.",
+  "차고 문을 들어 올립니다.",
+  "Break In 또는 Clone Key로 차량을 가져갑니다."
+ ],
+ "steps_en": [
+  "Go to the waypoint on the Peacock Estates island on the pause map.",
+  "Walk through the mansion gate.",
+  "Lift the garage door.",
+  "Take the car with Break In or Clone Key."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "커스텀 Zorrusso 위치 소개",
+   "en": "Custom Zorrusso location intro"
+  },
+  {
+   "t": 4,
+   "ko": "지도의 Peacock Estates 목적지",
+   "en": "Destination on Peacock Estates"
+  },
+  {
+   "t": 8,
+   "ko": "저택 차고 문 열기",
+   "en": "Opening the mansion garage"
+  },
+  {
+   "t": 22,
+   "ko": "차량 정보 창",
+   "en": "Vehicle panel"
+  },
+  {
+   "t": 24,
+   "ko": "Break In / Clone Key 선택",
+   "en": "Break In / Clone Key prompt"
+  }
+ ]
+}

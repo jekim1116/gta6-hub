@@ -1,0 +1,53 @@
+{
+ "id": "XwSitf0XB6c",
+ "summary_ko": "Steal Vehicles for Moses 의뢰의 Declasse Yosemite 1500을 훔치는 영상입니다. 노란 픽업트럭이 Port Gellhorn 서쪽 Bastion St에서 견인차에 끌려가고 있어, 견인차를 멈추고 훔쳐야 합니다.",
+ "summary_en": "Shows how to steal the Declasse Yosemite 1500 for the Steal Vehicles for Moses job. The yellow pickup is being towed by a tow truck on Bastion St in western Port Gellhorn, so you stop the truck and take it.",
+ "items": [
+  {
+   "name": "Declasse Yosemite 1500",
+   "type_ko": "픽업트럭",
+   "type_en": "Pickup truck"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 'There's a Yosemite 1500 on Bastion St.' 목표를 확인합니다.",
+  "Port Gellhorn 서쪽 Bastion St로 가서 노란 픽업을 끌고 가는 견인차(Neil & Sons Garage)를 찾습니다.",
+  "견인차 운전자를 처치하거나 타이어를 쏴서 멈춥니다.",
+  "Yosemite 1500을 훔쳐 배달 장소(Watkins Auto Parts)로 가져갑니다."
+ ],
+ "steps_en": [
+  "On the pause map, check the objective 'There's a Yosemite 1500 on Bastion St.'",
+  "Go to Bastion St in western Port Gellhorn and find the tow truck (Neil & Sons Garage) towing the yellow pickup.",
+  "Kill the truck driver or shoot the truck's tires.",
+  "Steal the Yosemite 1500 and take it to the drop-off (Watkins Auto Parts)."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도의 의뢰 카드와 차량 위치",
+   "en": "Job card and vehicle blip on the map"
+  },
+  {
+   "t": 20,
+   "ko": "픽업을 끌고 가는 견인차",
+   "en": "Tow truck towing the pickup"
+  },
+  {
+   "t": 80,
+   "ko": "Watkins Auto Parts에 배달",
+   "en": "Delivered at Watkins Auto Parts"
+  }
+ ]
+}

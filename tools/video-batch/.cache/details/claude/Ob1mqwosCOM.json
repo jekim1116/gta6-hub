@@ -1,0 +1,42 @@
+{
+ "id": "Ob1mqwosCOM",
+ "summary_ko": "Southwind 남쪽 부두 지역 동쪽 해안가에 있는 헬리콥터 위치를 보여 주는 짧은 영상입니다. 무전탑이 있는 콘크리트 구조물 옆에 흰색·노란색 헬리콥터가 있습니다. 기종 이름과 얻는 방법은 나오지 않습니다.",
+ "summary_en": "A short clip showing a helicopter on the east waterfront of Southwind's southern dock area. A white and yellow helicopter sits beside a concrete structure with a radio tower. The model name and how to take it are not shown.",
+ "items": [
+  {
+   "name": "Helicopter",
+   "type_ko": "헬리콥터",
+   "type_en": "Helicopter"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도를 Southwind로 확대합니다.",
+  "Southwind 남쪽 부두 동쪽 해안가의 차량 아이콘 위치로 갑니다.",
+  "무전탑이 있는 콘크리트 구조물 옆의 헬리콥터를 찾습니다."
+ ],
+ "steps_en": [
+  "Zoom the pause map in to Southwind.",
+  "Go to the vehicle icon on the east waterfront of Southwind's southern docks.",
+  "Find the helicopter beside the concrete structure with a radio tower."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "영상 제목 화면",
+   "en": "Title screen"
+  },
+  {
+   "t": 5,
+   "ko": "Southwind 지도와 차량 아이콘",
+   "en": "Southwind map with the vehicle icon"
+  },
+  {
+   "t": 8,
+   "ko": "해안가의 헬리콥터",
+   "en": "Helicopter by the coast"
+  }
+ ]
+}

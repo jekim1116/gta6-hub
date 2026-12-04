@@ -1,0 +1,76 @@
+{
+ "id": "S5GFqYbzA0w",
+ "summary_ko": "Vice City 서쪽 공항 북쪽 건물 창고의 Domestobot 로봇에게서 녹색 다이얼 시계를 얻는 영상입니다. 로봇에게 친절하게 대하면 숨겨진 칸이 열리고 코카인, 시계, 현금이 나옵니다. 게임 속 시계 이름은 나오지 않고 제작자는 'Hulk' Rolex라고 부릅니다.",
+ "summary_en": "Shows how to get a green-dial watch from the Domestobot robot in a storeroom of a building in western Vice City, north of the airport. Be nice to the robot and its hidden compartment opens with cocaine, the watch and cash. No in-game watch name is shown; the creator calls it a 'Hulk' Rolex.",
+ "items": [
+  {
+   "name": "Green-dial luxury watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Domestobot",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Snap gun",
+   "value_ko": "스냅건으로 문 따기"
+  }
+ ],
+ "steps_ko": [
+  "Vice City의 표시된 위치(공항 북쪽)로 갑니다.",
+  "건물을 돌아 도로를 따라가 울타리를 넘습니다.",
+  "왼쪽 문을 스냅건으로 따고 안으로 들어갑니다.",
+  "Domestobot 로봇을 찾아 대화하며 친절하게 대하고 손 신호를 사용합니다.",
+  "숨겨진 칸이 열리면 코카인, 녹색 다이얼 시계, 현금을 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the marked spot in Vice City, north of the airport.",
+  "Follow the road round the building and jump the fence.",
+  "Use the snap gun on the door to your left and head inside.",
+  "Find the Domestobot, be nice to it while talking and use the hand signal.",
+  "When the hidden compartment opens, take the cocaine, green-dial watch and cash."
+ ],
+ "tips_ko": [
+  "로봇에게 친절하게 대하지 않으면 보상을 받지 못합니다."
+ ],
+ "tips_en": [
+  "If you are not nice to the robot, you won't get the reward."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "로봇 속 보상 소개",
+   "en": "Intro: loot inside the robot"
+  },
+  {
+   "t": 5,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 7,
+   "ko": "울타리 넘기와 스냅건으로 문 열기",
+   "en": "Fence and snap-gun door"
+  },
+  {
+   "t": 19,
+   "ko": "Domestobot과 대화",
+   "en": "Talking to the Domestobot"
+  },
+  {
+   "t": 25,
+   "ko": "손 신호 확인, 숨겨진 칸 작동",
+   "en": "Hand signal confirmed, hidden compartment activated"
+  },
+  {
+   "t": 28,
+   "ko": "코카인, 녹색 다이얼 시계, 현금",
+   "en": "Cocaine, green-dial watch and cash"
+  }
+ ]
+}

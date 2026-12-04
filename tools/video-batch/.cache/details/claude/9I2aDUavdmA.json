@@ -1,0 +1,48 @@
+{
+ "id": "9I2aDUavdmA",
+ "summary_ko": "고급 시계 Novak Laurent Argonaut(32개 중 4번)의 위치를 보여 주는 짧은 영상입니다. Capri 지도 표기 바로 북서쪽, Tortoise Lake 서쪽의 주거 운하 지역입니다. 내레이션은 없습니다.",
+ "summary_en": "A short clip showing the Novak Laurent Argonaut luxury watch (#4 of 32), just north-west of the Capri map label near the residential canals, west of Tortoise Lake. No narration.",
+ "items": [
+  {
+   "name": "Novak Laurent Argonaut",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "#4 of 32",
+   "label_ko": "번호",
+   "label_en": "Number",
+   "value_ko": "32개 중 4번"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Capri 표기 바로 북서쪽(Capri Sound와 Tortoise Lake 사이)으로 갑니다.",
+  "그 자리에서 'WATCH' 프롬프트로 시계를 줍습니다."
+ ],
+ "steps_en": [
+  "On the pause map, go just north-west of the Capri label (between Capri Sound and Tortoise Lake).",
+  "Pick up the watch there with the 'WATCH' prompt."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "제목 'Luxury Watch #4 of 32 (Novak Laurent Argonaut)'",
+   "en": "Title 'Luxury Watch #4 of 32 (Novak Laurent Argonaut)'"
+  },
+  {
+   "t": 4,
+   "ko": "일시정지 지도: Capri 북서쪽",
+   "en": "Pause map: north-west of Capri"
+  },
+  {
+   "t": 9,
+   "ko": "'WATCH' 획득",
+   "en": "'WATCH' pickup"
+  }
+ ]
+}

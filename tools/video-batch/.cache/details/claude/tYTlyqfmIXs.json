@@ -1,0 +1,98 @@
+{
+ "id": "tYTlyqfmIXs",
+ "summary_ko": "전설급 무기 3개를 바로 얻는 방법입니다. Permit Keys 섬 난파 보트의 Assassin Nipper .38 Pistol, Draper Bay 왼쪽 적 거점의 Scrapper VF5C SMG, Tequesta 남쪽 주차 건물 차고의 Cockroach Xtreme 556 Assault Rifle을 소개합니다.",
+ "summary_en": "How to get three legendary weapons early: the Assassin Nipper .38 Pistol in a wrecked boat on a Permit Keys island, the Scrapper VF5C SMG in an enemy compound on the left side of Draper Bay, and the Cockroach Xtreme 556 Assault Rifle in a parking-building garage at the bottom of Tequesta.",
+ "items": [
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Scrapper VF5C SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "Cockroach Xtreme 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value": "6969"
+  },
+  {
+   "key": "count",
+   "value": "3"
+  }
+ ],
+ "steps_ko": [
+  "1번: Permit Keys의 작은 섬(Abismo Key 북서쪽)으로 가서 해변의 버려진 보트 안으로 들어갑니다.",
+  "보트 안 상자를 열어 소음기 달린 Assassin Nipper .38 Pistol을 얻습니다.",
+  "2번: Draper Bay 왼쪽의 적이 가득한 긴 거점으로 가서 맨 왼쪽 건물 게이트 문을 부수고, 웅크린 채 적을 처리합니다.",
+  "건물 뒤쪽 케이스에서 소음기 달린 Scrapper VF5C SMG를 챙깁니다.",
+  "3번: Tequesta 아래쪽 주차 건물의 차고를 부수고 들어가 Cockroach Xtreme 556 Assault Rifle을 챙깁니다."
+ ],
+ "steps_en": [
+  "1: Go to the small Permit Keys island (north-west of Abismo Key) and climb inside the abandoned boat on the beach.",
+  "Open the container inside for the suppressed Assassin Nipper .38 Pistol.",
+  "2: At the long enemy compound on the left side of Draper Bay, break open the gate door of the far-left building and clear the enemies while crouched.",
+  "Take the suppressed Scrapper VF5C SMG from the case at the back of the building.",
+  "3: Break into the garage of the parking building at the bottom of Tequesta and take the Cockroach Xtreme 556 Assault Rifle."
+ ],
+ "tips_ko": [
+  "Draper Bay 거점의 금고는 코드 6969로 열리며 현금과 알약이 들어 있습니다.",
+  "Tequesta 차고에는 런처, 세열 수류탄, 단백질 바도 있습니다."
+ ],
+ "tips_en": [
+  "The safe in the Draper Bay compound opens with code 6969 and holds cash and pills.",
+  "The Tequesta garage also has a launcher, frag grenades and protein bars."
+ ],
+ "timeline": [
+  {
+   "t": 11,
+   "ko": "지도의 Permit Keys 섬",
+   "en": "Permit Keys island on the map"
+  },
+  {
+   "t": 15,
+   "ko": "해변의 난파 보트",
+   "en": "Wrecked boat on the beach"
+  },
+  {
+   "t": 22,
+   "ko": "Assassin Nipper .38 Pistol 획득",
+   "en": "Assassin Nipper .38 Pistol pickup"
+  },
+  {
+   "t": 25,
+   "ko": "Draper Bay 근처 거점 지도",
+   "en": "Compound near Draper Bay on the map"
+  },
+  {
+   "t": 46,
+   "ko": "금고 코드 6969",
+   "en": "Safe code 6969"
+  },
+  {
+   "t": 55,
+   "ko": "Scrapper VF5C SMG 획득",
+   "en": "Scrapper VF5C SMG pickup"
+  },
+  {
+   "t": 61,
+   "ko": "Tequesta 아래쪽 지도",
+   "en": "Bottom of Tequesta on the map"
+  },
+  {
+   "t": 75,
+   "ko": "Cockroach Xtreme 556 Assault Rifle 획득",
+   "en": "Cockroach Xtreme 556 Assault Rifle pickup"
+  }
+ ]
+}

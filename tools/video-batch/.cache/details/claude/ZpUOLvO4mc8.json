@@ -1,0 +1,32 @@
+{
+ "id": "ZpUOLvO4mc8",
+ "summary_ko": "VCIA 북동쪽, Vice City 서쪽 산업 지대의 청소 로봇 Domestobot 안에 숨겨진 고급 시계 Crowex Submerge를 얻는 방법을 보여 줍니다. 로봇 앞에서 손 신호를 하면 숨겨진 칸이 열립니다.",
+ "summary_en": "Shows how to get the Crowex Submerge luxury watch hidden inside a Domestobot cleaning robot in the industrial area west of Vice City, north-east of VCIA. A hand signal in front of the robot opens its hidden compartment.",
+ "items": [{"name": "Crowex Submerge", "type_ko": "고급 시계", "type_en": "Luxury watch"}],
+ "facts": [
+  {"key": "reward", "value": "+$1,800"},
+  {"key": "other", "label_ko": "수집 분류", "label_en": "Collection", "value": "Luxury Watches", "value_ko": "고급 시계"}
+ ],
+ "steps_ko": [
+  "지도에서 VCIA 북동쪽, 고가 고속도로 바로 북쪽의 산업 지대로 갑니다.",
+  "고가도로 아래 산업 부지에서 Domestobot을 찾습니다.",
+  "로봇 앞에서 손 신호를 하면 'Hidden compartment activated' 메시지와 함께 숨겨진 칸이 열립니다.",
+  "안에 있는 시계(WATCH)를 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the industrial area north-east of VCIA, just north of the elevated highway.",
+  "Find the Domestobot in the industrial yard under the overpass.",
+  "Do the hand signal in front of it; 'Hidden compartment activated' appears and the compartment opens.",
+  "Pick up the WATCH inside."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "Domestobot 대사", "en": "Domestobot dialogue"},
+  {"t": 5, "ko": "지도 위치", "en": "Map spot"},
+  {"t": 18, "ko": "고가도로 아래 산업 부지", "en": "Industrial yard under the overpass"},
+  {"t": 30, "ko": "손 신호 확인, 숨겨진 칸 열림", "en": "Hand signal confirmed, compartment opens"},
+  {"t": 36, "ko": "시계 줍기", "en": "Picking up the watch"},
+  {"t": 37, "ko": "Crowex Submerge, +$1,800", "en": "Crowex Submerge, +$1,800"}
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "H9eemIl62wU",
+ "summary_ko": "초반에 챙길 전설 무기 5가지를 소개합니다. 군용품 집의 Gun Nut SMS-01 Sniper, Permit Keys 근처 섬들의 샷건과 Assassin Nipper .38 Pistol, Saber Cargo & Shipping의 La Polilla Negra 창고에서 AK-47과 GLR40 Launcher, 무기고의 VF5 SMG입니다.",
+ "summary_en": "Five legendary weapons to grab early: the Gun Nut SMS-01 Sniper in a military-style house, a shotgun and the Assassin Nipper .38 Pistol on islands near Permit Keys, an AK-47 and GLR40 Launcher from the La Polilla Negra warehouse at Saber Cargo & Shipping, and the VF5 SMG from an armory.",
+ "items": [
+  {
+   "name": "Gun Nut SMS-01 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Shotgun",
+   "type_ko": "샷건",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "AK-47",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "GLR40 Launcher",
+   "type_ko": "유탄발사기",
+   "type_en": "Grenade launcher"
+  },
+  {
+   "name": "VF5 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "군용품이 있는 집에서 Gun Nut SMS-01 저격소총을 얻습니다.",
+  "지도에서 Southwind 동쪽, Permit Keys 북쪽에 표시된 작은 섬으로 가서 난파된 보트의 샷건을 줍습니다.",
+  "Permit Keys 근처의 다른 섬(목적지 0.59 mi)에서 Assassin Nipper .38 Pistol을 얻습니다.",
+  "Saber Cargo & Shipping의 La Polilla Negra 창고에서 AK-47과 GLR40 Launcher를 얻습니다(금고 코드는 지도 정보에 표시).",
+  "무기고에서 VF5 SMG를 얻습니다."
+ ],
+ "steps_en": [
+  "Get the Gun Nut SMS-01 sniper in the military-style house.",
+  "Go to the small island marked east of Southwind and north of Permit Keys and grab the shotgun from the crashed boat.",
+  "Get the Assassin Nipper .38 Pistol on another island near Permit Keys (destination 0.59 mi).",
+  "Get the AK-47 and GLR40 Launcher at the La Polilla Negra warehouse at Saber Cargo & Shipping (safe code shown in the map info).",
+  "Get the VF5 SMG from the armory."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "저격소총 획득 프롬프트 'Gun Nut SMS-01 Sn…'",
+   "en": "Sniper pickup 'Gun Nut SMS-01 Sn...'"
+  },
+  {
+   "t": 14,
+   "ko": "지도: Southwind와 Permit Keys 사이 섬",
+   "en": "Map: island between Southwind and Permit Keys"
+  },
+  {
+   "t": 19,
+   "ko": "난파된 보트의 샷건",
+   "en": "Shotgun in the crashed boat"
+  },
+  {
+   "t": 26,
+   "ko": "지도: Permit Keys 근처 섬 목적지",
+   "en": "Map: island destination near Permit Keys"
+  },
+  {
+   "t": 28,
+   "ko": "Assassin Nipper .38 Pistol 획득",
+   "en": "Assassin Nipper .38 Pistol pickup"
+  },
+  {
+   "t": 31,
+   "ko": "La Polilla Negra 창고 (Saber Cargo & Shipping)",
+   "en": "La Polilla Negra warehouse (Saber Cargo & Shipping)"
+  },
+  {
+   "t": 40,
+   "ko": "AK-47",
+   "en": "AK-47"
+  },
+  {
+   "t": 53,
+   "ko": "무기고의 VF5 SMG",
+   "en": "VF5 SMG in the armory"
+  }
+ ]
+}

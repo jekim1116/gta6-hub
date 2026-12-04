@@ -1,0 +1,45 @@
+{
+ "id": "ye7p76oKrP0",
+ "summary_ko": "Invetero Coquette D10을 얻는 영상입니다. 대형 쇼핑몰 북쪽 다차선 도로(지도 SR-120 부근)를 달리는 은색 Coquette D10에서 운전자를 끌어내리고 차를 빼앗습니다.",
+ "summary_en": "Shows how to get the Invetero Coquette D10: a silver one is driven on a multi-lane road north of a large mall (near SR-120 on the map); the player pulls the driver out and takes it.",
+ "items": [
+  {
+   "name": "Invetero Coquette D10",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 SR-120 근처, 대형 쇼핑몰 북쪽 도로로 갑니다.",
+  "도로를 달리는 은색 Coquette D10을 찾아 운전자를 끌어내리고 탑니다."
+ ],
+ "steps_en": [
+  "Go to the road north of the large mall near SR-120 on the map.",
+  "Find the silver Coquette D10 on the road, pull the driver out and take it."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 3,
+   "ko": "도로 위 은색 차량에 접근",
+   "en": "Approaching the silver car on the road"
+  },
+  {
+   "t": 21,
+   "ko": "COQUETTE D10 차량명 표시",
+   "en": "Vehicle panel reads COQUETTE D10"
+  },
+  {
+   "t": 48,
+   "ko": "쇼핑몰 주차장(미니맵 Evergreen Mall로 보임)",
+   "en": "Mall parking lot (minimap appears to read Evergreen Mall)"
+  }
+ ]
+}

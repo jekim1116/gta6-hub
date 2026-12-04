@@ -1,0 +1,92 @@
+{
+ "id": "QOlp_o2cyyw",
+ "summary_ko": "Randy의 위시리스트(Muscle Cars) 차량 Bravado Gauntlet Hellfire가 Ocean Beach 남쪽 끝 진입로에 스폰되는 위치입니다. 차를 가져가 Leonida Auto World의 Randy 차고에 주차하면 목록에서 지워집니다.",
+ "summary_en": "Shows where the Bravado Gauntlet Hellfire for Randy's wish list (Muscle Cars) spawns, up a driveway at the bottom of Ocean Beach. Parking it in Randy's garage at Leonida Auto World scratches it off the list.",
+ "items": [
+  {
+   "name": "Bravado Gauntlet Hellfire",
+   "type_ko": "머슬카",
+   "type_en": "Muscle car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard"
+  },
+  {
+   "key": "sell_price",
+   "value": "$9,200"
+  },
+  {
+   "key": "register_fee",
+   "value": "$28,400"
+  },
+  {
+   "key": "contact",
+   "value": "Randy",
+   "value_ko": "Randy's Wish List (Muscle Cars)"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Ocean Beach 남쪽 끝(아래쪽)으로 갑니다.",
+  "진입로 위로 올라가면 검은색과 은회색 Gauntlet Hellfire가 나란히 스폰되어 있습니다.",
+  "Key Cloner로 차를 가져갑니다.",
+  "먼저 지도에 Randy의 작업장(Leonida Auto World)을 찍어 두고 조심히 운전해 갑니다.",
+  "그의 차고에 주차하면 'Scratched from the list' 처리됩니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the bottom (south end) of Ocean Beach.",
+  "Drive up the driveway: a black and a silver-grey Gauntlet Hellfire are spawned side by side.",
+  "Take one with the Key Cloner.",
+  "Set a waypoint to Randy's workshop (Leonida Auto World) first, then drive back carefully.",
+  "Park it in his garage and it is 'Scratched from the list'."
+ ],
+ "tips_ko": [
+  "출발 전에 Randy 작업장에 웨이포인트를 먼저 찍어 두세요."
+ ],
+ "tips_en": [
+  "Set the waypoint to Randy's workshop before you set off."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "일시정지 지도의 Ocean Beach",
+   "en": "Pause map centred on Ocean Beach"
+  },
+  {
+   "t": 4,
+   "ko": "'Ocean Beach 아래쪽' 설명",
+   "en": "Narration: 'bottom of Ocean Beach'"
+  },
+  {
+   "t": 29,
+   "ko": "검은색·은회색 두 대 스폰",
+   "en": "Black and grey cars spawned"
+  },
+  {
+   "t": 31,
+   "ko": "차량 카드, 'This vehicle is wanted by Randy'",
+   "en": "Vehicle card, 'This vehicle is wanted by Randy'"
+  },
+  {
+   "t": 62,
+   "ko": "지도: Randy wants this Bravado Gauntlet Hellfire",
+   "en": "Map: Randy wants this Bravado Gauntlet Hellfire"
+  },
+  {
+   "t": 76,
+   "ko": "Leonida Auto World, 'Scratched from the list'",
+   "en": "Leonida Auto World, 'Scratched from the list'"
+  }
+ ]
+}

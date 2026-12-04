@@ -1,0 +1,64 @@
+{
+ "id": "Mao7Jv4NNLg",
+ "summary_ko": "무료 골드 소음 돌격소총 Vom Feuer La Polilla Negra VF-G1의 위치입니다. Mariana County Watson Bay safe house의 적 거점 안에 있습니다.",
+ "summary_en": "Location of the free gold suppressed assault rifle, the Vom Feuer La Polilla Negra VF-G1. It is inside the enemy compound at the Watson Bay safe house in Mariana County.",
+ "items": [
+  {
+   "name": "Vom Feuer La Polilla Negra VF-G1",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "weapon_type",
+   "value": "Assault Rifle (suppressed)",
+   "value_ko": "돌격소총(소음기)"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Mariana County 해안 마을 북쪽, Grassrivers 서쪽의 적 표시(Watson Bay safe house)로 갑니다.",
+  "거점 안으로 들어갑니다.",
+  "황금 총까지 가서 La Polilla Negra VF-G1을 줍습니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the hostile marker (Watson Bay safe house) north of the coastal town in Mariana County, west of Grassrivers.",
+  "Enter the compound.",
+  "Reach the gold gun and pick up the La Polilla Negra VF-G1."
+ ],
+ "tips_ko": [
+  "safe house 해금 여부와 상관없이 갈 수 있습니다.",
+  "적을 전부 처치할 필요는 없고, 총을 주운 뒤에는 탈출하지 못하고 죽어도 총이 유지됩니다."
+ ],
+ "tips_en": [
+  "Works whether or not the safe house is unlocked.",
+  "You do not need to kill every enemy; once picked up, you keep it even if you die without escaping."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "무료 골드 소음 AR 소개",
+   "en": "Free gold suppressed AR intro"
+  },
+  {
+   "t": 9,
+   "ko": "지도의 Watson Bay safe house",
+   "en": "Watson Bay safe house on the map"
+  },
+  {
+   "t": 13,
+   "ko": "거점 진입",
+   "en": "Entering the compound"
+  },
+  {
+   "t": 23,
+   "ko": "La Polilla Negra VF-G1 획득",
+   "en": "La Polilla Negra VF-G1 pickup"
+  },
+  {
+   "t": 28,
+   "ko": "무기 이름 소개",
+   "en": "Weapon name explained"
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "R0fmpTPgOKs",
+ "summary_ko": "Vice City Salton 라벨 바로 북쪽 뒷골목 창고의 기계 안에 숨겨진 럭셔리 시계와 현금(marked bills)을 얻는 영상입니다. 게임 속 시계 이름은 나오지 않습니다.",
+ "summary_en": "Shows a luxury watch hidden inside a machine in a back-alley storeroom just north of the Salton label in Vice City, plus marked-bill cash. The in-game watch name is not shown.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Marked Bills",
+   "type_ko": "현금",
+   "type_en": "Cash"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도에서 Salton 라벨 바로 북쪽(Balsero와 Little Cuba 사이)의 표시 지점으로 갑니다.",
+  "울타리를 넘습니다.",
+  "지붕에서 골목으로 내려가 흰 문까지 갑니다.",
+  "안으로 들어가 창고 기계와 상호작용(세모: Watch)해 숨겨진 시계를 챙깁니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the spot just north of the Salton label (between Balsero and Little Cuba).",
+  "Get over the fence.",
+  "Drop from the roof into the alley and go to the white door.",
+  "Go inside and interact with the storeroom machine (Triangle: Watch) to take the hidden watch."
+ ],
+ "tips_ko": [
+  "Marked bills는 문제를 일으킬 수 있으니 fence(장물아비)에게 팔라는 안내가 나옵니다."
+ ],
+ "tips_en": [
+  "On-screen text warns marked bills can cause trouble and should be sold at a fence."
+ ],
+ "timeline": [
+  {
+   "t": 9,
+   "ko": "지도의 Salton 북쪽 지점",
+   "en": "Spot north of Salton on the map"
+  },
+  {
+   "t": 11,
+   "ko": "도착 후 울타리 넘기",
+   "en": "Arrive and cross the fence"
+  },
+  {
+   "t": 14,
+   "ko": "지붕에서 골목으로",
+   "en": "From the roof into the alley"
+  },
+  {
+   "t": 22,
+   "ko": "기계의 WATCH 상호작용",
+   "en": "WATCH prompt at the machine"
+  },
+  {
+   "t": 30,
+   "ko": "Marked bills 현금 안내",
+   "en": "Marked bills cash note"
+  }
+ ]
+}

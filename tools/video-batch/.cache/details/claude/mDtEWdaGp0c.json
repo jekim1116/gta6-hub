@@ -1,0 +1,111 @@
+{
+ "id": "mDtEWdaGp0c",
+ "summary_ko": "Vice-Dale County 일대의 금색 총 위치를 소개하는 영상입니다. Janjak's Garage 금고의 금색 San4San KZ-59, Robbery Op 건물의 Girardi ES18과 Guardia Brothers VF5 SMG, Tequesta 북쪽 차고 뒤 창고의 금색 Cockroach Xtreme 556 AS가 나옵니다.",
+ "summary_en": "Shows gold gun locations around Vice-Dale County: a gold San4San KZ-59 in the Janjak's Garage safe, a Girardi ES18 and Guardia Brothers VF5 SMG in a Robbery Op building, and a gold Cockroach Xtreme 556 AS in a back storage room reached through a garage north of Tequesta.",
+ "items": [
+  {
+   "name": "San4San KZ-59 Assault Rifle (gold)",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Girardi ES18 Pistol (gold)",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Guardia Brothers VF5 SMG (gold)",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "Cockroach Xtreme 556 AS (gold)",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "GLR40 Launcher",
+   "type_ko": "런처",
+   "type_en": "Launcher"
+  },
+  {
+   "name": "Kai IMGA.50 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Anthony Herndon Los Santos Corkers collectible card",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Robbery Op",
+   "value_ko": "Robbery Op(Karim의 의뢰)"
+  }
+ ],
+ "steps_ko": [
+  "San4San 갱단 아지트인 Janjak's Garage에 침입해 금고를 열면 금색 KZ-59가 나옵니다.",
+  "Robbery Op(Karim이 말한 마약 보관 장소)에서 적을 처치하고 화면에 나온 코드로 금고를 열어 Girardi ES18을 얻습니다.",
+  "같은 구역 사무실에서 Guardia Brothers VF5 SMG를 찾습니다.",
+  "Tequesta 표기 북쪽의 표시된 블록으로 가서 남서쪽 차고로 들어갑니다.",
+  "American Classic 포스터가 있는 뒷방 상자 위에서 금색 Cockroach Xtreme 556 AS를 챙기고, GLR40 Launcher와 Kai IMGA.50 Pistol도 줍습니다."
+ ],
+ "steps_en": [
+  "Break into Janjak's Garage (San4San gang hideout) and open the safe for the gold KZ-59.",
+  "In the Robbery Op (Karim mentioned stored drugs), clear the enemies and open the safe with the code shown on screen for the Girardi ES18.",
+  "Find the Guardia Brothers VF5 SMG in the office of the same area.",
+  "Go to the marked block just north of the Tequesta label and enter the garage on its south-west side.",
+  "In the back room with the American Classic poster, take the gold Cockroach Xtreme 556 AS from the crates, plus the GLR40 Launcher and Kai IMGA.50 Pistol."
+ ],
+ "tips_ko": [
+  "Robbery Op 금고 코드는 화면에 나오지만 판독이 불분명해 적지 않았습니다."
+ ],
+ "tips_en": [
+  "The Robbery Op safe code appears on screen but could not be read reliably, so it is not listed."
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "지도의 Janjak's Garage 카드",
+   "en": "Map: Janjak's Garage card"
+  },
+  {
+   "t": 9,
+   "ko": "금색 San4San KZ-59 획득",
+   "en": "Gold San4San KZ-59 picked up"
+  },
+  {
+   "t": 21,
+   "ko": "지도의 Robbery Op 카드",
+   "en": "Map: Robbery Op card"
+  },
+  {
+   "t": 31,
+   "ko": "Girardi 권총 획득, 금고 코드",
+   "en": "Girardi pistol pickups, safe code"
+  },
+  {
+   "t": 43,
+   "ko": "사무실의 Guardia Brothers VF5 SMG",
+   "en": "Guardia Brothers VF5 SMG in the office"
+  },
+  {
+   "t": 54,
+   "ko": "Tequesta 북쪽 목적지 지도",
+   "en": "Map destination north of Tequesta"
+  },
+  {
+   "t": 60,
+   "ko": "금색 Cockroach Xtreme 556 AS",
+   "en": "Gold Cockroach Xtreme 556 AS"
+  },
+  {
+   "t": 66,
+   "ko": "Anthony Herndon 희귀 수집 카드",
+   "en": "Anthony Herndon rare collectible card"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "id": "GzdNp68De-g",
+ "summary_ko": "Watson Bay 북동쪽, Grassrivers 지명 바로 남쪽에 있는 La Polilla Negra 집에서 초반에 KZ-59 Assault Rifle을 얻는 영상입니다. 차고의 Canis Black Moth Kamacho가 잠금 해제되고, 방탄복, 담배, 금고 속 현금과 소음기도 챙깁니다.",
+ "summary_en": "Gets the KZ-59 Assault Rifle early from the La Polilla Negra house on the north-east edge of Watson Bay, just south of the Grassrivers label. The Canis Black Moth Kamacho in the garage is unlocked, and there is body armor, cigarettes, and cash and a silencer from a safe.",
+ "items": [
+  {"name": "KZ-59 Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "Canis Black Moth Kamacho", "type_ko": "오프로드 차량", "type_en": "Off-road vehicle"}
+ ],
+ "facts": [
+  {"key": "other", "label_ko": "Black Moth Kamacho 접근", "label_en": "Black Moth Kamacho access", "value": "Unlocked", "value_ko": "잠금 해제"},
+  {"key": "security", "value": "Black Moth Kamacho: Deactivated", "value_ko": "해제됨"},
+  {"key": "tracker", "value": "Black Moth Kamacho: None", "value_ko": "없음"},
+  {"key": "sell_price", "value": "Black Moth Kamacho: $15,100"},
+  {"key": "register_fee", "value": "Black Moth Kamacho: $6,700"}
+ ],
+ "steps_ko": [
+  "지도에서 Grassrivers와 Watson Bay 사이에 있는 La Polilla Negra 집으로 갑니다.",
+  "차고의 Canis Black Moth Kamacho를 확인합니다(잠금 해제 상태).",
+  "집 안에서 방탄복과 KZ-59 Assault Rifle을 줍습니다.",
+  "금고에서 Plant Explosive 또는 Enter Code를 고르고 열어 현금과 소음기를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the La Polilla Negra house between the Grassrivers and Watson Bay labels.",
+  "Check the Canis Black Moth Kamacho in the garage (it is unlocked).",
+  "Inside, pick up the body armor and the KZ-59 Assault Rifle.",
+  "At the safe pick Plant Explosive or Enter Code, open it and take the cash and the silencer."
+ ],
+ "tips_ko": ["지도에 이 지역은 경찰 활동 지역이라고 표시됩니다."],
+ "tips_en": ["The map warns that cops are active in this area."],
+ "timeline": [
+  {"t": 0, "ko": "La Polilla Negra 지역", "en": "La Polilla Negra area"},
+  {"t": 7, "ko": "Black Moth Kamacho 차량 카드", "en": "Black Moth Kamacho vehicle card"},
+  {"t": 13, "ko": "지도의 Watson Bay 집 위치", "en": "Watson Bay house on the map"},
+  {"t": 36, "ko": "방탄복", "en": "Body armor"},
+  {"t": 38, "ko": "KZ-59 Assault Rifle 줍기", "en": "KZ-59 Assault Rifle pickup"},
+  {"t": 49, "ko": "담배", "en": "Cigarettes"},
+  {"t": 57, "ko": "Plant Explosive / Enter Code", "en": "Plant Explosive / Enter Code"},
+  {"t": 81, "ko": "소음기", "en": "Silencer"}
+ ]
+}

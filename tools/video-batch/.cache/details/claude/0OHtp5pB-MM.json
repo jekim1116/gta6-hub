@@ -1,0 +1,33 @@
+{
+ "id": "0OHtp5pB-MM",
+ "summary_ko": "'Daily Driver' 의뢰에서 Port Gellhorn의 경비가 있는 사유지에 있는 Canis '82 Crawler를 훔쳐 Moses에게 가져다주는 과정을 보여 줍니다. 조용히 들어가 Slim Jim으로 문을 열고 GPS를 따라 Moses에게 갑니다.",
+ "summary_en": "Shows the 'Daily Driver' job: stealing the Canis '82 Crawler from a guarded private lot in Port Gellhorn and delivering it to Moses. Sneak in, open it with a Slim Jim and follow the GPS to Moses.",
+ "items": [{"name": "Canis '82 Crawler", "type_ko": "오프로드 차량", "type_en": "Off-road vehicle"}],
+ "facts": [
+  {"key": "mission", "value": "Daily Driver"},
+  {"key": "contact", "value": "Moses"},
+  {"key": "access", "value": "Slim Jim"}
+ ],
+ "steps_ko": [
+  "지도에서 Gellhorn Ave 근처, Avery Pawn 바로 북쪽의 차량 아이콘으로 갑니다.",
+  "'Trespassing' 경고판이 있는 울타리 안 부지로 조용히 들어갑니다.",
+  "Crawler 창문에 Slim Jim을 써서 문을 엽니다. Slim Jim은 편의점에서 파는 아이템입니다.",
+  "차를 몰고 나와 GPS 경로를 따라 Moses에게 배달합니다."
+ ],
+ "steps_en": [
+  "Go to the vehicle icon near Gellhorn Ave, just north of Avery Pawn.",
+  "Quietly enter the fenced lot with the 'Trespassing' sign.",
+  "Use the Slim Jim on the Crawler's window. The Slim Jim is a convenience store item.",
+  "Drive off and follow the GPS route to deliver it to Moses."
+ ],
+ "tips_ko": ["경비가 있으니 들키지 않게 움직이세요. 차를 가져가면 경비가 'Yo! My ride!'라고 외칩니다."],
+ "tips_en": ["The lot is guarded, so stay quiet. Taking the car makes the guard shout 'Yo! My ride!'."],
+ "timeline": [
+  {"t": 3, "ko": "지도의 'Steal the '82 Crawler' 목표와 Daily Driver 의뢰", "en": "Map objective 'Steal the '82 Crawler' and the Daily Driver job"},
+  {"t": 11, "ko": "Port Gellhorn 확대 지도의 차량 아이콘", "en": "Zoomed map with the vehicle icon in Port Gellhorn"},
+  {"t": 36, "ko": "Trespassing 경고판", "en": "Trespassing sign"},
+  {"t": 60, "ko": "Crawler 발견", "en": "Crawler in sight"},
+  {"t": 75, "ko": "창문에 Slim Jim 사용", "en": "Slim Jim on the window"},
+  {"t": 88, "ko": "Moses에게 배달 목표", "en": "Deliver the '82 Crawler to Moses"}
+ ]
+}

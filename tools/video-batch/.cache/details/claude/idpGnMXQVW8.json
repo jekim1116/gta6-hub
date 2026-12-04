@@ -1,0 +1,49 @@
+{
+ "id": "idpGnMXQVW8",
+ "summary_ko": "Chapter 1부터 전투기를 훔칠 수 있는 Mile Zero Air Station 진입 방법을 설명하는 영상입니다. Jason의 집 서쪽 기지의 북동쪽 계류장에 있는 전투기가 가장 훔치기 쉽다고 합니다.",
+ "summary_en": "Explains how to break into Mile Zero Air Station and steal a fighter jet as early as Chapter 1. The easiest jets are on the base's north-east apron, west of Jason's house.",
+ "items": [
+  {
+   "name": "Fighter jet",
+   "type_ko": "전투기",
+   "type_en": "Fighter jet"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Chapter 1",
+   "value_ko": "Chapter 1부터 가능"
+  }
+ ],
+ "steps_ko": [
+  "기지에 들어가면 수배가 붙으니 회복 아이템을 충분히 챙깁니다.",
+  "Southwind 부두에서 보트를 훔쳐 섬을 돌아 다리 앞에 댑니다.",
+  "왼쪽에 있는 장갑차를 훔칩니다(즉시 별 5개 수배).",
+  "모래 언덕 경사로로 울타리를 넘은 뒤 우회전해 외곽을 따라 달립니다.",
+  "안쪽 게이트를 들이받아 뚫고 북동쪽 위치의 전투기에 탑니다.",
+  "시동이 걸리는 동안 체력을 유지합니다."
+ ],
+ "steps_en": [
+  "Entering the base gives a wanted level, so stock up on health items.",
+  "Steal a boat at the Southwind docks, take it around the island and park in front of the bridge.",
+  "Steal the armored car on the left (instant five-star wanted level).",
+  "Drive up the sand-dune ramp over the fence, turn right and follow the perimeter.",
+  "Crash through the inner gate and take a jet at the north-east spot.",
+  "Keep your health up during the startup sequence."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Mile Zero Air Station 소개",
+   "en": "Mile Zero Air Station intro"
+  },
+  {
+   "t": 34,
+   "ko": "지도에서 기지 북동쪽 전투기 위치 표시",
+   "en": "Map points to the jets on the base's north-east apron"
+  }
+ ]
+}

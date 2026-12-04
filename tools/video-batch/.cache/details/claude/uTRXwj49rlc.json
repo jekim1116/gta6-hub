@@ -1,0 +1,102 @@
+{
+ "id": "uTRXwj49rlc",
+ "summary_ko": "금색 총 4자루의 위치입니다. South Leonard County Black Eagle Ammu-Nation 금고의 금색 Kalinga 권총(코드 퍼즐), Pelican Valley의 Swamp Bait Akulus Revolver와 Cruel Huntsman's SM-69 Sniper, Kingfishers 모텔의 Kingfishers Laird 350 Sniper를 보여 줍니다.",
+ "summary_en": "Four gold gun locations: the gold Kalinga pistol in the safe of the Black Eagle Ammu-Nation in South Leonard County (code puzzle), the Swamp Bait Akulus Revolver and Cruel Huntsman's SM-69 Sniper in Pelican Valley, and the Kingfishers Laird 350 Sniper at the Kingfishers motel.",
+ "items": [
+  {
+   "name": "Black Eagle Import Kalinga (name cut off on screen)",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Swamp Bait Akulus Revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "Cruel Huntsman's SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Kingfishers Laird 350 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "789-987",
+   "label_ko": "트레일러 키패드 코드",
+   "label_en": "Trailer keypad code"
+  },
+  {
+   "key": "other",
+   "value": "031462",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value_ko": "031462 (메모 'Mom's Bday – TOP SECRET 03/14/62')"
+  }
+ ],
+ "steps_ko": [
+  "South Leonard County의 Black Eagle(Ammu-Nation distributor)에서 저격소총 진열대를 지나 왼쪽 Staff Only 사무실로 들어갑니다.",
+  "클립보드와 테이블을 조사해 코드 789-987을 얻습니다.",
+  "트레일러 키패드에 그 코드를 넣고, 컴퓨터에 로그인해 메모 'Mom's Bday – TOP SECRET 03/14/62'를 확인합니다.",
+  "금고를 031462로 열어 금색 Kalinga 권총과 현금을 챙깁니다.",
+  "Gullet Marsh 근처 Pelican Valley의 목적지(4x4·플랫베드로 이동)에서 Swamp Bait Akulus Revolver와 Cruel Huntsman's SM-69 Sniper를 얻습니다.",
+  "Hamlet 남서쪽 습지의 Kingfishers 모텔(MANATEE MO…) 맨 왼쪽 방에서 Kingfishers Laird 350 Sniper를 얻습니다."
+ ],
+ "steps_en": [
+  "In the Black Eagle store (Ammu-Nation distributor) in South Leonard County, go past the sniper rifles and turn left into the Staff Only office.",
+  "Examine the clipboard and the table to get code 789-987.",
+  "Use that code on the trailer keypad, log on to the computer and read the note 'Mom's Bday - TOP SECRET 03/14/62'.",
+  "Open the safe with 031462 for the gold Kalinga pistol and cash.",
+  "At the waypoint in Pelican Valley near Gullet Marsh (reach it by 4x4 or flatbed), get the Swamp Bait Akulus Revolver and Cruel Huntsman's SM-69 Sniper.",
+  "In the far-left room of the Kingfishers motel (MANATEE MO...) in the marsh south-west of Hamlet, get the Kingfishers Laird 350 Sniper."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "지도: BLACK EAGLE Ammu-Nation distributor",
+   "en": "Map: BLACK EAGLE Ammu-Nation distributor"
+  },
+  {
+   "t": 16,
+   "ko": "코드 789-987",
+   "en": "Code 789-987"
+  },
+  {
+   "t": 29,
+   "ko": "메모 'Mom's Bday – TOP SECRET 03/14/62'",
+   "en": "Note 'Mom's Bday - TOP SECRET 03/14/62'"
+  },
+  {
+   "t": 34,
+   "ko": "금색 Kalinga 권총 획득",
+   "en": "Gold Kalinga pistol pickup"
+  },
+  {
+   "t": 47,
+   "ko": "지도: Pelican Valley 목적지 0.96 mi",
+   "en": "Map: Pelican Valley destination 0.96 mi"
+  },
+  {
+   "t": 51,
+   "ko": "Swamp Bait Akulus Revolver",
+   "en": "Swamp Bait Akulus Revolver"
+  },
+  {
+   "t": 53,
+   "ko": "Cruel Huntsman's SM-69 Sniper",
+   "en": "Cruel Huntsman's SM-69 Sniper"
+  },
+  {
+   "t": 56,
+   "ko": "지도: Kingfishers 모텔",
+   "en": "Map: the Kingfishers motel"
+  }
+ ]
+}

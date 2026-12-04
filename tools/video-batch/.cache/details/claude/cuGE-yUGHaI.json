@@ -1,0 +1,102 @@
+{
+ "id": "cuGE-yUGHaI",
+ "summary_ko": "탱크를 얻는 여러 단계짜리 이스터에그 영상입니다. Vice City의 Jose에서 시작해 Little Cuba 아파트, Sharktooth Island 벙커를 거쳐 Mariana County의 두 번째 벙커에서 탱크와 Cold War 556 Assault Rifle을 얻고, 도중에 Russo's 1922 Pistol도 받습니다.",
+ "summary_en": "A multi-step Easter egg for a tank: start with Jose in Vice City, go to an apartment in Little Cuba and a bunker on Sharktooth Island, then a second bunker in Mariana County holding the tank and the Cold War 556 Assault Rifle. Russo's 1922 Pistol is picked up on the way.",
+ "items": [
+  {
+   "name": "Tank",
+   "type_ko": "탱크",
+   "type_en": "Tank"
+  },
+  {
+   "name": "Russo's 1922 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Cold War 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "Sharktooth Island 벙커 코드",
+   "label_en": "Sharktooth Island bunker code",
+   "value": "010317"
+  },
+  {
+   "key": "other",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value": "2975"
+  },
+  {
+   "key": "other",
+   "label_ko": "Mariana County 비밀 문 코드",
+   "label_en": "Mariana County trap door code",
+   "value": "085355"
+  }
+ ],
+ "steps_ko": [
+  "Vice City에서 Jose와 대화해 아파트 주소를 받습니다.",
+  "Little Cuba의 쿠바 국기가 걸린 아파트에서 뒷벽의 녹음을 재생해 첫 단서를 얻습니다.",
+  "Sharktooth Island로 헤엄쳐 가서 벙커에 010317을 입력하고 오른쪽 전원을 켭니다.",
+  "대통령 책상에 앉아 서랍의 시가를 꺼내고, 전화를 받은 뒤 삐 소리를 따라가 녹음을 재생합니다. 금고에 2975를 입력하면 Russo's 1922 Pistol과 다음 벙커 사진이 나옵니다.",
+  "Mariana County에서 나무에 키패드가 달린 비밀 문을 찾아 085355를 입력하고, 안쪽 왼편 전원을 켠 뒤 마지막 녹음을 재생합니다.",
+  "문 아래로 웅크려 지나가 큰 빨간 버튼을 누르면 벙커가 열립니다. 탱크와 오른쪽 구석의 Cold War 556 Assault Rifle을 챙깁니다."
+ ],
+ "steps_en": [
+  "Talk to Jose in Vice City to get the apartment address.",
+  "In the Little Cuba apartment with the Cuban flag on top, play the recording on the back wall for the first clue.",
+  "Swim to Sharktooth Island, enter 010317 at the bunker and turn the power on (right).",
+  "Sit at the president's desk, take the cigar from the drawer, answer the phone, follow the beeping and play the recording. Enter 2975 in the safe for Russo's 1922 Pistol and a photo of the next bunker.",
+  "In Mariana County, find the trap door with a keypad on the tree, enter 085355, open the hatch, turn the power on at the back left and play the last recording.",
+  "Crouch under the doorway and press the big red button to open the bunker. Take the tank and the Cold War 556 Assault Rifle in the right corner."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "탱크·돌격소총·권총 소개",
+   "en": "Intro: tank, assault rifle and pistol"
+  },
+  {
+   "t": 11,
+   "ko": "지도에 MEET JOSE",
+   "en": "Map: MEET JOSE"
+  },
+  {
+   "t": 16,
+   "ko": "지도에 Little Cuba",
+   "en": "Map: Little Cuba"
+  },
+  {
+   "t": 29,
+   "ko": "지도에 Sharktooth Island",
+   "en": "Map: Sharktooth Island"
+  },
+  {
+   "t": 32,
+   "ko": "벙커 코드 010317",
+   "en": "Bunker code 010317"
+  },
+  {
+   "t": 55,
+   "ko": "Russo's 1922 Pistol 획득",
+   "en": "Russo's 1922 Pistol obtained"
+  },
+  {
+   "t": 66,
+   "ko": "Mariana County 비밀 문 코드 085355",
+   "en": "Mariana County trap door code 085355"
+  },
+  {
+   "t": 87,
+   "ko": "Cold War 556 Assault Rifle 획득",
+   "en": "Cold War 556 Assault Rifle obtained"
+  }
+ ]
+}

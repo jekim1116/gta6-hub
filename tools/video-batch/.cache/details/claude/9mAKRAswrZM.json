@@ -1,0 +1,33 @@
+{
+ "id": "9mAKRAswrZM",
+ "summary_ko": "Little Hardin Island 동쪽 바다의 거대한 노란 부표 바로 아래로 잠수하면 나오는 비밀 해저 기지를 보여 줍니다. 불 켜진 잠수함 연구소 안에서 물건과 비밀 노트북을 확인하고, 아래에 묻힌 고대 보물 팔찌를 찾습니다.",
+ "summary_en": "Shows a secret underwater base found by diving straight down under a giant yellow buoy east of Little Hardin Island. Inside the lit-up submarine lab there is loot and a secret laptop, and an ancient treasure bracelet is buried underneath.",
+ "items": [
+  {"name": "Secret Underwater Base", "type_ko": "이스터에그", "type_en": "Easter egg"},
+  {"name": "Ancient treasure bracelet", "type_ko": "보물", "type_en": "Treasure"}
+ ],
+ "facts": [
+  {"key": "requirement", "value": "Scuba gear", "value_ko": "스쿠버 장비"}
+ ],
+ "steps_ko": [
+  "배를 타고 Little Hardin Island 동쪽 바다의 거대한 노란 부표로 갑니다.",
+  "부표 바로 아래로 스쿠버 다이빙해 내려갑니다.",
+  "불 켜진 잠수함 연구소 안으로 들어가 물건을 챙기고 비밀 노트북을 확인합니다.",
+  "아래에 묻힌 빛나는 고대 보물 팔찌를 찾습니다."
+ ],
+ "steps_en": [
+  "Sail east of Little Hardin Island to the giant yellow buoy.",
+  "Scuba dive straight down underneath it.",
+  "Swim into the lit-up submarine lab, grab the loot and check the secret laptop.",
+  "Find the glowing ancient treasure bracelet buried underneath."
+ ],
+ "tips_ko": ["노트북에는 운석을 쫓는 네 곳의 시설에 대한 메시지가 있습니다."],
+ "tips_en": ["The laptop has messages about four facilities hunting meteors."],
+ "timeline": [
+  {"t": 3, "ko": "노란 부표 위치 설명", "en": "Directions to the yellow buoy"},
+  {"t": 4, "ko": "Little Hardin Island 동쪽 바다 지도", "en": "Map: open sea east of Little Hardin Island"},
+  {"t": 9, "ko": "해저 잠수함 연구소", "en": "Underwater submarine lab"},
+  {"t": 13, "ko": "비밀 노트북 메시지", "en": "Secret laptop messages"},
+  {"t": 17, "ko": "고대 보물 팔찌", "en": "Ancient treasure bracelet"}
+ ]
+}

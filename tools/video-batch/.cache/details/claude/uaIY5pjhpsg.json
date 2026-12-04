@@ -1,0 +1,65 @@
+{
+ "id": "uaIY5pjhpsg",
+ "summary_ko": "Randy's Wish List의 Ocelot Jugular 스폰 위치 영상입니다. South Leonard County의 Belville에 나타나며, 근처에 Flea Market과 Leonida Auto World가 있습니다.",
+ "summary_en": "Spawn location video for the Ocelot Jugular from Randy's Wish List. It appears in Belville, South Leonard County, near a flea market and Leonida Auto World.",
+ "items": [
+  {
+   "name": "Ocelot Bloodless Jugular",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Belville 바로 동남쪽 핀에 목적지를 설정합니다.",
+  "표시 지점으로 가서 Ocelot Jugular를 찾습니다.",
+  "차량을 타면 'This vehicle is wanted by Randy'가 표시됩니다."
+ ],
+ "steps_en": [
+  "On the pause map, set the destination on the pin just south-east of Belville.",
+  "Go there and find the Ocelot Jugular.",
+  "Getting in shows 'This vehicle is wanted by Randy'."
+ ],
+ "tips_ko": [
+  "차량이 없으면 저장한 뒤 게임을 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If it is not there, make a save and reload the game."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도에서 Belville 목적지 설정",
+   "en": "Destination set at Belville"
+  },
+  {
+   "t": 19,
+   "ko": "저장 후 다시 불러오기 팁",
+   "en": "Save and reload tip"
+  },
+  {
+   "t": 43,
+   "ko": "Ocelot Bloodless Jugular, Randy가 원하는 차량",
+   "en": "Ocelot Bloodless Jugular, wanted by Randy"
+  },
+  {
+   "t": 67,
+   "ko": "Flea Market 근처 주행",
+   "en": "Driving past the Flea Market"
+  },
+  {
+   "t": 80,
+   "ko": "Leonida Auto World",
+   "en": "Leonida Auto World"
+  }
+ ]
+}

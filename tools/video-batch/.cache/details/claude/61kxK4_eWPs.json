@@ -1,0 +1,58 @@
+{
+ "id": "61kxK4_eWPs",
+ "summary_ko": "Steal Vehicles for Moses 의뢰의 Annis Hellion 위치 영상입니다. 흰색 SUV가 Port Gellhorn 중심 바로 남쪽 주택가의 파란 단층집 진입로에 주차되어 있습니다.",
+ "summary_en": "Shows where to find the Annis Hellion for the Steal Vehicles for Moses job. The white SUV is in the driveway of a blue single-storey house just south of central Port Gellhorn.",
+ "items": [
+  {
+   "name": "Annis '95 Hellion",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Smash Window",
+   "value_ko": "창문 깨기"
+  },
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Annis Hellion 목표('Steal the '95 Hellion')를 확인합니다.",
+  "Port Gellhorn 중심 남쪽 주택가로 가서 파란 집 진입로의 흰색 SUV를 찾습니다.",
+  "창문을 깨고 탑니다.",
+  "Moses에게 배달합니다."
+ ],
+ "steps_en": [
+  "On the pause map, check the Annis Hellion objective ('Steal the '95 Hellion').",
+  "Go to the residential area south of central Port Gellhorn and find the white SUV in the blue house's driveway.",
+  "Smash the window to get in.",
+  "Deliver it to Moses."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도의 의뢰 카드와 차량 위치",
+   "en": "Job card and vehicle blip on the map"
+  },
+  {
+   "t": 12,
+   "ko": "파란 집으로 걸어가 SUV 탈취",
+   "en": "Walking to the blue house and taking the SUV"
+  },
+  {
+   "t": 42,
+   "ko": "Annis '95 Hellion 차량명 표시",
+   "en": "Vehicle name 'Annis '95 Hellion' shown"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": "62ORzda7Yh0",
+ "summary_ko": "Vice Beach 근처 Casanova Island의 한 저택에서 Crowex Octane 'Kaleidoscope' 시계와 금색 수집 카드를 얻는 영상입니다. 2층 오른쪽 첫 방에 카드가, 맞은편 방 창가 작은 탁자에 시계가 있습니다.",
+ "summary_en": "Shows how to get the Crowex Octane 'Kaleidoscope' watch and a gold collectible card from a house on Casanova Island near Vice Beach. The card is in the first room on the right upstairs; the watch is on a small table by the window in the room across the hall.",
+ "items": [
+  {
+   "name": "Crowex Octane 'Kaleidoscope'",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Superiors gold collectible card (Los Santos Pounders #74)",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "금색 카드 가치(영상 설명)",
+   "label_en": "Gold card value (narration)",
+   "value": "$3,000–$10,000"
+  }
+ ],
+ "steps_ko": [
+  "Casanova Island 동쪽 끝, Rialto Islands 옆의 저택으로 갑니다.",
+  "문을 넘어(값비싼 차 세 대가 주차되어 있음) 왼쪽 차 두 대를 지나 담을 넘습니다.",
+  "집 옆을 돌아 뒷문으로 들어갑니다.",
+  "들키지 않게 조용히 2층으로 올라갑니다.",
+  "오른쪽 첫 방에서 금색 수집 카드를 줍습니다.",
+  "복도 건너편 방 창가 작은 탁자에서 Crowex Octane 'Kaleidoscope'를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the house at the east end of Casanova Island, next to Rialto Islands.",
+  "Jump the gate (three expensive cars are parked there), pass the two cars on the left and jump the wall.",
+  "Go round the side of the house and in through the back door.",
+  "Sneak quietly upstairs so you don't alert anyone.",
+  "Take the gold collectible card in the first room on the right.",
+  "Cross the hallway and take the Crowex Octane 'Kaleidoscope' from the little table by the window."
+ ],
+ "tips_ko": [
+  "주차된 값비싼 차 세 대도 팔 수 있습니다.",
+  "시계를 계속 가지려면 현재 집으로 돌아가 옷장을 열고 시계를 저장하세요."
+ ],
+ "tips_en": [
+  "The three expensive cars parked there can be sold.",
+  "To keep the watch, go back to your current house, open the closet and save it."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "시계와 금색 카드 소개",
+   "en": "Intro: watch and gold card"
+  },
+  {
+   "t": 14,
+   "ko": "지도에서 Casanova Island 저택 위치",
+   "en": "Map shows the house on Casanova Island"
+  },
+  {
+   "t": 20,
+   "ko": "문, 담, 뒷문 경로",
+   "en": "Gate, wall and back-door route"
+  },
+  {
+   "t": 42,
+   "ko": "금색 Superiors 카드",
+   "en": "Gold Superiors card"
+  },
+  {
+   "t": 50,
+   "ko": "Crowex Octane 'Kaleidoscope' 획득",
+   "en": "Crowex Octane 'Kaleidoscope' picked up"
+  },
+  {
+   "t": 55,
+   "ko": "집 옷장에 시계 저장",
+   "en": "Saving the watch in the closet"
+  }
+ ]
+}

@@ -27,6 +27,9 @@ data/       사이트가 읽는 파일 (tools/build.py가 dist/data로 복사)
    ../.venv/bin/python compare_tiles.py      # (선택) 포스터와 타일별 비교 → build/compare/report.html
    ```
    `build/classes_preview.png`로 분류 결과를 눈으로 확인할 수 있다.
+   `surface.json`의 `layer`: 육지 위에 `park`(녹지 전체)와 그 색조 `forest`(짙음)·`wetland`(옅음)·`grass`(밝은 잔디), `urban`,
+   `sand`, `paved`, `building`; 육지 아래에 물 색조 `shallow`(대륙붕)·`shore`(연안 띠·호수·강). 포스터가 물은 깊이로 세 단계,
+   녹지는 네 색조로 칠하기 때문이다(기준값은 `aidlc-docs/reference/map-style-reference.md`).
    출력은 좌표 소수 4자리이고, 레이어·종류별로 8도 격자 칸마다 Multi* 도형 하나로 묶는다. 파일 크기와 첫 로딩 시간을 줄이기 위해서다.
    지명과 방패는 인쇄 해상도 포스터를 1000 px 조각으로 잘라 100 px 좌표 격자를 겹쳐 놓고 눈으로 읽었다. 포스터에 인쇄된
    이름은 모두 들어 있다. `labels.json` 행은 `[이름, x, y, main, minzoom, kind]`이고, kind는 포스터의 글자 모양을 따른다:

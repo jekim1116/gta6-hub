@@ -1,0 +1,91 @@
+{
+ "id": "X6m9l1HpbnI",
+ "summary_ko": "밤에 확인하는 이스터에그 모음입니다. 자정 Vice Beach Haymarket Hotel 엘리베이터의 살인 광대, 등대의 유령 싸움과 침몰선의 Cursed Knife, Ambrosia 옥상의 UFO, 빨간 건물 옥상의 전설 소음 저격총을 보여 줍니다.",
+ "summary_en": "A set of night-time easter eggs: the killer clown in the Haymarket Hotel elevator in Vice Beach at midnight, ghosts fighting at the lighthouse and the Cursed Knife in a sunken ship, a UFO over an Ambrosia rooftop, and a legendary silenced sniper on a red building.",
+ "items": [
+  {
+   "name": "Killer clown (Haymarket Hotel elevator)",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Ghosts fighting at the lighthouse",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Cursed Knife",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "UFO over the Ambrosia rooftop chair",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Legendary silenced sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "spawn_time",
+   "value": "Killer clown: midnight",
+   "value_ko": "살인 광대: 자정"
+  }
+ ],
+ "steps_ko": [
+  "자정에 Vice Beach의 Haymarket Hotel로 가서 엘리베이터를 타고 꼭대기까지 올라가면 도중에 살인 광대가 튀어나옵니다.",
+  "지도 맨 위 등대(Little Hardin Island 표시 근처)로 가면 유령들이 싸웁니다.",
+  "유령이 사라진 뒤 바다로 뛰어들어 근처 침몰선으로 내려가면 Cursed Knife가 있습니다.",
+  "Ambrosia의 옥상 의자에 앉아 위를 보면 UFO가 지나갑니다.",
+  "주차장에서 한 남자가 저격당하고 빨간 건물에서 UFO가 날아갑니다. 그 빨간 건물 옥상에 전설 소음 저격총이 있습니다."
+ ],
+ "steps_en": [
+  "At midnight, take the Haymarket Hotel elevator in Vice Beach all the way up; a killer clown pops up during the ride.",
+  "Go to the lighthouse at the top of the map (near the Little Hardin Island label) to see ghosts fighting.",
+  "After they vanish, dive down to the nearby sunken ship for the Cursed Knife.",
+  "Sit in the rooftop chair in Ambrosia and look up to see a UFO.",
+  "At a parking garage a man gets sniped and a UFO flies off the red building; the legendary silenced sniper is on that roof."
+ ],
+ "tips_ko": [
+  "Cursed Knife는 한 번 얻으면 계속 가지고 있을 수 있다고 합니다."
+ ],
+ "tips_en": [
+  "The video says you keep the Cursed Knife forever."
+ ],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "Vice Beach의 Haymarket Hotel",
+   "en": "Haymarket Hotel in Vice Beach"
+  },
+  {
+   "t": 9,
+   "ko": "엘리베이터의 살인 광대",
+   "en": "Killer clown in the elevator"
+  },
+  {
+   "t": 13,
+   "ko": "지도 맨 위 등대의 유령",
+   "en": "Ghosts at the lighthouse at the top of the map"
+  },
+  {
+   "t": 18,
+   "ko": "침몰선과 CURSED KNIFE",
+   "en": "Sunken ship and CURSED KNIFE"
+  },
+  {
+   "t": 29,
+   "ko": "Ambrosia 옥상 의자와 UFO",
+   "en": "Ambrosia rooftop chair and UFO"
+  },
+  {
+   "t": 36,
+   "ko": "주차장 저격, 빨간 건물 옥상의 저격총",
+   "en": "Parking garage sniping, sniper on the red building roof"
+  }
+ ]
+}

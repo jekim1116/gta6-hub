@@ -1,0 +1,83 @@
+{
+ "id": "bRkcMuXasZg",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰로 Draper Island Docks의 창고(lockup)에 보관된 Karin '85 Futo를 훔치는 방법입니다. 항만 전체가 보안 구역이라 기차 선로와 벽을 이용해 잠입한 뒤 Moses에게 배달합니다.",
+ "summary_en": "Steals the Karin '85 Futo stored in a lockup at the Draper Island Docks for the 'Steal Vehicles for Moses' job. The whole port is a security area, so you sneak in via the train tracks and a wall, then deliver it to Moses.",
+ "items": [
+  {
+   "name": "Karin '85 Futo",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  },
+  {
+   "key": "sell_price",
+   "value": "$1,500"
+  }
+ ],
+ "steps_ko": [
+  "Draper Island 남쪽의 Draper Island Docks로 갑니다.",
+  "기차 선로를 따라 벽까지 운전합니다.",
+  "벽을 넘어 건물 오른쪽 문으로 들어갑니다.",
+  "안에 있는 한 명을 처치하고 Futo를 훔칩니다.",
+  "차량을 Moses에게 배달합니다."
+ ],
+ "steps_en": [
+  "Head to the Draper Island Docks on the south side of Draper Island.",
+  "Drive along the train tracks to reach the wall.",
+  "Climb over the wall and enter the door on the right side of the building.",
+  "Take out the one guy inside and steal the Futo.",
+  "Deliver the vehicle to Moses."
+ ],
+ "tips_ko": [
+  "항만 전체가 보안 구역이므로 몰래 들어가거나 아주 빠르게 움직이세요."
+ ],
+ "tips_en": [
+  "The whole port is a security area, so sneak in or be fast."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "항만 전체가 보안 구역이라는 안내",
+   "en": "Note: the whole port is a security area"
+  },
+  {
+   "t": 8,
+   "ko": "지도 카드: 'Karin Futo stored in a lockup in the Draper Island Docks'",
+   "en": "Map card: 'Karin Futo stored in a lockup in the Draper Island Docks'"
+  },
+  {
+   "t": 14,
+   "ko": "기차 선로를 따라 벽까지 이동",
+   "en": "Driving on the train tracks to the wall"
+  },
+  {
+   "t": 30,
+   "ko": "벽을 넘어 오른쪽 문으로",
+   "en": "Over the wall and through the right-side door"
+  },
+  {
+   "t": 45,
+   "ko": "안의 한 명 처치 후 차량 탈취",
+   "en": "Taking out the guy inside and stealing the car"
+  },
+  {
+   "t": 74,
+   "ko": "차량 이름 KARIN '85 FUTO",
+   "en": "Vehicle name KARIN '85 FUTO"
+  },
+  {
+   "t": 87,
+   "ko": "Moses에게 배달, 판매가 $1,500",
+   "en": "Deliver to Moses, sell value $1,500"
+  }
+ ]
+}

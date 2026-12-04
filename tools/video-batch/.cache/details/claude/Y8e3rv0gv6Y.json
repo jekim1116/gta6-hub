@@ -1,0 +1,77 @@
+{
+ "id": "Y8e3rv0gv6Y",
+ "summary_ko": "희귀 총 두 곳을 소개하는 영상입니다. Grassrivers 아래 Watson Bay 북쪽 갱단 집의 금색 소음기 La Polilla Negra VF-G1 Assault Rifle과, Jason의 집 근처 집 부엌의 Gun Nut SMS-01 Sniper가 나옵니다.",
+ "summary_en": "Shows two rare gun spots: the gold silenced La Polilla Negra VF-G1 Assault Rifle in a gang house on the north edge of Watson Bay below Grassrivers, and the Gun Nut SMS-01 Sniper in a kitchen of a house down the street from Jason's house.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Gun Nut SMS-01 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Watson Bay 북쪽 가장자리, Grassrivers 아래 큰길 남쪽의 갱단 집으로 가서 나무 옆에 차를 세웁니다.",
+  "정문 경비를 몰래 지나 파란 담요가 걸린 울타리로 곧장 가서 넘습니다.",
+  "무장한 갱단원을 처치하고 계단으로 올라가 집을 정리합니다.",
+  "부엌 너머 탁자 위 총 케이스에서 소총을 챙깁니다.",
+  "Jason의 집에서 길 아래 집(Shoeless Keys·Gambit Bay 근처)의 부엌 총 케이스에서 Gun Nut SMS-01 Sniper를 얻습니다."
+ ],
+ "steps_en": [
+  "Go to the gang house on the north edge of Watson Bay, south of the main road below Grassrivers, and park by the trees.",
+  "Sneak past the front guard, go straight to the fence covered by a blue blanket and climb over.",
+  "Kill the armed gang members, go up the stairs and clear the house.",
+  "Take the rifle from the gun case on the table past the kitchen.",
+  "In a house down the street from Jason's house (near Shoeless Keys / Gambit Bay), get the Gun Nut SMS-01 Sniper from the kitchen gun case."
+ ],
+ "tips_ko": [
+  "상자를 열면 점착 폭탄이 있고, 금고를 폭파해 현금을 얻은 뒤 뒤쪽 보트로 탈출할 수 있습니다.",
+  "두 번째 집에는 적에게서 얻는 조준경 돌격소총, 침대 위 탄약과 방탄복, 구석의 LMG, 탁자 위 리볼버도 있습니다."
+ ],
+ "tips_en": [
+  "Open the box for sticky bombs, blow the safe for cash and escape by boat out the back.",
+  "The second house also has a scoped assault rifle from an enemy, ammo and body armor on the bed, an LMG in the corner and a revolver on the table."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "LA POLILLA NEGRA VF-G1 ASSAULT RIFLE",
+   "en": "LA POLILLA NEGRA VF-G1 ASSAULT RIFLE"
+  },
+  {
+   "t": 4,
+   "ko": "지도에서 Watson Bay 위치",
+   "en": "Map shows the Watson Bay spot"
+  },
+  {
+   "t": 10,
+   "ko": "집까지의 경로",
+   "en": "Route into the house"
+  },
+  {
+   "t": 24,
+   "ko": "소총 획득",
+   "en": "Rifle picked up"
+  },
+  {
+   "t": 37,
+   "ko": "두 번째 위치 지도(Shoeless Keys 근처)",
+   "en": "Map: second spot near Shoeless Keys"
+  },
+  {
+   "t": 44,
+   "ko": "GUN NUT SMS-01 SNIPER",
+   "en": "GUN NUT SMS-01 SNIPER"
+  },
+  {
+   "t": 58,
+   "ko": "탁자 위 리볼버",
+   "en": "Revolver on the table"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "6gR7E4sKzag",
+ "summary_ko": "Watson Bay의 갱단 점거 집에서 금색 소음기 소총 La Polilla Negra VF-G1 Assault Rifle을, Jason 집 근처 집에서 Gun Nut SMS-01 Sniper를 얻는 영상입니다. 같은 집들에서 Kalinga .50 Pistol, Duke 556 Assault Rifle, LMG, 방탄복도 나옵니다.",
+ "summary_en": "Gets the gold suppressed La Polilla Negra VF-G1 Assault Rifle from a gang-held house in Watson Bay and the Gun Nut SMS-01 Sniper from a house near Jason's house. The same houses also give a Kalinga .50 Pistol, Duke 556 Assault Rifle, LMG and body armor.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Gun Nut SMS-01 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Kalinga .50 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Duke 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "LMG Machine Gun",
+   "type_ko": "기관총",
+   "type_en": "Machine gun"
+  },
+  {
+   "name": "Body Armor",
+   "type_ko": "방어구",
+   "type_en": "Armor"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Watson Bay 마을 동쪽 큰 도로 교차로 북쪽의 초록 곶에 있는 작은 집으로 가서 나무 옆에 차를 세웁니다.",
+  "집 옆으로 달려가 파란 덮개가 있는 곳에서 울타리를 넘습니다.",
+  "아래층과 위층의 갱단원을 처치하고 작은 방에서 AR을 줍습니다. 같은 방의 시계와 금고로 돈을 더 챙깁니다.",
+  "두 번째 총: 제작자가 'Cayo Perico'라고 부르는 Jason 집 근처의 집으로 가서 계단 위 문을 부수고 들어갑니다.",
+  "복도의 무장한 남자를 처치하면 Duke 556 Assault Rifle을 떨어뜨립니다. 주방 카운터의 케이스에서 금색 저격총을 줍습니다.",
+  "한 방에 방탄복, 탄약, LMG가 있습니다."
+ ],
+ "steps_en": [
+  "Go to the little house on the green point north of the road junction east of Watson Bay town and pull over by the trees.",
+  "Run along the side of the house and hop the fence by the blue cover.",
+  "Kill the gang members downstairs and upstairs and grab the AR in the small room; the watch and safe there give extra cash.",
+  "Second gun: go to the house near Jason's house (the creator calls the area 'Cayo Perico') and break in through the door up the stairs.",
+  "Kill the armed man in the hallway (drops a Duke 556 Assault Rifle) and take the gold sniper from the case on the kitchen counter.",
+  "Body armor, ammo and an LMG are in one of the rooms."
+ ],
+ "tips_ko": [
+  "경찰이 오면 뒷마당의 보트로 탈출하세요."
+ ],
+ "tips_en": [
+  "Escape the cops with the boat in the backyard."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도: 'IN WATSON' 초록 곶",
+   "en": "Map: green point, 'IN WATSON'"
+  },
+  {
+   "t": 25,
+   "ko": "Kalinga .50 Pistol 획득",
+   "en": "Kalinga .50 Pistol pickup"
+  },
+  {
+   "t": 28,
+   "ko": "La Polilla Negra VF-G1 Assault Rifle 획득",
+   "en": "La Polilla Negra VF-G1 Assault Rifle pickup"
+  },
+  {
+   "t": 43,
+   "ko": "두 번째 장소: Jason 집 근처",
+   "en": "Second spot: by Jason's house"
+  },
+  {
+   "t": 54,
+   "ko": "Gun Nut SMS-01 Sniper 획득",
+   "en": "Gun Nut SMS-01 Sniper pickup"
+  },
+  {
+   "t": 60,
+   "ko": "Duke 556 Assault Rifle",
+   "en": "Duke 556 Assault Rifle"
+  },
+  {
+   "t": 65,
+   "ko": "방탄복",
+   "en": "Body armor"
+  },
+  {
+   "t": 70,
+   "ko": "LMG Machine Gun",
+   "en": "LMG Machine Gun"
+  }
+ ]
+}

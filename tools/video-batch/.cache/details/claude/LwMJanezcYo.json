@@ -1,0 +1,68 @@
+{
+ "id": "LwMJanezcYo",
+ "summary_ko": "Key Lento의 Peach Palm Dr 근처(지도상 Gambit Bay 남동쪽)에서 Vapid Stanier G2를 찾아 스캔하는 영상입니다. 제목에는 Stainer로 적혀 있지만 스캔 카드에는 Stanier G2로 나옵니다. 내레이션은 없습니다.",
+ "summary_en": "Finds and scans the Vapid Stanier G2 near Peach Palm Dr in Key Lento (south-east of Gambit Bay on the map). The title spells it 'Stainer'; the scan card reads Stanier G2. No narration.",
+ "items": [
+  {
+   "name": "Vapid Stanier G2",
+   "type_ko": "세단",
+   "type_en": "Sedan"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Locked",
+   "value_ko": "잠김"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Mariana County의 Key Lento로 갑니다.",
+  "Gambit Bay 표기 남동쪽, Peach Palm Dr 근처에서 차를 찾습니다.",
+  "차를 스캔하면 차량 통계의 Sedans 항목에 등록됩니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to Key Lento in Mariana County.",
+  "Look for the car near Peach Palm Dr, south-east of the Gambit Bay label.",
+  "Scanning it adds it under Sedans in the vehicle stats."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지나가며 스캔한 다른 차 (Nagasaki Carbon RS)",
+   "en": "Another car scanned on the way (Nagasaki Carbon RS)"
+  },
+  {
+   "t": 17,
+   "ko": "다른 차 (Bravado Bison 3800)",
+   "en": "Another car (Bravado Bison 3800)"
+  },
+  {
+   "t": 36,
+   "ko": "스캔 카드 VAPID STANIER G2 (Locked / Alarmed / None)",
+   "en": "Scan card VAPID STANIER G2 (Locked / Alarmed / None)"
+  },
+  {
+   "t": 42,
+   "ko": "일시정지 지도: Gambit Bay, Key Lento, Peach Palm Dr",
+   "en": "Pause map: Gambit Bay, Key Lento, Peach Palm Dr"
+  },
+  {
+   "t": 54,
+   "ko": "차량 통계 SEDANS",
+   "en": "Vehicle stats: SEDANS"
+  }
+ ]
+}

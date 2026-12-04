@@ -1,0 +1,31 @@
+{
+ "id": "LiY1RXa9gGw",
+ "summary_ko": "숨겨진 전설급 무기 두 개의 위치를 보여 줍니다. 소음기가 달린 FF-SR Sniper는 Watson Bay 서쪽 모래톱 끝 건물 단지의 화물 상자 사이(Samir Cargo Shipping Inc 간판 옆)에 있고, Turnt Nipper .38 Pistol은 북서쪽 Bobcat Bight에 있습니다.",
+ "summary_en": "Shows two hidden legendary weapons: the suppressed FF-SR Sniper among cargo crates at a small building complex on the tip of the sandy spit west of Watson Bay (by a Samir Cargo Shipping Inc sign), and the Turnt Nipper .38 Pistol at Bobcat Bight to the north-west.",
+ "items": [
+  {"name": "FF-SR Sniper", "type_ko": "저격소총", "type_en": "Sniper rifle"},
+  {"name": "Turnt Nipper .38 Pistol", "type_ko": "권총", "type_en": "Pistol"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "FF-SR Sniper: 지도에서 Watson Bay 서쪽 모래톱 끝(Loggerhead Rd, Ockola Way 부근)의 건물로 갑니다.",
+  "Samir Cargo Shipping Inc 간판 근처 화물 상자 사이에서 FF-SR Sniper를 줍습니다.",
+  "Turnt Nipper .38 Pistol: 지도에서 Tola Bay 근처 Bobcat Bight로 가서 권총을 줍습니다."
+ ],
+ "steps_en": [
+  "FF-SR Sniper: go to the building at the tip of the spit west of Watson Bay (near Loggerhead Rd and Ockola Way).",
+  "Pick up the FF-SR Sniper among the cargo crates near the Samir Cargo Shipping Inc sign.",
+  "Turnt Nipper .38 Pistol: go to Bobcat Bight near Tola Bay and pick up the pistol."
+ ],
+ "tips_ko": ["FF-SR Sniper는 소음기가 달린 상태로 나옵니다."],
+ "tips_en": ["The FF-SR Sniper comes suppressed."],
+ "timeline": [
+  {"t": 1, "ko": "저격소총과 권총 소개", "en": "Intro: sniper and pistol"},
+  {"t": 12, "ko": "Watson Bay 서쪽 모래톱 지도", "en": "Map: spit west of Watson Bay"},
+  {"t": 22, "ko": "모래톱 끝 건물 확대", "en": "Zoom on the building at the tip"},
+  {"t": 57, "ko": "FF-SR Sniper 줍기", "en": "FF-SR Sniper pickup"},
+  {"t": 61, "ko": "Samir Cargo Shipping Inc 간판", "en": "Samir Cargo Shipping Inc sign"},
+  {"t": 68, "ko": "Bobcat Bight 지도", "en": "Map: Bobcat Bight"},
+  {"t": 92, "ko": "Turnt Nipper .38 Pistol 줍기", "en": "Turnt Nipper .38 Pistol pickup"}
+ ]
+}

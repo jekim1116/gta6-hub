@@ -1,0 +1,97 @@
+{
+ "id": "ZUgt6GeiIww",
+ "summary_ko": "Key Lento의 한 집에서 현금 뭉치, 럭셔리 시계, Lionel Taber 카드를 챙기고, 사진 속 날짜로 차고 키패드를 열어 희귀 스포츠카를 얻는 영상입니다. 제작자는 차를 'Spider-Man's Ferrari GT'라고 부르며 게임 속 이름은 나오지 않습니다.",
+ "summary_en": "In a house on Key Lento, loot cash bricks, a luxury watch and the Lionel Taber card, then open the garage keypad with the date from a photo to get a rare sports car. The creator calls it 'Spider-Man's Ferrari GT'; the in-game name is not shown.",
+ "items": [
+  {
+   "name": "Rare sports car (in-game name not shown)",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  },
+  {
+   "name": "Luxury Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Lionel Taber card",
+   "type_ko": "수집 카드",
+   "type_en": "Collectible card"
+  },
+  {
+   "name": "Cash bricks",
+   "type_ko": "현금",
+   "type_en": "Cash"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "차고 키패드 코드",
+   "label_en": "Garage keypad code",
+   "value": "092319"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Key Lento 섬 북동쪽 끝의 집에 목적지를 찍습니다.",
+  "집 뒤쪽 계단을 올라가 문으로 들어갑니다.",
+  "부엌 싱크대, 부엌 조리대, 욕조 옆, 침실에서 현금 뭉치를 챙기고 두 번째 침실에서 시계, 메인 욕실 변기 뚜껑 위에서 Lionel Taber 카드를 얻습니다.",
+  "거실 벽의 차량 사진 세 장을 살펴봅니다. 한 장에 09/23/19가 적혀 있습니다.",
+  "아래로 내려가 집 뒤쪽 키패드에 092319를 입력해 차고를 엽니다."
+ ],
+ "steps_en": [
+  "Set a destination on the house at the north-east end of Key Lento on the pause map.",
+  "Go up the stairs at the back of the house and through the door.",
+  "Take cash bricks from the kitchen sink, kitchen counter, beside the bath and the bedroom; the watch is in the second bedroom and the Lionel Taber card is on the main bathroom toilet lid.",
+  "Inspect the three car photos on the living-room walls; one shows 09/23/19.",
+  "Go back down and enter 092319 on the keypad at the back of the house to open the garage."
+ ],
+ "tips_ko": [
+  "차에 추적 장치가 없어 그대로 몰고 나가 paint and spray 상점에서 등록할 수 있다고 합니다."
+ ],
+ "tips_en": [
+  "The car is not tracked, so you can drive it off and register it at a paint and spray shop."
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "희귀 차량 소개",
+   "en": "Rare car intro"
+  },
+  {
+   "t": 16,
+   "ko": "지도의 Key Lento 위치",
+   "en": "Key Lento spot on the map"
+  },
+  {
+   "t": 26,
+   "ko": "현금 뭉치 챙기기",
+   "en": "Looting cash bricks"
+  },
+  {
+   "t": 35,
+   "ko": "두 번째 침실의 시계",
+   "en": "Watch in the second bedroom"
+  },
+  {
+   "t": 40,
+   "ko": "Lionel Taber 카드",
+   "en": "Lionel Taber card"
+  },
+  {
+   "t": 47,
+   "ko": "사진 속 날짜 09/23/19",
+   "en": "Photo dated 09/23/19"
+  },
+  {
+   "t": 55,
+   "ko": "키패드 코드 092319 입력",
+   "en": "Keypad code 092319"
+  },
+  {
+   "t": 63,
+   "ko": "차고의 희귀 차량",
+   "en": "Rare car in the garage"
+  }
+ ]
+}

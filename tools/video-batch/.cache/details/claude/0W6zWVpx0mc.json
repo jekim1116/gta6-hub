@@ -1,0 +1,53 @@
+{
+ "id": "0W6zWVpx0mc",
+ "summary_ko": "Lucia로 진행하는 'Steal the Zorrusso for Randy' 의뢰의 전체 공략입니다. 의뢰를 여는 조건, Ocean Beach의 Hathaway Apartments 주차장에서 Key Cloner로 Granforma Zorrusso를 훔치는 방법, Randy의 쇼룸까지 배달하는 과정을 보여 줍니다.",
+ "summary_en": "A full walkthrough of the 'Steal the Zorrusso for Randy' job played as Lucia: how to unlock it, stealing the Granforma Zorrusso with the Key Cloner from the Hathaway Apartments garage in Ocean Beach, and delivering it to Randy's showroom.",
+ "items": [
+  {"name": "Granforma Zorrusso", "type_ko": "슈퍼카", "type_en": "Supercar"},
+  {"name": "Key Cloner", "type_ko": "휴대폰 플러그인", "type_en": "Phone plugin"}
+ ],
+ "facts": [
+  {"key": "mission", "value": "Steal the Zorrusso for Randy"},
+  {"key": "contact", "value": "Randy"},
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "tracker", "value": "Advanced", "value_ko": "고급"},
+  {"key": "requirement", "value": "Lucia; Randy's call", "value_ko": "Lucia로 플레이, Randy의 전화 필요"},
+  {"key": "reward", "value": "$20,275"}
+ ],
+ "steps_ko": [
+  "의뢰를 열려면 Rooftop Bar에서 Brian & Lori를 만나는 미션을 끝내고, 이후 걸려 오는 모르는 번호의 전화로 Schafter V12를 훔쳐(Lucia 전용) Randy를 만납니다.",
+  "Lucia로 자유 모드를 한동안 플레이하면 Randy에게서 전화가 옵니다.",
+  "Ocean Beach의 Hathaway Apartments 주차장으로 가서 Randy에게 전화합니다.",
+  "휴대폰 Third-Party Plugins에서 Key Cloner 플러그인을 설치합니다.",
+  "주차장 왼쪽에 있는 Zorrusso의 키를 복제해 훔칩니다.",
+  "차량 흐름보다 조금 빠르게 달려 Randy의 쇼룸까지 배달합니다."
+ ],
+ "steps_en": [
+  "To unlock it, finish the mission meeting Brian & Lori at the Rooftop Bar, then take the later unknown call to steal a Schafter V12 (Lucia only) and meet Randy.",
+  "Play as Lucia in free roam for a while to get Randy's call.",
+  "Go to the Hathaway Apartments parking garage in Ocean Beach and call Randy.",
+  "Install the Key Cloner plugin from Third-Party Plugins on the phone.",
+  "Clone the key of the Zorrusso on the left side of the garage and take it.",
+  "Drive a little faster than traffic and deliver it to Randy's showroom."
+ ],
+ "tips_ko": [
+  "며칠이 지나도 전화가 오지 않으면 Moses 의뢰를 모두 끝내 보라고 안내합니다.",
+  "고급 추적기가 경찰에 위치를 알리니 너무 빠르지 않게, 차를 망가뜨리지 않을 정도로 달리세요.",
+  "Randy의 쇼룸 근처에서는 추적기 신호가 차단됩니다."
+ ],
+ "tips_en": [
+  "If no call comes even after several days and missions, the video suggests doing all of Moses's missions.",
+  "The advanced tracker pings the cops; drive a bit faster than traffic but not so fast that you damage the car.",
+  "Tracker signals are blocked near Randy's showroom."
+ ],
+ "timeline": [
+  {"t": 1, "ko": "의뢰 해금 조건 안내", "en": "Unlock steps on screen"},
+  {"t": 4, "ko": "지도의 의뢰 설명: Hathaway Apartments", "en": "Job panel on the map: Hathaway Apartments"},
+  {"t": 21, "ko": "Randy의 전화: Key Cloner와 추적기", "en": "Randy's call about the Key Cloner and tracker"},
+  {"t": 36, "ko": "주차장 왼쪽의 차", "en": "The car on the left side of the garage"},
+  {"t": 53, "ko": "Key Cloner 플러그인 설치", "en": "Installing the Key Cloner plugin"},
+  {"t": 91, "ko": "Zorrusso를 Randy에게 배달", "en": "Deliver the Zorrusso to Randy"},
+  {"t": 108, "ko": "Randy 쇼룸 근처 추적기 차단", "en": "Tracker blocked near Randy's showroom"},
+  {"t": 128, "ko": "$20,275 지급", "en": "Paid $20,275"}
+ ]
+}

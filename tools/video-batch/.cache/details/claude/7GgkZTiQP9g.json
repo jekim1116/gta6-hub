@@ -1,0 +1,23 @@
+{
+ "id": "7GgkZTiQP9g",
+ "summary_ko": "Lake Leonida 동쪽 호숫가의 나무 부두에 나타나는 빨간색·흰색 수상비행기 Mammoth Dodo를 보여 주는 짧은 영상입니다. 수배 없이 가져가 호수에서 바로 이륙할 수 있습니다.",
+ "summary_en": "A short clip showing the red and white Mammoth Dodo seaplane that spawns at a wooden pier on the east shore of Lake Leonida. You can take it with zero wanted stars and take off from the lake.",
+ "items": [{"name": "Mammoth Dodo", "type_ko": "수상비행기", "type_en": "Seaplane"}],
+ "facts": [
+  {"key": "requirement", "value": "0 wanted stars", "value_ko": "수배 0단계"}
+ ],
+ "steps_ko": [
+  "Lake Leonida 동쪽 호숫가의 나무 부두로 갑니다.",
+  "부두에 있는 Mammoth Dodo에 타고 호수에서 바로 이륙합니다."
+ ],
+ "steps_en": [
+  "Go to the wooden pier on the east shore of Lake Leonida.",
+  "Board the Mammoth Dodo at the dock and take off straight from the lake."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "East Lake Leonida 나무 부두", "en": "Wooden pier on East Lake Leonida"},
+  {"t": 2, "ko": "부두에 나타나는 Mammoth Dodo 설명", "en": "Narration: the Mammoth Dodo spawns at the dock"}
+ ]
+}

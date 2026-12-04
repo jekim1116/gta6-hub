@@ -1,0 +1,26 @@
+{
+ "id": "1tsxEaKWOAg",
+ "summary_ko": "Mariana County의 Key Lento 섬 중앙에서 찾을 수 있는 Vapid '98 Stanier를 보여 줍니다. 차량 정보 카드와 지도 위치가 나오며, 설명이나 자막은 없습니다.",
+ "summary_en": "Shows the Vapid '98 Stanier found in the middle of Key Lento island in Mariana County. It shows the vehicle card and the map spot, with no narration or captions.",
+ "items": [{"name": "Vapid '98 Stanier", "type_ko": "세단", "type_en": "Sedan"}],
+ "facts": [
+  {"key": "access", "value": "Locked", "value_ko": "잠김"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "None", "value_ko": "없음"}
+ ],
+ "steps_ko": [
+  "지도에서 Gambit Bay와 Leonida Straits 사이, Key Lento 섬 중앙으로 갑니다.",
+  "그곳에서 Vapid '98 Stanier를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to the middle of Key Lento island, between Gambit Bay and the Leonida Straits.",
+  "Find the Vapid '98 Stanier there."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 21, "ko": "차량 정보 카드", "en": "Vehicle card"},
+  {"t": 28, "ko": "지도의 Key Lento 위치", "en": "Map spot on Key Lento"},
+  {"t": 47, "ko": "차량 컬렉션 세단 목록", "en": "Vehicle collection, Sedans"}
+ ]
+}

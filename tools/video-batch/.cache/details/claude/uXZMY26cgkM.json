@@ -1,0 +1,38 @@
+{
+ "id": "uXZMY26cgkM",
+ "summary_ko": "숨겨진 금색 총 세 자루의 위치를 보여 줍니다. Ambrosia 북쪽 Florence & Co. 전당포 근처 아파트 욕조 뒤 금고의 Stoner K17 MCD Pistol, Griffin Shooting 남쪽 해치 안의 Conspiracist Type 9 SMG, Hog Stars 부근의 Final Chapter Shortstraw입니다.",
+ "summary_en": "Shows three hidden gold guns: the Stoner K17 MCD Pistol in a safe behind the bathtub of an apartment near the Florence & Co. pawn shop in northern Ambrosia, the Conspiracist Type 9 SMG in a hatch south of Griffin Shooting, and the Final Chapter Shortstraw near Hog Stars.",
+ "items": [
+  {"name": "Stoner K17 MCD Pistol", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Conspiracist Type 9 SMG", "type_ko": "기관단총", "type_en": "SMG"},
+  {"name": "Final Chapter Shortstraw", "type_ko": "무기", "type_en": "Weapon"}
+ ],
+ "facts": [
+  {"key": "count", "value": "3 guns", "value_ko": "총 3자루"},
+  {"key": "other", "label_ko": "금고 코드", "label_en": "Safe code", "value": "4242", "uncertain": true}
+ ],
+ "steps_ko": [
+  "Stoner K17 MCD Pistol: Ambrosia 북쪽 Florence & Co. 전당포에서 200ft쯤 떨어진 아파트로 갑니다.",
+  "욕조 뒤의 Titanvault 금고를 열고 권총을 꺼냅니다.",
+  "Conspiracist Type 9 SMG: Griffin Shooting에서 남쪽으로 가 문을 지나 해치 안으로 들어갑니다.",
+  "Final Chapter Shortstraw: 지도의 Hog Stars(Ambrosia) 부근에서 줍습니다."
+ ],
+ "steps_en": [
+  "Stoner K17 MCD Pistol: go to the apartment about 200 ft from the Florence & Co. pawn shop in northern Ambrosia.",
+  "Open the Titanvault safe behind the bathtub and take the pistol.",
+  "Conspiracist Type 9 SMG: go south of Griffin Shooting, through a gate and into the hatch.",
+  "Final Chapter Shortstraw: pick it up near Hog Stars (Ambrosia) on the map."
+ ],
+ "tips_ko": ["금고 코드는 영상 속 대사 단서(2와 4 조합)로 풀며, 화면에서는 정확히 확인되지 않습니다."],
+ "tips_en": ["The safe code comes from a dialogue hint (twos and fours); it is not clearly confirmed on screen."],
+ "timeline": [
+  {"t": 1, "ko": "Florence & Co. 전당포 지도", "en": "Map: Florence & Co. pawn shop"},
+  {"t": 9, "ko": "Stoner K17 MCD Pistol", "en": "Stoner K17 MCD Pistol"},
+  {"t": 15, "ko": "욕조 뒤 Titanvault 금고", "en": "Titanvault safe behind the bathtub"},
+  {"t": 25, "ko": "Griffin Shooting 지도", "en": "Map: Griffin Shooting"},
+  {"t": 27, "ko": "남쪽으로 가서 문과 해치", "en": "South, through the gate, into the hatch"},
+  {"t": 36, "ko": "Conspiracist Type 9 SMG", "en": "Conspiracist Type 9 SMG"},
+  {"t": 43, "ko": "Hog Stars 지도", "en": "Map: Hog Stars"},
+  {"t": 59, "ko": "Final Chapter Shortstraw", "en": "Final Chapter Shortstraw"}
+ ]
+}

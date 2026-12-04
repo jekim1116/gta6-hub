@@ -1,0 +1,65 @@
+{
+ "id": "JKiXM6D9XQo",
+ "summary_ko": "'레인보우 롤렉스'로 불리는 Crowex Octane 'Kaleidoscope' 시계를 얻는 영상입니다. Vice Beach 라벨 서쪽 만의 작은 섬들에 있는 아파트 침실에서 획득하고 옷장에서 착용합니다.",
+ "summary_en": "Shows the Crowex Octane 'Kaleidoscope' watch, nicknamed the 'rainbow Rolex'. It is picked up in an apartment bedroom on the small bay islands west of the Vice Beach label and then worn from the wardrobe.",
+ "items": [
+  {
+   "name": "Crowex Octane 'Kaleidoscope'",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "옷장 버전",
+   "label_en": "Wardrobe variant",
+   "value": "Gold & Sapphire"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Vice City와 Vice Beach 사이, Vice Beach 라벨 서쪽의 만 안 섬들로 갑니다.",
+  "아파트에 들어가 침실로 갑니다.",
+  "WATCH 상호작용으로 시계를 집습니다.",
+  "옷장의 Accessories > Watches에서 착용합니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the bay islands west of the Vice Beach label, between Vice City and Vice Beach.",
+  "Enter the apartment and go to the bedroom.",
+  "Pick up the watch with the WATCH interaction.",
+  "Wear it from the wardrobe under Accessories > Watches."
+ ],
+ "tips_ko": [
+  "지도 위치는 플레이어 위치 표시를 기준으로 한 것이라 정확한 아파트와 다를 수 있습니다."
+ ],
+ "tips_en": [
+  "The map spot is taken from the player marker, so the exact apartment may differ."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "옷장의 Crowex Octane 'Kaleidoscope'",
+   "en": "Crowex Octane 'Kaleidoscope' in the wardrobe"
+  },
+  {
+   "t": 32,
+   "ko": "일시정지 지도의 위치",
+   "en": "Spot on the pause map"
+  },
+  {
+   "t": 48,
+   "ko": "아파트 침실로 이동",
+   "en": "Walking into the apartment bedroom"
+  },
+  {
+   "t": 51,
+   "ko": "WATCH 상호작용",
+   "en": "WATCH prompt"
+  },
+  {
+   "t": 71,
+   "ko": "Luxury Watches 획득 알림",
+   "en": "Luxury Watches pickup notice"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "KchlAcPRjfA",
+ "summary_ko": "Watson Bay 마을 바로 북쪽 물가 건물을 털어 금색 소음기 소총(La Polilla Negra VF-G1), 방탄복, 현금, 고급 시계를 얻는 영상입니다. 컴퓨터 메모의 코드로 금고도 엽니다.",
+ "summary_en": "Loots a waterfront building just north of Watson Bay town for a gold suppressed rifle (La Polilla Negra VF-G1), body armor, cash and a luxury watch, opening the safe with a code from a computer note.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Body Armor",
+   "type_ko": "방어구",
+   "type_en": "Armor"
+  },
+  {
+   "name": "Luxury Watch",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "1819",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code"
+  },
+  {
+   "key": "other",
+   "value": "$10,000",
+   "label_ko": "현금 (제목)",
+   "label_en": "Cash (per title)",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Watson Bay 마을 바로 위(북쪽) 지점으로 갑니다.",
+  "파란 방수포가 있는 물가 오른쪽으로 가서 계단을 몰래 올라 순찰 중인 경비를 조용히 처치합니다.",
+  "계단을 올라 창문으로 들어갑니다. 안에 방탄복과 현금이 있습니다.",
+  "안쪽 오른편 책상 위에 고급 시계가 있습니다.",
+  "컴퓨터 메모에 적힌 코드 1819로 금고를 열어 현금을 챙깁니다.",
+  "문을 지나 왼쪽으로 돌면 금색 La Polilla 소총이 있습니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the spot just above (north of) Watson Bay town.",
+  "Go to the right side of the water by the blue tarp, sneak up the staircase and silently take out the patrolling guard.",
+  "Go up the stairs and in through the window; body armor and cash are inside.",
+  "The luxury watch is on the desk at the back right.",
+  "The computer note gives safe code 1819; open the safe for more cash.",
+  "Go through the door and turn left for the gold La Polilla rifle."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "금색 소총 획득 프롬프트 'LA POLILLA NEGRA VF-G1…'",
+   "en": "Gold rifle pickup 'LA POLILLA NEGRA VF-G1...'"
+  },
+  {
+   "t": 5,
+   "ko": "방탄복",
+   "en": "Body armor"
+  },
+  {
+   "t": 8,
+   "ko": "지도: 'JUST ABOVE WATSON'",
+   "en": "Map: 'JUST ABOVE WATSON'"
+  },
+  {
+   "t": 11,
+   "ko": "파란 방수포, 계단, 순찰 경비",
+   "en": "Blue tarp, staircase, patrolling guard"
+  },
+  {
+   "t": 26,
+   "ko": "책상 위 고급 시계",
+   "en": "Luxury watch on the desk"
+  },
+  {
+   "t": 28,
+   "ko": "컴퓨터 메모의 코드 1819",
+   "en": "Computer note with code 1819"
+  },
+  {
+   "t": 33,
+   "ko": "금고 열기, 현금",
+   "en": "Safe opened, cash"
+  },
+  {
+   "t": 37,
+   "ko": "'TURN LEFT', 금색 소총",
+   "en": "'TURN LEFT' to the gold rifle"
+  }
+ ]
+}

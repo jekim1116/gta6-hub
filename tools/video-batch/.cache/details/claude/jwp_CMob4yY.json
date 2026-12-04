@@ -1,0 +1,29 @@
+{
+ "id": "jwp_CMob4yY",
+ "summary_ko": "Corsair Key 북동쪽, Catalan Key 남쪽 끝의 수영장과 보트 선착장이 있는 저택에서 Lucia용 고급 시계를 얻는 방법입니다. 지붕으로 올라가 위층 방에 들어가면 청록색 소파 옆 쇼핑백에 시계가 있습니다.",
+ "summary_en": "How to get a luxury watch for Lucia from a waterfront mansion with a pool and dock on the southern strip of Catalan Key, north-east of Corsair Key. Climb onto the roof and get into the upstairs room; the watch is in a shopping bag beside a teal sofa.",
+ "items": [{"name": "Luxury watch", "type_ko": "시계", "type_en": "Watch"}],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Corsair Key 북동쪽, Catalan Key 남쪽의 저택으로 갑니다.",
+  "저택 정문을 지나 지붕 위로 올라갑니다.",
+  "안으로 들어가 청록색 소파가 있는 방으로 갑니다.",
+  "쇼핑백에서 WATCH 프롬프트에 삼각형 버튼을 눌러 시계를 얻습니다."
+ ],
+ "steps_en": [
+  "Go to the mansion on the south side of Catalan Key, north-east of Corsair Key.",
+  "Walk through the front gate and climb onto the roof.",
+  "Get inside to the room with the teal sofa.",
+  "Press Triangle at the WATCH prompt on the shopping bag."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "저택 정문", "en": "Mansion gate"},
+  {"t": 21, "ko": "지붕으로 올라가기", "en": "Climbing the roof"},
+  {"t": 32, "ko": "수영장과 선착장 위 지붕 끝", "en": "Roof edge above the pool and dock"},
+  {"t": 38, "ko": "쇼핑백에서 시계 줍기", "en": "WATCH prompt at the shopping bag"},
+  {"t": 42, "ko": "손목에 찬 시계", "en": "The watch on the wrist"},
+  {"t": 48, "ko": "지도의 저택 위치", "en": "Mansion spot on the map"}
+ ]
+}

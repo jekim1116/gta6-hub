@@ -1,0 +1,75 @@
+{
+ "id": "THRicyjwypU",
+ "summary_ko": "Randy's Wish List의 Pegassi Infernus 공략입니다. 경찰 주차장에 보관된 차량으로, Vice City의 Crosstown Police Station 주차장에서 훔쳐 Randy에게 가져갑니다.",
+ "summary_en": "Guide to the Pegassi Infernus from Randy's Wish List. It is kept in police parking: steal it from the Crosstown Police Station parking lot in Vice City and bring it to Randy.",
+ "items": [
+  {
+   "name": "Pegassi Infernus",
+   "type_ko": "슈퍼카",
+   "type_en": "Supercar"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  },
+  {
+   "key": "other",
+   "label_ko": "보관 장소",
+   "label_en": "Kept at",
+   "value": "Crosstown Police Station parking lot"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도 Robberies 메뉴의 Randy's Wish List에서 Pegassi Infernus를 선택합니다.",
+  "Vice City의 Crosstown Police Station 주차장으로 갑니다.",
+  "주차장에 있는 Infernus를 훔칩니다.",
+  "Randy에게 차량을 가져갑니다(Leonida Auto World)."
+ ],
+ "steps_en": [
+  "On the pause map, open Robberies > Randy's Wish List and select Pegassi Infernus.",
+  "Go to the Crosstown Police Station parking lot in Vice City.",
+  "Steal the Infernus from the lot.",
+  "Bring the car to Randy (Leonida Auto World)."
+ ],
+ "tips_ko": [
+  "Randy가 key cloner가 있는지 묻습니다.",
+  "추적기가 달린 차량이라 Pay 'n' Spray에서 처리해 주지 않습니다."
+ ],
+ "tips_en": [
+  "Randy asks whether you have a key cloner.",
+  "The car has a tracker, so Pay 'n' Spray will not service it."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "Randy's Wish List의 Pegassi Infernus 안내",
+   "en": "Randy's Wish List entry for the Pegassi Infernus"
+  },
+  {
+   "t": 38,
+   "ko": "Randy의 key cloner 대화",
+   "en": "Randy asks about a key cloner"
+  },
+  {
+   "t": 48,
+   "ko": "주차장의 Infernus",
+   "en": "Infernus in the parking lot"
+  },
+  {
+   "t": 67,
+   "ko": "Pay 'n' Spray 추적기 안내",
+   "en": "Pay 'n' Spray tracker message"
+  },
+  {
+   "t": 72,
+   "ko": "Leonida Auto World 도착",
+   "en": "Arriving at Leonida Auto World"
+  }
+ ]
+}

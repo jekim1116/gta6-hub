@@ -1,0 +1,120 @@
+{
+ "id": "Ic5xLbf2EQE",
+ "summary_ko": "고급 시계를 모아야 하는 이유와 두 곳의 위치를 소개하는 쇼츠입니다. Port Gellhorn Kingpin Bowling의 Kolt & Associates 아지트와 Crosstown 남쪽 유령 호텔 금고의 Crowex Ambassador 'Breakfast'를 보여 주고, 시계 수에 따른 치트 해금을 알려 줍니다.",
+ "summary_en": "A short on why to collect luxury watches, with two locations: the Kolt & Associates hideout at Kingpin Bowling in Port Gellhorn and the Crowex Ambassador 'Breakfast' in the safe of the haunted hotel south of Crosstown. It also lists the cheats unlocked by watch count.",
+ "items": [
+  {
+   "name": "Crowex Octane 'Orca…' (name cut off on screen)",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  },
+  {
+   "name": "Crowex Ambassador 'Breakfast'",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "0300",
+   "label_ko": "Kingpin Bowling 금고 코드",
+   "label_en": "Kingpin Bowling safe code"
+  },
+  {
+   "key": "other",
+   "value": "955214",
+   "label_ko": "유령 호텔 금고 코드",
+   "label_en": "Haunted hotel safe code"
+  },
+  {
+   "key": "security",
+   "value": "Kingpin Bowling: High",
+   "value_ko": "Kingpin Bowling: 높음"
+  },
+  {
+   "key": "other",
+   "value": "$8,100 - $15,500",
+   "label_ko": "Kingpin Bowling 획득 가치",
+   "label_en": "Kingpin Bowling take value"
+  },
+  {
+   "key": "reward",
+   "value": "10 watches: Skip Time cheat; 20 watches: Freeze Time cheat",
+   "value_ko": "시계 10개: 시간 건너뛰기 치트, 20개: 시간 정지 치트"
+  },
+  {
+   "key": "other",
+   "value": "Let's Go Bowling",
+   "label_ko": "트로피",
+   "label_en": "Trophy"
+  },
+  {
+   "key": "count",
+   "value": "25 / 34 watches needed for 100%",
+   "value_ko": "100% 달성에 34개 중 25개 필요"
+  }
+ ],
+ "steps_ko": [
+  "Crosstown 남쪽 유령 호텔 아래층 금고를 코드 955214로 열어 Crowex Ambassador 'Breakfast'를 얻습니다.",
+  "Port Gellhorn 동쪽 가장자리의 버려진 Kingpin Bowling(Kolt & Associates 약물 제조 아지트)을 소탕합니다.",
+  "남동쪽 사무실에서 고급 시계를 챙깁니다.",
+  "샷건을 챙기고 금고를 코드 0300으로 열면 트로피 'Let's Go Bowling'이 해금됩니다."
+ ],
+ "steps_en": [
+  "Open the downstairs safe in the haunted hotel south of Crosstown with code 955214 for the Crowex Ambassador 'Breakfast'.",
+  "Clear out the abandoned Kingpin Bowling alley on the east edge of Port Gellhorn (Kolt & Associates pill operation).",
+  "Grab the luxury watch in the southeast office.",
+  "Take the shotgun and open the safe with code 0300 to unlock the 'Let's Go Bowling' trophy."
+ ],
+ "tips_ko": [
+  "시계 10개를 모으면 Skip Time, 20개를 모으면 Freeze Time 치트가 해금됩니다.",
+  "치트는 스토리를 끝낸 뒤에만 쓸 수 있고, 사용하면 트로피와 저장이 꺼집니다."
+ ],
+ "tips_en": [
+  "Collecting 10 watches unlocks the Skip Time cheat, 20 unlocks Freeze Time.",
+  "Cheats only work after the story, and using one disables trophies and saving."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "Kingpin Bowling 사무실, 'Luxury Watches 1 / 34' 알림",
+   "en": "Kingpin Bowling office, 'Luxury Watches 1 / 34'"
+  },
+  {
+   "t": 13,
+   "ko": "시계 10개 / 20개 치트 카드",
+   "en": "10 / 20 watch cheat cards"
+  },
+  {
+   "t": 21,
+   "ko": "유령 호텔 설명과 지도",
+   "en": "Haunted hotel narration and map"
+  },
+  {
+   "t": 24,
+   "ko": "금고 코드 955214, Crowex Ambassador 'Breakfast'",
+   "en": "Safe code 955214, Crowex Ambassador 'Breakfast'"
+  },
+  {
+   "t": 32,
+   "ko": "지도: KINGPIN BOWLING, Safe code 0300",
+   "en": "Map: KINGPIN BOWLING, Safe code 0300"
+  },
+  {
+   "t": 34,
+   "ko": "남동쪽 사무실의 시계, 샷건, 금고",
+   "en": "Watch in the southeast office, shotgun, safe"
+  },
+  {
+   "t": 42,
+   "ko": "트로피 'Let's Go Bowling'",
+   "en": "'Let's Go Bowling' trophy"
+  },
+  {
+   "t": 45,
+   "ko": "100%에 34개 중 25개 필요",
+   "en": "25 of 34 needed for 100%"
+  }
+ ]
+}

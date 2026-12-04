@@ -1,0 +1,26 @@
+{
+ "id": "DlpcRPdwSPs",
+ "summary_ko": "Keys 지역 Southwind 옆에 있는 군사 기지 Mile Zero Air Station을 찾아가 헬리콥터 Buckingham Valkyrie를 타는 영상입니다. 기지에 들어가면 경찰 수배가 붙어 따돌려야 합니다.",
+ "summary_en": "Visits the military base, Mile Zero Air Station beside Southwind in the Keys, and flies the Buckingham Valkyrie helicopter. Entering triggers a police wanted level you have to lose.",
+ "items": [{"name": "Buckingham Valkyrie", "type_ko": "헬리콥터", "type_en": "Helicopter"}],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Southwind와 Goose Key 근처의 Mile Zero Air Station으로 갑니다.",
+  "기지 동쪽으로 들어가 Buckingham Valkyrie를 찾습니다.",
+  "수배가 붙으면 숨거나 경찰 수색 구역을 벗어나 따돌립니다."
+ ],
+ "steps_en": [
+  "Go to Mile Zero Air Station near Southwind and Goose Key.",
+  "Enter on the east side of the base and find the Buckingham Valkyrie.",
+  "When the wanted level appears, hide or leave the police search area to lose them."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 6, "ko": "지도의 Mile Zero Air Station", "en": "Mile Zero Air Station on the map"},
+  {"t": 39, "ko": "경찰 따돌리기 안내", "en": "Lose the cops prompt"},
+  {"t": 52, "ko": "비행 조작 안내", "en": "Flight controls prompt"},
+  {"t": 85, "ko": "Buckingham Valkyrie 이름 표시", "en": "Buckingham Valkyrie name on screen"},
+  {"t": 121, "ko": "기지 위치 지도 다시 보기", "en": "Map of the base again"}
+ ]
+}

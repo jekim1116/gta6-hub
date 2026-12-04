@@ -1,0 +1,76 @@
+{
+ "id": "pbBBuTfavBM",
+ "summary_ko": "Mariana County의 Key Lento 북부 동쪽 해안, Dolphin Dr 근처에 주차된 Declasse Yosemite 1500 픽업트럭 위치입니다. 차량 정보 카드에 잠금·경보 상태와 판매가·등록비가 나옵니다.",
+ "summary_en": "Shows the Declasse Yosemite 1500 pickup parked on the east shore of northern Key Lento near Dolphin Dr, Mariana County. The vehicle card gives lock/alarm status, sell value and registration cost.",
+ "items": [
+  {
+   "name": "Declasse Yosemite 1500",
+   "type_ko": "픽업트럭",
+   "type_en": "Pickup truck"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Locked",
+   "value_ko": "잠김"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "sell_price",
+   "value": "$750"
+  },
+  {
+   "key": "register_fee",
+   "value": "$5,750"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Mariana County의 Key Lento로 이동합니다.",
+  "서쪽에 Gambit Bay, 북쪽에 Shoeless Keys가 보이는 Key Lento 북부 동쪽 해안에 목적지를 찍습니다.",
+  "Dolphin Dr 근처 주택 앞에 흰색 Yosemite 1500이 주차되어 있습니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to Key Lento in Mariana County.",
+  "Set a destination on the east shore of northern Key Lento, with Gambit Bay to the west and Shoeless Keys to the north.",
+  "The white Yosemite 1500 is parked in front of a house near Dolphin Dr."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "차량 정보 카드 (Locked / Alarmed / None, $750 / $5,750)",
+   "en": "Vehicle card (Locked / Alarmed / None, $750 / $5,750)"
+  },
+  {
+   "t": 20,
+   "ko": "일시정지 지도의 Mariana County",
+   "en": "Pause map: Mariana County"
+  },
+  {
+   "t": 27,
+   "ko": "Key Lento 북부 동쪽의 목적지",
+   "en": "Destination on the east side of northern Key Lento"
+  },
+  {
+   "t": 30,
+   "ko": "확대 지도의 Dolphin Dr",
+   "en": "Zoomed map shows Dolphin Dr"
+  },
+  {
+   "t": 44,
+   "ko": "다른 차량(Vapid Caracara 4X4) 정보 카드",
+   "en": "Card of another vehicle (Vapid Caracara 4X4)"
+  }
+ ]
+}

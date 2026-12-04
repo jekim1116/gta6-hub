@@ -1,0 +1,112 @@
+{
+ "id": "X-4ckfmKOEY",
+ "summary_ko": "무료로 얻는 강력한 무기 6개를 세 장소에서 소개합니다. Tequesta Sunrise Motel 차고의 Cockroach Xtreme 556과 Deever Tech GLR40, Watson Bay 서쪽 Bobcat Key의 Fairview FF-SR·유탄발사기·황금 La Polilla Negra KZ-59, Mariana County 늪지 Pelican Valley Outpost의 Crabshack VF5입니다.",
+ "summary_en": "Six strong free weapons from three spots: the Cockroach Xtreme 556 and Deever Tech GLR40 in the Sunrise Motel garage in Tequesta; the Fairview FF-SR, a grenade launcher and a golden La Polilla Negra KZ-59 on Bobcat Key west of Watson Bay; and the Crabshack VF5 at Pelican Valley Outpost in the Mariana County swamps.",
+ "items": [
+  {
+   "name": "Cockroach Xtreme 556",
+   "type_ko": "돌격소총",
+   "type_en": "Carbine"
+  },
+  {
+   "name": "Deever Tech GLR40",
+   "type_ko": "유탄발사기",
+   "type_en": "Grenade launcher"
+  },
+  {
+   "name": "Fairview FF-SR",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "La Polilla Negra KZ-59 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Crabshack VF5",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "Bobcat Key 금고 코드",
+   "label_en": "Bobcat Key safe code",
+   "value": "1886"
+  },
+  {
+   "key": "other",
+   "label_ko": "Pelican Valley Outpost 금고 코드",
+   "label_en": "Pelican Valley Outpost safe code",
+   "value": "0172"
+  }
+ ],
+ "steps_ko": [
+  "1번: Tequesta의 Sunrise Motel로 가서 휴지가 쌓인 차고를 열고 휴지 상자를 지나 Cockroach Xtreme 556과 Deever Tech GLR40을 챙깁니다.",
+  "2번: Watson Bay 바로 서쪽 Bobcat Key에서 울타리 안으로 들어가 소음 저격총 Fairview FF-SR을 얻습니다.",
+  "경비를 처리하고 본관 1층 작업대의 유탄발사기, 위층의 황금 La Polilla Negra KZ-59를 챙긴 뒤 금고(코드 1886)에서 현금을 얻습니다.",
+  "3번: Mariana County 늪지의 트레일러에서 울타리를 넘어 보트로 Pelican Valley Outpost에 갑니다.",
+  "본관 뒤에서 전기를 켜고 금고(코드 0172)에서 다른 코드가 적힌 쪽지를 얻습니다.",
+  "나무 보도 끝 보트하우스에 그 코드를 입력해 도트 사이트가 달린 Crabshack VF5를 얻습니다."
+ ],
+ "steps_en": [
+  "1: Go to the Sunrise Motel in Tequesta, open the garage with the tissue paper and get past the boxes to take the Cockroach Xtreme 556 and Deever Tech GLR40.",
+  "2: On Bobcat Key just west of Watson Bay, slip inside the fence for the silenced Fairview FF-SR sniper.",
+  "Clear the guards, take the grenade launcher on the main building's ground-floor workbench and the golden La Polilla Negra KZ-59 upstairs, then open the safe (code 1886) for cash.",
+  "3: From a trailer in the Mariana County swamps, hop the fence and take the boat to Pelican Valley Outpost.",
+  "Turn on the electricity behind the main house and open the safe (code 0172) for a note with another code.",
+  "Use that code at the boathouse at the end of the wooden walkway for the Crabshack VF5 with a dot sight."
+ ],
+ "tips_ko": [
+  "돈이 전혀 들지 않습니다.",
+  "이름 있는(노란색) 총은 죽어도 weapon locker에서 되찾을 수 있지만, 일반 무기는 죽으면 잃을 수 있습니다."
+ ],
+ "tips_en": [
+  "No money needed.",
+  "Named (yellow) guns can be recovered from a weapon locker; regular weapons can be lost when you die."
+ ],
+ "timeline": [
+  {
+   "t": 14,
+   "ko": "Tequesta Sunrise Motel 지도",
+   "en": "Sunrise Motel in Tequesta on the map"
+  },
+  {
+   "t": 20,
+   "ko": "휴지가 쌓인 차고",
+   "en": "Garage with the tissue paper"
+  },
+  {
+   "t": 30,
+   "ko": "Cockroach Xtreme 556·Deever Tech GLR40",
+   "en": "Cockroach Xtreme 556 and Deever Tech GLR40"
+  },
+  {
+   "t": 42,
+   "ko": "Watson Bay 서쪽 Bobcat Key",
+   "en": "Bobcat Key west of Watson Bay"
+  },
+  {
+   "t": 74,
+   "ko": "황금 La Polilla Negra KZ-59",
+   "en": "Golden La Polilla Negra KZ-59"
+  },
+  {
+   "t": 85,
+   "ko": "Pelican Valley Outpost",
+   "en": "Pelican Valley Outpost"
+  },
+  {
+   "t": 128,
+   "ko": "보트하우스의 Crabshack VF5",
+   "en": "Crabshack VF5 at the boathouse"
+  },
+  {
+   "t": 136,
+   "ko": "weapon locker 팁",
+   "en": "Weapon locker tip"
+  }
+ ]
+}

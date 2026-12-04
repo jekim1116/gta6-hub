@@ -104,7 +104,7 @@ if learned.exists():
         if not ok or not (0 <= e[1] <= 1024 and 0 <= e[2] <= 1024): err(f'labels-learned.json: bad row {e}')
         elif any(p[0] == e[0] for p in lab): err(f'labels-learned.json: {e[0]} is already a poster label')
 
-LAYERS = {'surface': ('layer', {'park', 'urban', 'sand', 'paved', 'building'}),
+LAYERS = {'surface': ('layer', {'shallow', 'shore', 'park', 'forest', 'wetland', 'grass', 'urban', 'sand', 'paved', 'building'}),
           'roads': ('kind', {'highway', 'main'}), 'streets': ('kind', {'street'}), 'land': None, 'rails': None}
 for name, rule in LAYERS.items():
     a = json.loads((D / f'{name}.json').read_text())

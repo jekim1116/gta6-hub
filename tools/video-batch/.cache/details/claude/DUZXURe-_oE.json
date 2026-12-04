@@ -1,0 +1,71 @@
+{
+ "id": "DUZXURe-_oE",
+ "summary_ko": "Vespucci Island 남쪽 동쪽 해안의 빈 저택에서 시계와 슈퍼카를 얻는 영상입니다. 뒤로 몰래 들어가 2층 협탁의 시계를 차고, 차고의 슈퍼카를 가져갑니다.",
+ "summary_en": "Shows how to get a watch and a supercar from a deserted mansion on the east shore of southern Vespucci Island. Sneak in the back, take the watch from a side table on the second floor, then take a supercar from the garage.",
+ "items": [
+  {
+   "name": "Luxury watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Supercar",
+   "type_ko": "슈퍼카",
+   "type_en": "Supercar"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "시계 가치(영상 설명)",
+   "label_en": "Watch value (narration)",
+   "value": "over $500,000"
+  },
+  {
+   "key": "access",
+   "value": "Supercar: Break In / Clone Key",
+   "value_ko": "슈퍼카: 침입 또는 키 복제"
+  }
+ ],
+ "steps_ko": [
+  "Vespucci Island 남쪽, Casanova Island로 가는 다리 바로 남쪽 동쪽 해안의 저택으로 갑니다.",
+  "뒤쪽으로 돌아 몰래 안으로 들어갑니다(사람 없음).",
+  "2층으로 올라가 협탁 위 상자의 시계를 'Watch' 상호작용으로 찹니다.",
+  "차고로 나가 Break In 또는 Clone Key로 슈퍼카를 가져갑니다."
+ ],
+ "steps_en": [
+  "Go to the mansion on the east shore of southern Vespucci Island, just south of the bridge to Casanova Island.",
+  "Sneak around the back and slip inside (it is deserted).",
+  "Go to the second floor and put on the watch from the box on the side table ('Watch' prompt).",
+  "Walk out to the garage and take a supercar with Break In or Clone Key."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도의 Vespucci Island 웨이포인트",
+   "en": "Map waypoint on Vespucci Island"
+  },
+  {
+   "t": 6,
+   "ko": "대형 저택",
+   "en": "The massive mansion"
+  },
+  {
+   "t": 7,
+   "ko": "뒤로 몰래 진입",
+   "en": "Sneaking in the back"
+  },
+  {
+   "t": 17,
+   "ko": "2층의 시계",
+   "en": "Watch on the second floor"
+  },
+  {
+   "t": 27,
+   "ko": "차고의 슈퍼카와 Break In / Clone Key",
+   "en": "Garage supercar with Break In / Clone Key"
+  }
+ ]
+}

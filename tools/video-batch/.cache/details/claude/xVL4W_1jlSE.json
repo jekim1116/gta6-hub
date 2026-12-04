@@ -1,0 +1,54 @@
+{
+ "id": "xVL4W_1jlSE",
+ "summary_ko": "Casanova Island의 한 집 차고에 침입하면 금색 Pegassi Lustrous Toros가 있다는 짧은 영상입니다. 집 뒤편에는 수집용 차량 두 대도 있다고 보여 줍니다.",
+ "summary_en": "A short clip showing a gold Pegassi Lustrous Toros inside a garage you break into at a house on Casanova Island. Two collectible cars are also shown at the back of the property.",
+ "items": [
+  {
+   "name": "Pegassi Lustrous Toros",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "Gold",
+   "label_ko": "색상",
+   "label_en": "Colour",
+   "value_ko": "금색"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Casanova Island 남쪽 중앙의 표시된 집으로 갑니다.",
+  "집의 차고에 침입하면 금색 Lustrous Toros가 있습니다.",
+  "집 뒤편으로 돌아가면 수집용 차량 두 대가 더 있습니다."
+ ],
+ "steps_en": [
+  "Go to the marked house on the south-centre of Casanova Island on the pause map.",
+  "Break into its garage to find the gold Lustrous Toros.",
+  "Two more collectible cars are around the back of the property."
+ ],
+ "tips_ko": [
+  "자동 자막은 섬 이름을 'Cayo Perico'로 잘못 알아듣지만 화면 자막은 Casanova Island입니다."
+ ],
+ "tips_en": [
+  "Auto-captions mishear the island as 'Cayo Perico'; the on-screen caption says Casanova Island."
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "일시정지 지도에 Casanova Island 위치 표시",
+   "en": "Pause map marks the spot on Casanova Island"
+  },
+  {
+   "t": 5,
+   "ko": "차고에 침입",
+   "en": "Breaking into the garage"
+  },
+  {
+   "t": 10,
+   "ko": "집 뒤편의 수집용 차량 두 대",
+   "en": "Two collectible cars at the back"
+  }
+ ]
+}

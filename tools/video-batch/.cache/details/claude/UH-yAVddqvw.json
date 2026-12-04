@@ -1,0 +1,65 @@
+{
+ "id": "UH-yAVddqvw",
+ "summary_ko": "Port Vice City 항만 섬 북서쪽 모서리 건물의 차고 창고에서 로즈골드 고급 시계와 희귀 수집 카드를 얻는 방법입니다. 경찰이 많이 지키는 구역이라 지붕 경로로 들어갑니다.",
+ "summary_en": "Gets a rose gold luxury watch and a rare collectible card from a garage storeroom at the north-west corner of the Port Vice City port island. The area is heavily guarded by cops, so you go in over the rooftops.",
+ "items": [
+  {
+   "name": "Luxury Watch (rose gold)",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  },
+  {
+   "name": "Collectible Card",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Port Vice City 항만 섬 북서쪽 모서리의 건물로 갑니다(Waxman Island 남서쪽).",
+  "계단을 올라 오른쪽으로 돌아 장애물을 넘고 사다리를 오릅니다.",
+  "정해진 지붕 경로를 따라갑니다: 아래로 내려가 지붕에 오르고, 다시 내려가 사다리를 미끄러져 내려갑니다.",
+  "차고 문을 열면 테이블 위에 수집 카드, 구급상자, 보라색 음료, 현금이 있습니다.",
+  "금고를 부수면 현금이 더 있고, 상자를 열면 보석, 클러치백, 고급 시계가 나옵니다."
+ ],
+ "steps_en": [
+  "Go to the building at the north-west corner of the Port Vice City port island (south-west of Waxman Island).",
+  "Go up the steps, turn right, mantle over and climb the ladder.",
+  "Follow the exact rooftop path: drop down, climb onto the roof, drop down again and slide down the ladder.",
+  "Open the garage door: the collectible card, a first aid kit, a purple drink and cash are on the table.",
+  "Break open the safe for more cash, then open the crate for jewelry, a clutch bag and the luxury watch."
+ ],
+ "tips_ko": [
+  "이 구역은 경찰이 많이 지키므로 영상과 똑같은 지붕 경로를 따라가세요."
+ ],
+ "tips_en": [
+  "Lots of cops guard this area, so stick to the same rooftop route as the video."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "'ROSE GOLD LUXURY WATCH', 수집 카드 소개",
+   "en": "'ROSE GOLD LUXURY WATCH' and collectible card intro"
+  },
+  {
+   "t": 6,
+   "ko": "'LOCATED IN PORT VICE CITY' 일시정지 지도",
+   "en": "'LOCATED IN PORT VICE CITY' pause map"
+  },
+  {
+   "t": 10,
+   "ko": "계단과 사다리, 지붕 경로",
+   "en": "Steps, ladder and rooftop route"
+  },
+  {
+   "t": 24,
+   "ko": "차고 문, 테이블의 수집 카드",
+   "en": "Garage door, collectible card on the table"
+  },
+  {
+   "t": 37,
+   "ko": "상자 속 보석·클러치백·고급 시계",
+   "en": "Crate with jewelry, clutch bag and luxury watch"
+  }
+ ]
+}

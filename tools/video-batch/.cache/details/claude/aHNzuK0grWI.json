@@ -1,0 +1,29 @@
+{
+ "id": "aHNzuK0grWI",
+ "summary_ko": "Starfish Island 동쪽 끝 집 차고에 세워진 무료 Ascot Paragon을 보여 주는 짧은 영상입니다. Key Cloner가 있어야 가져갈 수 있습니다.",
+ "summary_en": "A short clip showing a free Ascot Paragon sitting in a house garage on the east tip of Starfish Island. You need the Key Cloner to take it.",
+ "items": [{"name": "Ascot Paragon", "type_ko": "스포츠카", "type_en": "Sports car"}],
+ "facts": [
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "Advanced", "value_ko": "고급"},
+  {"key": "sell_price", "value": "$15,050"},
+  {"key": "register_fee", "value": "$31,400"}
+ ],
+ "steps_ko": [
+  "지도에서 Starfish Island 동쪽 끝으로 갑니다.",
+  "집 차고 안에 있는 Ascot Paragon을 Key Cloner로 엽니다."
+ ],
+ "steps_en": [
+  "Go to the east tip of Starfish Island.",
+  "Open the Ascot Paragon in the house garage with the Key Cloner."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "차고 안의 Ascot Paragon", "en": "Ascot Paragon in the garage"},
+  {"t": 3, "ko": "차량 정보 카드", "en": "Vehicle card"},
+  {"t": 6, "ko": "Starfish Island 동쪽 끝 지도", "en": "Map of the east tip of Starfish Island"},
+  {"t": 11, "ko": "Key Cloner가 필요하다는 안내", "en": "Key Cloner needed"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "-5ZvTEmdK2A",
+ "summary_ko": "초반에 얻을 수 있는 숨겨진 무기를 보여 주는 짧은 영상입니다. 지도에 Robbery Op로 표시된 Kingfishers 은신처의 총기 케이스에서 Kingfishers W-22 Small Game Rifle을, La Polilla Negra Robbery Op 장소에서 GLR40 Launcher를 얻습니다.",
+ "summary_en": "A short showing hidden early-game weapons. The Kingfishers W-22 Small Game Rifle is in a gun case at a Kingfishers hideout marked as a Robbery Op, and the GLR40 Launcher is at a La Polilla Negra Robbery Op spot.",
+ "items": [
+  {"name": "Kingfishers W-22 Small Game Rifle", "type_ko": "소총", "type_en": "Rifle"},
+  {"name": "La Polilla Negra KZ-59 Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "GLR40 Launcher", "type_ko": "발사기", "type_en": "Launcher"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Kingfishers가 마약을 옮기는 곳으로 표시된 작은 섬의 Robbery Op 장소로 갑니다.",
+  "은신처 집 안의 열린 총기 케이스에서 Kingfishers W-22 Small Game Rifle을 줍습니다.",
+  "La Polilla Negra 나비 모양 Robbery Op 표시로 가서 GLR40 Launcher를 찾아 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the Robbery Op on a small island marked as a spot where the Kingfishers move drugs.",
+  "Take the Kingfishers W-22 Small Game Rifle from the open gun case inside the hideout house.",
+  "Go to the La Polilla Negra butterfly Robbery Op marker and loot the GLR40 Launcher."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "La Polilla Negra KZ-59 Assault Rifle 줍기", "en": "La Polilla Negra KZ-59 Assault Rifle pickup"},
+  {"t": 14, "ko": "총기 케이스의 소총", "en": "Rifle in the gun case"},
+  {"t": 18, "ko": "Kingfishers Robbery Op 지도", "en": "Kingfishers Robbery Op on the map"},
+  {"t": 27, "ko": "Kingfishers W-22 Small Game Rifle", "en": "Kingfishers W-22 Small Game Rifle"},
+  {"t": 41, "ko": "GLR40 Launcher", "en": "GLR40 Launcher"},
+  {"t": 44, "ko": "La Polilla Negra Robbery Op 지도", "en": "La Polilla Negra Robbery Op on the map"}
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "srsp0F-ctBU",
+ "summary_ko": "맵 곳곳에 숨겨진 헤어스타일 잡지 위치를 보여 주는 영상입니다. 잡지를 스캔하면 아무 이발소에서나 쓸 수 있는 시그니처 헤어스타일·수염이 해금됩니다.",
+ "summary_en": "Shows where hidden hairstyle magazines are around the map. Scanning one unlocks a signature hairstyle or beard you can use at any barbershop.",
+ "items": [
+  {
+   "name": "Magazine: Braided Cornrows Top",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: Buzz Cut",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: facial hair style (RV home)",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: Cowboy Mustache",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: chops facial hairstyle",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: Light Blonde Wavy",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Magazine: hairstyle (Stockyard mall)",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "Signature hairstyle / beard",
+   "value_ko": "시그니처 헤어스타일·수염 해금"
+  },
+  {
+   "key": "count",
+   "value": "7 shown",
+   "value_ko": "영상에서 7개"
+  }
+ ],
+ "steps_ko": [
+  "Shoeless Keys·Gambit Bay·Key Lento 사이, 원형 도로 근처 지점에서 잡지를 스캔하면 Braided Cornrows Top이 해금됩니다.",
+  "VCIA 근처 트레일러 파크의 미닫이문 안 거실에서 Buzz Cut 잡지를 찾습니다.",
+  "같은 길 아래 RV 주택의 소파 옆, 그리고 계단 위 다른 집에서 수염 스타일과 Cowboy Mustache 잡지를 찾습니다.",
+  "Watson Bay 맞은편 모텔의 접수대에서 'chops' 수염 잡지를 찾습니다.",
+  "Catalan Bay 저택 뒤편 문을 지나 Light Blonde Wavy 잡지를 찾습니다.",
+  "Vice City 북쪽 Stockyard 지구 쇼핑몰 바닥에서 마지막 헤어스타일 잡지를 찾습니다."
+ ],
+ "steps_en": [
+  "Scan the magazine at the circular road area between Shoeless Keys, Gambit Bay and Key Lento to unlock Braided Cornrows Top.",
+  "In a trailer park near VCIA, go through the sliding door to the living room for the Buzz Cut magazine.",
+  "Down the street, find a facial hair magazine by the couch in one of the RV homes, and the Cowboy Mustache one in another home up the steps.",
+  "At the motel across from Watson Bay, check the reception table for the 'chops' facial hair magazine.",
+  "Go through the gate at the back of a Catalan Bay mansion for the Light Blonde Wavy magazine.",
+  "At the mall in the Stockyard district at the top of Vice City, find the last hairstyle magazine on the ground."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "잡지로 해금되는 스타일 설명",
+   "en": "Explains the magazine-locked styles"
+  },
+  {
+   "t": 20,
+   "ko": "첫 번째 잡지 위치 지도",
+   "en": "Map: first magazine spot"
+  },
+  {
+   "t": 26,
+   "ko": "Braided Cornrows Top 잡지 스캔",
+   "en": "Scanning the Braided Cornrows Top magazine"
+  },
+  {
+   "t": 31,
+   "ko": "VCIA 근처 트레일러 파크, Buzz Cut",
+   "en": "Trailer park near VCIA, Buzz Cut"
+  },
+  {
+   "t": 42,
+   "ko": "RV 주택의 수염 잡지",
+   "en": "Facial hair magazine in an RV home"
+  },
+  {
+   "t": 63,
+   "ko": "Watson Bay 맞은편 모텔",
+   "en": "Motel across from Watson Bay"
+  },
+  {
+   "t": 75,
+   "ko": "Catalan Bay 저택, Light Blonde Wavy",
+   "en": "Catalan Bay mansion, Light Blonde Wavy"
+  },
+  {
+   "t": 86,
+   "ko": "Stockyard 지구 쇼핑몰",
+   "en": "Stockyard district mall"
+  }
+ ]
+}

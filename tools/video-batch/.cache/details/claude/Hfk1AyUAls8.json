@@ -1,0 +1,53 @@
+{
+ "id": "Hfk1AyUAls8",
+ "summary_ko": "Mile Zero Air Station 군사기지에 빠른 차로 램프를 이용해 울타리를 넘어 들어가 전투기를 훔치는 방법입니다. 경찰이 빨리 출동하므로 바로 제트기를 타고 탈출합니다.",
+ "summary_en": "Shows how to get into the Mile Zero Air Station military base by jumping the fence off a ramp in a fast car and steal a fighter jet. Police respond fast, so take the jet and fly out right away.",
+ "items": [
+  {
+   "name": "Fighter jet",
+   "type_ko": "전투기",
+   "type_en": "Fighter jet"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "개인 차량이 아닌 빠른 차를 훔칩니다.",
+  "길로 들어가 좌회전해 군경을 지나칩니다.",
+  "우회전해 램프로 점프하면 기지 안으로 들어갑니다.",
+  "계류장에 있는 제트기를 훔쳐 이륙합니다."
+ ],
+ "steps_en": [
+  "Steal a fast car (not your personal vehicle).",
+  "Drive into the street and take a left past the military police.",
+  "Take a right onto the ramp and jump into the base.",
+  "Steal a jet from the apron and take off."
+ ],
+ "tips_ko": [
+  "경찰이 아주 빨리 출동하니 기지 안에서 지체하지 마세요."
+ ],
+ "tips_en": [
+  "Police respond quickly, so do not linger inside the base."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "일시정지 지도의 Mile Zero Air Station",
+   "en": "Pause map: Mile Zero Air Station"
+  },
+  {
+   "t": 10,
+   "ko": "'개인 차량이 아닌' 빠른 차",
+   "en": "Fast car, 'not your personal vehicle'"
+  },
+  {
+   "t": 16,
+   "ko": "좌회전 안내",
+   "en": "'Take a left'"
+  },
+  {
+   "t": 24,
+   "ko": "계류장의 제트기",
+   "en": "Jets on the apron"
+  }
+ ]
+}

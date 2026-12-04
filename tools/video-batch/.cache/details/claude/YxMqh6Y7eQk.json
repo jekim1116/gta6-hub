@@ -1,0 +1,54 @@
+{
+ "id": "YxMqh6Y7eQk",
+ "summary_ko": "Catalan Key 남쪽의 경비가 있는 집에서 다이아몬드 시계를 얻는 영상입니다. 영상 제작자는 이 시계를 $1.2 million짜리 다이아몬드 Patek Philippe에 비유하며, 게임 속 이름은 나오지 않습니다.",
+ "summary_en": "Shows how to get a diamond watch from a guarded house near Catalan Key. The creator compares it to a $1.2 million diamond Patek Philippe; no in-game name is shown.",
+ "items": [
+  {
+   "name": "Diamond luxury watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Vice-Dale County의 Catalan Key 남쪽 작은 섬에 있는 집으로 갑니다.",
+  "문을 뛰어넘고 경비를 지나갑니다.",
+  "차 위로 올라가 차고 지붕으로 올라간 뒤 영상의 경로로 안에 들어갑니다.",
+  "소파 위의 시계를 줍습니다. 현금과 클러치백도 챙길 수 있습니다."
+ ],
+ "steps_en": [
+  "Go to the house on the small island south of Catalan Key in Vice-Dale County.",
+  "Jump over the gate and get past the guards.",
+  "Climb onto the car, then onto the garage roof, and follow the route inside.",
+  "Take the watch from the couch. Cash and a clutch bag are there too."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "소파 위 시계 소개",
+   "en": "Intro: the watch on a couch"
+  },
+  {
+   "t": 7,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 9,
+   "ko": "문 넘기, 경비 피하기, 차고 지붕 경로",
+   "en": "Gate, guards and garage-roof route"
+  },
+  {
+   "t": 18,
+   "ko": "현금과 클러치백",
+   "en": "Cash and clutch bag"
+  },
+  {
+   "t": 23,
+   "ko": "다이아몬드 시계 획득",
+   "en": "Diamond watch obtained"
+  }
+ ]
+}

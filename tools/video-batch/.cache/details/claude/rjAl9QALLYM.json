@@ -1,0 +1,24 @@
+{
+ "id": "rjAl9QALLYM",
+ "summary_ko": "Capri Sound 옆 Capri 섬 지역에 세워진 Declasse 74 Vamos를 찾아 훔치는 장면을 보여 줍니다. 차 이름은 영상 제목에만 나오고 화면에는 표시되지 않습니다.",
+ "summary_en": "Shows the Declasse 74 Vamos parked in the Capri island area by Capri Sound and breaking into it. The car's name comes only from the title; it is not shown on screen.",
+ "items": [{"name": "Declasse 74 Vamos", "type_ko": "머슬카", "type_en": "Muscle car"}],
+ "facts": [
+  {"key": "access", "value": "Slim Jim / Smash Window", "value_ko": "Slim Jim 또는 창문 깨기"}
+ ],
+ "steps_ko": [
+  "지도에서 South Kelly County 서쪽, Capri Sound에 있는 Capri 섬 지역으로 갑니다.",
+  "세워진 차에 다가가 Slim Jim이나 Smash Window로 차에 탑니다."
+ ],
+ "steps_en": [
+  "Go to the Capri island area on Capri Sound, west of South Kelly County.",
+  "Walk up to the parked car and use Slim Jim or Smash Window to get in."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 22, "ko": "차 문 따기 선택지", "en": "Break-in prompts"},
+  {"t": 36, "ko": "넓은 지도에서 Capri Sound 부근 위치", "en": "Zoomed-out map near Capri Sound"},
+  {"t": 46, "ko": "확대 지도에서 Capri 섬 표시", "en": "Zoomed-in map on Capri"}
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "m_kBoZBD_I4",
+ "summary_ko": "Port Vice City 부두의 컨테이너 안에 있는 금색 Mercenary LMG를 얻는 방법입니다. 흰색 컨테이너(RTFU 562073) 위에 쌓인 주황색 컨테이너(PCNU 623405)를 열면 무기가 있습니다.",
+ "summary_en": "How to get the gold Mercenary LMG from a container at the Port Vice City docks. It is inside the orange container (PCNU 623405) stacked on a white container (RTFU 562073).",
+ "items": [{"name": "Mercenary LMG", "type_ko": "경기관총", "type_en": "Light machine gun"}],
+ "facts": [
+  {"key": "other", "label_ko": "컨테이너 번호", "label_en": "Container numbers", "value": "PCNU 623405 (orange), RTFU 562073 (white)", "uncertain": true}
+ ],
+ "steps_ko": [
+  "지도에서 Waxman Island, Port Vice City, Catalan Bay 사이의 부두 목적지로 갑니다.",
+  "사다리를 올라 흰색 RTFU 562073 컨테이너 위로 올라갑니다.",
+  "위에 쌓인 주황색 PCNU 623405 컨테이너로 건너가 R2로 문을 엽니다.",
+  "안에 있는 금색 Mercenary LMG를 L1로 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the dock destination between the Waxman Island, Port Vice City and Catalan Bay labels.",
+  "Climb the ladder onto the white RTFU 562073 container.",
+  "Cross onto the orange PCNU 623405 container on top and open its doors with R2.",
+  "Pick up the gold Mercenary LMG inside with L1."
+ ],
+ "tips_ko": ["무기 휠에는 'Mercenary Longarm'으로 표시됩니다."],
+ "tips_en": ["The weapon wheel shows it as 'Mercenary Longarm'."],
+ "timeline": [
+  {"t": 5, "ko": "Port Vice City 부두 목적지 지도", "en": "Dock destination map in Port Vice City"},
+  {"t": 12, "ko": "사다리로 이동", "en": "Heading to the ladder"},
+  {"t": 25, "ko": "흰색 컨테이너 위로", "en": "Onto the white container"},
+  {"t": 33, "ko": "주황색 컨테이너 열기", "en": "Opening the orange container"},
+  {"t": 38, "ko": "Mercenary LMG 줍기", "en": "Picking up the Mercenary LMG"},
+  {"t": 43, "ko": "무기 휠의 Mercenary Longarm", "en": "Mercenary Longarm on the weapon wheel"}
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "1JdNaPpL-HE",
+ "summary_ko": "Randy's Wish List의 Benefactor Gilded Dubsta 위치 영상입니다. Starfish Island의 대문 있는 저택에 주차되어 있으며, 대문을 넘어가 Clone Key나 Smash Window로 훔칩니다.",
+ "summary_en": "Location video for the Benefactor Gilded Dubsta from Randy's Wish List. It is parked at a gated mansion on Starfish Island; climb the gate and take it with Clone Key or Smash Window.",
+ "items": [
+  {
+   "name": "Benefactor Gilded Dubsta",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Starfish Island로 갑니다.",
+  "저택 대문을 타고 넘어 들어갑니다.",
+  "Clone Key 또는 Smash Window로 Gilded Dubsta에 탑승합니다."
+ ],
+ "steps_en": [
+  "Go to Starfish Island on the pause map.",
+  "Climb over the mansion's front gate.",
+  "Get into the Gilded Dubsta with Clone Key or Smash Window."
+ ],
+ "tips_ko": [
+  "차량이 없으면 게임을 저장한 뒤 그 저장을 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If it is not there, save the game and reload the save."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도의 Starfish Island",
+   "en": "Starfish Island on the map"
+  },
+  {
+   "t": 12,
+   "ko": "저장 후 다시 불러오기 안내",
+   "en": "Save and reload note"
+  },
+  {
+   "t": 17,
+   "ko": "저택 대문 넘기",
+   "en": "Climbing the mansion gate"
+  },
+  {
+   "t": 44,
+   "ko": "Clone Key / Smash Window 선택",
+   "en": "Clone Key / Smash Window prompt"
+  },
+  {
+   "t": 52,
+   "ko": "Benefactor Gilded Dubsta 이름 표시",
+   "en": "Benefactor Gilded Dubsta name shown"
+  }
+ ]
+}

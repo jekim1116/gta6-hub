@@ -1,0 +1,23 @@
+{
+ "id": "6SKi7klbHQw",
+ "summary_ko": "North Kelly County의 작은 비포장 활주로 서쪽 끝에 세워진 경비행기 Lapwing Mammatus의 위치를 보여 줍니다. Port Gellhorn 동쪽, Lake Leonida 서쪽에 있습니다.",
+ "summary_en": "Shows the Lapwing Mammatus light plane parked at the west end of a small dirt airstrip in North Kelly County, east of Port Gellhorn and west of Lake Leonida.",
+ "items": [{"name": "Lapwing Mammatus", "type_ko": "경비행기", "type_en": "Light plane"}],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 North Kelly County, Port Gellhorn 동쪽이자 Lake Leonida 서쪽의 작은 활주로로 갑니다.",
+  "활주로 서쪽 끝에 세워진 빨간색·흰색 경비행기를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to the small airstrip in North Kelly County, east of Port Gellhorn and west of Lake Leonida.",
+  "Find the red and white light plane at the west end of the strip."
+ ],
+ "tips_ko": ["비행기가 없으면 저장 후 다시 불러오세요."],
+ "tips_en": ["If it is not there, save and load until it shows up."],
+ "timeline": [
+  {"t": 0, "ko": "지도를 Kelly County로 확대", "en": "Map zooms to Kelly County"},
+  {"t": 12, "ko": "활주로 서쪽 끝의 플레이어 위치", "en": "Player at the west end of the airstrip"},
+  {"t": 16, "ko": "활주로의 경비행기", "en": "The plane on the dirt strip"},
+  {"t": 24, "ko": "차량 컬렉션의 Lapwing Mammatus", "en": "Lapwing Mammatus in the vehicle collection"}
+ ]
+}

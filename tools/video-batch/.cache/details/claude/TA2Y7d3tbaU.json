@@ -1,0 +1,77 @@
+{
+ "id": "TA2Y7d3tbaU",
+ "summary_ko": "숨겨진 전설 무기 3가지입니다. Lummox County Bonanza의 버려진 파란 차 트렁크의 Dirty Drifter Shotgun, Bobcat Keys 해변 탱크 해치의 Soldier's Combat Knife, Ocean Beach 숨겨진 마약 방의 Zodiac Nipper .38 Pistol을 보여 줍니다.",
+ "summary_en": "Three hidden legendary weapons: the Dirty Drifter Shotgun in the trunk of an overgrown blue car at Bonanza, Lummox County; the Soldier's Combat Knife in a tank hatch on the Bobcat Keys beach; and the Zodiac Nipper .38 Pistol in a hidden drug room at Ocean Beach.",
+ "items": [
+  {
+   "name": "Dirty Drifter Shotgun",
+   "type_ko": "샷건",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Soldier's Combat Knife",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "Zodiac Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "$300 each",
+   "label_ko": "엑스터시",
+   "label_en": "Ecstasy",
+   "value_ko": "개당 $300"
+  }
+ ],
+ "steps_ko": [
+  "지도 최북단 Lummox County의 Bonanza로 가서 자연에 뒤덮인 파란 차의 트렁크를 열면 Dirty Drifter Shotgun이 있습니다.",
+  "Mariana County Bobcat Keys 해변의 모래에 박힌 탱크 위로 올라가 해치를 열면 Soldier's Combat Knife가 있습니다.",
+  "Ocean Beach의 숨겨진 마약 방에서 몇 명을 처치하고, 금고와 책상의 현금, 카운터의 엑스터시를 챙깁니다.",
+  "뒷방에서 Zodiac Nipper .38 Pistol을 얻습니다."
+ ],
+ "steps_en": [
+  "Go to Bonanza at the very top of the map in Lummox County and open the trunk of the overgrown blue car for the Dirty Drifter Shotgun.",
+  "Climb onto the tank sticking out of the sand on the Bobcat Keys beach, Mariana County, and open the hatch for the Soldier's Combat Knife.",
+  "At the hidden drug room in Ocean Beach, kill a couple of guys and take the cash from the safe and desk and the ecstasy on the counter.",
+  "The back room has the Zodiac Nipper .38 Pistol."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도: Bonanza 목적지",
+   "en": "Map: Bonanza waypoint"
+  },
+  {
+   "t": 12,
+   "ko": "파란 차 트렁크의 Dirty Drifter Shotgun",
+   "en": "Dirty Drifter Shotgun in the blue car trunk"
+  },
+  {
+   "t": 19,
+   "ko": "Bobcat Keys 해변의 탱크",
+   "en": "Tank on the Bobcat Keys beach"
+  },
+  {
+   "t": 24,
+   "ko": "지도: Bobcat Key, Tola Bay",
+   "en": "Map: Bobcat Key, Tola Bay"
+  },
+  {
+   "t": 37,
+   "ko": "Ocean Beach 숨겨진 마약 방",
+   "en": "Hidden drug room at Ocean Beach"
+  },
+  {
+   "t": 55,
+   "ko": "ZODIAC NIPPER .38 PISTOL 획득",
+   "en": "ZODIAC NIPPER .38 PISTOL pickup"
+  }
+ ]
+}

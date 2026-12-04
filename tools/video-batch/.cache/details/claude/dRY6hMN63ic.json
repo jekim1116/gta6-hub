@@ -1,0 +1,62 @@
+{
+ "id": "dRY6hMN63ic",
+ "summary_ko": "초반에 얻을 수 있는 전설급 무기 2정의 위치 영상입니다. Southwind 동쪽, Permit Keys 남동쪽의 좁은 섬에서 Assassin Nipper .38 Pistol을, Mile Zero Air Station 근처 해변에서 Smuggler Gorse 425 Shotgun을 얻습니다.",
+ "summary_en": "Shows two legendary weapons you can get early: the Assassin Nipper .38 Pistol on a narrow island south-east of Permit Keys, east of Southwind, and the Smuggler Gorse 425 Shotgun on a beach reached by boat near Mile Zero Air Station.",
+ "items": [
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Smuggler Gorse 425 Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도 최남단, Permit Keys 표기 남동쪽이자 Southwind 동쪽의 좁은 섬으로 갑니다.",
+  "섬에서 Assassin Nipper .38 Pistol을 줍습니다.",
+  "Mile Zero Air Station 근처에서 보트를 타고 해변으로 가서 Smuggler Gorse 425 Shotgun을 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the narrow island at the southernmost edge of the map, south-east of the Permit Keys label and east of Southwind.",
+  "Pick up the Assassin Nipper .38 Pistol on the island.",
+  "Near Mile Zero Air Station, take a boat to the beach and pick up the Smuggler Gorse 425 Shotgun."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 9,
+   "ko": "지도에서 최남단 섬 위치",
+   "en": "Map shows the southernmost island"
+  },
+  {
+   "t": 38,
+   "ko": "섬 도착",
+   "en": "Arriving at the island"
+  },
+  {
+   "t": 46,
+   "ko": "ASSASSIN NIPPER .38 PISTOL 획득",
+   "en": "ASSASSIN NIPPER .38 PISTOL picked up"
+  },
+  {
+   "t": 53,
+   "ko": "Mile Zero Air Station 근처 산탄총 위치 지도",
+   "en": "Map near Mile Zero Air Station for the shotgun"
+  },
+  {
+   "t": 61,
+   "ko": "보트 이동",
+   "en": "Boat ride"
+  },
+  {
+   "t": 65,
+   "ko": "SMUGGLER GORSE 425 SHOTGUN 획득",
+   "en": "SMUGGLER GORSE 425 SHOTGUN picked up"
+  }
+ ]
+}

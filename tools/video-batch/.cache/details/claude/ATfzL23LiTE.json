@@ -1,0 +1,58 @@
+{
+ "id": "ATfzL23LiTE",
+ "summary_ko": "Randy가 원하는 Pegassi Tempesta의 스폰 장소를 소개합니다. 고정 스폰은 없고, Rialto Islands 고급 주택 진입로에서 발견했으며 Stockyard의 Status Auto Imports 대리점도 확인할 곳으로 꼽습니다.",
+ "summary_en": "Shows where the Pegassi Tempesta wanted by Randy can spawn. It has no single guaranteed spawn; the narrator found it in a house driveway on Rialto Islands, and names the Status Auto Imports dealership in Stockyard as a second place to check.",
+ "items": [
+  {
+   "name": "Pegassi Tempesta",
+   "type_ko": "슈퍼카",
+   "type_en": "Supercar"
+  }
+ ],
+ "facts": [
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "Rialto Islands로 가서 고급 주택 진입로를 하나씩 살펴봅니다.",
+  "없으면 Stockyard의 Status Auto Imports 대리점을 확인합니다.",
+  "차량을 훔친 뒤 바로 그 자리를 벗어납니다."
+ ],
+ "steps_en": [
+  "Go to Rialto Islands and check the driveways of the luxury houses.",
+  "If it is not there, check the Status Auto Imports dealership in Stockyard.",
+  "Drive off right after stealing it."
+ ],
+ "tips_ko": [
+  "정해진 스폰 위치가 하나만 있는 차량이 아닙니다.",
+  "추적기가 달려 있으니 훔친 즉시 빠르게 벗어나세요."
+ ],
+ "tips_en": [
+  "It does not have a single guaranteed spawn location.",
+  "It has a tracker, so get away quickly after stealing it."
+ ],
+ "timeline": [
+  {
+   "t": 14,
+   "ko": "지도에서 Rialto Islands 표시",
+   "en": "Map centred on Rialto Islands"
+  },
+  {
+   "t": 23,
+   "ko": "Rialto Islands 주택 진입로 설명",
+   "en": "Rialto Islands driveways explained"
+  },
+  {
+   "t": 35,
+   "ko": "진입로에 세워진 Tempesta",
+   "en": "Tempesta in a house driveway"
+  },
+  {
+   "t": 40,
+   "ko": "Stockyard의 Status Auto Imports",
+   "en": "Status Auto Imports in Stockyard"
+  }
+ ]
+}

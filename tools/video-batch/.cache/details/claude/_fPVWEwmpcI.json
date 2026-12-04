@@ -1,0 +1,39 @@
+{
+ "id": "_fPVWEwmpcI",
+ "summary_ko": "자정에 Vice Beach 북서쪽 둑길 옆 주차 건물 꼭대기로 가면 파란 차에 탄 남자가 저격당하고 근처 빨간 고층 건물 위에 UFO가 나타나는 이스터에그입니다. 차 트렁크에서 현금과 코카인을, 빨간 건물 옥상에서 Internal Affairs FF-SR Sniper를 얻습니다.",
+ "summary_en": "At midnight, drive to the top of a parking garage beside the causeway at the north-west end of Vice Beach: a man in a blue car gets sniped and a UFO appears over a nearby red skyscraper. The car's trunk has cash and cocaine, and the skyscraper's roof has the Internal Affairs FF-SR Sniper.",
+ "items": [
+  {"name": "Internal Affairs FF-SR Sniper", "type_ko": "저격소총", "type_en": "Sniper rifle"},
+  {"name": "Willard '90 Lasso", "type_ko": "자동차", "type_en": "Car"}
+ ],
+ "facts": [
+  {"key": "spawn_time", "value": "Midnight", "value_ko": "자정"},
+  {"key": "other", "label_ko": "트렁크 내용물", "label_en": "Trunk contents", "value": "Cash, Coke", "value_ko": "현금, 코카인"}
+ ],
+ "steps_ko": [
+  "자정에 Vice Beach 북서쪽 끝, 둑길 고속도로 옆 주차 건물 꼭대기 층으로 차를 몰고 올라갑니다.",
+  "파란 차(Willard '90 Lasso)의 남자가 저격당하면 트렁크에서 현금과 코카인을 챙깁니다.",
+  "엘리베이터로 내려가 경찰을 따돌립니다.",
+  "지도에 보이는 빨간 고층 건물로 가서 금색 Lamborghini를 지나 왼쪽으로 올라가 엘리베이터로 옥상(ROOF)에 갑니다.",
+  "옥상 앞쪽에서 휴대폰과 피해자 사진, Internal Affairs FF-SR Sniper를 찾아 줍습니다."
+ ],
+ "steps_en": [
+  "At midnight, drive to the top level of the parking garage beside the causeway highway at the north-west end of Vice Beach.",
+  "When the man in the blue car (Willard '90 Lasso) is sniped, take the cash and cocaine from its trunk.",
+  "Escape the cops through the elevators.",
+  "Go to the red skyscraper shown on the map, go up its left side past a gold Lamborghini and take the elevator to the ROOF.",
+  "On the front side of the roof, find a phone, a photo of the victim and the Internal Affairs FF-SR Sniper; pick up the rifle."
+ ],
+ "tips_ko": ["이 저격소총은 소음기가 완전히 달린 상태입니다."],
+ "tips_en": ["The rifle is fully suppressed."],
+ "timeline": [
+  {"t": 0, "ko": "자정에 이 위치로 오라는 안내와 지도", "en": "Come here at midnight, with the map"},
+  {"t": 4, "ko": "주차 건물 꼭대기, 저격과 UFO", "en": "Garage top: the sniping and the UFO"},
+  {"t": 18, "ko": "트렁크의 현금과 코카인", "en": "Cash and coke in the trunk"},
+  {"t": 23, "ko": "Willard '90 Lasso 차량 카드", "en": "Willard '90 Lasso vehicle card"},
+  {"t": 26, "ko": "엘리베이터로 탈출", "en": "Escape via the elevators"},
+  {"t": 30, "ko": "빨간 고층 건물 위치 지도", "en": "Map of the red skyscraper"},
+  {"t": 38, "ko": "엘리베이터로 옥상", "en": "Elevator to the roof"},
+  {"t": 49, "ko": "Internal Affairs FF-SR Sniper 줍기", "en": "Picking up the Internal Affairs FF-SR Sniper"}
+ ]
+}

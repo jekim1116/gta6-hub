@@ -1,0 +1,39 @@
+{
+ "id": "35ymcIc4syw",
+ "summary_ko": "영화 Scarface를 따라 한 이스터에그로, Ocean Beach 남쪽 Shore Drive의 Sunlight Motel에서 오후 12시~1시 사이에 시작합니다. 컷신 뒤 모텔 방에서 Little Friend W-10 SMG와 현금을 얻고, Waxman Island 남동쪽의 Tony 차 트렁크에서 빨간 하와이안 셔츠를 얻습니다.",
+ "summary_en": "A Scarface easter egg that starts at the Sunlight Motel on Shore Drive at the south end of Ocean Beach between 12 PM and 1 PM. After a cutscene the motel room holds the Little Friend W-10 SMG and cash, and Tony's car at the southeast corner of Waxman Island has the red Hawaiian shirt in its trunk.",
+ "items": [
+  {"name": "Little Friend W-10 SMG", "type_ko": "기관단총", "type_en": "SMG"},
+  {"name": "Tony's red Hawaiian shirt", "type_ko": "의상", "type_en": "Clothing"},
+  {"name": "Tony's maroon convertible", "type_ko": "컨버터블", "type_en": "Convertible"}
+ ],
+ "facts": [
+  {"key": "spawn_time", "value": "12 PM - 1 PM", "value_ko": "오후 12시~1시"}
+ ],
+ "steps_ko": [
+  "오후 12시~1시 사이에 Ocean Beach 남쪽 끝 Shore Drive의 Sunlight Motel로 갑니다.",
+  "모텔 간판 옆 계단으로 2층에 올라가면 오른쪽 첫 번째 문이 잠겨 있습니다.",
+  "반대쪽 계단으로 내려가 모텔 앞쪽으로 걸어가면 Scarface 컷신이 나옵니다.",
+  "방으로 돌아가면 문이 열려 있고 Little Friend W-10 SMG, 현금, 샷건이 있습니다.",
+  "Waxman Island 남동쪽 물가에 세워진 Tony의 적갈색 컨버터블 트렁크를 열어 빨간 하와이안 셔츠를 얻습니다.",
+  "차를 Pay 'n' Spray로 가져가 등록하면 계속 가질 수 있습니다."
+ ],
+ "steps_en": [
+  "Between 12 PM and 1 PM, go to the Sunlight Motel on Shore Drive at the south end of Ocean Beach.",
+  "Take the stairs by the motel sign to the second floor; the first door on the right is locked.",
+  "Go down the far stairs and walk to the front of the motel to trigger a Scarface cutscene.",
+  "Go back to the room: the door is open, with the Little Friend W-10 SMG, cash and a shotgun.",
+  "At the southeast corner of Waxman Island by the water, pop the trunk of Tony's maroon convertible for the red Hawaiian shirt.",
+  "Take the car to a Pay 'n' Spray to register it and keep it."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 10, "ko": "오후 12시~1시, Sunlight Motel 위치 설명", "en": "12-1 PM window and the Sunlight Motel"},
+  {"t": 13, "ko": "STEP 1: 지도의 Ocean Beach 위치", "en": "STEP 1: Ocean Beach spot on the map"},
+  {"t": 17, "ko": "계단과 잠긴 문", "en": "Stairs and the locked door"},
+  {"t": 41, "ko": "STEP 4: 방에서 Little Friend W-10 SMG 줍기", "en": "STEP 4: Little Friend W-10 SMG in the room"},
+  {"t": 49, "ko": "STEP 5: Waxman Island 두 번째 위치", "en": "STEP 5: Location #2 on Waxman Island"},
+  {"t": 64, "ko": "Pay 'n' Spray에서 차 등록", "en": "Registering the car at Pay 'n' Spray"}
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "0WuehqYsL-A",
+ "summary_ko": "전설급 비밀 무기 3개를 소개하는 영상입니다. Peacock Bay Fleeca Bank의 Shocker Stun Gun, 나무에 걸린 소파를 떨어뜨려 앉으면 해금되는 'Couch Potato' 전설 리볼버, Frogswater 우리 안의 공룡 테마 Buntosaurus Bat입니다.",
+ "summary_en": "Shows three secret legendary weapons: the Shocker Stun Gun at the Fleeca Bank in Peacock Bay, a 'Couch Potato' legendary revolver unlocked by shooting down a couch hanging from a tree and sitting on it, and the dinosaur-themed Buntosaurus Bat in a cage in Frogswater.",
+ "items": [
+  {
+   "name": "Shocker Stun Gun",
+   "type_ko": "스턴건",
+   "type_en": "Stun gun"
+  },
+  {
+   "name": "Couch Potato legendary revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "Buntosaurus Bat",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Peacock Bay의 Fleeca Bank에 주차장 쪽 문으로 들어가 경비를 쓰러뜨리고 왼쪽 방에서 Shocker Stun Gun을 줍습니다.",
+  "나무에 걸린 소파를 쏴서 떨어뜨리고 앉으면 'Couch Potato' 전설 리볼버가 해금됩니다.",
+  "Frogswater의 표시된 위치로 가서 길을 따라갑니다.",
+  "우리 안의 Buntosaurus Bat을 줍습니다."
+ ],
+ "steps_en": [
+  "At the Fleeca Bank in Peacock Bay, enter through the parking-area door, take down the guard and pick up the Shocker Stun Gun in the room on the left.",
+  "Shoot down the couch hanging from a tree and sit on it to unlock the 'Couch Potato' legendary revolver.",
+  "Travel to the marked spot in Frogswater and follow the path.",
+  "Pick up the Buntosaurus Bat inside the cage."
+ ],
+ "tips_ko": [
+  "리볼버 이름은 영상 설명에서 말로만 나옵니다."
+ ],
+ "tips_en": [
+  "The revolver's name is only spoken in the video, not shown."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Peacock Bay Fleeca Bank 진입",
+   "en": "Entering the Fleeca Bank in Peacock Bay"
+  },
+  {
+   "t": 14,
+   "ko": "SHOCKER STUN GUN 획득",
+   "en": "SHOCKER STUN GUN picked up"
+  },
+  {
+   "t": 19,
+   "ko": "나무에 걸린 소파",
+   "en": "Couch hanging from a tree"
+  },
+  {
+   "t": 29,
+   "ko": "지도에서 Frogswater 위치",
+   "en": "Map shows the Frogswater spot"
+  },
+  {
+   "t": 40,
+   "ko": "우리 안의 BUNTOSAURUS BAT",
+   "en": "BUNTOSAURUS BAT inside the cage"
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "id": "cmE1o8lTx5g",
+ "summary_ko": "Casanova Island의 발코니 있는 큰 흰색 저택에 잠입해 고급 시계 Crowex Octane 'Kaleidoscope'를 얻는 방법입니다. 위층 헬스장의 골드 수집 카드도 함께 챙깁니다. 제목의 '골드 레인보우 롤렉스'는 실제 브랜드에 빗댄 표현입니다.",
+ "summary_en": "Sneaks into a big white house with a balcony on Casanova Island for the Crowex Octane 'Kaleidoscope' luxury watch, grabbing the gold collectible card in the upstairs gym too. The title's 'Gold Rainbow Rolex' is a real-world comparison.",
+ "items": [
+  {
+   "name": "Crowex Octane 'Kaleidoscope'",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  },
+  {
+   "name": "Gold Collectible Card",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "$3,000",
+   "label_ko": "골드 카드 가치",
+   "label_en": "Gold card value"
+  },
+  {
+   "key": "count",
+   "value": "Luxury Watches 4 / 34",
+   "value_ko": "고급 시계 4 / 34"
+  }
+ ],
+ "steps_ko": [
+  "Vice City와 Vice Beach 사이의 Casanova Island로 갑니다.",
+  "발코니가 있는 큰 흰색 저택(앞에 Pfister Growler, Pfister Comet, SUV 주차)에서 차 뒤의 담을 넘습니다.",
+  "집 옆으로 돌아 뒷문을 발로 차서 엽니다.",
+  "조용히 위층으로 올라가 오른쪽 첫 번째 문(헬스장)의 여성을 기절시키고 골드 카드와 아나볼릭을 챙깁니다.",
+  "복도를 건너 침실로 가면 창가 테이블 위에 Crowex Octane 'Kaleidoscope'가 있습니다."
+ ],
+ "steps_en": [
+  "Head to Casanova Island, between Vice City and Vice Beach.",
+  "At the big white house with a balcony (Pfister Growler, Pfister Comet and an SUV out front), hop the wall behind the cars.",
+  "Go down the side of the house and kick in the back door.",
+  "Quietly go upstairs, knock out the woman in the gym (first door on the right) and take the gold card and anabolics.",
+  "Cross into the bedroom: the Crowex Octane 'Kaleidoscope' is on the table by the window."
+ ],
+ "tips_ko": [
+  "안에서는 조용히 움직이세요."
+ ],
+ "tips_en": [
+  "Move quietly inside the house."
+ ],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "'HEAD TO CASANOVA ISLAND', 일시정지 지도",
+   "en": "'HEAD TO CASANOVA ISLAND', pause map"
+  },
+  {
+   "t": 19,
+   "ko": "차 뒤 담 넘기",
+   "en": "Hopping the wall behind the cars"
+  },
+  {
+   "t": 33,
+   "ko": "위층 헬스장",
+   "en": "Upstairs gym"
+  },
+  {
+   "t": 39,
+   "ko": "'STEP 5 GRAB THE GOLD CARD', $3,000 카드",
+   "en": "'STEP 5 GRAB THE GOLD CARD', $3,000 card"
+  },
+  {
+   "t": 50,
+   "ko": "획득 알림 Crowex Octane 'Kaleidoscope'",
+   "en": "Pickup: Crowex Octane 'Kaleidoscope'"
+  }
+ ]
+}

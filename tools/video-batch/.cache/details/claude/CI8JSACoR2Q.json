@@ -1,0 +1,36 @@
+{
+ "id": "CI8JSACoR2Q",
+ "summary_ko": "많이 묻는 금색 무기는 Balsero 북쪽의 Black Eagle Ammu-Nation에서 Goodwin Comshot12 Combat Shotgun을 사서 Titanium Nitride Coating 색상을 입힌 것이라고 보여 줍니다. 부착물과 다른 도색 선택도 함께 나옵니다.",
+ "summary_en": "Shows that the gold 'weapon' people ask about is the Goodwin Comshot12 Combat Shotgun bought at the Black Eagle Ammu-Nation in northern Balsero, painted with the Titanium Nitride Coating colour. Attachments and other finish choices are shown too.",
+ "items": [
+  {"name": "Goodwin Comshot12 Combat Shotgun", "type_ko": "샷건", "type_en": "Shotgun"},
+  {"name": "Titanium Nitride Coating", "type_ko": "무기 도색", "type_en": "Weapon finish"}
+ ],
+ "facts": [
+  {"key": "other", "label_ko": "구매처", "label_en": "Shop", "value": "Black Eagle (Ammu-Nation)"},
+  {"key": "weapon_type", "value": "Long Arms > Shotguns", "value_ko": "장총 > 샷건"},
+  {"key": "other", "label_ko": "금색 도색", "label_en": "Gold finish", "value": "Cosmetics > Colors > Titanium Nitride Coating (Polished)"}
+ ],
+ "steps_ko": [
+  "지도에서 Balsero 북쪽의 Black Eagle Ammu-Nation으로 갑니다.",
+  "Long Arms > Shotguns에서 Goodwin Comshot12 Combat Shotgun을 삽니다.",
+  "Cosmetics > Colors에서 Titanium Nitride Coating (Polished)를 고르면 금색이 됩니다.",
+  "영상에서는 Aftermath Tactical 손전등, 소음기, Flexor Micro 조준경을 달고 Polymer Furniture에 Shark Coatrez Metallic을 입힙니다."
+ ],
+ "steps_en": [
+  "Go to the Black Eagle Ammu-Nation in northern Balsero.",
+  "Buy the Goodwin Comshot12 Combat Shotgun under Long Arms > Shotguns.",
+  "In Cosmetics > Colors, pick Titanium Nitride Coating (Polished) for the gold finish.",
+  "The video also adds the Aftermath Tactical flashlight, a suppressor and the Flexor Micro optic, and Shark Coatrez Metallic on the Polymer Furniture."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 1, "ko": "지도의 Black Eagle Ammu-Nation", "en": "Black Eagle Ammu-Nation on the map"},
+  {"t": 5, "ko": "상점 분류: Long Arms, Shotguns", "en": "Shop categories: Long Arms, Shotguns"},
+  {"t": 6, "ko": "Goodwin Comshot12 Combat Shotgun", "en": "Goodwin Comshot12 Combat Shotgun"},
+  {"t": 9, "ko": "부착물 선택", "en": "Choosing attachments"},
+  {"t": 16, "ko": "Titanium Nitride Coating 색상", "en": "Titanium Nitride Coating colour"},
+  {"t": 21, "ko": "Polymer Furniture 도색", "en": "Polymer Furniture finish"}
+ ]
+}

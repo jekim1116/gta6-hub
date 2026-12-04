@@ -1,0 +1,32 @@
+{
+ "id": "LSCcSeWUHs8",
+ "summary_ko": "Leonard County Little Hardin Island 북쪽 끝 등대에서 시작하는 유령 이스터에그입니다. 등대 일지를 읽고 스쿠버 장비로 앞바다 해저의 상자를 찾아 유령(Godfrey)에게 돌려주면 Cursed Knife를 얻습니다.",
+ "summary_en": "A ghost easter egg at the lighthouse on the north tip of Little Hardin Island in Leonard County. Read the lighthouse logbook, dive with scuba gear for a box on the seabed offshore and return it to the ghost (Godfrey) to get the Cursed Knife.",
+ "items": [{"name": "Cursed Knife", "type_ko": "근접 무기", "type_en": "Melee weapon"}],
+ "facts": [
+  {"key": "requirement", "value": "Scuba gear", "value_ko": "스쿠버 장비"}
+ ],
+ "steps_ko": [
+  "지도에서 Leonard County의 Little Hardin Island 북쪽 끝 등대로 갑니다.",
+  "등대 안 벽난로 옆의 일지를 조사합니다. 해변에 떠밀려 온 잠긴 상자 이야기가 적혀 있습니다.",
+  "스쿠버 장비를 갖추고 섬 근처 보트에서 잠수해 해저의 상자를 찾습니다.",
+  "상자를 유령 Godfrey에게 돌려주면 Cursed Knife를 받습니다."
+ ],
+ "steps_en": [
+  "Go to the lighthouse on the north tip of Little Hardin Island in Leonard County.",
+  "Examine the logbook by the fireplace inside; it mentions a locked container that washed up on the beach.",
+  "Get scuba gear and dive from the boat near the island to find the box on the seabed.",
+  "Return it to the ghost, Godfrey, to receive the Cursed Knife."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 7, "ko": "지도에서 Little Hardin Island 북쪽 끝", "en": "Map: north tip of Little Hardin Island"},
+  {"t": 16, "ko": "등대", "en": "The lighthouse"},
+  {"t": 41, "ko": "유령 Godfrey", "en": "The ghost, Godfrey"},
+  {"t": 90, "ko": "스쿠버 장비", "en": "Scuba gear"},
+  {"t": 99, "ko": "벽난로 옆 일지 조사", "en": "Examining the logbook by the fireplace"},
+  {"t": 118, "ko": "보트에서 잠수해 상자 찾기", "en": "Diving from the boat for the box"},
+  {"t": 138, "ko": "Cursed Knife 획득", "en": "Cursed Knife picked up"}
+ ]
+}

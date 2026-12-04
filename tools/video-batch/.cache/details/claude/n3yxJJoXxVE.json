@@ -1,0 +1,99 @@
+{
+ "id": "n3yxJJoXxVE",
+ "summary_ko": "Mariana County Watson Bay의 The Kingfishers 아지트 시설에서 골든 AK-47을 얻는 방법입니다. PC 이메일의 코드로 금고를 열어 현금을 챙기고, 금시계와 GLR40 유탄발사기도 얻습니다.",
+ "summary_en": "Gets the Golden AK-47 from The Kingfishers hideout facility in Watson Bay, Mariana County. A code from a PC email opens the safe for cash, and a gold watch and a GLR40 grenade launcher are there too.",
+ "items": [
+  {
+   "name": "Golden AK-47",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Duke 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "GLR40 Launcher",
+   "type_ko": "유탄발사기",
+   "type_en": "Grenade launcher"
+  },
+  {
+   "name": "Watch",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "1886",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code"
+  },
+  {
+   "key": "other",
+   "value": "about $9,000",
+   "label_ko": "금고 현금",
+   "label_en": "Cash in safe",
+   "value_ko": "약 $9,000",
+   "uncertain": true
+  },
+  {
+   "key": "other",
+   "value": "The Kingfishers",
+   "label_ko": "아지트",
+   "label_en": "Hideout"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Mariana County Watson Bay 마을 남쪽 작은 섬들에 있는 The Kingfishers 시설로 갑니다(시작 지역 Jason 집 근처).",
+  "바깥 울타리의 구멍으로 기어 들어갑니다.",
+  "본채의 무장한 적들을 처치합니다. 1층에 GLR40 유탄발사기가 있습니다.",
+  "PC 이메일에서 금고 코드 1886을 확인합니다.",
+  "위층으로 올라가 골든 AK-47을 얻습니다(영구 해금).",
+  "금고에서 약 $9,000, 테이블에서 금시계를 챙기고 마약도 챙길 수 있습니다."
+ ],
+ "steps_en": [
+  "Go to The Kingfishers facility on the small islands south of Watson Bay town, Mariana County (near Jason's house in the starting area).",
+  "Crawl through the hole in the outer fence.",
+  "Kill the armed occupants of the main house; a GLR40 grenade launcher lies on the bottom floor.",
+  "Read the email on the PC for safe code 1886.",
+  "Go upstairs for the Golden AK-47 (permanent unlock).",
+  "Take about $9,000 from the safe and the gold watch from the table; drugs can be looted too."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "타이틀 'WEAPON LOCATION | GOLDEN AK-47'",
+   "en": "Title 'WEAPON LOCATION | GOLDEN AK-47'"
+  },
+  {
+   "t": 3,
+   "ko": "지도: 'The Kingfishers … in Watson Bay'",
+   "en": "Map: 'The Kingfishers ... in Watson Bay'"
+  },
+  {
+   "t": 21,
+   "ko": "GLR40 LAUNCHER",
+   "en": "GLR40 LAUNCHER"
+  },
+  {
+   "t": 30,
+   "ko": "'SAFE CODE 1886', Duke 556 Assault Rifle",
+   "en": "'SAFE CODE 1886', Duke 556 Assault Rifle"
+  },
+  {
+   "t": 31,
+   "ko": "이메일의 금고 코드 1886",
+   "en": "Email with safe code 1886"
+  },
+  {
+   "t": 51,
+   "ko": "'WATCH' 획득",
+   "en": "'WATCH' pickup"
+  }
+ ]
+}

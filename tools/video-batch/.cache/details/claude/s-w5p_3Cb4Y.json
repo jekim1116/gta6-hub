@@ -1,0 +1,87 @@
+{
+ "id": "s-w5p_3Cb4Y",
+ "summary_ko": "UFO 이스터에그 퀘스트 전체 과정을 보여 주는 영상입니다. Port Gellhorn 동쪽 굽은 도로에서 시작해 납치된 뒤 하얀 방의 퍼즐을 풀고, Hamlet 남쪽 군사 기지 벙커에서 외계인을 탈출시키면 모든 능력치가 영구적으로 오릅니다.",
+ "summary_en": "Walks through the full UFO Easter egg quest: it starts on a curving road east of Port Gellhorn, you get abducted and solve the white-room puzzle, then free the alien from a bunker at a military base south of Hamlet for a permanent buff to all stats.",
+ "items": [
+  {
+   "name": "UFO Easter egg",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "spawn_time",
+   "value": "2:00–6:00 a.m.",
+   "value_ko": "오전 2시~6시"
+  },
+  {
+   "key": "requirement",
+   "value": "Solo",
+   "value_ko": "혼자일 때"
+  },
+  {
+   "key": "reward",
+   "value": "Permanent buff to all stats",
+   "value_ko": "모든 능력치 영구 상승"
+  },
+  {
+   "key": "other",
+   "label_ko": "하얀 방 코드",
+   "label_en": "White-room code",
+   "value": "Unique per player (3 2 4 1 in the video)",
+   "value_ko": "플레이어마다 다름(영상에서는 3 2 4 1)"
+  }
+ ],
+ "steps_ko": [
+  "혼자인 상태로 Chapter 12 모텔 근처, Port Gellhorn과 Frogswater 사이 굽은 도로를 오전 2~6시에 달립니다.",
+  "숲을 향해 라이트를 켠 차를 찾아 작은 길을 따라 올라가 납치된 여성을 돕습니다.",
+  "납치될 때까지 며칠 동안 잠을 잡니다.",
+  "하얀 방에서 외계인 알 옆을 천천히 지나 지구본을 돌리고(군사 기지가 보임), 흰 선에서 읽은 코드를 입력합니다. 스위치를 모두 빨강으로 한 뒤 2번째와 4번째 버튼을 눌러 모두 초록으로 만들고, 왼쪽 문의 우유를 오른쪽 문에 넣습니다.",
+  "깨어나면 Hamlet 남쪽 활주로의 북서쪽 군사 기지로 가서 울타리 자물쇠를 쏘고, 지붕을 통해 지하와 엘리베이터로 가 외워 둔 코드를 입력합니다.",
+  "스위치·버튼·우유 단계를 반복하고 외계인 캡슐을 연 뒤, 방에 독이 차기 전에 엘리베이터로 탈출합니다."
+ ],
+ "steps_en": [
+  "While solo, drive the curve between Port Gellhorn and Frogswater near the chapter 12 motel between 2:00 and 6:00 a.m.",
+  "Find the car with its lights pointing at the forest, follow the tiny road up and help the abducted woman.",
+  "Sleep for several days until you are abducted.",
+  "In the white room, walk slowly past the alien eggs, spin the Earth (it shows a military base) and enter the code from the white lines. Flip all switches to red, press the 2nd and 4th buttons to turn them all green, then take the milk from the left door to the right door.",
+  "After waking, go to the military base north-west of the airstrip south of Hamlet, shoot the padlock off the fence, go via the roof to the basement and elevator, and enter the code you memorised.",
+  "Repeat the switch, button and milk steps, open the alien canister and escape to the elevator before poison fills the room."
+ ],
+ "tips_ko": [
+  "코드는 플레이어마다 다르니 하얀 방의 흰 선을 보고 외워 두세요.",
+  "군사 기지로 갈 때 마커를 찍고 Ride Me 앱으로 빠르게 이동할 수 있습니다."
+ ],
+ "tips_en": [
+  "The code is different for each player; read it from the white lines and memorise it.",
+  "Set a marker and use the Ride Me app to fast-travel to the military base."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "퀘스트 시작 조건 설명",
+   "en": "Quest start conditions"
+  },
+  {
+   "t": 18,
+   "ko": "지도에서 시작 지점 표시",
+   "en": "Map shows the starting curve"
+  },
+  {
+   "t": 29,
+   "ko": "하얀 방 퍼즐",
+   "en": "White-room puzzle"
+  },
+  {
+   "t": 84,
+   "ko": "군사 기지 목적지 지도",
+   "en": "Map with the military base destination"
+  },
+  {
+   "t": 94,
+   "ko": "벙커 단계",
+   "en": "Bunker steps"
+  }
+ ]
+}

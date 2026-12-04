@@ -1,0 +1,117 @@
+{
+ "id": "eytuXToG1yY",
+ "summary_ko": "Tola Bay 동쪽, Nehrling River 남동쪽의 경비가 지키는 시설에서 레드닷 SMG Chronic Vatra SMG, H-AT Launcher, FF-SR Sniper, 금고 현금, Vapid Cultivator Sandking 듀얼리 트럭을 한 번에 얻는 영상입니다.",
+ "summary_en": "At a guarded facility east of Tola Bay and south-east of the Nehrling River, grab the red-dot Chronic Vatra SMG, an H-AT Launcher, an FF-SR Sniper, safe cash and a Vapid Cultivator Sandking dually truck in one trip.",
+ "items": [
+  {
+   "name": "Chronic Vatra SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "H-AT Launcher",
+   "type_ko": "런처",
+   "type_en": "Launcher"
+  },
+  {
+   "name": "FF-SR Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Vapid Cultivator Sandking",
+   "type_ko": "픽업트럭",
+   "type_en": "Pickup truck"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "$30,000 cash",
+   "value_ko": "현금 $30,000"
+  },
+  {
+   "key": "access",
+   "value": "Vapid Cultivator Sandking: Unlocked",
+   "value_ko": "잠금 없음"
+  },
+  {
+   "key": "security",
+   "value": "Vapid Cultivator Sandking: Deactivated",
+   "value_ko": "비활성화"
+  },
+  {
+   "key": "tracker",
+   "value": "Vapid Cultivator Sandking: None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "sell_price",
+   "value": "Vapid Cultivator Sandking: $14,645"
+  },
+  {
+   "key": "register_fee",
+   "value": "Vapid Cultivator Sandking: $6,300"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Tola Bay 동쪽, 고속도로 북쪽 시설의 웨이포인트로 갑니다.",
+  "소음기를 써서 경비를 처리합니다.",
+  "테이블 위 케이지 안의 Chronic Vatra SMG를 챙깁니다.",
+  "H-AT Launcher와 FF-SR Sniper를 줍습니다.",
+  "금고를 부숴 열고 현금을 챙깁니다.",
+  "Vapid Cultivator Sandking을 타고 떠납니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the waypoint at the facility north of the highway, east of Tola Bay.",
+  "Take out the guards with a suppressed approach.",
+  "Take the Chronic Vatra SMG caged on the table.",
+  "Pick up the H-AT Launcher and the FF-SR Sniper.",
+  "Break open the safe and take the cash.",
+  "Drive off in the Vapid Cultivator Sandking."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Chronic Vatra SMG 미리보기",
+   "en": "Chronic Vatra SMG preview"
+  },
+  {
+   "t": 9,
+   "ko": "현금 $30,000 안내",
+   "en": "$30,000 cash"
+  },
+  {
+   "t": 10,
+   "ko": "지도의 웨이포인트",
+   "en": "Waypoint on the map"
+  },
+  {
+   "t": 22,
+   "ko": "경비 처리",
+   "en": "Dealing with the guards"
+  },
+  {
+   "t": 28,
+   "ko": "케이지 안 Chronic Vatra SMG",
+   "en": "Caged Chronic Vatra SMG"
+  },
+  {
+   "t": 40,
+   "ko": "H-AT Launcher·FF-SR Sniper",
+   "en": "H-AT Launcher and FF-SR Sniper"
+  },
+  {
+   "t": 47,
+   "ko": "금고 부수기",
+   "en": "Breaking open the safe"
+  },
+  {
+   "t": 60,
+   "ko": "Vapid Cultivator Sandking 차량 정보",
+   "en": "Vapid Cultivator Sandking vehicle card"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "id": "A3sQgVVHnQg",
+ "summary_ko": "Vice City Tequesta의 SW 3rd St에 있는 Sunrise Motel 안쪽 방에서 고유 무기 Cockroach Xtreme 556 Assault Rifle을 얻는 방법입니다. 같은 방에서 GLR40 Launcher, 방탄복, 소총 탄약도 챙깁니다.",
+ "summary_en": "Gets the unique Cockroach Xtreme 556 Assault Rifle from the back room of the Sunrise Motel on SW 3rd St, Tequesta, Vice City. A GLR40 Launcher, body armor and rifle ammo are in the same room.",
+ "items": [
+  {
+   "name": "Cockroach Xtreme 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "GLR40 Launcher",
+   "type_ko": "유탄발사기",
+   "type_en": "Grenade launcher"
+  },
+  {
+   "name": "Body Armor",
+   "type_ko": "방어구",
+   "type_en": "Armor"
+  },
+  {
+   "name": "Assault Rifle Ammo",
+   "type_ko": "탄약",
+   "type_en": "Ammo"
+  }
+ ],
+ "facts": [
+  {
+   "key": "weapon_type",
+   "value": "Carbine Rifle",
+   "value_ko": "카빈 소총"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Tequesta의 SW 3rd St(Tequesta Retreat 서쪽)에 있는 Sunrise Motel로 갑니다.",
+  "모텔 옆쪽 'DANGER HIGH VOLTAGE' 표지판 옆 롤러 셔터를 올립니다.",
+  "창고를 지나 안쪽 방으로 갑니다.",
+  "Cockroach Xtreme 556 Assault Rifle, GLR40 Launcher, Body Armor, Assault Rifle Ammo를 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the Sunrise Motel on SW 3rd St in Tequesta (west of Tequesta Retreat).",
+  "Lift the roller shutter next to the 'DANGER HIGH VOLTAGE' sign at the side of the motel.",
+  "Walk through the storeroom into the back room.",
+  "Pick up the Cockroach Xtreme 556 Assault Rifle, GLR40 Launcher, Body Armor and Assault Rifle Ammo."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "일시정지 지도 확대: Tequesta",
+   "en": "Pause map zooms on Tequesta"
+  },
+  {
+   "t": 11,
+   "ko": "지도 도로명 'SW 3rd St'",
+   "en": "Map street readout 'SW 3rd St'"
+  },
+  {
+   "t": 18,
+   "ko": "모텔 안마당",
+   "en": "Motel courtyard"
+  },
+  {
+   "t": 28,
+   "ko": "'DANGER HIGH VOLTAGE' 옆 셔터",
+   "en": "Shutter by 'DANGER HIGH VOLTAGE'"
+  },
+  {
+   "t": 34,
+   "ko": "HUD 지역명 Sunrise Motel",
+   "en": "HUD location Sunrise Motel"
+  },
+  {
+   "t": 42,
+   "ko": "GLR40, Cockroach Xtreme 556, Body Armor 획득",
+   "en": "Pickups: GLR40, Cockroach Xtreme 556, Body Armor"
+  },
+  {
+   "t": 46,
+   "ko": "무기 휠의 Cockroach Xtreme 556",
+   "en": "Cockroach Xtreme 556 on the weapon wheel"
+  }
+ ]
+}

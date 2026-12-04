@@ -1,0 +1,90 @@
+{
+ "id": "MHEmgC4k-G0",
+ "summary_ko": "Randy의 위시리스트 차량 Benefactor Dubsta가 Downtown 동쪽, Port Vice City 서쪽의 Bayside Dr 해안가 주차장에 있다는 영상입니다. 차량 카드에 접근 방법과 가격이 나오고, 이후 Leonida Auto World로 가져갑니다.",
+ "summary_en": "Shows the Benefactor Dubsta from Randy's wish list in a car park on the Bayside Dr waterfront, east of Downtown and west of Port Vice City. The card shows access and prices; it is then driven to Leonida Auto World.",
+ "items": [
+  {
+   "name": "Benefactor Dubsta",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard"
+  },
+  {
+   "key": "sell_price",
+   "value": "$5,650"
+  },
+  {
+   "key": "register_fee",
+   "value": "$20,750"
+  },
+  {
+   "key": "contact",
+   "value": "Randy",
+   "value_ko": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Downtown과 Port Vice City 사이 해안가, Tequesta Retreat 표기 북쪽으로 갑니다.",
+  "Bayside Dr의 주차장에서 다른 차들과 함께 서 있는 검은색 Dubsta를 찾습니다.",
+  "Key Cloner로 차를 가져갑니다.",
+  "Leonida Auto World로 운전해 갑니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the waterfront between Downtown and Port Vice City, north of the Tequesta Retreat label.",
+  "Find the black Dubsta among other cars in the car park on Bayside Dr.",
+  "Take it with the Key Cloner.",
+  "Drive it to Leonida Auto World."
+ ],
+ "tips_ko": [
+  "근처에 Pfister Astron, Maibatsu Penumbra, Grotti Carbonizzare, Pfister Comet S2도 주차되어 있습니다."
+ ],
+ "tips_en": [
+  "A Pfister Astron, Maibatsu Penumbra, Grotti Carbonizzare and Pfister Comet S2 are parked nearby."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "차량 카드, 'This vehicle is wanted by Randy'",
+   "en": "Vehicle card, 'This vehicle is wanted by Randy'"
+  },
+  {
+   "t": 11,
+   "ko": "일시정지 지도: Downtown과 Port Vice City 사이",
+   "en": "Pause map: between Downtown and Port Vice City"
+  },
+  {
+   "t": 31,
+   "ko": "지도 도로명 Bayside Dr",
+   "en": "Map street label Bayside Dr"
+  },
+  {
+   "t": 41,
+   "ko": "근처 다른 차량 카드들",
+   "en": "Cards of other nearby cars"
+  },
+  {
+   "t": 58,
+   "ko": "차량 카드 다시 (Key Cloner / Alarmed / Standard)",
+   "en": "Vehicle card again (Key Cloner / Alarmed / Standard)"
+  },
+  {
+   "t": 89,
+   "ko": "Leonida Auto World",
+   "en": "Leonida Auto World"
+  }
+ ]
+}

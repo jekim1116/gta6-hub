@@ -1,0 +1,33 @@
+{
+ "id": "oqNPMGOxLrk",
+ "summary_ko": "Vice City 근처 Rialto Islands 바로 동쪽의 Casanova Island에 있는 집 2층 방에서 무지개 다이얼 시계(제작자는 Rolex Daytona라고 부름)를 얻는 방법입니다. 계단 옆 방에서는 팔 수 있는 Antibiotics와 희귀한 Primo Pounders 카드도 얻습니다.",
+ "summary_en": "How to get the rainbow-dial watch (the creator calls it a Rolex Daytona) from an upstairs room of a house on Casanova Island, just east of the Rialto Islands near Vice City. The room by the stairs also has Antibiotics to sell and a rare Primo Pounders card.",
+ "items": [
+  {"name": "Rainbow-dial watch", "type_ko": "시계", "type_en": "Watch"},
+  {"name": "Antibiotics", "type_ko": "판매용 물품", "type_en": "Sellable item"},
+  {"name": "Primo Superiors Pounders card (Laki Maivia)", "type_ko": "수집 카드", "type_en": "Collectible card"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Rialto Islands 바로 동쪽의 Casanova Island로 갑니다.",
+  "집 담장 안으로 들어가 들키지 않게 문 잠금장치에 R2를 사용합니다.",
+  "계단 옆 방에서 Antibiotics와 Primo Pounders 카드를 먼저 챙깁니다.",
+  "계단을 올라 왼쪽 방으로 가서 시계를 줍습니다."
+ ],
+ "steps_en": [
+  "Go to Casanova Island, just east of the Rialto Islands.",
+  "Get inside the walls of the house and use R2 on the door lock so no one notices.",
+  "First check the room by the stairs for Antibiotics and the Primo Pounders card.",
+  "Go up the stairs, turn left into the room and pick up the watch."
+ ],
+ "tips_ko": ["Antibiotics는 팔 수 있다고 안내합니다."],
+ "tips_en": ["The video notes the Antibiotics can be sold."],
+ "timeline": [
+  {"t": 0, "ko": "옷장에서 본 무지개 시계", "en": "The rainbow watch shown in the wardrobe"},
+  {"t": 7, "ko": "지도의 Casanova Island", "en": "Casanova Island on the map"},
+  {"t": 10, "ko": "담장 안으로 들어가 잠금장치에 R2", "en": "Inside the walls, R2 on the lock"},
+  {"t": 16, "ko": "계단을 올라 왼쪽 방", "en": "Up the stairs, left into the room"},
+  {"t": 24, "ko": "시계 줍기", "en": "Picking up the watch"},
+  {"t": 26, "ko": "계단 옆 방의 Antibiotics와 Primo 카드", "en": "Antibiotics and Primo card in the room by the stairs"}
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "-Xrya4xJQrI",
+ "summary_ko": "Jason과 Lucia의 최대 체력·스태미나·집중력을 올려 주는 외계인 이스터에그 영상입니다. Hamlet 남쪽, Gambit Bay 북쪽의 제한 구역 건물 지하에서 퍼즐을 풀어 외계인을 데리고 나옵니다.",
+ "summary_en": "An alien Easter egg that raises Jason and Lucia's max health, stamina and focus. You solve a puzzle in the basement of a restricted building south of Hamlet and north of Gambit Bay and carry the alien out.",
+ "items": [
+  {
+   "name": "Alien stat boost",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Bring Lucia with you",
+   "value_ko": "Lucia와 함께 가기"
+  },
+  {
+   "key": "reward",
+   "value": "Max health, max stamina and max focus increased",
+   "value_ko": "최대 체력·스태미나·집중력 증가"
+  },
+  {
+   "key": "other",
+   "label_ko": "출입 코드",
+   "label_en": "Access code",
+   "value": "One of the 24 orderings of 1-2-3-4",
+   "value_ko": "1·2·3·4로 만든 24가지 조합 중 하나"
+  }
+ ],
+ "steps_ko": [
+  "Lucia와 함께 South Vice-Dale County, Hamlet 남쪽의 목적지로 갑니다.",
+  "건물 오른쪽의 아무도 없는 문으로 들어가 계단으로 제한 구역 문까지 갑니다.",
+  "1·2·3·4로 만든 4자리 코드 24가지를 맞을 때까지 차례로 입력합니다.",
+  "지하로 내려가 지휘실까지 간 뒤 버튼을 누르고 레버를 작동합니다.",
+  "왼쪽 문 끝까지 가서 우유를 가져와, 지휘실 오른쪽 문 안에 부으면 외계인이 나옵니다.",
+  "외계인을 데리고 밖으로 나가면 능력치가 오릅니다."
+ ],
+ "steps_en": [
+  "With Lucia, drive to the destination south of Hamlet in South Vice-Dale County.",
+  "Use the door on the right side of the building (nobody inside) and take the stairs to the restricted door.",
+  "Try the 24 four-digit codes made from 1-2-3-4 until one works.",
+  "Go down to the basement, follow the path to the command center, press the buttons and use the lever.",
+  "Take the left door all the way to get the milk, bring it back and pour it in through the right door to get the alien.",
+  "Carry the alien back outside to get the stat increase."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "능력치 증가 알림",
+   "en": "Stat increase pop-ups"
+  },
+  {
+   "t": 4,
+   "ko": "지도의 목적지, Lucia를 데려가라는 문구",
+   "en": "Map destination and 'bring Lucia with you'"
+  },
+  {
+   "t": 9,
+   "ko": "건물 오른쪽 문과 계단",
+   "en": "Right-side door and stairs"
+  },
+  {
+   "t": 17,
+   "ko": "출입 코드 24가지 목록",
+   "en": "Grid of 24 access codes"
+  },
+  {
+   "t": 22,
+   "ko": "지하 지휘실의 버튼과 레버",
+   "en": "Basement command center buttons and lever"
+  },
+  {
+   "t": 30,
+   "ko": "왼쪽 문에서 우유 가져오기",
+   "en": "Fetching the milk through the left door"
+  },
+  {
+   "t": 40,
+   "ko": "외계인을 밖으로 데리고 나감",
+   "en": "Carrying the alien outside"
+  },
+  {
+   "t": 47,
+   "ko": "능력치 증가 알림",
+   "en": "Stat increase pop-ups"
+  }
+ ]
+}

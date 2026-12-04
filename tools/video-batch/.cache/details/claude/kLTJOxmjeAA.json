@@ -1,0 +1,67 @@
+{
+ "id": "kLTJOxmjeAA",
+ "summary_ko": "Moses 의뢰 'Steal the Crawler for Moses' 공략입니다. Port Gellhorn 북쪽 old Trader's Union building 옆의 '82 Canis Crawler를 훔쳐 Burnout Scooters의 Moses에게 가져다주면 $1,110을 받습니다.",
+ "summary_en": "Walkthrough of the Moses job 'Steal the Crawler for Moses'. Steal the '82 Canis Crawler by the old Trader's Union building in northern Port Gellhorn and deliver it to Moses at Burnout Scooters for $1,110.",
+ "items": [
+  {
+   "name": "'82 Canis Crawler",
+   "type_ko": "오프로더",
+   "type_en": "Off-roader"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal the Crawler for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  },
+  {
+   "key": "reward",
+   "value": "$1,110"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 'Steal the Crawler for Moses' 의뢰를 확인합니다. 차량은 old Trader's Union building 옆에 있습니다.",
+  "Port Gellhorn 북쪽의 표시 지점으로 갑니다.",
+  "휴대폰 Gallery의 참고 사진을 보며 주변에서 '82 Crawler를 찾습니다.",
+  "차량을 훔쳐 Burnout Scooters의 Moses에게 가져갑니다."
+ ],
+ "steps_en": [
+  "Check the 'Steal the Crawler for Moses' job on the pause map; the car is parked by the old Trader's Union building.",
+  "Go to the marker in northern Port Gellhorn.",
+  "Search the area for the '82 Crawler, using the reference photo in the phone Gallery.",
+  "Steal it and deliver it to Moses at Burnout Scooters."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도의 의뢰 카드",
+   "en": "Job card on the map"
+  },
+  {
+   "t": 30,
+   "ko": "'82 Crawler 수색 목표와 Gallery 사진",
+   "en": "Search objective and Gallery photo"
+  },
+  {
+   "t": 63,
+   "ko": "CANIS '82 CRAWLER 탑승, Moses에게 배달 목표",
+   "en": "In the Canis '82 Crawler, deliver-to-Moses objective"
+  },
+  {
+   "t": 127,
+   "ko": "배달 경로 지도",
+   "en": "Delivery route map"
+  },
+  {
+   "t": 146,
+   "ko": "Burnout Scooters에서 $1,110 수령",
+   "en": "Paid $1,110 at Burnout Scooters"
+  }
+ ]
+}

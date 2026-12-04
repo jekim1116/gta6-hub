@@ -1,0 +1,55 @@
+{
+ "id": "DvSDBHvE_hc",
+ "summary_ko": "Peacock Bay 남동쪽, Catalan Key 표기 아래 둑길로 이어진 작은 섬 서쪽 끝 해안 저택의 소파에서 고급 시계를 줍는 영상입니다. 제목의 $1M Patek Philippe는 제작자의 표현이며 게임 속 이름은 나오지 않습니다.",
+ "summary_en": "Picks up a luxury watch from the sofa of a waterfront house at the western tip of a small causeway island south-east of Peacock Bay, below the Catalan Key label. The '$1M Patek Philippe' is the creator's label; no in-game name is shown.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "$1M",
+   "label_ko": "제목상 가치",
+   "label_en": "Value per title",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Peacock Bay 남동쪽, Catalan Key 표기 아래의 둑길 섬 서쪽 끝 집에 목적지를 찍습니다.",
+  "발코니에서 쉬고 있는 남자는 무시하고 조용히 집에 들어갑니다.",
+  "소파 위의 시계를 'WATCH' 프롬프트로 줍습니다."
+ ],
+ "steps_en": [
+  "Set a destination at the house on the western tip of the causeway island south-east of Peacock Bay, below the Catalan Key label.",
+  "Ignore the man chilling on the balcony and walk in silently.",
+  "Pick up the watch on the sofa with the 'WATCH' prompt."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "일시정지 지도: Peacock Bay, Catalan Key",
+   "en": "Pause map: Peacock Bay, Catalan Key"
+  },
+  {
+   "t": 7,
+   "ko": "섬 서쪽 끝 목적지 (260 ft)",
+   "en": "Destination at the island tip (260 ft)"
+  },
+  {
+   "t": 25,
+   "ko": "발코니의 남자",
+   "en": "Man on the balcony"
+  },
+  {
+   "t": 32,
+   "ko": "소파의 'WATCH' 프롬프트",
+   "en": "'WATCH' prompt at the sofa"
+  }
+ ]
+}

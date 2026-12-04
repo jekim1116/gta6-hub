@@ -1,0 +1,92 @@
+{
+ "id": "zhd-YslF9X4",
+ "summary_ko": "Port Gellhorn의 비밀 Satan 보스전을 보여 주는 영상입니다. 자정에 표시된 집에 가서 의식에 참여하면 보스 구역으로 이동하고, Satan을 처치하면 최대 체력이 영구적으로 오르며 산탄총과 Lucia용 새 문신을 얻습니다.",
+ "summary_en": "Shows the secret Satan boss fight in Port Gellhorn. Go to the marked house at midnight, join the ritual to be teleported, and killing Satan gives a permanent max health increase plus a shotgun and new tattoos for Lucia.",
+ "items": [
+  {
+   "name": "Satan boss fight",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Tattoos for Lucia",
+   "type_ko": "문신",
+   "type_en": "Tattoos"
+  }
+ ],
+ "facts": [
+  {
+   "key": "spawn_time",
+   "value": "12:00 am",
+   "value_ko": "자정"
+  },
+  {
+   "key": "reward",
+   "value": "Max health increased (permanent), shotgun, new tattoos for Lucia",
+   "value_ko": "최대 체력 영구 증가, 산탄총, Lucia용 새 문신"
+  }
+ ],
+ "steps_ko": [
+  "Port Gellhorn, Draper Bay 동쪽의 표시된 집으로 자정(12:00 am)에 갑니다.",
+  "차고의 두 남자와 대화하고, 밴이 오면 올라타 의식에 참여합니다.",
+  "안내가 나오면 모닥불을 응시해 보스 구역으로 순간이동합니다.",
+  "앞으로 나아가며 몰려오는 적들을 처치합니다.",
+  "동물이 아닌 Satan을 쏴서 체력 바가 빨개질 때까지 공격해 쓰러뜨립니다."
+ ],
+ "steps_en": [
+  "Go to the marked house in Port Gellhorn, east of Draper Bay, at midnight (12:00 am).",
+  "Talk to the two guys in the garage; when a van pulls up, get in to join their ritual.",
+  "When prompted, gaze into the campfire to be teleported to the boss area.",
+  "Move forward and kill the waves of enemies.",
+  "Shoot Satan (not the animals) until his health bar turns red and he dies."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "Satan 처치로 체력 영구 증가 안내",
+   "en": "Text: permanent health increase for killing Satan"
+  },
+  {
+   "t": 6,
+   "ko": "산탄총과 Lucia 문신 보상",
+   "en": "Rewards: shotgun and tattoos for Lucia"
+  },
+  {
+   "t": 13,
+   "ko": "지도의 Port Gellhorn 목적지",
+   "en": "Map destination in Port Gellhorn"
+  },
+  {
+   "t": 18,
+   "ko": "자정 12:00 am",
+   "en": "Clock at 12:00 am, midnight"
+  },
+  {
+   "t": 29,
+   "ko": "의식의 모닥불, 순간이동",
+   "en": "Ritual campfire and teleport"
+  },
+  {
+   "t": 37,
+   "ko": "몰려오는 적",
+   "en": "Waves of enemies"
+  },
+  {
+   "t": 42,
+   "ko": "Satan 보스전",
+   "en": "Satan boss fight"
+  },
+  {
+   "t": 60,
+   "ko": "영구 능력치 증가와 문신",
+   "en": "Permanent increase and tattoos"
+  }
+ ]
+}

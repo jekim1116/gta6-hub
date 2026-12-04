@@ -1,0 +1,100 @@
+{
+ "id": "xASL_aDK_J8",
+ "summary_ko": "Skunk Ape(빅풋) 퀘스트로 비밀 Tranquilizer 라이플을 얻는 방법을 소개합니다. Gambit Bay의 첫 조우부터 Key Lento The Rusty Anchor의 전단지, Kirk의 후속 미션까지 이어지며, 마지막에 세 가지 선택지가 나옵니다.",
+ "summary_en": "Covers the Skunk Ape (Bigfoot) quest, presented as the way to get the secret Tranquilizer Rifle. It runs from the first encounter in Gambit Bay, to the flyer at The Rusty Anchor in Key Lento, through Kirk's follow-up missions, and ends with three choices.",
+ "items": [
+  {
+   "name": "Tranquilizer Rifle",
+   "type_ko": "저격소총",
+   "type_en": "Rifle"
+  },
+  {
+   "name": "Skunk Ape",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Search for the Skunk Ape"
+  },
+  {
+   "key": "contact",
+   "value": "Kirk"
+  },
+  {
+   "key": "mission",
+   "value": "Search for Tree Effigies"
+  },
+  {
+   "key": "requirement",
+   "value": "Jason only",
+   "value_ko": "'Help Kirk Find Mr. Ma...' 미션은 Jason 전용"
+  },
+  {
+   "key": "reward",
+   "value": "$5,000 or $10,000 (kill Kirk)",
+   "value_ko": "$5,000 또는 Kirk를 죽이면 $10,000"
+  }
+ ],
+ "steps_ko": [
+  "Gambit Bay의 Cottonmouth Lake 남쪽 반도 끝에서 첫 Skunk Ape 조우를 일으키고, 기절당할 때까지 추적합니다.",
+  "Key Lento의 The Rusty Anchor 바에서 'Have you seen Skunk Ape' 전단지를 읽으면 'Search for the Skunk Ape' 미션(Kk 마커)이 생깁니다.",
+  "Grassrivers 남쪽의 Kk 마커에서 Kirk를 만납니다.",
+  "Pelican Valley에서 'Search for Tree Effigies'(조각상 3개)를 진행합니다.",
+  "Cottonmouth Lake 근처에서 'Help Kirk Find Mr. Ma...'(Jason 전용)를 진행합니다.",
+  "마지막에 $5,000 받기, Kirk를 죽이고 $10,000 받기, 유인원이 Kirk를 데리고 도망가게 두기 중 하나를 고릅니다."
+ ],
+ "steps_en": [
+  "Trigger the first Skunk Ape encounter at the tip of the peninsula south of Cottonmouth Lake in Gambit Bay and track it until it knocks you out.",
+  "Read the 'Have you seen Skunk Ape' flyer at The Rusty Anchor bar in Key Lento to get the 'Search for the Skunk Ape' mission (Kk marker).",
+  "Meet Kirk at the Kk marker south of Grassrivers.",
+  "Do 'Search for Tree Effigies' in Pelican Valley (3 effigies).",
+  "Do 'Help Kirk Find Mr. Ma...' near Cottonmouth Lake (Jason only).",
+  "At the end, pick one: collect $5,000, kill Kirk for $10,000, or let the ape run away with Kirk."
+ ],
+ "tips_ko": [
+  "어느 결말에서 Tranquilizer 라이플을 얻는지는 영상에서 분명히 밝히지 않습니다."
+ ],
+ "tips_en": [
+  "The video does not clearly say which ending gives the Tranquilizer Rifle."
+ ],
+ "timeline": [
+  {
+   "t": 8,
+   "ko": "Skunk Ape 퀘스트와 Tranquilizer 소개",
+   "en": "Skunk Ape quest and Tranquilizer intro"
+  },
+  {
+   "t": 19,
+   "ko": "Gambit Bay 첫 조우 위치",
+   "en": "First encounter spot in Gambit Bay"
+  },
+  {
+   "t": 32,
+   "ko": "The Rusty Anchor 전단지",
+   "en": "Flyer at The Rusty Anchor"
+  },
+  {
+   "t": 39,
+   "ko": "'Search for the Skunk Ape' Kk 마커",
+   "en": "'Search for the Skunk Ape' Kk marker"
+  },
+  {
+   "t": 53,
+   "ko": "Pelican Valley 'Search for Tree Effigies'",
+   "en": "'Search for Tree Effigies' in Pelican Valley"
+  },
+  {
+   "t": 70,
+   "ko": "'Help Kirk Find Mr. Ma...'(Jason 전용)",
+   "en": "'Help Kirk Find Mr. Ma...' (Jason only)"
+  },
+  {
+   "t": 85,
+   "ko": "마지막 세 가지 선택지",
+   "en": "Three ending choices"
+  }
+ ]
+}

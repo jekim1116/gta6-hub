@@ -1,0 +1,117 @@
+{
+ "id": "tqPpwh_g1r0",
+ "summary_ko": "초반에 무료로 얻는 강력한 무기 7개를 소개합니다. Jason의 집 근처 Shrewsbury 건물의 SM-69 Sniper, Hamlet 빨간 창고의 Duke 556 Assault Rifle과 Kalenga .50 Pistol, Hamlet Pawn 뒤 창고의 Marabunta Grande Hobo Shotgun, 사냥꾼 이벤트 보상 저격총, Griffin Firing Range 뒤 트레일러 파크의 Conspiracist Type 9 SMG와 H-AT Launcher입니다.",
+ "summary_en": "Seven strong weapons you can get early for free: the SM-69 Sniper in the Shrewsbury building near Jason's house, the Duke 556 Assault Rifle and Kalenga .50 Pistol in a red warehouse in Hamlet, the Marabunta Grande Hobo Shotgun behind Hamlet Pawn, a scoped sniper from the hunters event, and the Conspiracist Type 9 SMG and H-AT Launcher in the trailer park behind Griffin Firing Range.",
+ "items": [
+  {
+   "name": "SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Duke 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Kalenga .50 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Marabunta Grande Hobo Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Scoped sniper rifle (hunters' reward)",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Conspiracist Type 9 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "H-AT Launcher",
+   "type_ko": "런처",
+   "type_en": "Launcher"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "7"
+  },
+  {
+   "key": "other",
+   "label_ko": "H-AT Launcher 가격(자막)",
+   "label_en": "H-AT Launcher price (caption)",
+   "value": "$16,000",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "Jason의 집에서 61ft 거리의 Shrewsbury 건물 계단을 올라 맨 위 사무실, 발코니, 사다리를 거쳐 SM-69 Sniper를 얻습니다.",
+  "Hamlet의 큰 빨간 창고 안 시신 근처에서 Duke 556 Assault Rifle, 안쪽 테이블에서 Kalenga .50 Pistol을 챙깁니다.",
+  "비명 소리를 따라 Hamlet Pawn 뒤 산업 창고 건물로 가서 케이스 안의 Marabunta Grande Hobo Shotgun을 얻습니다.",
+  "Hamlet Pawn 서쪽 표시 지점에서 총소리를 듣고 비포장도로 교차로의 사냥꾼들을 병원에 데려다주면 스코프 저격총을 받습니다.",
+  "Vice-Dale County Griffin Firing Range 뒤 트레일러 파크의 안테나 달린 낡은 RV에서 숨겨진 바닥 걸쇠를 열어 Conspiracist Type 9 SMG를 얻고, 사물함 옆 H-AT Launcher도 챙깁니다."
+ ],
+ "steps_en": [
+  "Climb the stairs of the Shrewsbury building 61 ft from Jason's house to the top office, then the balcony and ladders, for the SM-69 Sniper.",
+  "In the large red warehouse in Hamlet, take the Duke 556 Assault Rifle near the bodies and the Kalenga .50 Pistol on a table inside.",
+  "Follow the screams to the industrial storage building behind Hamlet Pawn for the Marabunta Grande Hobo Shotgun in a case.",
+  "At the spot west of Hamlet Pawn, listen for gunshots, find the hunters at the dirt-road intersection and drive them to the hospital for a scoped sniper.",
+  "In the tattered RV with antennas in the trailer park behind Griffin Firing Range (Vice-Dale County), open the hidden floor latch for the Conspiracist Type 9 SMG and grab the H-AT Launcher beside the locker."
+ ],
+ "tips_ko": [
+  "무기를 구매할 필요가 없습니다."
+ ],
+ "tips_en": [
+  "No weapon purchase needed."
+ ],
+ "timeline": [
+  {
+   "t": 19,
+   "ko": "Shrewsbury 건물의 SM-69 Sniper",
+   "en": "SM-69 Sniper in the Shrewsbury building"
+  },
+  {
+   "t": 40,
+   "ko": "Hamlet 빨간 창고의 Duke 556",
+   "en": "Duke 556 in the red Hamlet warehouse"
+  },
+  {
+   "t": 52,
+   "ko": "Kalenga .50 Pistol",
+   "en": "Kalenga .50 Pistol"
+  },
+  {
+   "t": 59,
+   "ko": "Hamlet Pawn 뒤 창고의 Hobo Shotgun",
+   "en": "Hobo Shotgun behind Hamlet Pawn"
+  },
+  {
+   "t": 81,
+   "ko": "사냥꾼 저격총 위치 지도",
+   "en": "Map for the hunters' sniper"
+  },
+  {
+   "t": 89,
+   "ko": "총소리와 사냥꾼, 병원 이송",
+   "en": "Gunshots, hunters, hospital run"
+  },
+  {
+   "t": 105,
+   "ko": "트레일러 파크 RV의 Conspiracist Type 9 SMG",
+   "en": "Conspiracist Type 9 SMG in the trailer-park RV"
+  },
+  {
+   "t": 141,
+   "ko": "사물함 옆 H-AT Launcher",
+   "en": "H-AT Launcher beside the locker"
+  }
+ ]
+}

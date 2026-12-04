@@ -1,0 +1,106 @@
+{
+ "id": "5SCPjpWB8PU",
+ "summary_ko": "Randy가 원하는 Grotti Itali RSX가 Vice City La Perle와 Bayside 사이의 Auto Imports 전시장 안에 있다는 영상입니다. 차를 가져와 Ron 주유소에서 수리한 뒤 Leonida Auto World의 Randy에게 넘겨 상태 보너스까지 받습니다.",
+ "summary_en": "Shows the Grotti Itali RSX wanted by Randy inside the Auto Imports showroom between La Perle and Bayside in Vice City. Take it, repair it at a Ron gas station, and deliver it to Randy at Leonida Auto World for the condition bonus.",
+ "items": [
+  {
+   "name": "Grotti Itali RSX",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "sell_price",
+   "value": "$16,600"
+  },
+  {
+   "key": "register_fee",
+   "value": "$40,650"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  },
+  {
+   "key": "reward",
+   "value": "$16,080 + $10,000 condition bonus",
+   "value_ko": "$16,080 + 상태 보너스 $10,000"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 La Perle와 Bayside 사이의 Auto Imports 전시장으로 갑니다.",
+  "전시장 안의 빨간 Itali RSX를 키 복제(Clone Key)나 창문 깨기(Smash Window)로 탑니다.",
+  "필요하면 Bayside의 Ron Services 주유소에서 수리합니다.",
+  "Leonida Auto World의 Randy에게 넘깁니다."
+ ],
+ "steps_en": [
+  "Go to the Auto Imports showroom between La Perle and Bayside.",
+  "Take the red Itali RSX inside with Clone Key or Smash Window.",
+  "Repair it at the Ron Services gas station in Bayside if needed.",
+  "Deliver it to Randy at Leonida Auto World."
+ ],
+ "tips_ko": [
+  "차가 없으면 매장 앞에서 저장하고, 나타날 때까지 세이브를 다시 불러오세요.",
+  "수리하고 넘기면 상태 보너스를 받습니다."
+ ],
+ "tips_en": [
+  "If it is not there, save in front of the store and reload until it spawns.",
+  "Repair it before delivery for the condition bonus."
+ ],
+ "timeline": [
+  {
+   "t": 7,
+   "ko": "일시정지 지도: La Perle와 Bayside 사이",
+   "en": "Pause map: between La Perle and Bayside"
+  },
+  {
+   "t": 15,
+   "ko": "'없으면 매장 앞에서 저장 후 재로드' 안내",
+   "en": "Note: 'save in front of store and reload'"
+  },
+  {
+   "t": 28,
+   "ko": "Auto Imports 간판",
+   "en": "Auto Imports sign"
+  },
+  {
+   "t": 38,
+   "ko": "차량 카드, 'This vehicle is wanted by Randy'",
+   "en": "Vehicle card, 'This vehicle is wanted by Randy'"
+  },
+  {
+   "t": 47,
+   "ko": "Clone Key / Smash Window",
+   "en": "Clone Key / Smash Window"
+  },
+  {
+   "t": 61,
+   "ko": "Ron Services에서 수리",
+   "en": "Repair at Ron Services"
+  },
+  {
+   "t": 91,
+   "ko": "Leonida Auto World",
+   "en": "Leonida Auto World"
+  },
+  {
+   "t": 105,
+   "ko": "Randy 지급 $16,080 + 상태 보너스 $10,000",
+   "en": "Randy pays $16,080 + $10,000 condition bonus"
+  }
+ ]
+}

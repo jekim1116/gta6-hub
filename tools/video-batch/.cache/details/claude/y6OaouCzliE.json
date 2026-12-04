@@ -1,0 +1,26 @@
+{
+ "id": "y6OaouCzliE",
+ "summary_ko": "숨겨진 전설급 돌격소총 두 자루의 위치를 보여 주는 짧은 영상입니다. Kingpin Heathen Assault Rifle은 Rialto Islands 남쪽의 Robbery Op 표시에, San Andreas KZ 59 Assault Rifle은 Rockridge 바로 북쪽 경기장 옆 갱단 표시에 있습니다.",
+ "summary_en": "A short showing two hidden legendary assault rifles: the Kingpin Heathen Assault Rifle at a Robbery Op marker on the southern Rialto Islands, and the San Andreas KZ 59 Assault Rifle at a gang marker next to a stadium just north of Rockridge.",
+ "items": [
+  {"name": "Kingpin Heathen Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "San Andreas KZ 59 Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Kingpin Heathen Assault Rifle: 지도에서 Rialto Islands 지명 바로 아래의 Robbery Op 표시로 갑니다.",
+  "San Andreas KZ 59 Assault Rifle: Rockridge 바로 북쪽 경기장 옆의 갱단 표시로 갑니다."
+ ],
+ "steps_en": [
+  "Kingpin Heathen Assault Rifle: go to the Robbery Op marker just below the Rialto Islands label.",
+  "San Andreas KZ 59 Assault Rifle: go to the gang marker next to the stadium just north of Rockridge."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "전설급 소총 두 자루 소개", "en": "Intro: two legendary rifles"},
+  {"t": 6, "ko": "Rialto Islands의 Robbery Op 표시", "en": "Robbery Op marker on the Rialto Islands"},
+  {"t": 8, "ko": "Rockridge 북쪽 갱단 표시", "en": "Gang marker north of Rockridge"},
+  {"t": 11, "ko": "San Andreas KZ 59 Assault Rifle", "en": "San Andreas KZ 59 Assault Rifle"}
+ ]
+}

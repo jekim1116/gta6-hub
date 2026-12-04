@@ -1,0 +1,68 @@
+{
+ "id": "htmmaG7wcPk",
+ "summary_ko": "Dodo 수상비행기를 얻는 영상입니다. Capri 남쪽, 큰 도로 서쪽·타원형 트랙 아래의 Flying Whale 격납고 옆 물가에 빨간색·흰색 수상비행기가 있습니다.",
+ "summary_en": "Shows how to get a Dodo seaplane. The red-and-white seaplane sits on the water beside the Flying Whale hangar south of Capri, west of the main road and below the oval track.",
+ "items": [
+  {
+   "name": "Dodo",
+   "type_ko": "수상비행기",
+   "type_en": "Seaplane"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Capri 남쪽 해안을 찾습니다. 큰 도로 서쪽, 타원형 트랙 아래입니다.",
+  "물가 지점에 핀을 찍고 갑니다.",
+  "큰 FLYING WHALE 간판이 있는 격납고를 찾습니다.",
+  "물가로 걸어가 옆 계단으로 수상비행기에 탑승합니다."
+ ],
+ "steps_en": [
+  "On the map, find the coast south of Capri, west of the main road and below the oval track.",
+  "Pin the waterfront spot and go there.",
+  "Find the hangar with the big FLYING WHALE sign.",
+  "Walk to the water and board the seaplane using the side steps."
+ ],
+ "tips_ko": [
+  "스폰 여부는 달라질 수 있습니다."
+ ],
+ "tips_en": [
+  "Spawn availability may vary."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Flying Whale에서 Dodo 찾기 안내",
+   "en": "Find the Dodo at Flying Whale"
+  },
+  {
+   "t": 3,
+   "ko": "지도의 Capri 남쪽 지점",
+   "en": "Map spot south of Capri"
+  },
+  {
+   "t": 7,
+   "ko": "물가에 핀 찍기",
+   "en": "Pin the waterfront"
+  },
+  {
+   "t": 11,
+   "ko": "FLYING WHALE 격납고 간판",
+   "en": "Flying Whale hangar sign"
+  },
+  {
+   "t": 16,
+   "ko": "격납고 옆 수상비행기",
+   "en": "Seaplane beside the hangar"
+  },
+  {
+   "t": 22,
+   "ko": "옆 계단으로 탑승",
+   "en": "Boarding via the side steps"
+  },
+  {
+   "t": 27,
+   "ko": "스폰이 달라질 수 있다는 안내",
+   "en": "Spawn may vary note"
+  }
+ ]
+}

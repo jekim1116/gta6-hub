@@ -1,0 +1,87 @@
+{
+ "id": "YMnOtuAbqZQ",
+ "summary_ko": "Randy's Wish List 차량인 Pfister Growler를 훔치는 영상입니다. 차량은 Vice Beach 동쪽 Shore Dr 근처, 해변 가까운 발레 파킹 스탠드에 주차되어 있습니다.",
+ "summary_en": "Shows where to steal the Pfister Growler for Randy's Wish List. It is parked at a valet parking stand near Shore Dr on the east (ocean) side of Vice Beach.",
+ "items": [
+  {
+   "name": "Pfister Growler",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$12,100"
+  },
+  {
+   "key": "register_fee",
+   "value": "$29,450"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard"
+  },
+  {
+   "key": "access",
+   "value": "Clone Key / Smash Window",
+   "value_ko": "키 복제 또는 창문 깨기"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도의 Robberies 탭에서 Randy's Wish List의 Unknown Locations 항목에 Pfister Growler가 있는지 확인합니다.",
+  "Vice Beach 동쪽, 해변 근처의 Shore Dr로 갑니다.",
+  "'STOP HERE' 표지가 있는 발레 파킹 스탠드에서 차량을 찾습니다.",
+  "Clone Key 또는 Smash Window로 차에 탑니다.",
+  "Randy에게 차량을 가져다줍니다."
+ ],
+ "steps_en": [
+  "On the pause map's Robberies tab, find the Pfister Growler under Randy's Wish List / Unknown Locations.",
+  "Head to Shore Dr on the east side of Vice Beach, near the beach.",
+  "Find the car at the valet parking stand with the 'STOP HERE' sign.",
+  "Get in with Clone Key or Smash Window.",
+  "Deliver the car to Randy."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Robberies 탭의 Randy's Wish List 목록",
+   "en": "Robberies tab lists the car on Randy's Wish List"
+  },
+  {
+   "t": 24,
+   "ko": "차량 정보 카드(판매가·등록비)",
+   "en": "Vehicle card with sell value and register fee"
+  },
+  {
+   "t": 51,
+   "ko": "발레 파킹 스탠드와 Clone Key / Smash Window 안내",
+   "en": "Valet stand with Clone Key / Smash Window prompts"
+  },
+  {
+   "t": 58,
+   "ko": "지도에서 Shore Dr 위치 확인",
+   "en": "Map shows the spot by Shore Dr"
+  },
+  {
+   "t": 62,
+   "ko": "Randy에게 배달 목적지 표시",
+   "en": "Randy delivery destination appears"
+  }
+ ]
+}

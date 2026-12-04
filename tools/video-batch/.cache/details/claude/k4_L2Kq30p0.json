@@ -1,0 +1,71 @@
+{
+ "id": "k4_L2Kq30p0",
+ "summary_ko": "Lucia로 Novak Laurent Argonaut 시계를 얻는 영상입니다. Catalan Key 남쪽 끝 해안 저택 뒤편 발코니의 파란 코너 소파 위 작은 검은 상자에 들어 있습니다.",
+ "summary_en": "Shows how to get the Novak Laurent Argonaut watch as Lucia. It is in a small black box on the blue corner sofa on the back balcony of the big waterfront mansion at the southern tip of Catalan Key.",
+ "items": [
+  {
+   "name": "Novak Laurent Argonaut",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Play as Lucia",
+   "value_ko": "Lucia로 플레이"
+  },
+  {
+   "key": "count",
+   "value": "1 of 34 Luxury Watches",
+   "value_ko": "Luxury Watches 34개 중 하나"
+  }
+ ],
+ "steps_ko": [
+  "Lucia로 Catalan Key 남쪽 끝의 큰 해안 저택으로 갑니다.",
+  "정문 대신 검은 대문을 넘습니다.",
+  "아치형 차고 문 옆 차 위로 올라 낮은 지붕으로 뛰어오릅니다.",
+  "지붕을 넘어 뒤쪽 수영장 방향으로 달려 발코니로 내려갑니다.",
+  "흰 프렌치 도어 옆 파란 코너 소파의 작은 검은 상자에서 시계를 챙깁니다(집 안이 아님)."
+ ],
+ "steps_en": [
+  "As Lucia, go to the big waterfront mansion at the southern tip of Catalan Key.",
+  "Hop the black gate in front instead of using the front door.",
+  "Climb onto the car by the arched garage doors and jump onto the low roof.",
+  "Run over the house toward the pool at the back and drop onto the balcony.",
+  "Take the watch from the small black box on the blue corner sofa by the white French door (not inside the house)."
+ ],
+ "tips_ko": [
+  "탁자 위 현금도 챙길 수 있습니다."
+ ],
+ "tips_en": [
+  "There is also cash on the table."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "Novak Laurent Argonaut 소개",
+   "en": "Intro: Novak Laurent Argonaut"
+  },
+  {
+   "t": 7,
+   "ko": "지도에서 Catalan Key 남쪽 끝 표시",
+   "en": "Map circles the southern tip of Catalan Key"
+  },
+  {
+   "t": 10,
+   "ko": "대문, 차, 지붕 경로",
+   "en": "Gate, car and roof route"
+  },
+  {
+   "t": 25,
+   "ko": "파란 소파 위 검은 상자",
+   "en": "Black box on the blue sofa"
+  },
+  {
+   "t": 29,
+   "ko": "탁자 위 현금",
+   "en": "Cash on the table"
+  }
+ ]
+}

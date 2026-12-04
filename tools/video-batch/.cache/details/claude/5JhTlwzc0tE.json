@@ -1,0 +1,33 @@
+{
+ "id": "5JhTlwzc0tE",
+ "summary_ko": "Vice Beach 서쪽 Rialto Islands 중 Casanova Island의 집 차고에 있는 Pegassi Lustrous Toros 위치를 보여 줍니다. 오후 1:00 무렵에 나타나며 Key Cloner가 있어야 훔칠 수 있습니다.",
+ "summary_en": "Shows where to find the Pegassi Lustrous Toros in a house garage on Casanova Island, one of the Rialto Islands west of Vice Beach. It appears around 1:00 PM and needs the Key Cloner.",
+ "items": [{"name": "Pegassi Lustrous Toros", "type_ko": "SUV", "type_en": "SUV"}],
+ "facts": [
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "Advanced", "value_ko": "고급"},
+  {"key": "sell_price", "value": "$6,250"},
+  {"key": "register_fee", "value": "$29,900"},
+  {"key": "spawn_time", "value": "1:00 PM", "value_ko": "오후 1:00"}
+ ],
+ "steps_ko": [
+  "지도에서 Vice Beach 서쪽, Rialto Cswy를 따라 이어진 Rialto Islands 중 Casanova Island로 갑니다.",
+  "오후 1:00 무렵 섬의 집 차고에서 Pegassi Lustrous Toros를 찾습니다.",
+  "Key Cloner로 Clone Key를 선택하거나 Smash Window로 차에 탑니다."
+ ],
+ "steps_en": [
+  "Head to Casanova Island, one of the Rialto Islands along the Rialto Cswy west of Vice Beach.",
+  "Around 1:00 PM, find the Pegassi Lustrous Toros in the house garage on the island.",
+  "Use the Key Cloner (Clone Key) or pick Smash Window to get in."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 6, "ko": "일시정지 지도에서 Vice Beach 옆 섬 표시", "en": "Pause map points at the island beside Vice Beach"},
+  {"t": 11, "ko": "Casanova Island에 목적지 핀", "en": "Destination pin on Casanova Island"},
+  {"t": 19, "ko": "차량 이름과 Key Cloner 필요, 오후 1:00 안내", "en": "Overlay: car name, Key Cloner needed, 1:00 PM"},
+  {"t": 40, "ko": "차량 정보 카드: 판매가와 등록비", "en": "Vehicle card with sell value and register cost"},
+  {"t": 45, "ko": "Clone Key / Smash Window 선택", "en": "Clone Key / Smash Window prompt"}
+ ]
+}

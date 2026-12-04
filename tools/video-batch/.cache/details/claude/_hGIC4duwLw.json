@@ -1,0 +1,81 @@
+{
+ "id": "_hGIC4duwLw",
+ "summary_ko": "Lapwing Mammatus 비행기 위치 영상입니다. Kelly County의 Port Gellhorn 서쪽, Wild Hog Point 바로 북동쪽 비행장 격납고 앞에 있습니다.",
+ "summary_en": "Location video for the Lapwing Mammatus plane. It is at an airfield hangar just north-east of Wild Hog Point, west of Port Gellhorn in Kelly County.",
+ "items": [
+  {
+   "name": "Lapwing Mammatus",
+   "type_ko": "비행기",
+   "type_en": "Plane"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Unlocked",
+   "value_ko": "잠금 없음"
+  },
+  {
+   "key": "security",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "other",
+   "label_ko": "연식",
+   "label_en": "Era",
+   "value": "1960s Restored"
+  },
+  {
+   "key": "other",
+   "label_ko": "좌석",
+   "label_en": "Seats",
+   "value": "2"
+  },
+  {
+   "key": "other",
+   "label_ko": "수납",
+   "label_en": "Storage",
+   "value": "4"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Port Gellhorn 서쪽, Wild Hog Point 라벨 바로 위 지점에 웨이포인트를 찍습니다.",
+  "그곳 비행장 격납고로 갑니다.",
+  "격납고 앞의 Lapwing Mammatus에 다가가 차량 정보를 확인합니다."
+ ],
+ "steps_en": [
+  "On the pause map, set a waypoint just above the Wild Hog Point label, west of Port Gellhorn.",
+  "Go to the airfield hangar there.",
+  "Walk up to the Lapwing Mammatus by the hangar and check its vehicle card."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 10,
+   "ko": "지도에서 Port Gellhorn 서쪽 지점 표시",
+   "en": "Map spot west of Port Gellhorn"
+  },
+  {
+   "t": 13,
+   "ko": "Wild Hog Point 위 웨이포인트",
+   "en": "Waypoint above Wild Hog Point"
+  },
+  {
+   "t": 36,
+   "ko": "비행장 격납고 도착",
+   "en": "Arriving at the airfield hangar"
+  },
+  {
+   "t": 41,
+   "ko": "Lapwing Mammatus 차량 카드",
+   "en": "Lapwing Mammatus vehicle card"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "id": "_3HEth1ZsJM",
+ "summary_ko": "Randy's Wish List에 있는 Bravado Banshee를 South Vice-Dale County Southside의 Sunrise Autos 자동차 대리점에서 찾는 영상입니다. 지도 위치와 대리점, 차량을 보여 줍니다.",
+ "summary_en": "Finds the Bravado Banshee from Randy's Wish List at the Sunrise Autos dealership in Southside, South Vice-Dale County. It shows the map spot, the dealership and the car.",
+ "items": [{"name": "Bravado Banshee", "type_ko": "스포츠카", "type_en": "Sports car"}],
+ "facts": [
+  {"key": "mission", "value": "Randy's Wish List"},
+  {"key": "contact", "value": "Randy"}
+ ],
+ "steps_ko": [
+  "지도에서 South Vice-Dale County의 Southside로 갑니다.",
+  "Sunrise Autos 대리점에서 Bravado Banshee를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to Southside in South Vice-Dale County.",
+  "Find the Bravado Banshee at the Sunrise Autos dealership."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "지도에서 위치 표시", "en": "Map shows the spot"},
+  {"t": 6, "ko": "Southside 지명", "en": "Southside label"},
+  {"t": 24, "ko": "Sunrise Autos 대리점", "en": "Sunrise Autos dealership"},
+  {"t": 40, "ko": "Bravado Banshee 이름 표시", "en": "Bravado Banshee name on screen"}
+ ]
+}

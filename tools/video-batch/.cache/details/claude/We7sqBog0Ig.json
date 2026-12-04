@@ -1,0 +1,51 @@
+{
+ "id": "We7sqBog0Ig",
+ "summary_ko": "전설급 경기관총 Mercenary LMG 6 위치 영상입니다. Vice-Dale County Waxman Island 바로 남쪽 컨테이너 부두의 북쪽 가장자리, 파란 컨테이너 위에 있는 높은 컨테이너 안에 있습니다.",
+ "summary_en": "Shows where the legendary Mercenary LMG 6 is: inside a container on top of a blue container at the north edge of the container dockyard just south of Waxman Island in Vice-Dale County.",
+ "items": [
+  {
+   "name": "Mercenary LMG 6",
+   "type_ko": "경기관총",
+   "type_en": "LMG"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Vice-Dale County Waxman Island 남쪽의 컨테이너 부두 북쪽 가장자리로 갑니다.",
+  "파란 컨테이너 위로 올라간 뒤 더 높은 컨테이너로 올라갑니다.",
+  "자물쇠가 달린 문을 열고 안의 LMG를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the north edge of the container dockyard south of Waxman Island in Vice-Dale County.",
+  "Climb onto the blue container, then onto the higher one.",
+  "Open the door with the lock and take the LMG inside."
+ ],
+ "tips_ko": [
+  "영상에서는 'Search the dockyard for the Scoop containers' 목표가 진행 중입니다."
+ ],
+ "tips_en": [
+  "In the video the objective 'Search the dockyard for the Scoop containers' is active."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "MERCENARY LMG 6",
+   "en": "MERCENARY LMG 6"
+  },
+  {
+   "t": 5,
+   "ko": "일시정지 지도에서 부두 위치",
+   "en": "Pause map shows the dock spot"
+  },
+  {
+   "t": 9,
+   "ko": "컨테이너 위로 올라가기",
+   "en": "Climbing the containers"
+  },
+  {
+   "t": 17,
+   "ko": "MERCENARY LMG 6 획득",
+   "en": "MERCENARY LMG 6 obtained"
+  }
+ ]
+}

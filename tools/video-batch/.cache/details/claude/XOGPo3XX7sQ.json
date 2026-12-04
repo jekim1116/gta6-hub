@@ -1,0 +1,37 @@
+{
+ "id": "XOGPo3XX7sQ",
+ "summary_ko": "Vice City의 La Perle와 Bayside 사이 Auto Parts 가게 앞에 나타나는 Bravado Gauntlet Hellfire를 찾아 Balsero의 Randy에게 배달하는 영상입니다. 차가 보일 때까지 저장 후 불러오기를 반복해야 하고, 흠집 없이 배달하면 보너스를 받습니다.",
+ "summary_en": "Finds the Bravado Gauntlet Hellfire outside an Auto Parts store between La Perle and Bayside in Vice City and delivers it to Randy in Balsero. Save and load until it appears; a pristine delivery earns a bonus.",
+ "items": [{"name": "Bravado Gauntlet Hellfire", "type_ko": "머슬카", "type_en": "Muscle car"}],
+ "facts": [
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "Standard", "value_ko": "일반"},
+  {"key": "sell_price", "value": "$9,200"},
+  {"key": "register_fee", "value": "$28,400"},
+  {"key": "contact", "value": "Randy"},
+  {"key": "reward", "value": "$9,200 + $5,000 condition bonus", "value_ko": "$9,200 + 상태 보너스 $5,000"}
+ ],
+ "steps_ko": [
+  "지도에서 Vice City의 La Perle와 Bayside 사이(NE 5th Ave, NE 13th St 부근) 표시 지점으로 갑니다.",
+  "Auto Parts 가게 앞에 차가 없으면 저장 후 불러오기를 반복합니다.",
+  "Key Cloner로 Gauntlet Hellfire를 엽니다.",
+  "흠집 없이 Balsero의 Randy에게 배달합니다."
+ ],
+ "steps_en": [
+  "Go to the marker between La Perle and Bayside in Vice City (near NE 5th Ave and NE 13th St).",
+  "If the car is not outside the Auto Parts store, save and load until it shows up.",
+  "Open the Gauntlet Hellfire with the Key Cloner.",
+  "Deliver it undamaged to Randy in Balsero."
+ ],
+ "tips_ko": ["깨끗한 상태로 배달하면 상태 보너스 $5,000이 추가됩니다."],
+ "tips_en": ["A pristine delivery adds a $5,000 condition bonus."],
+ "timeline": [
+  {"t": 0, "ko": "저장 후 불러오기 안내", "en": "Save and load note"},
+  {"t": 13, "ko": "지도 표시 지점", "en": "Map marker"},
+  {"t": 24, "ko": "차량 정보 카드와 Randy가 원하는 차량 표시", "en": "Vehicle card; wanted by Randy"},
+  {"t": 34, "ko": "Auto Parts 가게 앞의 차", "en": "The car at the Auto Parts store"},
+  {"t": 58, "ko": "Balsero로 가는 지도", "en": "Map toward Balsero"},
+  {"t": 167, "ko": "Randy가 $9,200과 보너스 $5,000 지급", "en": "Randy pays $9,200 plus $5,000 bonus"}
+ ]
+}

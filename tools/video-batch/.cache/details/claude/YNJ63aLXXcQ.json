@@ -1,0 +1,70 @@
+{
+ "id": "YNJ63aLXXcQ",
+ "summary_ko": "Bayside의 Velo Fino Dr(Stockyard 남쪽, Rialto Islands 서쪽 해안가)에 있는 Invetero Coquette D10 위치입니다. 제목에서는 비밀 그래피티 차량이라고 부르며, 키 복제나 창문 깨기로 탈 수 있습니다.",
+ "summary_en": "Shows the Invetero Coquette D10 at Velo Fino Dr in Bayside (waterfront south of Stockyard, west of Rialto Islands). The title calls it the secret graffiti car; take it by cloning the key or smashing the window.",
+ "items": [
+  {
+   "name": "Invetero Coquette D10",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "register_fee",
+   "value": "$28,150"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Bayside의 Velo Fino Dr에 목적지를 찍습니다(Stockyard 남쪽, Rialto Islands 서쪽).",
+  "목적지에 세워진 Coquette D10을 찾습니다.",
+  "키를 복제(Clone Key)하거나 창문을 깨고(Smash Window) 탑니다."
+ ],
+ "steps_en": [
+  "Set a destination at Velo Fino Dr in Bayside (south of Stockyard, west of Rialto Islands).",
+  "Find the Coquette D10 parked at the destination.",
+  "Clone the key or smash the window to get in."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 33,
+   "ko": "BREAK IN / CLONE KEY 선택지",
+   "en": "BREAK IN / CLONE KEY prompt"
+  },
+  {
+   "t": 47,
+   "ko": "차량 정보 카드 (Key Cloner / Alarmed / Advanced, 등록비 $28,150)",
+   "en": "Vehicle card (Key Cloner / Alarmed / Advanced, register $28,150)"
+  },
+  {
+   "t": 59,
+   "ko": "Clone / Smash Window",
+   "en": "Clone / Smash Window"
+  },
+  {
+   "t": 65,
+   "ko": "지도: Velo Fino Dr, 'Destination 45 ft'",
+   "en": "Map: Velo Fino Dr, 'Destination 45 ft'"
+  },
+  {
+   "t": 82,
+   "ko": "축소 지도: Bayside 위치",
+   "en": "Zoomed-out map: Bayside spot"
+  }
+ ]
+}

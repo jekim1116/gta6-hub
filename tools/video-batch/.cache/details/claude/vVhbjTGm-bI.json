@@ -1,0 +1,77 @@
+{
+ "id": "vVhbjTGm-bI",
+ "summary_ko": "Steal Vehicles for Moses 의뢰의 Western Nightblade를 훔치는 영상입니다. Ambrosia에 있는 The Final Chapter 모터사이클 클럽 근거지에서 오토바이를 찾아 Moses에게 넘기며, 도중에 Final Chapter KVGA-12 산탄총도 얻습니다.",
+ "summary_en": "Shows how to steal the Western Nightblade for the Steal Vehicles for Moses job. The bike is at The Final Chapter motorcycle club's spot in Ambrosia; the player also picks up a Final Chapter KVGA-12 shotgun there.",
+ "items": [
+  {
+   "name": "Western Nightblade",
+   "type_ko": "오토바이",
+   "type_en": "Motorcycle"
+  },
+  {
+   "name": "Final Chapter KVGA-12",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "Western Nightblade: $6,500"
+  },
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 'The Final Chapter motorcycle club has a Western Nightblade in Ambrosia' 목표를 확인합니다.",
+  "Ambrosia로 이동합니다(영상에서는 RydeMe 이용).",
+  "Final Chapter 근거지 주변을 수색해 Nightblade를 찾습니다.",
+  "오토바이를 타고 Moses에게 배달합니다."
+ ],
+ "steps_en": [
+  "On the pause map, check the objective 'The Final Chapter motorcycle club has a Western Nightblade in Ambrosia'.",
+  "Travel to Ambrosia (the video uses a RydeMe trip).",
+  "Search the Final Chapter area for the Nightblade.",
+  "Ride it to Moses and deliver it."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 7,
+   "ko": "지도의 의뢰 카드",
+   "en": "Job card on the map"
+  },
+  {
+   "t": 18,
+   "ko": "Nightblade를 찾으라는 목표",
+   "en": "Objective: search the area for the Nightblade"
+  },
+  {
+   "t": 65,
+   "ko": "Nightblade 발견",
+   "en": "Nightblade found"
+  },
+  {
+   "t": 92,
+   "ko": "Final Chapter KVGA-12 산탄총 획득",
+   "en": "Final Chapter KVGA-12 shotgun picked up"
+  },
+  {
+   "t": 126,
+   "ko": "Moses에게 가져가라는 안내",
+   "en": "'Take this vehicle to Moses'"
+  },
+  {
+   "t": 156,
+   "ko": "배달 목표와 판매가 $6,500",
+   "en": "Delivery objective with sell value $6,500"
+  }
+ ]
+}

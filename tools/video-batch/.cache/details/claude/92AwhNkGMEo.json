@@ -1,0 +1,74 @@
+{
+ "id": "92AwhNkGMEo",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰의 Western Nightblade 공략입니다. Ambrosia에 있는 The Final Chapter 모터사이클 클럽의 제한 구역 창고 단지에서 오토바이를 훔쳐 Moses에게 가져갑니다.",
+ "summary_en": "Guide to the Western Nightblade in the 'Steal Vehicles for Moses' job. Take the bike from The Final Chapter motorcycle club's restricted warehouse compound in Ambrosia and deliver it to Moses.",
+ "items": [
+  {
+   "name": "Western Nightblade",
+   "type_ko": "오토바이",
+   "type_en": "Motorcycle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Ambrosia의 Western Nightblade 의뢰 표시로 갑니다.",
+  "'RESTRICTED AREA' 표지판이 있는 건축 자재 창고 단지로 들어갑니다.",
+  "Western Nightblade를 타고 Moses에게 가져갑니다.",
+  "도착 지점에서 오토바이에서 내립니다."
+ ],
+ "steps_en": [
+  "Go to the Western Nightblade job marker in Ambrosia on the pause map.",
+  "Enter the building supply warehouse compound with the 'RESTRICTED AREA' sign.",
+  "Take the Western Nightblade to Moses.",
+  "At the drop-off, get off the bike."
+ ],
+ "tips_ko": [
+  "창고 안에서 마약과 고유 무기를 덤으로 챙길 수 있습니다.",
+  "내리면 대개 게이트가 열리고, 열리지 않으면 버튼을 누르세요."
+ ],
+ "tips_en": [
+  "You can also grab drugs and a unique weapon inside the warehouse.",
+  "The gate usually opens once you get off the bike; if not, press the button."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도의 의뢰 카드",
+   "en": "Job card on the map"
+  },
+  {
+   "t": 13,
+   "ko": "제한 구역 표지판",
+   "en": "Restricted area sign"
+  },
+  {
+   "t": 27,
+   "ko": "창고 안 마약과 무기 안내",
+   "en": "Note on drugs and weapon in the warehouse"
+  },
+  {
+   "t": 44,
+   "ko": "Western Nightblade 탑승",
+   "en": "On the Western Nightblade"
+  },
+  {
+   "t": 62,
+   "ko": "게이트 여는 방법 안내",
+   "en": "Gate tip"
+  },
+  {
+   "t": 72,
+   "ko": "배달 완료",
+   "en": "Bike delivered"
+  }
+ ]
+}

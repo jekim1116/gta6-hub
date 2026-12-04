@@ -1,0 +1,38 @@
+{
+ "id": "7GoFfm5tR8Y",
+ "summary_ko": "Randy's Wish List의 Grotti Itali RSX를 훔치는 방법입니다. 이 차는 Vice City와 Vice Beach 사이 Vespucci Island 북쪽 끝의 집 차고에 항상 세워져 있고, Key Cloner로 열어 Leonida Auto World의 Randy에게 배달합니다.",
+ "summary_en": "How to steal the Grotti Itali RSX for Randy's Wish List. It is always parked in a house garage at the north end of Vespucci Island, between Vice City and Vice Beach; open it with the Key Cloner and deliver it to Randy at Leonida Auto World.",
+ "items": [{"name": "Grotti Itali RSX", "type_ko": "스포츠카", "type_en": "Sports car"}],
+ "facts": [
+  {"key": "mission", "value": "Randy's Wish List"},
+  {"key": "contact", "value": "Randy"},
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "Advanced", "value_ko": "고급"},
+  {"key": "sell_price", "value": "$16,600"},
+  {"key": "register_fee", "value": "$40,650"}
+ ],
+ "steps_ko": [
+  "Vespucci Island 북쪽 끝의 목적지 표시로 갑니다.",
+  "나무 대문을 넘어 진입로를 올라가 차고 옆문을 부수고 들어갑니다.",
+  "벽의 스위치를 눌러 차고 문을 먼저 엽니다.",
+  "운전석 문에서 Clone Key를 골라 짧은 미니게임을 풉니다.",
+  "대문으로 차를 몰고 나와 Leonida Auto World의 Randy 차고에 세웁니다."
+ ],
+ "steps_en": [
+  "Go to the destination marker at the north end of Vespucci Island.",
+  "Hop the wooden gate, run up the driveway and break open the side door next to the garage.",
+  "Hit the switch on the wall first to open the garage door.",
+  "Pick Clone Key at the car door and beat the quick minigame.",
+  "Drive out through the gate and park it in Randy's garage at Leonida Auto World."
+ ],
+ "tips_ko": ["Randy는 최대 $16,600을 주지만 흠집이 있으면 덜 줍니다."],
+ "tips_en": ["Randy pays up to $16,600, less if it is scratched."],
+ "timeline": [
+  {"t": 0, "ko": "Vespucci Island 차고 소개", "en": "Intro: garage on Vespucci Island"},
+  {"t": 7, "ko": "STEP 1: 지도의 Vespucci Island 목적지", "en": "STEP 1: Vespucci Island destination on the map"},
+  {"t": 21, "ko": "스캔 카드: Key Cloner, 판매가, 등록비", "en": "Scan card: Key Cloner, sell value, register cost"},
+  {"t": 25, "ko": "차고 문 열기와 Clone Key", "en": "Opening the garage and Clone Key"},
+  {"t": 37, "ko": "STEP 6: Leonida Auto World의 Randy", "en": "STEP 6: Randy at Leonida Auto World"}
+ ]
+}

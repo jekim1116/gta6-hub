@@ -17,7 +17,12 @@ export const roadWidthAt=(kind,z)=>lerp(ROAD_WIDTH,z,1+Math.max(0,KINDS.indexOf(
 export const casingWidthAt=(kind,z)=>roadWidthAt(kind,z)+lerp(CASING,z,1);
 export const roadFadeAt=(kind,z)=>kind==='street'?lerp(MINOR_FADE,z,1):kind==='highway'||kind==='main'?1:lerp(MINOR_FADE,z,2);
 const byKind=(hw,main,street,minor)=>['match',['get','kind'],'highway',hw,'main',main,'street',street,minor];
-const surfaceColor=p=>['match',['get','layer'],'park',p.park,'urban',p.urban,'building',p.building,'sand',p.sand,'paved',p.paved,'shallow',p.shallow,p.land];
+// Surface layers drawn under the land (water tones) and over it, in draw order. The Canvas fallback uses the same lists.
+export const UNDER_LAND=['shallow','shore'];
+export const OVER_LAND=['park','forest','wetland','grass','urban','sand','paved','building'];
+const surfaceColor=p=>['match',['get','layer'],...[...UNDER_LAND,...OVER_LAND].flatMap(l=>[l,p[l]]),p.land];
+const surfaceOrder=['match',['get','layer'],...OVER_LAND.flatMap((l,i)=>[l,i]),0];
+const isUnder=['match',['get','layer'],UNDER_LAND,true,false];
 const roadColor=p=>byKind(p.highway,p.main,p.road,p.road);
 const casingColor=p=>byKind(p.highwayCasing,p.mainCasing,p.casing,p.casing);
 const roadOpacity=p=>['interpolate',['linear'],['zoom'],...MINOR_FADE.flatMap(([z,s,m])=>[z,byKind(1,1,s*p.minorOpacity,m*p.minorOpacity)])];
@@ -33,11 +38,13 @@ export const dataUrl=f=>new URL(`data/${f}.json${mapV()}`,location.href).href;
 // The caller then fills it with map.getSource('streets').setData(dataUrl('streets')).
 export function mapStyle(light,{deferStreets=false}={}){const p=palette[light?'light':'dark'];const src=f=>({type:'geojson',data:dataUrl(f)});return{version:8,sources:{land:src('land'),surface:src('surface'),roads:src('roads'),streets:deferStreets?{type:'geojson',data:{type:'FeatureCollection',features:[]}}:src('streets'),rails:src('rails')},layers:[
  {id:'ocean',type:'background',paint:{'background-color':p.ocean}},
- // 'shallow' is a sea-depth zone that also runs under the land, so it is drawn below land, not with the other surfaces.
+ // Water tones (shallow shelf, then the pale shore band, lakes and rivers) run under the land, so they are drawn below it.
  {id:'shallow',type:'fill',source:'surface',filter:['==',['get','layer'],'shallow'],paint:{'fill-color':p.shallow}},
+ {id:'shore',type:'fill',source:'surface',filter:['==',['get','layer'],'shore'],paint:{'fill-color':p.shore}},
  {id:'land',type:'fill',source:'land',paint:{'fill-color':p.land}},
  {id:'coast',type:'line',source:'land',paint:{'line-color':p.coast,'line-opacity':p.coastOpacity,'line-width':['interpolate',['linear'],['zoom'],1,.3,8,1]}},
- {id:'surface',type:'fill',source:'surface',filter:['!=',['get','layer'],'shallow'],paint:{'fill-color':surfaceColor(p),'fill-opacity':light?1:.9}},
+ // Green tones (forest, wetland, grass) lie on top of park, so the sort key keeps OVER_LAND's order.
+ {id:'surface',type:'fill',source:'surface',filter:['!',isUnder],layout:{'fill-sort-key':surfaceOrder},paint:{'fill-color':surfaceColor(p),'fill-opacity':light?1:.9}},
  {id:'buildings-outline',type:'line',source:'surface',minzoom:4.5,filter:['==',['get','layer'],'building'],paint:{'line-color':p.buildingLine,'line-width':['interpolate',['linear'],['zoom'],4.5,.4,8,1]}},
  {id:'rails-casing',type:'line',source:'rails',paint:{'line-color':p.railCasing,'line-width':['interpolate',['linear'],['zoom'],2,1.2,8,3.2]}},
  {id:'rails',type:'line',source:'rails',paint:{'line-color':p.rail,'line-width':['interpolate',['linear'],['zoom'],2,.6,8,1.6],'line-dasharray':[3,3],'line-opacity':light?1:.6}},
@@ -47,4 +54,4 @@ export function mapStyle(light,{deferStreets=false}={}){const p=palette[light?'l
  {id:'roads-casing',type:'line',source:'roads',layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':casingColor(p),'line-opacity':roadOpacity(p),'line-width':casingWidth}},
  {id:'streets',type:'line',source:'streets',minzoom:MINOR_FADE[0][0],layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}},
  {id:'roads',type:'line',source:'roads',layout:{'line-cap':'round','line-join':'round','line-sort-key':sortKey},paint:{'line-color':roadColor(p),'line-opacity':roadOpacity(p),'line-width':roadWidth}}]}}
-export function applyTheme(map,light){const p=palette[light?'light':'dark'];map.setPaintProperty('ocean','background-color',p.ocean);map.setPaintProperty('shallow','fill-color',p.shallow);map.setPaintProperty('land','fill-color',p.land);map.setPaintProperty('coast','line-color',p.coast);map.setPaintProperty('coast','line-opacity',p.coastOpacity);map.setPaintProperty('surface','fill-color',surfaceColor(p));map.setPaintProperty('surface','fill-opacity',light?1:.9);map.setPaintProperty('buildings-outline','line-color',p.buildingLine);for(const id of ['roads-casing','streets-casing'])map.setPaintProperty(id,'line-color',casingColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));for(const id of ['roads','streets'])map.setPaintProperty(id,'line-color',roadColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));map.setPaintProperty('rails','line-color',p.rail);map.setPaintProperty('rails','line-opacity',light?1:.6);map.setPaintProperty('rails-casing','line-color',p.railCasing);map.setPaintProperty('clusters','circle-color',light?'#ffffff':'#c5e7a2')}
+export function applyTheme(map,light){const p=palette[light?'light':'dark'];map.setPaintProperty('ocean','background-color',p.ocean);map.setPaintProperty('shallow','fill-color',p.shallow);map.setPaintProperty('shore','fill-color',p.shore);map.setPaintProperty('land','fill-color',p.land);map.setPaintProperty('coast','line-color',p.coast);map.setPaintProperty('coast','line-opacity',p.coastOpacity);map.setPaintProperty('surface','fill-color',surfaceColor(p));map.setPaintProperty('surface','fill-opacity',light?1:.9);map.setPaintProperty('buildings-outline','line-color',p.buildingLine);for(const id of ['roads-casing','streets-casing'])map.setPaintProperty(id,'line-color',casingColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));for(const id of ['roads','streets'])map.setPaintProperty(id,'line-color',roadColor(p)),map.setPaintProperty(id,'line-opacity',roadOpacity(p));map.setPaintProperty('rails','line-color',p.rail);map.setPaintProperty('rails','line-opacity',light?1:.6);map.setPaintProperty('rails-casing','line-color',p.railCasing);map.setPaintProperty('clusters','circle-color',light?'#ffffff':'#c5e7a2')}

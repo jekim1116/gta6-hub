@@ -1,0 +1,67 @@
+{
+ "id": "th8i5GoJfvY",
+ "summary_ko": "Casanova Island 고급 맨션 침실의 사이드 테이블에서 고급 시계를 줍는 쇼츠입니다. 제작자는 약 $800,000 가치의 수집품이라고 하며, 게임 속 시계 이름은 나오지 않습니다.",
+ "summary_en": "A short picking up a luxury watch from a bedroom side table in a mansion on Casanova Island. The creator calls it an $800,000 collectible; no in-game name is shown.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "고급 시계",
+   "type_en": "Luxury watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "$800,000",
+   "label_ko": "제작자 언급 가치",
+   "label_en": "Value per creator",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "Vespucci Island 옆 Casanova Island 서쪽의 고급 맨션으로 갑니다.",
+  "정문 쪽으로 들어갑니다. 필요하면 강제로 열고 진입합니다.",
+  "안에 있는 여성을 지나 유리벽 침실로 갑니다.",
+  "작은 원형 사이드 테이블 위의 시계를 'WATCH' 프롬프트로 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the luxury mansion on western Casanova Island, next to Vespucci Island.",
+  "Go in at the front, breaking in if necessary.",
+  "Get past the lady inside and go to the bedroom with the glass wall.",
+  "Pick up the watch on the small round side table with the 'WATCH' prompt."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "'$800,000 시계를 얻는 가장 쉬운 방법'",
+   "en": "'Easiest way to get an $800,000 watch'"
+  },
+  {
+   "t": 8,
+   "ko": "Casanova의 맨션",
+   "en": "Mansion on Casanova"
+  },
+  {
+   "t": 10,
+   "ko": "일시정지 지도: Casanova Island, Vespucci Island",
+   "en": "Pause map: Casanova Island, Vespucci Island"
+  },
+  {
+   "t": 13,
+   "ko": "정문으로 진입",
+   "en": "Entering at the front"
+  },
+  {
+   "t": 17,
+   "ko": "계단의 여성",
+   "en": "The lady on the stairs"
+  },
+  {
+   "t": 22,
+   "ko": "사이드 테이블의 'WATCH'",
+   "en": "'WATCH' on the side table"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "0mUWsotfASQ",
+ "summary_ko": "숨겨진 무기 위치 3곳을 빠르게 보여 줍니다. 위성 안테나로 뒤덮인 트레일러 아래 비밀 공간의 H-AT Launcher와 Conspiracist Type 9 SMG, Ambrosia 근처 모텔의 Stoner K17 MCD Pistol, 마지막 장소의 Cockroach 돌격소총과 GLR40 Launcher입니다.",
+ "summary_en": "A quick look at three hidden weapon spots: the H-AT Launcher and Conspiracist Type 9 SMG in a secret space under a trailer covered in satellite dishes, the Stoner K17 MCD Pistol at a motel near Ambrosia, and a Cockroach assault rifle and GLR40 Launcher at the last spot.",
+ "items": [
+  {
+   "name": "Conspiracist Type 9 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "H-AT Launcher",
+   "type_ko": "런처",
+   "type_en": "Launcher"
+  },
+  {
+   "name": "Stoner K17 MCD Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Cockroach Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "GLR40 Launcher",
+   "type_ko": "유탄발사기",
+   "type_en": "Grenade launcher"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "3",
+   "value_ko": "장소 3곳"
+  }
+ ],
+ "steps_ko": [
+  "1번: 지도의 표시 지점(운하와 고속도로 다리 옆)으로 갑니다.",
+  "위성 안테나로 뒤덮인 트레일러 아래 비밀 공간에 들어가 H-AT Launcher와 케이스 안의 Conspiracist Type 9 SMG를 챙깁니다.",
+  "2번: Ambrosia 근처 모텔에서 Stoner K17 MCD Pistol을 얻습니다.",
+  "3번: 마지막 장소에서 Cockroach 돌격소총과 GLR40 Launcher를 얻습니다."
+ ],
+ "steps_en": [
+  "1: Go to the marked spot on the map (by a canal and highway bridges).",
+  "Enter the secret space under the trailer covered in satellite dishes and take the H-AT Launcher and the Conspiracist Type 9 SMG in its case.",
+  "2: Get the Stoner K17 MCD Pistol at the motel near Ambrosia.",
+  "3: Get the Cockroach assault rifle and GLR40 Launcher at the last spot."
+ ],
+ "tips_ko": [
+  "첫 번째 장소의 지도에는 지명이 보이지 않아 정확한 지역은 확인되지 않습니다."
+ ],
+ "tips_en": [
+  "The first spot's map shows no place names, so its exact area is not confirmed."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "첫 번째 장소 지도",
+   "en": "Map of the first spot"
+  },
+  {
+   "t": 6,
+   "ko": "위성 안테나 트레일러",
+   "en": "Trailer covered in satellite dishes"
+  },
+  {
+   "t": 10,
+   "ko": "H-AT Launcher 획득",
+   "en": "H-AT Launcher pickup"
+  },
+  {
+   "t": 11,
+   "ko": "Conspiracist Type 9 SMG",
+   "en": "Conspiracist Type 9 SMG"
+  },
+  {
+   "t": 13,
+   "ko": "Ambrosia 근처 모텔",
+   "en": "Motel near Ambrosia"
+  },
+  {
+   "t": 15,
+   "ko": "Stoner K17 MCD Pistol",
+   "en": "Stoner K17 MCD Pistol"
+  },
+  {
+   "t": 23,
+   "ko": "Cockroach 돌격소총",
+   "en": "Cockroach assault rifle"
+  },
+  {
+   "t": 24,
+   "ko": "GLR40 Launcher",
+   "en": "GLR40 Launcher"
+  }
+ ]
+}

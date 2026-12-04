@@ -1,0 +1,126 @@
+{
+ "id": "MIJEHc3l8fw",
+ "summary_ko": "캐릭터를 영구 강화한다는 비밀 이스터에그 7개를 화면 문구로 소개하는 편집 영상입니다. 첫 번째 The Alien Mystery는 새벽 2시 Port Gellhorn 동쪽 숲에서 시작되며, 보상으로 최대 체력·스태미나·집중력 증가가 표시됩니다. 나머지 6개는 위치만 짧게 언급합니다.",
+ "summary_en": "An edited compilation that lists seven secret easter eggs said to upgrade your character, using on-screen text. The first, The Alien Mystery, starts in the woods east of Port Gellhorn at 2 AM and shows max health, stamina and focus increases; the other six are only briefly located.",
+ "items": [
+  {
+   "name": "The Alien Mystery",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Toilet Conspiracy",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Giant Strawberries",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "The Mind Maze",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Shooting Competition",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Brainwashing Experiment",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Hell Hole House",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "7"
+  },
+  {
+   "key": "spawn_time",
+   "value": "2 AM",
+   "value_ko": "새벽 2시(The Alien Mystery)"
+  },
+  {
+   "key": "reward",
+   "value": "Max health / stamina / focus increased",
+   "value_ko": "최대 체력·스태미나·집중력 증가(The Alien Mystery)"
+  }
+ ],
+ "steps_ko": [
+  "새벽 2시쯤 Port Gellhorn 동쪽으로 갑니다.",
+  "비상등이 깜빡이는 버려진 차를 찾습니다.",
+  "숲길을 따라 숲으로 들어갑니다.",
+  "여성을 납치하는 UFO를 찾아 그녀를 돕습니다.",
+  "퍼즐을 풀고 외계 생명체를 구출합니다."
+ ],
+ "steps_en": [
+  "Go to eastern Port Gellhorn around 2 AM.",
+  "Find the abandoned car with flashing hazard lights.",
+  "Follow the forest trail into the woods.",
+  "Find the UFO abducting a woman and help her.",
+  "Solve the puzzles and rescue the alien."
+ ],
+ "tips_ko": [
+  "The Toilet Conspiracy는 공중화장실의 QR 코드에서 시작합니다.",
+  "The Giant Strawberries는 Starlet Motel 밖의 Kyle 농약 살포 미션과 연결됩니다.",
+  "Hell Hole House는 밤에 찾아가며 Satan 보스전이 있습니다.",
+  "편집 영상이라 내레이션 없이 화면 문구로만 설명하며, 영상 속 주장은 확인되지 않았습니다."
+ ],
+ "tips_en": [
+  "The Toilet Conspiracy starts from a QR code in a public bathroom.",
+  "The Giant Strawberries ties to Kyle's crop-dusting missions outside the Starlet Motel.",
+  "Hell Hole House is visited at night and has a Satan boss fight.",
+  "It is an edited video with on-screen text only, no narration; its claims are not verified."
+ ],
+ "timeline": [
+  {
+   "t": 16,
+   "ko": "Secret 01/07 The Alien Mystery",
+   "en": "Secret 01/07: The Alien Mystery"
+  },
+  {
+   "t": 19,
+   "ko": "지도의 Port Gellhorn 동쪽 숲",
+   "en": "Woods east of Port Gellhorn on the map"
+  },
+  {
+   "t": 47,
+   "ko": "The Toilet Conspiracy",
+   "en": "The Toilet Conspiracy"
+  },
+  {
+   "t": 66,
+   "ko": "The Giant Strawberries",
+   "en": "The Giant Strawberries"
+  },
+  {
+   "t": 88,
+   "ko": "The Mind Maze",
+   "en": "The Mind Maze"
+  },
+  {
+   "t": 108,
+   "ko": "Shooting Competition",
+   "en": "Shooting Competition"
+  },
+  {
+   "t": 120,
+   "ko": "Brainwashing Experiment",
+   "en": "Brainwashing Experiment"
+  },
+  {
+   "t": 137,
+   "ko": "Hell Hole House",
+   "en": "Hell Hole House"
+  }
+ ]
+}

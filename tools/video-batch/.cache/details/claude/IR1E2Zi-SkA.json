@@ -1,0 +1,80 @@
+{
+ "id": "IR1E2Zi-SkA",
+ "summary_ko": "Mariana County Watson Bay의 한 집에서 전설급 금색 소음기 돌격소총을 얻는 영상입니다. 2층에서 시계, 컴퓨터의 금고 코드, 마약, 금색 AR을 챙기고 1층의 추적기 없는 차도 팔 수 있습니다.",
+ "summary_en": "Shows how to get a legendary golden suppressed AR from a house in Watson Bay, Mariana County. Upstairs are a watch, a computer with the safe code, narcotics and the golden AR; an untracked car downstairs can be sold.",
+ "items": [
+  {
+   "name": "Golden suppressed AR",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Untracked car",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "Untracked car: 17K",
+   "value_ko": "추적기 없는 차: 약 1만 7천 달러(영상 설명)",
+   "uncertain": true
+  },
+  {
+   "key": "other",
+   "label_ko": "현금(영상 설명)",
+   "label_en": "Cash (narration)",
+   "value": "30K+",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "Mariana County Watson Bay의 집으로 갑니다.",
+  "정면(시끄럽게) 또는 뒤쪽(조용히)으로 들어갑니다.",
+  "2층에서 시계를 챙기고 컴퓨터로 금고 코드를 확인합니다.",
+  "마약과 금색 소음기 AR을 챙깁니다.",
+  "1층으로 내려가 추적기 없는 차를 가져가 팝니다."
+ ],
+ "steps_en": [
+  "Go to the house in Watson Bay, Mariana County.",
+  "Enter from the front (loud) or the back (stealthy).",
+  "Upstairs, take the watch and use the computer to get the safe code.",
+  "Take the narcotics and the golden suppressed AR.",
+  "Go downstairs and take the untracked car to sell."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "금색 소음기 AR과 현금 소개",
+   "en": "Intro: golden suppressed AR and cash"
+  },
+  {
+   "t": 3,
+   "ko": "지도에서 Watson Bay 집 위치",
+   "en": "Map shows the house in Watson Bay"
+  },
+  {
+   "t": 7,
+   "ko": "정면 또는 뒤쪽 진입",
+   "en": "Front or back entry"
+  },
+  {
+   "t": 12,
+   "ko": "2층의 시계, 컴퓨터, 마약, 금색 AR",
+   "en": "Upstairs: watch, computer, narcotics, golden AR"
+  },
+  {
+   "t": 18,
+   "ko": "추적기 없는 차 판매",
+   "en": "Untracked car sold"
+  }
+ ]
+}

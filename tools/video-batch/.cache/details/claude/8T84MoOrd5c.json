@@ -1,0 +1,94 @@
+{
+ "id": "8T84MoOrd5c",
+ "summary_ko": "전설 총 3자루의 위치입니다. Black Eagle 총포상 Staff Only 구역의 코드로 얻는 Black Eagle Import Kalinga .50 Pistol, 소파의 NPC 근처 방의 Chromium W-10 SMG, Permit Keys 난파선의 금색 Assassin Nipper .38 Pistol을 보여 줍니다.",
+ "summary_en": "Three legendary gun locations: the Black Eagle Import Kalinga .50 Pistol behind the codes in the Black Eagle gun store, the Chromium W-10 SMG in a room by a couch NPC, and the gold Assassin Nipper .38 Pistol in a shipwreck on the Permit Keys.",
+ "items": [
+  {
+   "name": "Black Eagle Import Kalinga .50 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Chromium W-10 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "789987",
+   "label_ko": "키패드 문 코드",
+   "label_en": "Keypad door code"
+  },
+  {
+   "key": "other",
+   "value": "031462",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code"
+  }
+ ],
+ "steps_ko": [
+  "Black Eagle 총포상(Ammu-Nation distributor)에서 Staff Only 문으로 몰래 들어갑니다.",
+  "클립보드를 확인하고 키패드 문을 789987로 엽니다.",
+  "금고를 031462로 열어 Black Eagle Import Kalinga .50 Pistol을 얻습니다.",
+  "NPC(Zombix)가 앉아 있는 소파 근처 방에서 Chromium W-10 SMG를 얻습니다.",
+  "Permit Keys 표기 남동쪽의 목적지로 가서 해변 난파선의 수납칸을 뒤지면 Assassin Nipper .38 Pistol이 있습니다."
+ ],
+ "steps_en": [
+  "At the Black Eagle gun store (Ammu-Nation distributor), sneak through the Staff Only door.",
+  "Read the clipboard and open the keypad door with 789987.",
+  "Open the safe with 031462 for the Black Eagle Import Kalinga .50 Pistol.",
+  "Get the Chromium W-10 SMG from the room near the couch where an NPC (Zombix) sits.",
+  "Go to the waypoint south-east of the Permit Keys label and search the compartment of the beached shipwreck for the Assassin Nipper .38 Pistol."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Black Eagle Ammu-Nation 상점 정보",
+   "en": "Black Eagle Ammu-Nation store info"
+  },
+  {
+   "t": 2,
+   "ko": "Staff Only 문",
+   "en": "Staff Only door"
+  },
+  {
+   "t": 24,
+   "ko": "키패드 코드 789987",
+   "en": "Keypad code 789987"
+  },
+  {
+   "t": 32,
+   "ko": "금고 코드 031462",
+   "en": "Safe code 031462"
+  },
+  {
+   "t": 33,
+   "ko": "Black Eagle Import Kalinga .50 Pistol 획득",
+   "en": "Black Eagle Import Kalinga .50 Pistol pickup"
+  },
+  {
+   "t": 47,
+   "ko": "Chromium W-10 SMG 획득",
+   "en": "Chromium W-10 SMG pickup"
+  },
+  {
+   "t": 51,
+   "ko": "지도: Permit Keys 목적지 36 ft",
+   "en": "Map: Permit Keys destination 36 ft"
+  },
+  {
+   "t": 58,
+   "ko": "Assassin Nipper .38 Pistol 획득",
+   "en": "Assassin Nipper .38 Pistol pickup"
+  }
+ ]
+}

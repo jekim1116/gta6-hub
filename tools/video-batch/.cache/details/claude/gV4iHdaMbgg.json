@@ -1,0 +1,101 @@
+{
+ "id": "gV4iHdaMbgg",
+ "summary_ko": "Randy's Wish List의 Bravado Gauntlet Hellfire 공략입니다. Hamlet의 M7 junkyard에서 훔쳐 Leonida Auto World의 Randy에게 가져가면 $9,160을 받으며, 프리 로밍 무작위 스폰도 다룹니다.",
+ "summary_en": "Guide to the Bravado Gauntlet Hellfire for Randy's Wish List. Steal it from the M7 junkyard in Hamlet and take it to Randy at Leonida Auto World for $9,160; the video also covers its random free-roam spawn.",
+ "items": [
+  {
+   "name": "Bravado Gauntlet Hellfire",
+   "type_ko": "머슬카",
+   "type_en": "Muscle car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "$9,160"
+  },
+  {
+   "key": "sell_price",
+   "value": "$4,300"
+  },
+  {
+   "key": "register_fee",
+   "value": "$28,400"
+  },
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard",
+   "value_ko": "표준"
+  },
+  {
+   "key": "requirement",
+   "value": "Randy's hint",
+   "value_ko": "Randy에게 힌트를 받아야 junkyard에 차량이 있음"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도의 Randy's Wish List에서 Bravado Gauntlet Hellfire를 확인합니다.",
+  "Hamlet의 M7 junkyard 표시 지점으로 갑니다.",
+  "Clone Key로 차량 문을 엽니다.",
+  "Leonida Auto World의 Randy에게 가져가 $9,160을 받습니다."
+ ],
+ "steps_en": [
+  "Check the Bravado Gauntlet Hellfire on Randy's Wish List in the pause map.",
+  "Go to the M7 junkyard pin in Hamlet.",
+  "Open the car with Clone Key.",
+  "Take it to Randy at Leonida Auto World for $9,160."
+ ],
+ "tips_ko": [
+  "Randy에게 힌트를 받은 경우에만 junkyard에 차량이 있습니다.",
+  "프리 로밍에서도 찾을 수 있지만 스폰이 무작위라, 저장 후 차량이 나올 때까지 다시 불러와야 합니다."
+ ],
+ "tips_en": [
+  "The car is only at the junkyard if you got the hint from Randy.",
+  "It can also be found in free roam, but spawns are random: save and reload until it is there."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "지도의 Randy's Wish List 카드",
+   "en": "Randy's Wish List card on the map"
+  },
+  {
+   "t": 6,
+   "ko": "Hamlet의 M7 junkyard 위치",
+   "en": "M7 junkyard pin in Hamlet"
+  },
+  {
+   "t": 92,
+   "ko": "Clone Key 선택",
+   "en": "Clone Key prompt"
+  },
+  {
+   "t": 110,
+   "ko": "Leonida Auto World에서 $9,160 수령",
+   "en": "Randy pays $9,160 at Leonida Auto World"
+  },
+  {
+   "t": 121,
+   "ko": "프리 로밍 무작위 스폰 안내",
+   "en": "Free-roam random spawn note"
+  },
+  {
+   "t": 133,
+   "ko": "차량 정보와 판매가·등록비",
+   "en": "Vehicle stats with sell value and register cost"
+  }
+ ]
+}

@@ -1,7 +1,10 @@
 """Step 2: turn build/classes.npy into the GeoJSON the site draws.
 
   data/land.json     land polygons (holes are lakes and bays)
-  data/surface.json  polygons with a 'layer': park (green), sand, urban, building, paved (runways, plazas)
+  data/surface.json  polygons with a 'layer'. Drawn over the land: park (all green ground), then its tones forest
+                     (dark), wetland (light) and grass (bright) on top of it, sand, urban, building, paved (runways,
+                     plazas). Drawn under the land: shallow (the sea's lighter shelf) and shore (the palest water: the
+                     band along every coast, lakes and rivers). The deep sea is the map background.
   data/roads.json    road centre lines with a 'kind': highway, main
   data/streets.json  street centre lines (kind 'street'), loaded by the site after the first screen
   data/rails.json    railway centre lines
@@ -403,14 +406,35 @@ def shield_mask(shape):
     return m.astype(bool)
 
 
+def fill_tones(where, known):
+    """Splits the pixels of `where` among tone masks. Each pixel keeps the tone it is known to have; a pixel of no
+    known tone (under a letter, a road, a sea name) takes the tone most common around it, looking further out
+    where a big label leaves nothing known nearby. Returns {tone: mask}."""
+    names = list(known)
+    votes = np.full(where.shape, -1, np.int8)
+    for i, n in enumerate(names):
+        votes[known[n]] = i
+    todo = where & (votes < 0)
+    for k in (31, 101, 301):
+        if not todo.any():
+            break
+        score = np.stack([cv2.blur(known[n].astype(np.float32), (k, k)) for n in names])
+        ok = todo & (score.max(0) > 0)
+        votes[ok] = score.argmax(0)[ok].astype(np.int8)
+        todo &= ~ok
+    return {n: where & (votes == i) for i, n in enumerate(names)}
+
+
 # ---------- main ----------
 
 def main():
     DATA.mkdir(exist_ok=True)
     c = np.load(BUILD / 'classes.npy')
     labels = np.load(BUILD / 'labels_mask.npy')
+    labels_raw = labels
     x0, y0, x1, y1 = FRAME
     img = remove_grid(load_poster())[y0:y1, x0:x1]
+    under = []     # surface features drawn under the land (water tones)
     # How white the drawing is at a pixel (min RGB channel), tolerating a skeleton 1 px off the lane's centre.
     whiteness = cv2.dilate(img.min(2), K3)
 
@@ -423,6 +447,25 @@ def main():
     land &= ~clean(~land, min_size=0) | True
     save('land.json', feature_collection([{'type': 'Feature', 'properties': {}, 'geometry': {
         'type': 'Polygon', 'coordinates': p}} for p in polygons(land, eps=1.2, min_area=60, min_hole=80)]))
+
+    # Water tones. The poster tints its water by depth: the open sea is the darkest (red channel 0), a lighter shelf
+    # rings every coast (red 15-75), and the palest tint (red 75+) runs as a band along the shore and fills lakes and
+    # rivers. Letters, roads and the sea names on the water do not carry the tint: those pixels take the tone most
+    # common around them. The polygons are grown 3 px so they tuck under the land, which is drawn over them (an
+    # earlier shallow layer drawn above the land turned the interior sea-blue).
+    wr, wg, wb = (img[..., i].astype(np.int16) for i in range(3))
+    water_px = (ground == WATER) & (c == WATER) & ~labels_raw & (wg - wr > 55) & (wb >= wg - 8)
+    tones = {'shallow': water_px & (wr >= 15) & (wr < 75), 'shore': water_px & (wr >= 75)}
+    tones = fill_tones(ground == WATER, {'deep': water_px & (wr < 15), **tones})
+    for layer, m in tones.items():
+        if layer == 'deep':
+            continue
+        m = clean(m, close=2, open_=2, min_size=300)
+        m = cv2.dilate(m.astype(np.uint8), disk(3)).astype(bool)
+        polys = polygons(m, eps=1.2, min_area=300, min_hole=300)
+        under += [{'type': 'Feature', 'properties': {'layer': layer}, 'geometry': {'type': 'Polygon',
+                   'coordinates': p}} for p in polys]
+        print(f'  surface {layer}: {len(polys)}')
 
     # Route shields are white too, and their outlines would trace as small loop roads. Blank the road pixels under each
     # shield (positions from labels_source.py) and count the shield as covering, so the road is joined across it.
@@ -468,14 +511,29 @@ def main():
     green = clean((c == GREEN) & land, close=3, open_=2, min_size=300)
     sand = clean((c == SAND) & land, close=2, open_=1, min_size=120)
     building = clean(c == BUILDING, open_=1, min_size=40)
+    # Green tones, drawn over 'park' (all green ground). The poster paints dense forest and hill woods in a dark
+    # green (luminance under 122 on a 0-255 scale), marsh and wet prairie in a pale one (140 and over), and golf
+    # courses, orchards and lawns in a bright saturated green (green exceeds blue by 36 or more); the rest is its
+    # mid blue-green. Pixels under letters and roads take the tone around them, as for the water.
+    r, g, b = (img[..., i].astype(np.int16) for i in range(3))
+    lum = (r + 2 * g + b) // 4
+    green_px = (c == GREEN) & ~labels_raw & (g - r > 15) & (g > b + 3)
+    tones = fill_tones(c == GREEN, {'grass': green_px & (g - b >= 36), 'forest': green_px & (g - b < 36) & (lum < 122),
+                                    'wetland': green_px & (g - b < 36) & (lum >= 140),
+                                    'wood': green_px & (g - b < 36) & (lum >= 122) & (lum < 140)})
+    layers = [('park', green, 1.2, 300)]
+    layers += [(layer, clean(tones[layer] & green, close=2, open_=2, min_size=300), 1.2, 300)
+               for layer in ('forest', 'wetland', 'grass')]
+    layers += [('urban', urban, 1.5, 900), ('sand', sand, 1.2, 120), ('paved', paved, 1.0, 400),
+               ('building', building, 0.9, 40)]
     feats = []
-    for layer, m, eps, area in [('park', green, 1.2, 300), ('urban', urban, 1.5, 900), ('sand', sand, 1.2, 120),
-                                ('paved', paved, 1.0, 400), ('building', building, 0.9, 40)]:
+    for layer, m, eps, area in layers:
         polys = polygons(m, eps=eps, min_area=area, min_hole=area)
         feats += [{'type': 'Feature', 'properties': {'layer': layer}, 'geometry': {'type': 'Polygon',
                    'coordinates': p}} for p in polys]
         print(f'  surface {layer}: {len(polys)}')
-    save('surface.json', feature_collection(feats, 'layer'))
+    # Order matters: the site draws the features in file order (under-land tones first, then park, its tones on top).
+    save('surface.json', feature_collection(under + feats, 'layer'))
 
     # Road centre lines.
     width = ndimage.distance_transform_edt(road_lines) * 2

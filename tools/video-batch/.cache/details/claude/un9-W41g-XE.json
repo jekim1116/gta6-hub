@@ -1,0 +1,34 @@
+{
+ "id": "un9-W41g-XE",
+ "summary_ko": "숨겨진 현금과 무기가 있는 세 곳을 보여 줍니다. Hamlet 남쪽 습지 건물(호랑이가 사람을 먹는 곳)에서 금고 현금과 전설급 저격소총을, Hamlet에서 전설급 샷건을, South Vice-Dale County 부근에서 돈가방과 금고를 찾습니다.",
+ "summary_en": "Shows three spots with hidden cash and weapons: safe cash and a legendary sniper rifle in a wetland building south of Hamlet (where a tiger is eating someone), a legendary shotgun in Hamlet, and stash bags and a safe near South Vice-Dale County.",
+ "items": [
+  {"name": "Legendary sniper rifle", "type_ko": "저격소총", "type_en": "Sniper rifle"},
+  {"name": "Legendary shotgun", "type_ko": "샷건", "type_en": "Shotgun"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Hamlet과 Gambit Bay 사이의 웨이포인트로 가면 호랑이가 사람을 먹고 있는 건물이 나옵니다.",
+  "안쪽 방의 금고를 열고 금고와 탁자 위의 돈을 챙깁니다.",
+  "오른쪽 방 총기 케이스에서 전설급 저격소총을 줍습니다.",
+  "Hamlet 표시 지점에서 전설급 샷건과 노란 상자(선글라스)를 찾습니다.",
+  "South Vice-Dale County 부근(T.H. Power Station 근처)에서 돈가방과 금고를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the waypoint between Hamlet and Gambit Bay, where a tiger is eating someone in a building.",
+  "Open the safe in the back room and take the money from the safe and tables.",
+  "Pick up the legendary sniper rifle from the gun case in the room to the right.",
+  "At the Hamlet marker, find the legendary shotgun and a yellow box with sunglasses.",
+  "Near South Vice-Dale County (by T.H. Power Station), grab the stash bags and the safe."
+ ],
+ "tips_ko": ["Hamlet 장소에는 인질을 잡은 두 남자가 있습니다."],
+ "tips_en": ["At the Hamlet spot two guys are holding a hostage."],
+ "timeline": [
+  {"t": 3, "ko": "Hamlet 남쪽 웨이포인트 지도", "en": "Waypoint map south of Hamlet"},
+  {"t": 5, "ko": "호랑이와 안쪽 방 금고", "en": "The tiger and the back-room safe"},
+  {"t": 15, "ko": "총기 케이스의 전설급 저격소총", "en": "Legendary sniper rifle in the gun case"},
+  {"t": 18, "ko": "Hamlet 지도: 전설급 샷건", "en": "Hamlet map: legendary shotgun"},
+  {"t": 31, "ko": "노란 상자의 선글라스", "en": "Sunglasses in the yellow box"},
+  {"t": 35, "ko": "South Vice-Dale County 부근 지도", "en": "Map near South Vice-Dale County"}
+ ]
+}

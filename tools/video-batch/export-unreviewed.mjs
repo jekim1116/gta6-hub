@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {detailsFor} from './details.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const DATA = process.env.LEONIDA_DATA || path.join(HERE, '../../units/map-data/data');
@@ -66,7 +67,8 @@ if (!CLEAR) {
         map_scene_s: Number.isInteger(scene) && scene >= 0 && scene < item.duration_s ? scene : null,
         confidence: typeof a.confidence === 'number' ? a.confidence : 0, how_to_get_ko: a.how_to_get_ko || '',
         match_reason: `AI가 영상 속 지도를 읽은 위치 (위치 정확도 ${QKO[loc.quality]}) · 사람 검토 전`,
-        model: a.model || '', analyzed_at: a.analyzed_at || item.fetched_at}});
+        model: a.model || '', analyzed_at: a.analyzed_at || item.fetched_at},
+      ...(d => d ? {details: d} : {})(detailsFor(item.id, item.duration_s))});
   }
 }
 

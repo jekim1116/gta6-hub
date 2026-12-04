@@ -1,0 +1,55 @@
+{
+ "id": "b5sQEF7QKqg",
+ "summary_ko": "Chapter 1 미션 'Unwanted Attention' 중 들어가는 Hamlet(South Vice-Dale County)의 경찰 차량 보관소에서 '74 Declasse Vamos를 찾아 스캔하는 영상입니다. 스캔하면 컬렉션의 Muscle Cars 항목에 등록됩니다.",
+ "summary_en": "Finds and scans the '74 Declasse Vamos in the police impound lot in Hamlet, South Vice-Dale County, entered during the Chapter 1 mission 'Unwanted Attention'. The scan adds it to the Muscle Cars collection.",
+ "items": [
+  {
+   "name": "'74 Declasse Vamos",
+   "type_ko": "머슬카",
+   "type_en": "Muscle car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Unwanted Attention",
+   "value_ko": "Chapter 1 미션 (Cal과 함께 Brian을 위해 보관소에서 차량 회수)"
+  }
+ ],
+ "steps_ko": [
+  "Chapter 1 미션 'Unwanted Attention'을 진행합니다(목표: 보관소에서 Phoenix 찾기).",
+  "Hamlet의 울타리 쳐진 경찰 차량 보관소에 몰래 들어갑니다.",
+  "견인 트럭들 사이에 있는 파란색·흰색 머슬카를 휴대폰으로 스캔합니다.",
+  "컬렉션 화면의 Vehicles / Muscle Cars에 '74 Declasse Vamos가 등록됩니다."
+ ],
+ "steps_en": [
+  "Play the Chapter 1 mission 'Unwanted Attention' (objective: search the impound for the Phoenix).",
+  "Sneak into the fenced police impound lot in Hamlet.",
+  "Scan the blue-and-white muscle car among the tow trucks with your phone.",
+  "It is added to Vehicles / Muscle Cars as the '74 Declasse Vamos."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "보관소에 잠입",
+   "en": "Sneaking through the impound lot"
+  },
+  {
+   "t": 27,
+   "ko": "차량 스캔",
+   "en": "Scanning the car"
+  },
+  {
+   "t": 36,
+   "ko": "지도의 미션 'Unwanted Attention' 구역 (Hamlet)",
+   "en": "Map: 'Unwanted Attention' mission area in Hamlet"
+  },
+  {
+   "t": 45,
+   "ko": "컬렉션 Muscle Cars의 '74 Declasse Vamos",
+   "en": "Collection entry '74 Declasse Vamos under Muscle Cars"
+  }
+ ]
+}

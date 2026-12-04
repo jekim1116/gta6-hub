@@ -1,0 +1,102 @@
+{
+ "id": "_QQh0gj5Jj4",
+ "summary_ko": "전설급 무기 4개의 비밀 위치입니다. Washington Beach 북쪽 건물 옥상의 IAA SMS-01 Sniper, 다른 옥상의 Internal Affairs FF-SR Sniper, Gambit Bay 근처의 FIB SM-69 Sniper, 에어보트로 가는 늪지 금고의 Crabshack VF5 SMG를 소개합니다.",
+ "summary_en": "Four secret legendary weapon spots: the IAA SMS-01 Sniper on a rooftop at the north end of Washington Beach, the Internal Affairs FF-SR Sniper on another rooftop, the FIB SM-69 Sniper near Gambit Bay, and the Crabshack VF5 SMG from a safe in the marsh reached by airboat.",
+ "items": [
+  {
+   "name": "IAA SMS-01 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Internal Affairs FF-SR Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "FIB SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Crabshack VF5 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value": "DOUBLE SUCCESS"
+  },
+  {
+   "key": "reward",
+   "value": "$27,000",
+   "value_ko": "금고 현금 $27,000"
+  },
+  {
+   "key": "count",
+   "value": "4"
+  }
+ ],
+ "steps_ko": [
+  "1번: 지도에서 Vice Beach 북쪽, Washington Beach 반도 끝의 건물로 갑니다.",
+  "건물 엘리베이터로 꼭대기에 올라가 IAA SMS-01 Sniper를 챙기고 낙하산으로 내려옵니다.",
+  "2번: 다른 건물 옥상에서 Internal Affairs FF-SR Sniper를 얻습니다.",
+  "3번: Gambit Bay 근처에서 FIB SM-69 Sniper를 얻습니다.",
+  "4번: 에어보트로 Pelican River·Gullet Marsh 쪽 장소에 가서 비밀번호로 컴퓨터에 로그인하고, 금고 코드 DOUBLE SUCCESS로 금고를 열어 Crabshack VF5 SMG를 얻습니다."
+ ],
+ "steps_en": [
+  "1: On the map, go to the building at the tip of the Washington Beach peninsula, north of Vice Beach.",
+  "Take the elevator to the top, grab the IAA SMS-01 Sniper and parachute down.",
+  "2: Get the Internal Affairs FF-SR Sniper on another building's roof.",
+  "3: Get the FIB SM-69 Sniper near Gambit Bay.",
+  "4: Reach the spot near Pelican River and Gullet Marsh by airboat, log on to the computer with the password, and open the safe with code DOUBLE SUCCESS for the Crabshack VF5 SMG."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지도의 Washington Beach 건물",
+   "en": "Washington Beach building on the map"
+  },
+  {
+   "t": 8,
+   "ko": "건물 엘리베이터",
+   "en": "Building elevator"
+  },
+  {
+   "t": 12,
+   "ko": "IAA SMS-01 Sniper 획득",
+   "en": "IAA SMS-01 Sniper pickup"
+  },
+  {
+   "t": 25,
+   "ko": "Internal Affairs FF-SR Sniper",
+   "en": "Internal Affairs FF-SR Sniper"
+  },
+  {
+   "t": 33,
+   "ko": "FIB SM-69 Sniper",
+   "en": "FIB SM-69 Sniper"
+  },
+  {
+   "t": 41,
+   "ko": "에어보트로 늪지 이동",
+   "en": "Airboat to the marsh"
+  },
+  {
+   "t": 48,
+   "ko": "비밀번호와 금고 코드 DOUBLE SUCCESS",
+   "en": "Password and safe code DOUBLE SUCCESS"
+  },
+  {
+   "t": 81,
+   "ko": "Crabshack VF5 SMG 획득",
+   "en": "Crabshack VF5 SMG pickup"
+  }
+ ]
+}

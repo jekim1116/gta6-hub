@@ -1,0 +1,95 @@
+{
+ "id": "EK0moMtLmGY",
+ "summary_ko": "Randy의 위시리스트용 Ocelot Bloodless Jugular가 Vice City 바로 북쪽 Belleville의 짙은 파란색 집 차고 안에 있다는 영상입니다. 차고 문을 따고 들어가 등록하거나 Randy에게 팔 수 있습니다.",
+ "summary_en": "Shows the Ocelot Bloodless Jugular for Randy's wish list inside the garage of a dark blue house in Belleville, just north of Vice City. Break the garage open, then register it or sell it to Randy.",
+ "items": [
+  {
+   "name": "Ocelot Bloodless Jugular",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard"
+  },
+  {
+   "key": "sell_price",
+   "value": "$4,550"
+  },
+  {
+   "key": "register_fee",
+   "value": "$28,550"
+  },
+  {
+   "key": "contact",
+   "value": "Randy",
+   "value_ko": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Vice City 바로 북쪽 Belleville의 목적지(Emerald Springs 동쪽)로 갑니다.",
+  "진입 가능한 짙은 파란색 차고 문에서 스위트 스폿을 찾아 엽니다.",
+  "안에 있는 Ocelot Bloodless Jugular를 Key Cloner로 가져갑니다.",
+  "등록해서 소유하거나 Randy의 위시리스트로 팝니다."
+ ],
+ "steps_en": [
+  "Go to the destination in Belleville, just north of Vice City (east of Emerald Springs).",
+  "At the enterable dark blue garage door, find the sweet spot to break it open.",
+  "Take the Ocelot Bloodless Jugular inside with the Key Cloner.",
+  "Register it to keep it, or sell it to Randy for his wish list."
+ ],
+ "tips_ko": [
+  "이 차량은 리스폰됩니다."
+ ],
+ "tips_en": [
+  "The car respawns."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "'Randy 위시리스트용 Ocelot Jugular' 소개",
+   "en": "Intro: 'Ocelot Jugular for Randy's wish list'"
+  },
+  {
+   "t": 10,
+   "ko": "'Vice City 바로 북쪽 Belleville'",
+   "en": "'Belleville, just north of Vice City'"
+  },
+  {
+   "t": 14,
+   "ko": "일시정지 지도의 목적지",
+   "en": "Pause map destination"
+  },
+  {
+   "t": 18,
+   "ko": "짙은 파란색 차고 문 열기",
+   "en": "Opening the dark blue garage door"
+  },
+  {
+   "t": 37,
+   "ko": "차량 카드 (Key Cloner / Alarmed / Standard, $4,550 / $28,550)",
+   "en": "Vehicle card (Key Cloner / Alarmed / Standard, $4,550 / $28,550)"
+  },
+  {
+   "t": 40,
+   "ko": "리스폰된다는 설명",
+   "en": "Says it respawns"
+  },
+  {
+   "t": 52,
+   "ko": "등록 또는 Randy에게 판매",
+   "en": "Register it or sell to Randy"
+  }
+ ]
+}

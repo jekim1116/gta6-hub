@@ -9,6 +9,9 @@ Schema and display rules: aidlc-docs/construction/place-explorer/youtube-embed.m
 - optional `analysis` (AI reading of the video, shown as "AI 분석 · 검토 전"): object with string fields
   item, location_desc, location_ko, area, how_to_get_ko, match_reason, model, list `landmarks`,
   int-or-null `map_scene_s` (inside the video), number `confidence` in 0..1, ISO `analyzed_at`
+- optional `details` (video page, tools/video-batch/details-schema.md): summary_ko/summary_en strings (one non-empty),
+  items [{name,type_ko,type_en}], facts [{key in FACT_KEYS, value, value_ko?, label_ko/label_en for key other, uncertain?}],
+  steps_ko/steps_en and tips_ko/tips_en string lists of equal length, timeline [{t int inside the video, ko, en}] ascending
 - WARN (does not fail) when an approved/auto video has no place_ids (never shown: videos must be tied to the map)
 - WARN (does not fail) when fetched_at is older than 30 days: YouTube API data must be refreshed or deleted
   within 30 days (YouTube API Services Developer Policies).
@@ -25,10 +28,47 @@ STATUSES = {'approved', 'auto', 'pending'}
 TEXT = ('title', 'channel', 'item_name')
 FIELDS = set(TEXT) | {'id', 'published', 'duration_s', 'format', 'start_s', 'category', 'place_ids',
                       'link_method', 'status', 'fetched_at'}
-OPTIONAL = {'analysis'}
+OPTIONAL = {'analysis', 'details'}
 A_TEXT = ('item', 'location_desc', 'location_ko', 'area', 'how_to_get_ko', 'match_reason', 'model')
 A_FIELDS = set(A_TEXT) | {'landmarks', 'map_scene_s', 'confidence', 'analyzed_at'}
 MAX_AGE = 30
+FACT_KEYS = {'sell_price', 'register_fee', 'buy_price', 'reward', 'access', 'security', 'tracker', 'spawn_time',
+             'requirement', 'mission', 'contact', 'weapon_type', 'ammo', 'count', 'other'}
+D_FIELDS = {'summary_ko', 'summary_en', 'items', 'facts', 'steps_ko', 'steps_en', 'tips_ko', 'tips_en', 'timeline'}
+
+
+def check_details(d, v, e):
+    if not isinstance(d, dict): e('details must be an object'); return
+    extra = set(d) - D_FIELDS
+    if extra: e(f'details: unknown fields {sorted(extra)}')
+    missing = D_FIELDS - set(d)
+    if missing: e(f'details: missing fields {sorted(missing)}')
+    s = lambda x: isinstance(x, str)
+    if not (s(d.get('summary_ko')) and s(d.get('summary_en')) and (d['summary_ko'] or d['summary_en'])): e('details: summary_ko/summary_en must be strings, one non-empty')
+    items = d.get('items')
+    if not (isinstance(items, list) and all(isinstance(i, dict) and set(i) == {'name', 'type_ko', 'type_en'} and all(map(s, i.values())) and i['name'] for i in items)):
+        e('details.items must be [{name, type_ko, type_en}] with a name')
+    facts = d.get('facts')
+    if not isinstance(facts, list): e('details.facts must be a list'); facts = []
+    for f in facts:
+        if not (isinstance(f, dict) and f.get('key') in FACT_KEYS and s(f.get('value')) and f['value']): e(f'details.facts: bad fact {f!r}'); continue
+        extra = set(f) - {'key', 'value', 'value_ko', 'label_ko', 'label_en', 'uncertain'}
+        if extra: e(f'details.facts: unknown fields {sorted(extra)}')
+        if f['key'] == 'other' and not (s(f.get('label_ko')) and s(f.get('label_en')) and f['label_ko'] and f['label_en']): e('details.facts: key other needs label_ko and label_en')
+        if 'uncertain' in f and f['uncertain'] is not True: e('details.facts: uncertain must be true when present')
+    for k in ('steps', 'tips'):
+        ko, en = d.get(f'{k}_ko'), d.get(f'{k}_en')
+        if not (isinstance(ko, list) and isinstance(en, list) and all(map(s, ko + en))): e(f'details.{k}_ko/{k}_en must be string lists')
+        elif len(ko) != len(en): e(f'details.{k}_ko and {k}_en differ in length')
+    tl = d.get('timeline')
+    if not isinstance(tl, list): e('details.timeline must be a list'); tl = []
+    last = -1
+    for m in tl:
+        t = m.get('t') if isinstance(m, dict) else None
+        if not (isinstance(t, int) and not isinstance(t, bool) and t >= 0 and set(m) == {'t', 'ko', 'en'} and s(m['ko']) and s(m['en'])): e(f'details.timeline: bad moment {m!r}'); continue
+        if isinstance(v.get('duration_s'), int) and v['duration_s'] > 0 and t >= v['duration_s']: e(f'details.timeline: {t}s is after the end of the video')
+        if t < last: e('details.timeline must be ascending')
+        last = t
 
 
 def check_analysis(a, v, e):
@@ -90,6 +130,7 @@ def check(doc, ids, today):
         if v.get('link_method') not in METHODS: e(f'bad link_method {v.get("link_method")!r}')
         if v.get('status') not in STATUSES: e(f'bad status {v.get("status")!r}')
         if 'analysis' in v: check_analysis(v['analysis'], v, e)
+        if 'details' in v: check_details(v['details'], v, e)
         pids = v.get('place_ids')
         if not isinstance(pids, list): e('place_ids must be a list')
         else:

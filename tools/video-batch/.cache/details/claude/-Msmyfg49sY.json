@@ -1,0 +1,77 @@
+{
+ "id": "-Msmyfg49sY",
+ "summary_ko": "희귀 무기 세 곳을 소개하는 영상입니다. Mile Zero Air Station 동쪽 난파선 바닥 아래의 Assassin Nipper .38 Pistol, Black Eagle 창고 팔레트 뒤의 Black Eagle Import M306 TMR, Hamlet 갱 아지트의 Marabunta Grande KZ 59가 나옵니다.",
+ "summary_en": "Shows three rare weapons: the Assassin Nipper .38 Pistol under the floor of a shipwreck east of Mile Zero Air Station, the Black Eagle Import M306 TMR behind pallets in the Black Eagle warehouse, and the Marabunta Grande KZ 59 in a gang hideout in Hamlet.",
+ "items": [
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Black Eagle Import M306 TMR",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Marabunta Grande KZ 59",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Assassin Nipper .38 Pistol: available in Chapter One",
+   "value_ko": "Assassin Nipper .38 Pistol: Chapter One에서도 가능"
+  }
+ ],
+ "steps_ko": [
+  "Mile Zero Air Station 바로 동쪽(Southwind)의 난파선으로 가서 바닥 일부를 뜯어내고 Assassin Nipper .38 Pistol을 줍습니다.",
+  "Black Eagle Munitions 총포상 옆 Black Eagle 창고로 가서 직원들을 위협하고 지게차로 팔레트를 옮깁니다.",
+  "팔레트 뒤의 Black Eagle Import M306 TMR을 챙깁니다.",
+  "Hamlet의 갱 아지트(Robbery Opportunity)로 가서 차로 담을 넘고 적을 처치합니다.",
+  "단지 가운데 케이스에서 금색 Marabunta Grande KZ 59를 꺼냅니다."
+ ],
+ "steps_en": [
+  "Go to the shipwreck just east of Mile Zero Air Station (Southwind), remove a section of the floor and pick up the Assassin Nipper .38 Pistol.",
+  "At the Black Eagle warehouse next to the Black Eagle Munitions gun shop, threaten the workers and move the pallets with the forklift.",
+  "Take the Black Eagle Import M306 TMR from behind the pallets.",
+  "Go to the gang hideout in Hamlet (Robbery Opportunity), jump the wall with a car and kill the enemies.",
+  "Take the gold Marabunta Grande KZ 59 from the case in the middle of the compound."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "Mile Zero Air Station 동쪽 난파선 웨이포인트",
+   "en": "Waypoint at the shipwreck east of Mile Zero Air Station"
+  },
+  {
+   "t": 15,
+   "ko": "ASSASSIN NIPPER .38 PISTOL 획득",
+   "en": "ASSASSIN NIPPER .38 PISTOL picked up"
+  },
+  {
+   "t": 26,
+   "ko": "Black Eagle 창고",
+   "en": "Black Eagle warehouse"
+  },
+  {
+   "t": 30,
+   "ko": "지도의 Black Eagle 위치",
+   "en": "Map: Black Eagle location"
+  },
+  {
+   "t": 55,
+   "ko": "Hamlet 갱 아지트",
+   "en": "Gang hideout in Hamlet"
+  },
+  {
+   "t": 60,
+   "ko": "지도의 Robbery Opportunity, Hamlet",
+   "en": "Map: Robbery Opportunity, Hamlet"
+  }
+ ]
+}

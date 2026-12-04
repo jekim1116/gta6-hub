@@ -1,0 +1,56 @@
+{
+ "id": "pUVLTec-FvE",
+ "summary_ko": "Randy's Wish List의 Ascot Paragon(Ascot Queen Bee Paragon) 위치 영상입니다. Waning Sands와 Belville 동쪽 좁은 섬의 해변 저택(테니스 코트가 있는 집)에 항상 스폰됩니다.",
+ "summary_en": "Location video for the Ascot Paragon (Ascot Queen Bee Paragon) from Randy's Wish List. It always spawns at a beachfront mansion with a sunken tennis court on the narrow island east of Waning Sands and Belville.",
+ "items": [
+  {
+   "name": "Ascot Queen Bee Paragon",
+   "type_ko": "고급 세단",
+   "type_en": "Luxury car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Waning Sands·Belville 동쪽, Leith River와 Leaf Links 사이의 섬으로 갑니다.",
+  "테니스 코트가 있는 해변 저택으로 들어갑니다.",
+  "Smash Window로 창문을 깨고 탑승합니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the island east of Waning Sands and Belville, between Leith River and Leaf Links.",
+  "Enter the beachfront mansion with the sunken tennis court.",
+  "Get in with Smash Window."
+ ],
+ "tips_ko": [
+  "화면 문구에 따르면 Ascot Paragon은 항상 이 위치에 스폰됩니다."
+ ],
+ "tips_en": [
+  "The on-screen text says the Ascot Paragon always spawns at this location."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "'항상 이 위치에 스폰' 문구와 지도",
+   "en": "'Always spawns here' text over the map"
+  },
+  {
+   "t": 18,
+   "ko": "테니스 코트가 있는 저택",
+   "en": "Mansion with the tennis court"
+  },
+  {
+   "t": 26,
+   "ko": "Smash Window 선택",
+   "en": "Smash Window prompt"
+  },
+  {
+   "t": 32,
+   "ko": "Ascot Queen Bee Paragon 이름 표시",
+   "en": "Ascot Queen Bee Paragon name shown"
+  }
+ ]
+}

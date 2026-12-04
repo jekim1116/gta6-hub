@@ -1,0 +1,57 @@
+{
+ "id": "G3YF3QnbwbY",
+ "summary_ko": "Pfister Growler를 찾는 위치 영상입니다. Southside 북동쪽 끝, El Joven Blvd에 있는 Sunrise Premium Autos 대리점 판매 주차장에 세워져 있습니다.",
+ "summary_en": "Location video for the Pfister Growler. It is parked on the sales lot of the Sunrise Premium Autos dealership on El Joven Blvd, at the north-east edge of Southside.",
+ "items": [
+  {
+   "name": "Pfister Growler",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard",
+   "value_ko": "표준"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Southside 북쪽 끝, El Joven Blvd의 자동차 대리점 아이콘으로 갑니다.",
+  "Sunrise Premium Autos(NEW & USED) 간판이 있는 대리점 주차장으로 들어갑니다.",
+  "SALE 스티커가 붙은 판매 차량 중 Pfister Growler에 다가가 차량 정보를 확인합니다."
+ ],
+ "steps_en": [
+  "On the map, head to the car dealer icon on El Joven Blvd at the north edge of Southside.",
+  "Enter the lot of the dealership with the Sunrise Premium Autos (NEW & USED) sign.",
+  "Walk up to the Pfister Growler among the SALE-stickered cars and check its vehicle panel."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 15,
+   "ko": "Sunrise Premium Autos 간판",
+   "en": "Sunrise Premium Autos sign"
+  },
+  {
+   "t": 27,
+   "ko": "일시정지 지도에서 Southside 대리점 위치 표시",
+   "en": "Pause map marks the Southside dealership"
+  },
+  {
+   "t": 46,
+   "ko": "Pfister Growler 차량 정보 창",
+   "en": "Pfister Growler vehicle panel"
+  }
+ ]
+}

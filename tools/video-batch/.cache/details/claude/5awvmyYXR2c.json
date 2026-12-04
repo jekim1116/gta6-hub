@@ -1,0 +1,27 @@
+{
+ "id": "5awvmyYXR2c",
+ "summary_ko": "무지개색 고급 시계(제작자는 Rolex Daytona라고 부름)를 Casanova Island의 집 2층 침실에서 얻는 방법을 보여 줍니다. 계단을 올라 왼쪽 침실에 시계가 있고, 집 옷장의 Watches 항목에서 착용할 수 있습니다.",
+ "summary_en": "Shows how to get a rainbow luxury watch (the creator calls it a Rolex Daytona) from the upstairs bedroom of a house on Casanova Island. Go up the stairs and turn left; wear it from your home wardrobe under Watches.",
+ "items": [{"name": "Rainbow watch", "type_ko": "시계", "type_en": "Watch"}],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Vespucci Island 동쪽, Salton Memorial Island 북쪽의 Casanova Island에 있는 집으로 갑니다.",
+  "집에 들어가 계단을 올라 왼쪽 침실로 갑니다.",
+  "침실에 있는 시계를 줍습니다.",
+  "집 옷장의 Watches 항목에서 착용합니다."
+ ],
+ "steps_en": [
+  "Go to the house on Casanova Island, east of Vespucci Island and north of Salton Memorial Island.",
+  "Go inside, up the stairs and turn left into the bedroom.",
+  "Pick up the watch in the bedroom.",
+  "Wear it from your home wardrobe under Watches."
+ ],
+ "tips_ko": ["영상 음성은 섬 이름을 Cayo Perico라고 말하지만, 지도에는 Casanova Island가 표시됩니다."],
+ "tips_en": ["The narration says 'Cayo Perico', but the map shows Casanova Island."],
+ "timeline": [
+  {"t": 1, "ko": "무지개 시계 소개", "en": "Intro: the rainbow watch"},
+  {"t": 5, "ko": "지도의 Casanova Island 집", "en": "Map: the house on Casanova Island"},
+  {"t": 10, "ko": "침실에서 시계 줍기", "en": "Picking up the watch in the bedroom"},
+  {"t": 13, "ko": "옷장에서 착용", "en": "Wearing it from the wardrobe"}
+ ]
+}

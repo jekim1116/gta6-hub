@@ -1,0 +1,106 @@
+{
+ "id": "dspOT0NffsU",
+ "summary_ko": "GTA 6의 여러 이스터에그를 소개하는 영상입니다. Capri의 Leonida Pest Control 텐트 집(Breaking Bad 오마주), Mount Kalaga 근처 폐허의 Mario/Luigi 모자, 전작 주인공 색 페인트, 쓰레기통 속 변호사, Gunther Griffin Paper Company, 차고 세일의 Arthur Morgan 카우보이모자가 나옵니다.",
+ "summary_en": "A roundup of Easter eggs: the Leonida Pest Control tented house in Capri (Breaking Bad reference), Mario/Luigi hats at ruins near Mount Kalaga, paints named after past protagonists, a lawyer in a dumpster, Gunther Griffin Paper Company, and Arthur Morgan's cowboy hat at a yard sale.",
+ "items": [
+  {
+   "name": "Leonida Pest Control tented house",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Mario/Luigi hats",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Tropical Green Paint",
+   "type_ko": "페인트",
+   "type_en": "Paint"
+  },
+  {
+   "name": "Stormy Blue Paint",
+   "type_ko": "페인트",
+   "type_en": "Paint"
+  },
+  {
+   "name": "Pastel Peach Paint",
+   "type_ko": "페인트",
+   "type_en": "Paint"
+  },
+  {
+   "name": "Lawyer in a dumpster",
+   "type_ko": "랜덤 이벤트",
+   "type_en": "Random encounter"
+  },
+  {
+   "name": "Gunther Griffin Paper Company",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Arthur Morgan's cowboy hat",
+   "type_ko": "모자",
+   "type_en": "Hat"
+  }
+ ],
+ "facts": [
+  {
+   "key": "buy_price",
+   "value": "Arthur Morgan's cowboy hat: $35"
+  }
+ ],
+ "steps_ko": [
+  "Capri의 Tortoise Lake 바로 남쪽, Leonida Pest Control 텐트가 씌워진 집으로 가서 안으로 들어갑니다."
+ ],
+ "steps_en": [
+  "Go to the house tented by Leonida Pest Control just south of Tortoise Lake in Capri and walk inside."
+ ],
+ "tips_ko": [
+  "Mount Kalaga 근처 벽돌 폐허에서 장치의 연기 뒤 반투명 블록이 나타나면 그 아래를 쏘면 Mario/Luigi 모자가 나옵니다.",
+  "Tropical Green, Stormy Blue, Pastel Peach 페인트는 Franklin, Michael, Trevor를 가리킵니다.",
+  "Port Gellhorn의 차고 세일에서 Arthur Morgan의 카우보이모자를 $35에 팝니다."
+ ],
+ "tips_en": [
+  "At the brick ruins near Mount Kalaga, a device smokes and a translucent block spawns; shoot under it for Mario/Luigi hats.",
+  "The Tropical Green, Stormy Blue and Pastel Peach paints point to Franklin, Michael and Trevor.",
+  "A yard sale in Port Gellhorn sells Arthur Morgan's cowboy hat for $35."
+ ],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "Mount Kalaga 근처 폐허, Mario/Luigi 모자",
+   "en": "Ruins near Mount Kalaga, Mario/Luigi hats"
+  },
+  {
+   "t": 20,
+   "ko": "페인트 색상 이름",
+   "en": "Paint colour names"
+  },
+  {
+   "t": 30,
+   "ko": "지도에서 Capri 텐트 집 위치",
+   "en": "Map shows the tented house in Capri"
+  },
+  {
+   "t": 32,
+   "ko": "Leonida Pest Control 텐트와 Breaking Bad 집 내부",
+   "en": "Leonida Pest Control tent and Breaking Bad interior"
+  },
+  {
+   "t": 45,
+   "ko": "쓰레기통 속 변호사 이벤트",
+   "en": "Lawyer-in-a-dumpster encounter"
+  },
+  {
+   "t": 50,
+   "ko": "Gunther Griffin Paper Company 간판",
+   "en": "Gunther Griffin Paper Company sign"
+  },
+  {
+   "t": 58,
+   "ko": "Port Gellhorn 차고 세일의 카우보이모자 $35",
+   "en": "Port Gellhorn yard sale: cowboy hat for $35"
+  }
+ ]
+}

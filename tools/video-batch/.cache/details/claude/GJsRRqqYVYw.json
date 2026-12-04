@@ -1,0 +1,42 @@
+{
+ "id": "GJsRRqqYVYw",
+ "summary_ko": "숨겨진 무기 다섯 곳을 소개합니다. Pelican Valley 습지의 나무 데크 끝 창고(코드 0212)의 전설급 SMG, Mariana County 남쪽 건물의 전설급 소총, 글라이더 줄을 쏴서 떨어뜨리는 Turnt Nipper .38 Pistol, 호랑이가 있는 폐모텔의 전설급 사냥 소총, Ambrosia 부근 115호 바닥의 자동 권총이 나옵니다.",
+ "summary_en": "Covers five hidden weapons: a legendary SMG in a shed at the end of a wooden deck in the Pelican Valley marshes (code 0212), a legendary rifle in a building in southern Mariana County, the Turnt Nipper .38 Pistol dropped by shooting a glider's strings, a legendary hunting rifle at a broken-down motel with a tiger, and an automatic pistol on the floor of room 115 near Ambrosia.",
+ "items": [
+  {"name": "Legendary SMG", "type_ko": "기관단총", "type_en": "SMG"},
+  {"name": "Legendary rifle", "type_ko": "소총", "type_en": "Rifle"},
+  {"name": "Turnt Nipper .38 Pistol", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Legendary hunting rifle", "type_ko": "사냥 소총", "type_en": "Hunting rifle"},
+  {"name": "Automatic pistol (Glock with a switch)", "type_ko": "자동 권총", "type_en": "Automatic pistol"}
+ ],
+ "facts": [
+  {"key": "count", "value": "5 weapons", "value_ko": "무기 5개"},
+  {"key": "other", "label_ko": "창고 코드", "label_en": "Shed code", "value": "0212"},
+  {"key": "other", "label_ko": "자동 권총 위치", "label_en": "Automatic pistol room", "value": "Room 115", "value_ko": "115호"}
+ ],
+ "steps_ko": [
+  "전설급 SMG: Pelican Valley 옆 습지 웨이포인트로 가서 나무 데크 끝 창고에 코드 0212를 입력합니다.",
+  "전설급 소총: Mariana County 남쪽의 건물 안에서 줍습니다.",
+  "Turnt Nipper .38 Pistol: Mariana County 북쪽(Capri Sound, Tola Bay 부근)에서 글라이더 줄을 쏴서 떨어뜨립니다.",
+  "전설급 사냥 소총: Cottonmouth Lake 부근 호랑이가 있는 폐모텔 옆방 탁자 위에서 줍습니다.",
+  "자동 권총: Ambrosia 부근 모텔 115호 바닥에서 줍습니다."
+ ],
+ "steps_en": [
+  "Legendary SMG: go to the waypoint in the marsh by Pelican Valley and enter code 0212 on the shed at the end of the wooden deck.",
+  "Legendary rifle: pick it up inside a building in southern Mariana County.",
+  "Turnt Nipper .38 Pistol: in northern Mariana County (near Capri Sound and Tola Bay), shoot the glider's strings to drop it.",
+  "Legendary hunting rifle: at the broken-down motel with a tiger near Cottonmouth Lake, take it from the table in the room next door.",
+  "Automatic pistol: pick it up from the floor of room 115 near Ambrosia."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 3, "ko": "Pelican Valley 웨이포인트 지도", "en": "Pelican Valley waypoint map"},
+  {"t": 10, "ko": "창고 코드 0212", "en": "Shed code 0212"},
+  {"t": 13, "ko": "Mariana County 남쪽 건물의 전설급 소총", "en": "Legendary rifle in southern Mariana County"},
+  {"t": 20, "ko": "글라이더 줄 쏘기", "en": "Shooting the glider's strings"},
+  {"t": 29, "ko": "Turnt Nipper .38 Pistol", "en": "Turnt Nipper .38 Pistol"},
+  {"t": 33, "ko": "호랑이가 있는 폐모텔과 사냥 소총", "en": "Tiger motel and the hunting rifle"},
+  {"t": 47, "ko": "115호의 자동 권총", "en": "Automatic pistol in room 115"}
+ ]
+}

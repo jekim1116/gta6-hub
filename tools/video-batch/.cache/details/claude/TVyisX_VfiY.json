@@ -1,0 +1,31 @@
+{
+ "id": "TVyisX_VfiY",
+ "summary_ko": "전설급 무기 다섯 개 중 금색 무기 세 개를 포함한 위치를 보여 주는 짧은 영상입니다. 영상에 나오는 무기는 늪지 보트하우스의 Swamp Bait Akulus Revolver, 금색 Cruel Huntsman's SM-69 Sniper, Capri 남서쪽 부서진 팬보트 안의 금색 Turnt Nipper .38 Pistol, Watson Bay의 금색 La Polilla Negra VF-GI Assault Rifle입니다.",
+ "summary_en": "A short covering five legendary weapons, three of them gold. Shown are the Swamp Bait Akulus Revolver at a swamp boathouse, the gold Cruel Huntsman's SM-69 Sniper, the gold Turnt Nipper .38 Pistol inside a wrecked fan boat south-west of Capri, and the gold La Polilla Negra VF-GI Assault Rifle at Watson Bay.",
+ "items": [
+  {"name": "Swamp Bait Akulus Revolver", "type_ko": "리볼버", "type_en": "Revolver"},
+  {"name": "Cruel Huntsman's SM-69 Sniper", "type_ko": "저격소총", "type_en": "Sniper rifle"},
+  {"name": "Turnt Nipper .38 Pistol", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "La Polilla Negra VF-GI Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Swamp Bait Akulus Revolver: 늪지대 카운티의 보트하우스에서 찾습니다.",
+  "Turnt Nipper .38 Pistol: Capri 남서쪽, Tola Bay 서쪽 모래 해안의 지도 표시로 가서 숲속 부서진 팬보트 안에서 줍습니다.",
+  "La Polilla Negra VF-GI Assault Rifle: Mariana의 Watson Bay 지도 위치로 가서 경비를 처리하고 금고를 열어 꺼냅니다."
+ ],
+ "steps_en": [
+  "Swamp Bait Akulus Revolver: find it at a boathouse in the swamplands county.",
+  "Turnt Nipper .38 Pistol: go to the marker on the sandy coast south-west of Capri, west of Tola Bay, and pick it up inside the wrecked fan boat in the trees.",
+  "La Polilla Negra VF-GI Assault Rifle: go to the map spot at Watson Bay, Mariana, deal with the guards and pry it out of the safe."
+ ],
+ "tips_ko": ["Watson Bay 장소 위층에는 로켓 발사기와 현금도 있습니다."],
+ "tips_en": ["Upstairs at the Watson Bay spot there is also a rocket launcher and cash."],
+ "timeline": [
+  {"t": 6, "ko": "Swamp Bait Akulus Revolver, 늪지 보트하우스", "en": "Swamp Bait Akulus Revolver at a swamp boathouse"},
+  {"t": 13, "ko": "금색 Cruel Huntsman's SM-69 Sniper", "en": "Gold Cruel Huntsman's SM-69 Sniper"},
+  {"t": 21, "ko": "Capri 남서쪽 지도 표시", "en": "Map marker south-west of Capri"},
+  {"t": 25, "ko": "팬보트 안의 Turnt Nipper .38 Pistol", "en": "Turnt Nipper .38 Pistol in the fan boat"},
+  {"t": 30, "ko": "Watson Bay의 La Polilla Negra VF-GI Assault Rifle", "en": "La Polilla Negra VF-GI Assault Rifle at Watson Bay"}
+ ]
+}

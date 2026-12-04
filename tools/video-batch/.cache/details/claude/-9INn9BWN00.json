@@ -1,0 +1,47 @@
+{
+ "id": "-9INn9BWN00",
+ "summary_ko": "Luxury Watch #03 위치 영상입니다. Mariana County Key Lento의 어지러운 집 침실, 덧문 달린 창 아래 서랍장 위에 시계가 있습니다.",
+ "summary_en": "Shows Luxury Watch location #03: on a dresser under a shuttered window in a messy bedroom of a house on Key Lento, Mariana County.",
+ "items": [
+  {
+   "name": "Luxury Watch #03",
+   "type_ko": "수집품(시계)",
+   "type_en": "Collectible (watch)"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Mariana County의 Key Lento로 갑니다(Shoeless Keys 남동쪽).",
+  "집에 들어가 타일 바닥 침실의 창 아래 서랍장으로 갑니다.",
+  "'WATCH' 상호작용으로 시계를 줍습니다."
+ ],
+ "steps_en": [
+  "Go to Key Lento in Mariana County (south-east of Shoeless Keys).",
+  "Walk into the house to the dresser under the window in the tiled bedroom.",
+  "Use the 'WATCH' prompt to pick it up."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "어지러운 방의 서랍장으로 이동",
+   "en": "Walking to the dresser in the messy room"
+  },
+  {
+   "t": 5,
+   "ko": "'WATCH' 상호작용",
+   "en": "'WATCH' prompt"
+  },
+  {
+   "t": 14,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 17,
+   "ko": "건물 내부 3D 보기",
+   "en": "Interior 3D building view"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "id": "2bjZ_2WLWhw",
+ "summary_ko": "Randy's Wish List의 Pegassi '96 Infernus 위치 영상입니다. Capri 북서쪽 끝, Capri Sound로 튀어나온 작은 곶에 등장하며 가끔 다른 차가 대신 있습니다.",
+ "summary_en": "Shows where the Pegassi '96 Infernus for Randy's Wish List spawns: a small point jutting into Capri Sound at the north-west edge of Capri. Sometimes a different car is there instead.",
+ "items": [
+  {
+   "name": "Pegassi '96 Infernus",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Smash Window / Clone Key",
+   "value_ko": "창문 깨기 또는 키 복제"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Capri 북서쪽, Capri Sound로 튀어나온 곶으로 갑니다.",
+  "Smash Window 또는 Clone Key로 Infernus에 탑니다."
+ ],
+ "steps_en": [
+  "Go to the point jutting into Capri Sound at the north-west edge of Capri.",
+  "Get into the Infernus with Smash Window or Clone Key."
+ ],
+ "tips_ko": [
+  "다른 차(영상에서는 Bravado Bison1800)가 있으면 게임을 저장한 뒤 그 저장을 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If another car is there (a Bravado Bison1800 in the video), save the game and reload that save."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도에서 Capri 곶 위치 확대",
+   "en": "Map zooms to the point at Capri"
+  },
+  {
+   "t": 15,
+   "ko": "다른 차일 때 저장 후 다시 불러오라는 안내",
+   "en": "Text: if it is another car, save and reload"
+  },
+  {
+   "t": 29,
+   "ko": "Smash Window / Clone Key 안내",
+   "en": "Smash Window / Clone Key prompts"
+  },
+  {
+   "t": 36,
+   "ko": "대신 나온 Bravado Bison1800",
+   "en": "Alternate car: Bravado Bison1800"
+  },
+  {
+   "t": 58,
+   "ko": "Pegassi '96 Infernus 차량명 표시",
+   "en": "Vehicle name 'Pegassi '96 Infernus' shown"
+  }
+ ]
+}

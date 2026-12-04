@@ -1,0 +1,103 @@
+{
+ "id": "2eew-IX74PU",
+ "summary_ko": "금색 총 4정의 위치를 소개하는 영상입니다. Black Eagle Ammu-Nation 옆 창고 사무실 금고의 금색 Black Eagle Import Kalinka .50, Pelican Valley 늪지 오두막의 금색 Swamp Bait Akulus Revolver와 Cruel Huntsman's SM-69 Sniper, Manatee Motel의 금색 Kingfishers Laird 350 Sniper가 나옵니다.",
+ "summary_en": "Shows four gold gun locations: the gold Black Eagle Import Kalinka .50 in a safe in the warehouse office next to the Black Eagle Ammu-Nation, the gold Swamp Bait Akulus Revolver and Cruel Huntsman's SM-69 Sniper at a shack in the Pelican Valley swamp, and the gold Kingfishers Laird 350 Sniper at the Manatee Motel.",
+ "items": [
+  {
+   "name": "Black Eagle Import Kalinka .50 Caliber Pistol (gold)",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Swamp Bait Akulus Revolver (gold)",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "Cruel Huntsman's SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Kingfishers Laird 350 Sniper (gold)",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "창고 사무실 키패드 코드",
+   "label_en": "Warehouse office keypad code",
+   "value": "789-987"
+  },
+  {
+   "key": "other",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value": "031462"
+  }
+ ],
+ "steps_ko": [
+  "Black Eagle Ammu-Nation 사무실의 클립보드와 표적 숫자(789-987)를 확인합니다.",
+  "옆 창고 사무실 키패드에 789-987을 입력합니다.",
+  "컴퓨터 메모(Mom's Bday 03/14/62)를 보고 금고에 031462를 입력해 금색 Kalinka .50 권총을 얻습니다.",
+  "첫 지도 위치 근처의 4x4 플랫베드 트럭을 타고 Pelican Valley 늪지(Gullet Marsh 남쪽, Cottonmouth Lake 근처)의 오두막으로 가서 총 두 정을 챙깁니다.",
+  "Manatee Motel 맨 왼쪽 방에서 금색 Kingfishers Laird 350 Sniper를 얻습니다."
+ ],
+ "steps_en": [
+  "At the Black Eagle Ammu-Nation, read the office clipboard and the target numbers (789-987).",
+  "Enter 789-987 on the warehouse office keypad next door.",
+  "Read the computer note (Mom's Bday 03/14/62) and enter 031462 in the safe for the gold Kalinka .50 pistol.",
+  "Take one of the 4x4 flatbed trucks near the first map spot to the shack in the Pelican Valley swamp (south of Gullet Marsh, near Cottonmouth Lake) and take the two guns.",
+  "Get the gold Kingfishers Laird 350 Sniper in the far-left room of the Manatee Motel."
+ ],
+ "tips_ko": [
+  "늪지 오두막은 근처의 4x4 플랫베드 트럭으로 가는 것이 좋습니다."
+ ],
+ "tips_en": [
+  "Use one of the nearby 4x4 flatbed trucks to reach the swamp shack."
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "지도의 Black Eagle Ammu-Nation",
+   "en": "Map: Black Eagle Ammu-Nation"
+  },
+  {
+   "t": 5,
+   "ko": "사무실 클립보드와 표적 숫자 789-987",
+   "en": "Office clipboard and target numbers 789-987"
+  },
+  {
+   "t": 29,
+   "ko": "컴퓨터 메모의 금고 코드",
+   "en": "Computer note with the safe code"
+  },
+  {
+   "t": 36,
+   "ko": "Black Eagle Import Kalinka .50 획득",
+   "en": "Black Eagle Import Kalinka .50 obtained"
+  },
+  {
+   "t": 42,
+   "ko": "Pelican Valley 늪지 웨이포인트",
+   "en": "Waypoint in the Pelican Valley swamp"
+  },
+  {
+   "t": 51,
+   "ko": "Swamp Bait Akulus Revolver와 SM-69 Sniper",
+   "en": "Swamp Bait Akulus Revolver and SM-69 Sniper"
+  },
+  {
+   "t": 56,
+   "ko": "지도의 Manatee Motel",
+   "en": "Map: Manatee Motel"
+  },
+  {
+   "t": 61,
+   "ko": "Kingfishers Laird 350 Sniper 획득",
+   "en": "Kingfishers Laird 350 Sniper obtained"
+  }
+ ]
+}

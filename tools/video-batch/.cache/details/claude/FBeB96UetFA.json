@@ -1,0 +1,33 @@
+{
+ "id": "FBeB96UetFA",
+ "summary_ko": "좋은 시계를 얻을 수 있는 세 곳을 보여 줍니다. 세 번째 위치는 Vice-Dale County Leaf Links 섬 동쪽 기슭의 차고로, 차고 문을 올리면 빨간 수납장 위에 시계가 있습니다. 첫 번째와 두 번째 위치는 지도 지명이 보이지 않아 특정할 수 없습니다.",
+ "summary_en": "Shows three places to find nice watches. Location 3 is a garage on the east shore of the Leaf Links island in Vice-Dale County, where the watch sits on a red cabinet behind the garage door. Locations 1 and 2 cannot be pinned down because no map names are visible.",
+ "items": [{"name": "Watch", "type_ko": "시계", "type_en": "Watch"}],
+ "facts": [
+  {"key": "count", "value": "3 locations", "value_ko": "3곳"},
+  {"key": "other", "label_ko": "1번 위치 키패드 코드", "label_en": "Location 1 keypad code", "value": "731997"}
+ ],
+ "steps_ko": [
+  "1번 위치: 키패드에 코드 731997을 입력해 들어갑니다.",
+  "2번 위치: 거실 협탁 위의 시계를 줍습니다.",
+  "3번 위치: Penmarch Isle을 마주한 Leaf Links 동쪽 기슭의 목적지로 갑니다.",
+  "차고 문을 올리고 빨간 수납장 위의 시계를 줍습니다."
+ ],
+ "steps_en": [
+  "Location 1: enter code 731997 on the keypad to get in.",
+  "Location 2: pick up the watch from the living-room side table.",
+  "Location 3: go to the destination on the east shore of Leaf Links, facing Penmarch Isle.",
+  "Lift the garage door and take the watch from the red cabinet."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 4, "ko": "1번 위치 지도", "en": "Location 1 map"},
+  {"t": 19, "ko": "키패드 코드 731997", "en": "Keypad code 731997"},
+  {"t": 30, "ko": "2번 위치 지도", "en": "Location 2 map"},
+  {"t": 38, "ko": "거실 협탁의 시계", "en": "Watch on the living-room side table"},
+  {"t": 41, "ko": "3번 위치 지도: Leaf Links", "en": "Location 3 map: Leaf Links"},
+  {"t": 51, "ko": "차고 문 올리기", "en": "Lifting the garage door"},
+  {"t": 54, "ko": "빨간 수납장 위의 시계", "en": "Watch on the red cabinet"}
+ ]
+}

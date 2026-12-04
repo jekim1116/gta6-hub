@@ -1,0 +1,71 @@
+{
+ "id": "-ji0Iqlt-P0",
+ "summary_ko": "M306 TMR을 일찍 무료로 얻는 방법입니다. 상점에서는 'Get gold in all ranges' 조건으로 잠겨 있지만, 공장(화면 표기 'Black Eagle Import') 안 차량에서 소음기 달린 TMR을 가져올 수 있습니다.",
+ "summary_en": "Gets the M306 TMR early and free. In the shop it is locked behind 'Get gold in all ranges', but you can take a silenced TMR from a vehicle inside a factory (on-screen 'Black Eagle Import').",
+ "items": [
+  {
+   "name": "M306 TMR",
+   "type_ko": "전술 소총",
+   "type_en": "Tactical rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Shop unlock: Get gold in all ranges",
+   "value_ko": "상점 해금 조건: 모든 사격장에서 금메달"
+  },
+  {
+   "key": "other",
+   "value": "Longarms > Tactical Rifles",
+   "label_ko": "상점 분류",
+   "label_en": "Shop category"
+  }
+ ],
+ "steps_ko": [
+  "상점의 Longarms > Tactical Rifles에 있는 TMR은 'Get gold in all ranges'(Rodgers Ranch & Shooting, Griffin Shooting Range 등 모든 사격장 금메달) 조건으로 잠겨 있습니다.",
+  "무료로 얻으려면 파트너와 함께 공장에 들어갑니다(수배 1성).",
+  "차량으로 가서 상자를 치우고 소음기 달린 M306 TMR을 챙깁니다.",
+  "원하면 CCTV 영상을 지우고, 파트너가 NPC의 주의를 끄는 동안 뒷문으로 나갑니다."
+ ],
+ "steps_en": [
+  "In the shop, the TMR under Longarms > Tactical Rifles is locked behind 'Get gold in all ranges' (gold in every range such as Rodgers Ranch & Shooting and Griffin Shooting Range).",
+  "To get it free, enter the factory with your partner (one wanted star).",
+  "Go to the vehicle, remove the boxes and grab the silenced M306 TMR.",
+  "Optionally remove the camera footage, then leave by the back door while your partner distracts the NPCs."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "M306 TMR 소개",
+   "en": "M306 TMR intro"
+  },
+  {
+   "t": 9,
+   "ko": "상점 TMR: 'Get gold in all ranges'",
+   "en": "Shop TMR: 'Get gold in all ranges'"
+  },
+  {
+   "t": 16,
+   "ko": "사격장 카드 Rodgers Ranch & Shooting, Griffin",
+   "en": "Range cards Rodgers Ranch & Shooting, Griffin"
+  },
+  {
+   "t": 25,
+   "ko": "공장 잠입",
+   "en": "Entering the factory"
+  },
+  {
+   "t": 47,
+   "ko": "'Black Eagle Import' 표기",
+   "en": "'Black Eagle Import' text"
+  },
+  {
+   "t": 50,
+   "ko": "일시정지 지도의 공장 마커",
+   "en": "Pause map marker for the factory"
+  }
+ ]
+}

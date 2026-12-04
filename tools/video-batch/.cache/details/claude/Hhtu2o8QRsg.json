@@ -1,0 +1,102 @@
+{
+ "id": "Hhtu2o8QRsg",
+ "summary_ko": "희귀한 소음기 무기 세 곳을 소개하는 영상입니다. Millport 컨테이너 위의 Copperhead's W-14 Rifle, Grassrivers 남쪽 Watson Bay 단지 2층의 La Polilla Negra VF-G1 Assault Rifle, Vice City 북쪽 소방서 옆 집 침실의 Chromium W-10 SMG입니다.",
+ "summary_en": "Shows three rare suppressed weapons: Copperhead's W-14 Rifle on shipping crates at Millport, the La Polilla Negra VF-G1 Assault Rifle upstairs in a compound at Watson Bay south of Grassrivers, and the Chromium W-10 SMG in a bedroom of a house next to a firehouse at the top of Vice City.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Copperhead's W-14 Rifle",
+   "type_ko": "소총",
+   "type_en": "Rifle"
+  },
+  {
+   "name": "KZ-59 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Wrench",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "Chromium W-10 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "Watson Bay 금고 코드",
+   "label_en": "Watson Bay safe code",
+   "value": "1819"
+  }
+ ],
+ "steps_ko": [
+  "지도 위쪽 Millport로 가서 컨테이너들 위를 건너뛰어 상자 속 Copperhead's W-14 Rifle을 얻습니다.",
+  "Grassrivers 남쪽 Watson Bay의 단지로 가서 정면을 피해 돌아간 뒤 담을 넘어 방수포 옆을 조용히 지나갑니다.",
+  "창문이나 문으로 2층 방에 올라가 금고(코드 1819)에서 현금을 챙깁니다.",
+  "금고 바로 옆에서 La Polilla Negra VF-G1을 줍습니다.",
+  "Vice City 북쪽 소방서 옆 집의 침실, 침대 옆에서 Chromium W-10 SMG를 얻습니다."
+ ],
+ "steps_en": [
+  "Go to Millport near the top of the map and hop across the shipping crates to the crate with Copperhead's W-14 Rifle.",
+  "At the Watson Bay compound south of Grassrivers, avoid the front, go around, jump over and move quietly past the tarp.",
+  "Go up through the window or door to the upstairs rooms and open the safe (code 1819) for cash.",
+  "Pick up the La Polilla Negra VF-G1 right past the safe.",
+  "In the house next to a firehouse at the top of Vice City, get the Chromium W-10 SMG by the bed in the bedroom."
+ ],
+ "tips_ko": [
+  "영상은 La Polilla Negra VF-G1을 게임 최고의 소음기 돌격소총 중 하나로 소개합니다."
+ ],
+ "tips_en": [
+  "The video calls the La Polilla Negra VF-G1 one of the best suppressed ARs in the game."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "La Polilla Negra VF-G1 소개",
+   "en": "Intro: La Polilla Negra VF-G1"
+  },
+  {
+   "t": 16,
+   "ko": "지도의 Millport 위치",
+   "en": "Map: Millport"
+  },
+  {
+   "t": 21,
+   "ko": "컨테이너 건너뛰기",
+   "en": "Crate hopping"
+  },
+  {
+   "t": 31,
+   "ko": "Copperhead's W-14 Rifle 획득",
+   "en": "Copperhead's W-14 Rifle obtained"
+  },
+  {
+   "t": 36,
+   "ko": "지도의 Watson Bay 단지",
+   "en": "Map: Watson Bay compound"
+  },
+  {
+   "t": 53,
+   "ko": "금고 코드 1819, KZ-59 Assault Rifle",
+   "en": "Safe code 1819, KZ-59 Assault Rifle"
+  },
+  {
+   "t": 59,
+   "ko": "La Polilla Negra VF-G1 획득",
+   "en": "La Polilla Negra VF-G1 obtained"
+  },
+  {
+   "t": 78,
+   "ko": "Chromium W-10 SMG 획득",
+   "en": "Chromium W-10 SMG obtained"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": "7i7k36IX2Oo",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰의 Annis Hellion 공략입니다. Port Gellhorn 남쪽 Orchard Avenue의 파란 집 진입로에 있는 '95 Hellion을 훔쳐 Moses에게 가져갑니다.",
+ "summary_en": "Guide to the Annis Hellion in the 'Steal Vehicles for Moses' job. Steal the '95 Hellion from the driveway of a blue house on Orchard Avenue in southern Port Gellhorn and take it to Moses.",
+ "items": [
+  {
+   "name": "Annis Hellion ('95 Hellion)",
+   "type_ko": "SUV",
+   "type_en": "SUV"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도의 의뢰 카드에서 Annis Hellion을 확인합니다. Orchard Avenue의 한 집에 주차되어 있습니다.",
+  "Port Gellhorn 남쪽 Orchard Ave의 수색 구역으로 가서 '95 Hellion을 찾습니다.",
+  "파란 집 진입로의 Hellion에 침입해 탑승합니다.",
+  "Moses에게 차량을 가져갑니다."
+ ],
+ "steps_en": [
+  "Check the Annis Hellion job card on the pause map: it is parked at one of the houses on Orchard Avenue.",
+  "Go to the search area on Orchard Ave in southern Port Gellhorn and look for the '95 Hellion.",
+  "Break into the Hellion in the blue house's driveway.",
+  "Take the car to Moses."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도의 의뢰 카드와 수색 구역",
+   "en": "Job card and search area on the map"
+  },
+  {
+   "t": 20,
+   "ko": "파란 집 앞 Hellion",
+   "en": "Hellion at the blue house"
+  },
+  {
+   "t": 65,
+   "ko": "Moses에게 배달",
+   "en": "Delivered to Moses"
+  }
+ ]
+}

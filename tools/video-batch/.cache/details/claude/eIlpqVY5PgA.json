@@ -1,0 +1,39 @@
+{
+ "id": "eIlpqVY5PgA",
+ "summary_ko": "숨겨진 금색 무기를 포함한 무기 다섯 개의 위치를 보여 줍니다. 첫 번째인 금색 Comshot 12 Shotgun은 Gambit Bay 남쪽 Key Lento의 건물 침실에 있고, 이어서 Turnt Nipper .38 Pistol, Kingpin Heathen Assault Rifle, Soldier's Combat Knife, Buntosaurus Bat이 나옵니다.",
+ "summary_en": "Shows five weapon spots, including hidden gold weapons. First, the gold Comshot 12 Shotgun is in a building's bedroom on Key Lento, south of Gambit Bay; then the Turnt Nipper .38 Pistol, Kingpin Heathen Assault Rifle, Soldier's Combat Knife and Buntosaurus Bat.",
+ "items": [
+  {"name": "Comshot 12 Shotgun (gold)", "type_ko": "샷건", "type_en": "Shotgun"},
+  {"name": "Turnt Nipper .38 Pistol (gold)", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Kingpin Heathen Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "Soldier's Combat Knife", "type_ko": "근접 무기", "type_en": "Melee weapon"},
+  {"name": "Buntosaurus Bat", "type_ko": "근접 무기", "type_en": "Melee weapon"}
+ ],
+ "facts": [
+  {"key": "count", "value": "5 weapons", "value_ko": "무기 5개"}
+ ],
+ "steps_ko": [
+  "금색 Comshot 12 Shotgun: Key Lento 지명 바로 남서쪽의 웨이포인트로 가서 건물에 들어가 침실 문 쪽에서 줍습니다.",
+  "Turnt Nipper .38 Pistol: Capri Sound와 Bobcat Bight 부근 지도 위치에서 금색 .38을 줍습니다.",
+  "Kingpin Heathen Assault Rifle: Vespucci 부근 지도 위치에서 줍습니다.",
+  "Soldier's Combat Knife와 Buntosaurus Bat: 각각 Mariana 쪽과 Frogswater 부근 지도 위치에서 줍습니다."
+ ],
+ "steps_en": [
+  "Gold Comshot 12 Shotgun: go to the waypoint just south-west of the Key Lento label, get into the building and pick it up by the bedroom door.",
+  "Turnt Nipper .38 Pistol: pick up the gold .38 at the map spot near Capri Sound and Bobcat Bight.",
+  "Kingpin Heathen Assault Rifle: pick it up at the map spot near Vespucci.",
+  "Soldier's Combat Knife and Buntosaurus Bat: at the map spots toward Mariana and near Frogswater."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 1, "ko": "Key Lento 웨이포인트 지도", "en": "Key Lento waypoint on the map"},
+  {"t": 7, "ko": "금색 Comshot 12 Shotgun 줍기", "en": "Picking up the gold Comshot 12 Shotgun"},
+  {"t": 10, "ko": "Capri Sound 부근 지도", "en": "Map near Capri Sound"},
+  {"t": 17, "ko": "Turnt Nipper .38 Pistol", "en": "Turnt Nipper .38 Pistol"},
+  {"t": 22, "ko": "Vespucci 부근 지도", "en": "Map near Vespucci"},
+  {"t": 33, "ko": "Kingpin Heathen Assault Rifle", "en": "Kingpin Heathen Assault Rifle"},
+  {"t": 51, "ko": "Soldier's Combat Knife", "en": "Soldier's Combat Knife"},
+  {"t": 57, "ko": "Buntosaurus Bat", "en": "Buntosaurus Bat"}
+ ]
+}

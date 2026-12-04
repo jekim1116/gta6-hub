@@ -1,0 +1,70 @@
+{
+ "id": "hRUAVHVmztw",
+ "summary_ko": "Chapter 1부터 무료로 얻을 수 있는 전설 금색 총 2자루, Assassin Nipper .38과 Smuggler Gorse 425의 위치입니다. 둘 다 Maroon Key 서쪽 Permit Keys 섬들에 있고 Jason의 선착장 보트로 갑니다.",
+ "summary_en": "Two legendary golden guns you can get for free from Chapter 1: the Assassin Nipper .38 and the Smuggler Gorse 425. Both are on the Permit Keys west of Maroon Key, reached by the boat at Jason's dock.",
+ "items": [
+  {
+   "name": "Assassin Nipper .38",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Smuggler Gorse 425",
+   "type_ko": "샷건",
+   "type_en": "Shotgun"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Available from Chapter 1",
+   "value_ko": "Chapter 1부터 가능"
+  },
+  {
+   "key": "buy_price",
+   "value": "$0",
+   "value_ko": "무료(제목)"
+  }
+ ],
+ "steps_ko": [
+  "Jason의 선착장에 정박된 보트를 탑니다.",
+  "Maroon Key 서쪽의 Permit Keys로 가서 해변에 걸린 나무 보트를 찾습니다.",
+  "갑판에 올라 해치를 열면 소음기 권총 Assassin Nipper .38이 있습니다.",
+  "Permit Keys 최북단 섬으로 가서 해안을 따라 작게 기울어진 보트까지 가면 바로 옆 땅에 Smuggler Gorse 425가 있습니다."
+ ],
+ "steps_en": [
+  "Take the boat parked at Jason's dock.",
+  "Head to the Permit Keys west of Maroon Key and find the beached wooden boat.",
+  "Climb on deck and open the hatch for the silenced Assassin Nipper .38.",
+  "Go to the northernmost Permit Keys island and follow the shore to a small tilted boat; the Smuggler Gorse 425 is on the ground beside it."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "무기 휠의 SMUGGLER GORSE 425 (LONGARM)",
+   "en": "Weapon wheel: SMUGGLER GORSE 425 (LONGARM)"
+  },
+  {
+   "t": 11,
+   "ko": "'ASSASSIN NIPPER .38' 타이틀",
+   "en": "'ASSASSIN NIPPER .38' title"
+  },
+  {
+   "t": 16,
+   "ko": "지도: Permit Keys, Maroon Key",
+   "en": "Map: Permit Keys, Maroon Key"
+  },
+  {
+   "t": 29,
+   "ko": "Smuggler Gorse 425 정보 카드",
+   "en": "Smuggler Gorse 425 stats card"
+  },
+  {
+   "t": 36,
+   "ko": "지도: Permit Keys 최북단 섬",
+   "en": "Map: northernmost Permit Keys island"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "m5nm_6L7okw",
+ "summary_ko": "Kelly County 북부에서 Canis '82 Crawler를 찾는 영상입니다. 일시정지 지도에 'KELLY COUNTY' 표기 바로 오른쪽 작은 녹색 구역이 표시되고, 차량 정보 카드가 나옵니다. 내레이션이나 자막은 없습니다.",
+ "summary_en": "Finds the Canis '82 Crawler in northern Kelly County. The pause map shows a small green zone just right of the 'KELLY COUNTY' label, and the vehicle card appears. No narration or captions.",
+ "items": [
+  {
+   "name": "Canis '82 Crawler",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Locked",
+   "value_ko": "잠김"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 'KELLY COUNTY' 표기 바로 오른쪽의 작은 녹색 구역(Leonard County 서쪽)으로 갑니다.",
+  "그곳에서 Canis '82 Crawler를 찾아 차량 정보 카드를 확인합니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the small green zone just right of the 'KELLY COUNTY' label (west of Leonard County).",
+  "Find the Canis '82 Crawler there and check its vehicle card."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 33,
+   "ko": "차량 정보 카드 CANIS '82 CRAWLER",
+   "en": "Vehicle card CANIS '82 CRAWLER"
+  },
+  {
+   "t": 44,
+   "ko": "일시정지 지도의 Kelly County 위치",
+   "en": "Pause map position in Kelly County"
+  },
+  {
+   "t": 52,
+   "ko": "차량 목록 SUVS 화면",
+   "en": "Vehicle list: SUVS screen"
+  }
+ ]
+}

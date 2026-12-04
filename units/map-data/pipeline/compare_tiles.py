@@ -19,7 +19,7 @@ Usage: python compare_tiles.py [--tile 3,7 ...] [--notes notes.html] [--report-o
   COMPARE_DATA=dir   read the GeoJSON from another folder (a before/after: run it into COMPARE_OUT=build/compare_before,
                      and the main report then shows those numbers as 'before')
 """
-import json, math, sys, html, pathlib
+import json, math, re, sys, html, pathlib
 import numpy as np, cv2
 from scipy import ndimage
 from poster_common import *
@@ -36,14 +36,17 @@ TX0, TY0 = GRID_X[0] - TILE, GRID_Y[0] - TILE
 COLS = math.ceil((FRAME[2] - TX0) / TILE)
 ROWS = math.ceil((FRAME[3] - TY0) / TILE)
 
-# Site light palette (map-renderer/src/palette.js), as BGR for OpenCV.
+# Site light palette, read from map-renderer/src/palette.js so the report and the site never drift, as BGR for OpenCV.
 def bgr(h):
     h = h.lstrip('#')
     return (int(h[4:6], 16), int(h[2:4], 16), int(h[0:2], 16))
 
-PAL = {k: bgr(v) for k, v in dict(ocean='#add0ef', land='#f7f7f7', park='#cfe3b5', urban='#f3f3f3', building='#e9e9e9',
-       buildingLine='#d6d6d6', sand='#f3ecd6', paved='#ececec', road='#ffffff', main='#fbf0bc', highway='#f7c58b',
-       rail='#ffffff', railCasing='#9c9c9c', casing='#c3c3c3', mainCasing='#e9d79b', highwayCasing='#e2a563').items()}
+_PAL_SRC = (ROOT.parent / 'map-renderer' / 'src' / 'palette.js').read_text()
+_PAL_SRC = _PAL_SRC[_PAL_SRC.index('light:{'):]
+PAL = {k: bgr(v) for k, v in re.findall(r"(\w+):'(#[0-9a-fA-F]{6})'", _PAL_SRC[:_PAL_SRC.index('}')])}
+# Drawn under the land, in this order, then over it.
+UNDER_LAND = ('shallow', 'shore')
+OVER_LAND = ('park', 'forest', 'wetland', 'grass', 'sand', 'urban', 'paved', 'building')
 # Line widths at poster scale (px): casing, fill.
 WIDTH = {'street': (4, 2), 'main': (5, 3), 'highway': (5, 3)}   # about the site at zoom 5.3 (1 poster px = 1.3 site px)
 OVER = {'highway': (0, 200, 0), 'main': (0, 140, 255), 'street': (255, 200, 0), 'rail': (255, 0, 200)}
@@ -111,8 +114,10 @@ class Data:
 
     def render(self, x0, y0):
         img = np.full((TILE, TILE, 3), PAL['ocean'], np.uint8)
+        for layer in UNDER_LAND:
+            self.fill_polys(img, [p for p in self.surface if p[0] == layer], x0, y0, PAL[layer])
         self.fill_polys(img, self.land, x0, y0, PAL['land'])
-        for layer in ('park', 'sand', 'urban', 'paved', 'building'):
+        for layer in OVER_LAND:
             polys = [p for p in self.surface if p[0] == layer]
             self.fill_polys(img, polys, x0, y0, PAL[layer], PAL['buildingLine'] if layer == 'building' else None)
         for kind in ('street', 'main', 'highway'):

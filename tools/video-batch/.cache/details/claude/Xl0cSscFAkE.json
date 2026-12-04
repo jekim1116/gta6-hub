@@ -1,0 +1,102 @@
+{
+ "id": "Xl0cSscFAkE",
+ "summary_ko": "Russo 대통령 암살 단서를 따라가 Leonard County의 두 벙커에서 Russo's 1922 Pistol, 탱크, Cold War 556 Assault Rifle을 얻는 방법입니다. 벙커 문 코드와 진행 순서를 화면 자막으로 보여 줍니다.",
+ "summary_en": "Follows the clues about President Russo's assassination to two bunkers in Leonard County for Russo's 1922 Pistol, a tank and the Cold War 556 Assault Rifle. The door codes and order are shown in on-screen subtitles.",
+ "items": [
+  {
+   "name": "Russo's 1922 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Cold War 556 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Tank",
+   "type_ko": "탱크",
+   "type_en": "Tank"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "value": "010317",
+   "label_ko": "섬 벙커 출입문 코드",
+   "label_en": "Island bunker door code"
+  },
+  {
+   "key": "other",
+   "value": "2975",
+   "label_ko": "섬 벙커 안쪽 문 코드",
+   "label_en": "Island bunker inner door code"
+  },
+  {
+   "key": "other",
+   "value": "085355",
+   "label_ko": "Tola Bay 해치 코드",
+   "label_en": "Tola Bay hatch code"
+  }
+ ],
+ "steps_ko": [
+  "Downtown Vice City의 기념비로 가서 그곳 인물과 대화합니다.",
+  "근처 아파트에서 물건들과 상호작용해 Russo 대통령 암살('President Russo killed') 정보를 얻습니다.",
+  "Leonard County Little Hardin Island 남서쪽 끝 작은 섬의 벙커 문에 010317을 입력하고 전원을 켭니다.",
+  "다른 문을 코드 2975로 열어 Russo's 1922 Pistol을 얻습니다.",
+  "Tola Bay 근처에서 길을 따라 나무에 있는 해치로 가서 085355를 입력하고 전원을 켭니다.",
+  "장치의 녹음을 재생하고 가장 안쪽 방의 버튼을 누르면 탱크와 Cold War 556 Assault Rifle을 얻습니다."
+ ],
+ "steps_en": [
+  "Go to the monument in Downtown Vice City and talk to the person there.",
+  "Interact with things in a nearby apartment to learn about President Russo's assassination ('President Russo killed').",
+  "At the bunker on the islet off the south-west tip of Little Hardin Island, Leonard County, enter 010317 at the door and turn on the power.",
+  "Open the other door with code 2975 to get Russo's 1922 Pistol.",
+  "Near Tola Bay, follow the path to a hatch on a tree, enter 085355 and turn on the power.",
+  "Play the recording on the device and press the button in the far room to get the tank and the Cold War 556 Assault Rifle."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "'free tank, Cold War 556 AR, President's 1922 pistol' 소개",
+   "en": "Intro: 'free tank, Cold War 556 AR and the President's 1922 pistol'"
+  },
+  {
+   "t": 20,
+   "ko": "Downtown Vice City 기념비 지도",
+   "en": "Map: Downtown Vice City monument"
+  },
+  {
+   "t": 35,
+   "ko": "신문 'President Russo killed'",
+   "en": "Newspaper 'President Russo killed'"
+  },
+  {
+   "t": 37,
+   "ko": "Little Hardin Island 끝 작은 섬 지도",
+   "en": "Map: islet at the tip of Little Hardin Island"
+  },
+  {
+   "t": 45,
+   "ko": "벙커 코드 010317",
+   "en": "Bunker code 010317"
+  },
+  {
+   "t": 57,
+   "ko": "Russo's 1922 Pistol 획득",
+   "en": "Picking up Russo's 1922 Pistol"
+  },
+  {
+   "t": 62,
+   "ko": "Tola Bay 근처 두 번째 벙커 지도",
+   "en": "Map: second bunker near Tola Bay"
+  },
+  {
+   "t": 85,
+   "ko": "Cold War 556 Assault Rifle 획득",
+   "en": "Picking up the Cold War 556 Assault Rifle"
+  }
+ ]
+}

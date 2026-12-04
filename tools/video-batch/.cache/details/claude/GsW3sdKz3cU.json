@@ -1,0 +1,87 @@
+{
+ "id": "GsW3sdKz3cU",
+ "summary_ko": "숨겨진 전설급 총 3정과 차 한 대를 소개하는 영상입니다. Permit Keys 섬 보트의 Assassin Nipper .38 Pistol, 근처 섬의 Smuggler Gorse 425 Shotgun, Watson Bay Safehouse의 La Polilla Negra VF-G1 Assault Rifle·H-AT Launcher·시계·차고의 차가 나옵니다.",
+ "summary_en": "Shows three hidden legendary guns and a car: the Assassin Nipper .38 Pistol from a boat on a Permit Keys island, the Smuggler Gorse 425 Shotgun on a nearby island, and at the Watson Bay Safehouse the La Polilla Negra VF-G1 Assault Rifle, an H-AT Launcher, a pricey watch and a car in the garage.",
+ "items": [
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Smuggler Gorse 425 Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "La Polilla Negra VF-G1 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "H-AT Launcher",
+   "type_ko": "런처",
+   "type_en": "Launcher"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "Assassin Nipper 부착물",
+   "label_en": "Assassin Nipper attachment",
+   "value": "Silencer",
+   "value_ko": "소음기"
+  }
+ ],
+ "steps_ko": [
+  "Southwind 동쪽 Permit Keys의 작은 초록 섬 남쪽 끝으로 갑니다.",
+  "섬의 보트에서 소음기가 달린 Assassin Nipper .38 Pistol을 챙깁니다.",
+  "근처 섬에서 Smuggler Gorse 425 Shotgun을 줍습니다.",
+  "La Polilla Negra가 쓰는 Watson Bay Safehouse로 가서 La Polilla Negra VF-G1 Assault Rifle, 시계, H-AT Launcher를 챙기고 차고의 차를 가져갑니다."
+ ],
+ "steps_en": [
+  "Go to the south tip of the small green island in Permit Keys, east of Southwind.",
+  "Grab the Assassin Nipper .38 Pistol with a silencer from the boat.",
+  "Pick up the Smuggler Gorse 425 Shotgun on a nearby island.",
+  "Go to the Watson Bay Safehouse used by La Polilla Negra; take the La Polilla Negra VF-G1 Assault Rifle, the watch and the H-AT Launcher, and the car from the garage."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도에서 Permit Keys 섬 위치",
+   "en": "Map shows the Permit Keys island"
+  },
+  {
+   "t": 6,
+   "ko": "ASSASSIN NIPPER .38 PISTOL 획득",
+   "en": "ASSASSIN NIPPER .38 PISTOL picked up"
+  },
+  {
+   "t": 9,
+   "ko": "SMUGGLER GORSE 425 SHOTGUN 카드",
+   "en": "SMUGGLER GORSE 425 SHOTGUN card"
+  },
+  {
+   "t": 13,
+   "ko": "지도의 Watson Bay Safehouse",
+   "en": "Map: Watson Bay Safehouse"
+  },
+  {
+   "t": 15,
+   "ko": "LA POLILLA NEGRA VF-G1 ASSAULT RIFLE 카드",
+   "en": "LA POLILLA NEGRA VF-G1 ASSAULT RIFLE card"
+  },
+  {
+   "t": 19,
+   "ko": "시계와 H-AT Launcher",
+   "en": "Watch and H-AT Launcher"
+  },
+  {
+   "t": 21,
+   "ko": "차고의 차",
+   "en": "Car in the garage"
+  }
+ ]
+}

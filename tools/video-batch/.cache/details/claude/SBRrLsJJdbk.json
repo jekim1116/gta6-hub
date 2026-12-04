@@ -1,0 +1,66 @@
+{
+ "id": "SBRrLsJJdbk",
+ "summary_ko": "Emperor Sultan 위치를 보여 주는 영상입니다. Kelly County의 Port Gellhorn, Bastion St 근처 지도에 차량 아이콘이 표시됩니다.",
+ "summary_en": "Shows where to find the Emperor Sultan: a vehicle icon on the map in Port Gellhorn, Kelly County, near Bastion St.",
+ "items": [
+  {
+   "name": "Emperor Sultan",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$850"
+  },
+  {
+   "key": "register_fee",
+   "value": "$5,400"
+  },
+  {
+   "key": "other",
+   "label_ko": "시대",
+   "label_en": "Era",
+   "value": "2000s Modern"
+  },
+  {
+   "key": "other",
+   "label_ko": "개조 전문점",
+   "label_en": "Mod shop specialist",
+   "value": "Tuner"
+  }
+ ],
+ "steps_ko": [
+  "Kelly County의 Port Gellhorn으로 갑니다.",
+  "Bastion St 근처, 지도에 차량 아이콘이 있는 곳에서 Emperor Sultan을 찾습니다."
+ ],
+ "steps_en": [
+  "Go to Port Gellhorn in Kelly County.",
+  "Look for the Emperor Sultan near Bastion St, where the map shows a vehicle icon."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "다른 차량(Vapid Stanier G2, Bombora S23 CCS) 카드",
+   "en": "Cards for other cars (Vapid Stanier G2, Bombora S23 CCS)"
+  },
+  {
+   "t": 31,
+   "ko": "Emperor Sultan 정보 카드(판매가·등록비)",
+   "en": "Emperor Sultan card with sell value and register fee"
+  },
+  {
+   "t": 43,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 56,
+   "ko": "차량 목록에 Emperor Sultan 등록",
+   "en": "Emperor Sultan in the vehicle log"
+  }
+ ]
+}

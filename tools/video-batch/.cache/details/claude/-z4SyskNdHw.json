@@ -1,0 +1,68 @@
+{
+ "id": "-z4SyskNdHw",
+ "summary_ko": "Capri Sound 동쪽 해안 섬마을 서쪽 끝, 나란히 붙은 두 집에서 럭셔리 시계를 하나씩 얻는 영상입니다. 하나는 Lucia용, 하나는 Jason용이며 게임 속 시계 이름은 나오지 않습니다.",
+ "summary_en": "Shows two luxury watches in two neighbouring houses at the western tip of the island town on the east shore of Capri Sound, one for Lucia and one for Jason. The in-game watch names are not shown.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "2"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Capri Sound 라벨 옆, 섬 서쪽 끝의 별 표시 두 곳을 찾습니다.",
+  "첫 번째 집의 현관문을 snap gun으로 부숴 엽니다.",
+  "위층 침실로 올라가 시계를 챙깁니다.",
+  "바로 길 아래 두 번째 집에서도 똑같이 합니다."
+ ],
+ "steps_en": [
+  "On the map, find the two star markers at the west tip of the island next to the Capri Sound label.",
+  "Break open the first house's front door with the snap gun.",
+  "Go upstairs to the bedroom and take the watch.",
+  "Do the same at the second house just down the street."
+ ],
+ "tips_ko": [
+  "두 집이 바로 붙어 있어 한 번에 둘 다 챙길 수 있습니다."
+ ],
+ "tips_en": [
+  "The two houses are right beside each other, so you can grab both in one trip."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "무료 럭셔리 시계 두 곳 소개",
+   "en": "Intro: two free luxury watches"
+  },
+  {
+   "t": 13,
+   "ko": "Bayside 아파트에서 지도 시작",
+   "en": "Map starts at the Bayside apartment"
+  },
+  {
+   "t": 15,
+   "ko": "Capri Sound 옆 별 표시 두 곳",
+   "en": "Two star markers by Capri Sound"
+  },
+  {
+   "t": 17,
+   "ko": "snap gun으로 현관문 열기",
+   "en": "Snap gun on the front door"
+  },
+  {
+   "t": 20,
+   "ko": "위층 침실의 시계",
+   "en": "Watch in the upstairs bedroom"
+  },
+  {
+   "t": 24,
+   "ko": "길 아래 두 번째 집",
+   "en": "Second house down the street"
+  }
+ ]
+}

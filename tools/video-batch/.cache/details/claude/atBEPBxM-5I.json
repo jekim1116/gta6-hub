@@ -1,0 +1,60 @@
+{
+ "id": "atBEPBxM-5I",
+ "summary_ko": "'Serial Killer Karen' 이스터에그를 보여 주는 영상입니다. Leith River 서쪽, 연못을 둘러싼 타원형 주택가의 한 집에 피 묻은 차고와 시신, 위협적인 낙서, Lake Bonner Homeowners Association 위반 통지서가 가득합니다. 발동 방법은 설명하지 않습니다.",
+ "summary_en": "Shows the 'Serial Killer Karen' easter egg. A house on an oval street around a pond west of the Leith River holds a bloody garage with a body, threatening graffiti and a wall of Lake Bonner Homeowners Association violation notices. How to trigger it is not explained.",
+ "items": [
+  {
+   "name": "Serial Killer Karen",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도에서 Leith River 서쪽, 연못을 둘러싼 타원형 도로의 주택가로 갑니다.",
+  "표시된 집의 차고를 확인합니다(EXAMINE)."
+ ],
+ "steps_en": [
+  "On the pause map, go to the oval street around a pond west of the Leith River.",
+  "Check the garage of the marked house (EXAMINE)."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "제목 화면",
+   "en": "Title screen"
+  },
+  {
+   "t": 4,
+   "ko": "시신이 있는 피 묻은 차고",
+   "en": "Bloody garage with a body"
+  },
+  {
+   "t": 6,
+   "ko": "지도의 타원형 주택가",
+   "en": "Oval street on the map"
+  },
+  {
+   "t": 22,
+   "ko": "벽의 'WHITE WASH' 낙서",
+   "en": "'WHITE WASH' painted on a wall"
+  },
+  {
+   "t": 45,
+   "ko": "빨간 글씨 'FILTHY FORNICATORS'",
+   "en": "'FILTHY FORNICATORS' in red"
+  },
+  {
+   "t": 53,
+   "ko": "'NOISE POLLUTION' 표지",
+   "en": "'NOISE POLLUTION' sign"
+  },
+  {
+   "t": 65,
+   "ko": "Lake Bonner HOA 위반 통지서",
+   "en": "Lake Bonner HOA violation notices"
+  }
+ ]
+}

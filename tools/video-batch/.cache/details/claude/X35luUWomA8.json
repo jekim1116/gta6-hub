@@ -1,0 +1,91 @@
+{
+ "id": "X35luUWomA8",
+ "summary_ko": "Randy의 위시리스트 차량 Pegassi Vitello를 Vice Beach 북쪽 해변가에서 훔쳐 Leonida Auto World의 Randy에게 가져가는 영상입니다. 차량 정보 카드에 접근 방법과 가격이 나옵니다.",
+ "summary_en": "Steals the Pegassi Vitello for Randy's wish list from northern Vice Beach near the beachfront and delivers it to Randy at Leonida Auto World. The vehicle card shows access and prices.",
+ "items": [
+  {
+   "name": "Pegassi Vitello",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "sell_price",
+   "value": "$17,150"
+  },
+  {
+   "key": "register_fee",
+   "value": "$43,750"
+  },
+  {
+   "key": "contact",
+   "value": "Randy",
+   "value_ko": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Vice Beach 북쪽 해변가의 차량 아이콘 위치로 갑니다.",
+  "분홍색 Pegassi Vitello를 찾아 키를 복제(Clone Key)하거나 창문을 깨고(Smash Window) 탑니다.",
+  "약 2.85 mi 떨어진 Leonida Auto World의 Randy 쇼룸으로 운전해 갑니다.",
+  "넘기면 위시리스트에서 'Marked off the list' 처리됩니다."
+ ],
+ "steps_en": [
+  "On the pause map, go to the vehicle blip on northern Vice Beach near the beachfront.",
+  "Find the pink Pegassi Vitello and clone the key or smash the window.",
+  "Drive it about 2.85 mi to Randy's showroom at Leonida Auto World.",
+  "Handing it over marks it 'Marked off the list'."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "차량 정보 카드 (Key Cloner / Alarmed / Advanced)",
+   "en": "Vehicle card (Key Cloner / Alarmed / Advanced)"
+  },
+  {
+   "t": 9,
+   "ko": "Clone Key / Smash Window 선택지",
+   "en": "Clone Key / Smash Window prompt"
+  },
+  {
+   "t": 20,
+   "ko": "Randy가 원하는 차량, 판매가 $17,150",
+   "en": "Randy wants it, sell value $17,150"
+  },
+  {
+   "t": 21,
+   "ko": "일시정지 지도의 Vice Beach 차량 아이콘",
+   "en": "Pause map: vehicle blip in Vice Beach"
+  },
+  {
+   "t": 37,
+   "ko": "인근 Pay 'N' Spray - Ocean Beach",
+   "en": "Nearby Pay 'N' Spray - Ocean Beach"
+  },
+  {
+   "t": 61,
+   "ko": "Leonida Auto World 도착",
+   "en": "Arriving at Leonida Auto World"
+  },
+  {
+   "t": 69,
+   "ko": "'Marked off the list'",
+   "en": "'Marked off the list'"
+  }
+ ]
+}

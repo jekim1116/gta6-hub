@@ -1,0 +1,60 @@
+{
+ "id": "9BoSq5XBeSU",
+ "summary_ko": "Crowex 시계를 무료로 얻는 영상입니다. Vice Beach 앞 Casanova Island 북쪽의 집 위층, 왼쪽 첫 번째 방 테라스 앞 사이드 테이블에 있습니다.",
+ "summary_en": "Shows how to get a Crowex watch for free. It is in a house on the north side of Casanova Island off Vice Beach, on the side table in front of the terrace in the first room on the left upstairs.",
+ "items": [
+  {
+   "name": "Crowex Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Vice Beach로 가서 Casanova Island를 확대하고 북쪽 해안의 집을 선택합니다.",
+  "정문을 뛰어넘습니다.",
+  "현관문을 부수거나 snap gun으로 엽니다.",
+  "계단을 올라가 왼쪽 첫 번째 방으로 들어갑니다.",
+  "테라스 앞 사이드 테이블의 시계를 집습니다."
+ ],
+ "steps_en": [
+  "On the map, head to Vice Beach, zoom in to Casanova Island and select the house on its north shore.",
+  "Jump over the front gate.",
+  "Break in or use the snap gun on the front door.",
+  "Go up the stairs into the first room on the left.",
+  "Pick up the watch from the side table in front of the terrace."
+ ],
+ "tips_ko": [
+  "내레이션은 섬 이름을 'Cayo Perico'라고 말하지만 지도에는 Casanova Island로 표시됩니다."
+ ],
+ "tips_en": [
+  "The narration says 'Cayo Perico', but the map label is Casanova Island."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Vice Beach로 이동 안내",
+   "en": "Head to Vice Beach"
+  },
+  {
+   "t": 8,
+   "ko": "지도의 Casanova Island",
+   "en": "Casanova Island on the map"
+  },
+  {
+   "t": 11,
+   "ko": "북쪽 해안의 집 선택",
+   "en": "House on the north shore selected"
+  },
+  {
+   "t": 13,
+   "ko": "정문 넘고 현관 진입",
+   "en": "Over the gate, through the front door"
+  },
+  {
+   "t": 29,
+   "ko": "사이드 테이블의 WATCH 프롬프트",
+   "en": "WATCH prompt on the side table"
+  }
+ ]
+}

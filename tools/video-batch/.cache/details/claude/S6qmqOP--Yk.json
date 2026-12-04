@@ -1,0 +1,36 @@
+{
+ "id": "S6qmqOP--Yk",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰에서 Buckskin Swamp에 있는 BF '77 Bandito를 찾아 Moses에게 가져가는 방법을 보여 줍니다. 무리가 경주 중이면 쫓아가야 하고, 경주하지 않을 때는 같은 수색 구역 안에 세워져 있습니다.",
+ "summary_en": "Shows the 'Steal Vehicles for Moses' job for the BF '77 Bandito at Buckskin Swamp. If the group is racing you chase it; if not, it is parked inside the same search circle.",
+ "items": [{"name": "BF '77 Bandito", "type_ko": "버기", "type_en": "Buggy"}],
+ "facts": [
+  {"key": "mission", "value": "Steal Vehicles for Moses"},
+  {"key": "contact", "value": "Moses"},
+  {"key": "access", "value": "Locked", "value_ko": "잠김"},
+  {"key": "security", "value": "None", "value_ko": "없음"},
+  {"key": "tracker", "value": "None", "value_ko": "없음"},
+  {"key": "sell_price", "value": "$3,350"}
+ ],
+ "steps_ko": [
+  "지도에서 Emerald River 바로 동쪽, Buckskin Swamp의 수색 구역으로 갑니다.",
+  "무리가 경주 중이면 Bandito를 쫓아가고, 다리를 차로 막으라는 목표가 나오면 따릅니다.",
+  "경주하지 않을 때는 수색 구역 안에 세워진 Bandito를 찾습니다.",
+  "Bandito를 훔쳐 Moses에게 가져갑니다."
+ ],
+ "steps_en": [
+  "Go to the search area in Buckskin Swamp, just east of the Emerald River.",
+  "If the group is racing, chase the Bandito and follow the 'Block this bridge with a car' objective.",
+  "If they are not racing, find the Bandito parked inside the search circle.",
+  "Steal it and take it to Moses."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "지도의 BF Bandito 의뢰 설명", "en": "BF Bandito job on the map"},
+  {"t": 5, "ko": "'77 Bandito 수색 구역", "en": "Search area for the '77 Bandito"},
+  {"t": 16, "ko": "다리를 차로 막기", "en": "Block this bridge with a car"},
+  {"t": 36, "ko": "Bandito 확보, Moses에게 가져가기", "en": "Bandito taken; take it to Moses"},
+  {"t": 53, "ko": "경주하지 않을 때 주차 위치 지도", "en": "Map of where it is parked when not racing"},
+  {"t": 65, "ko": "차량 정보 카드", "en": "Vehicle card"}
+ ]
+}

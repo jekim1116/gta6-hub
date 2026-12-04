@@ -1,0 +1,124 @@
+{
+ "id": "FSw_aHJqhaU",
+ "summary_ko": "비밀 전리품 장소 3곳을 소개합니다. Vice City Balsero 남쪽 고속도로 아래 방의 Domestobot에게서 시계·Marked Bills·코카인을, Gellhorn 경주장 남서쪽 해변의 고래에서 코카인·운석·권총을, Featherstone Islands 해변과 화물선에서 무기와 수집 카드 2장을 얻습니다.",
+ "summary_en": "Three secret loot spots: a watch, marked bills and cocaine from the Domestobot in a room under the highway south of Balsero in Vice City; cocaine, a meteorite and a pistol at a beached whale south-west of the Gellhorn racetrack; and weapons plus two collectible cards on the Featherstone Islands beach and cargo ship.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Marked Bills",
+   "type_ko": "현금",
+   "type_en": "Cash"
+  },
+  {
+   "name": "Cocaine",
+   "type_ko": "마약",
+   "type_en": "Drugs"
+  },
+  {
+   "name": "Rare Meteorite",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Rocket Launcher",
+   "type_ko": "중화기",
+   "type_en": "Heavy weapon"
+  },
+  {
+   "name": "Molotov",
+   "type_ko": "투척 무기",
+   "type_en": "Throwable"
+  },
+  {
+   "name": "Scuba Gear",
+   "type_ko": "장비",
+   "type_en": "Gear"
+  },
+  {
+   "name": "Carl Camp card",
+   "type_ko": "수집 카드",
+   "type_en": "Collectible card"
+  },
+  {
+   "name": "Mona Lisa card",
+   "type_ko": "수집 카드",
+   "type_en": "Collectible card"
+  },
+  {
+   "name": "Tattoo magazine",
+   "type_ko": "수집품",
+   "type_en": "Collectible"
+  },
+  {
+   "name": "Adrenaline",
+   "type_ko": "소모품",
+   "type_en": "Consumable"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "3",
+   "value_ko": "장소 3곳"
+  }
+ ],
+ "steps_ko": [
+  "1번: Vice City Balsero 남쪽(Balsero와 Salton 사이) 고속도로 아래의 문을 부수고 이중문을 지나갑니다.",
+  "Domestobot 앞에서 L2를 누른 채 R1을 눌러 손가락 욕을 하면 숨겨진 칸이 열리고 시계, Marked Bills, 코카인이 나옵니다.",
+  "2번: Gellhorn 경주장 남서쪽 해변의 고래에서 코카인, 희귀 운석, 권총을 챙깁니다.",
+  "3번: Featherstone Islands 해변의 코카인 플라밍고와 컨테이너(로켓 런처, 스쿠버 장비, 화염병)를 뒤집니다.",
+  "해안 화물 컨테이너(BEACHED CARGO)에서 Carl Camp 카드와 문신 잡지, 아드레날린을 챙깁니다.",
+  "배 위에서 Mona Lisa 카드를 얻습니다."
+ ],
+ "steps_en": [
+  "1: Break down the door under the highway south of Balsero in Vice City (between Balsero and Salton) and go through the double doors.",
+  "At the Domestobot, hold L2 and press R1 to flip it off; a hidden compartment opens with the watch, marked bills and cocaine.",
+  "2: At the beached whale south-west of the Gellhorn racetrack, take the cocaine, rare meteorite and pistol.",
+  "3: On the Featherstone Islands beach, loot the coke-filled flamingos and containers (rocket launcher, scuba gear, Molotovs).",
+  "From the beached shipping container (BEACHED CARGO), take the Carl Camp card, tattoo magazine and adrenaline.",
+  "Get the Mona Lisa card on the ship."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "Balsero 남쪽 고속도로 아래 문",
+   "en": "Door under the highway south of Balsero"
+  },
+  {
+   "t": 3,
+   "ko": "지도의 Balsero·Salton 위치",
+   "en": "Balsero/Salton spot on the map"
+  },
+  {
+   "t": 9,
+   "ko": "Domestobot 숨겨진 칸 열기",
+   "en": "Opening the Domestobot's hidden compartment"
+  },
+  {
+   "t": 19,
+   "ko": "시계와 Marked Bills 획득",
+   "en": "Watch and marked bills"
+  },
+  {
+   "t": 21,
+   "ko": "해변의 고래",
+   "en": "Beached whale"
+  },
+  {
+   "t": 31,
+   "ko": "지도의 Featherstone Islands 해변(무기·카드 2장)",
+   "en": "Featherstone Islands beach on the map (weapons, two cards)"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": "Rq-ngB8mez4",
+ "summary_ko": "Casanova Island 지명 바로 서쪽 섬의 아파트에서 무지개 시계(제작자는 Rainbow Rolex라고 부름)를 얻는 장면입니다. 주차장을 지나 집에 들어가면 둥근 나무 탁자 위에 시계가 있고, 같은 집 흰 선반에 Collectible Card도 있습니다.",
+ "summary_en": "Gets the rainbow watch (the creator calls it a Rainbow Rolex) from an apartment on the island just west of the Casanova Island map label. Through a parking garage and inside, the watch is on a round wooden table, and a Collectible Card is on a white shelf in the same home.",
+ "items": [
+  {"name": "Watch", "type_ko": "시계", "type_en": "Watch"},
+  {"name": "Collectible Card", "type_ko": "수집품", "type_en": "Collectible"}
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Casanova Island 지명 바로 서쪽의 표시 지점으로 갑니다.",
+  "주차장을 지나 집에 들어갑니다(Break In 선택지가 나옵니다).",
+  "흰 선반 위의 Collectible Card를 줍습니다.",
+  "빨간 안락의자 옆 둥근 나무 탁자 위의 시계를 줍습니다."
+ ],
+ "steps_en": [
+  "Go to the marked spot just west of the Casanova Island label.",
+  "Pass through the parking garage and get into the home (a Break In prompt appears).",
+  "Pick up the Collectible Card from the white shelf.",
+  "Pick up the watch from the round wooden table by the red armchair."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 10, "ko": "지도의 Casanova Island 부근 위치", "en": "Map spot near Casanova Island"},
+  {"t": 14, "ko": "주차장 통과", "en": "Through the parking garage"},
+  {"t": 16, "ko": "Break In 선택지", "en": "Break In prompt"},
+  {"t": 18, "ko": "Collectible Card 줍기", "en": "Picking up the Collectible Card"},
+  {"t": 22, "ko": "시계 줍기", "en": "Picking up the watch"}
+ ]
+}

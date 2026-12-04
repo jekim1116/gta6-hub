@@ -1,0 +1,85 @@
+{
+ "id": "pFyds08gu7c",
+ "summary_ko": "럭셔리 시계 3개의 정확한 위치 영상입니다. Catalan Key 등대 옆 저택 발코니의 Novak Laurent Argonaut, Vespucci Island 남쪽 집의 B&G Ark Royal Ashore Chrono, 북쪽 끝 집의 Crowex Ambassador를 챙깁니다.",
+ "summary_en": "Exact locations of three luxury watches: the Novak Laurent Argonaut on a mansion balcony by the Catalan Key lighthouse, the B&G Ark Royal Ashore Chrono in a house on the south side of Vespucci Island, and the Crowex Ambassador in a house at its north tip.",
+ "items": [
+  {
+   "name": "Novak Laurent Argonaut",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "B&G Ark Royal Ashore Chrono",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  },
+  {
+   "name": "Crowex Ambassador",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "수집 현황",
+   "label_en": "Collection",
+   "value": "Luxury Watches 5/34"
+  }
+ ],
+ "steps_ko": [
+  "시계 1: Catalan Key 남서쪽 끝 등대 옆 저택으로 가서 울타리를 넘고 뒤쪽으로 돌아갑니다.",
+  "지붕에 올라가 발코니로 내려가면 소파 위에 Novak Laurent Argonaut가 있습니다.",
+  "시계 2: Vespucci Island 남쪽 집의 담을 넘고 snap gun으로 현관문을 엽니다. 위층 파란 의자 옆 테이블에 B&G Ark Royal Ashore Chrono가 있습니다.",
+  "시계 3: Vespucci Island 북쪽 끝 집의 문을 넘고 snap gun으로 문을 연 뒤 위층으로 갑니다. 침실 문 옆 작은 테이블에 Crowex Ambassador가 있습니다."
+ ],
+ "steps_en": [
+  "Watch 1: Go to the mansion by the lighthouse at the south-west tip of Catalan Key, jump the fence and go around the back.",
+  "Climb onto the roof and drop to the balcony; the Novak Laurent Argonaut is on the couch.",
+  "Watch 2: At the house on the south side of Vespucci Island, climb the wall and snap-gun the front door; the B&G Ark Royal Ashore Chrono is upstairs on the table by the blue chair.",
+  "Watch 3: At the house on the north tip of Vespucci Island, climb the gate, snap-gun the door and go upstairs; the Crowex Ambassador is on the little table by the bedroom door."
+ ],
+ "tips_ko": [
+  "럭셔리 시계 34개 중 10개를 모으면 시간 치트가 해금된다고 합니다."
+ ],
+ "tips_en": [
+  "Finding 10 of the 34 luxury watches is said to unlock a time cheat."
+ ],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지도의 Catalan Key 지점",
+   "en": "Catalan Key spot on the map"
+  },
+  {
+   "t": 7,
+   "ko": "등대 옆 저택 지붕으로 진입",
+   "en": "Into the lighthouse mansion via the roof"
+  },
+  {
+   "t": 16,
+   "ko": "Novak Laurent Argonaut 획득(3/34)",
+   "en": "Novak Laurent Argonaut picked up (3/34)"
+  },
+  {
+   "t": 22,
+   "ko": "Vespucci Island 시계 위치 지도",
+   "en": "Vespucci Island watch markers"
+  },
+  {
+   "t": 33,
+   "ko": "B&G Ark Royal Ashore Chrono 획득(4/34)",
+   "en": "B&G Ark Royal Ashore Chrono picked up (4/34)"
+  },
+  {
+   "t": 42,
+   "ko": "Crowex Ambassador 획득(5/34)",
+   "en": "Crowex Ambassador picked up (5/34)"
+  },
+  {
+   "t": 46,
+   "ko": "10개 수집 시 시간 치트 안내",
+   "en": "Time cheat at 10 watches"
+  }
+ ]
+}

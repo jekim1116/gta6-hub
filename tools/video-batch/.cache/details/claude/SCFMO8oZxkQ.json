@@ -1,0 +1,52 @@
+{
+ "id": "SCFMO8oZxkQ",
+ "summary_ko": "Chapter 1에서 얻을 수 있는 희귀 무기 11종의 위치를 소개합니다. 첫 번째인 Assassin Nipper .38은 Permit Keys 남동쪽 작은 섬의 난파선 안에 있고, Pelican Valley의 Crabshack VF5, 지하 해치의 Conspiracist Type 9와 H-AT Launcher, Watson Bay의 La Polilla Negra 등이 이어집니다.",
+ "summary_en": "Covers 11 rare weapons you can get in Chapter 1. The first, the Assassin Nipper .38, is inside a wrecked boat on a small island at the south-east of Permit Keys; others include the Crabshack VF5 in Pelican Valley, the Conspiracist Type 9 and H-AT Launcher in an underground hatch, and La Polilla Negra in Watson Bay.",
+ "items": [
+  {"name": "Assassin Nipper .38", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Smuggler Gorse 425", "type_ko": "샷건", "type_en": "Shotgun"},
+  {"name": "Turnt Nipper .38", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Crabshack VF5", "type_ko": "기관단총", "type_en": "SMG"},
+  {"name": "Kingfishers W-22", "type_ko": "소총", "type_en": "Rifle"},
+  {"name": "Conspiracist Type 9", "type_ko": "기관단총", "type_en": "SMG"},
+  {"name": "H-AT Launcher", "type_ko": "발사기", "type_en": "Launcher"},
+  {"name": "La Polilla Negra", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "Marabunta Grande KZ-59", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "Donnie's H&L .38", "type_ko": "권총", "type_en": "Pistol"},
+  {"name": "Kingfishers Laird 350", "type_ko": "저격소총", "type_en": "Sniper rifle"}
+ ],
+ "facts": [
+  {"key": "count", "value": "11 weapons", "value_ko": "무기 11종"},
+  {"key": "requirement", "value": "Chapter 1", "value_ko": "Chapter 1에서 획득 가능"},
+  {"key": "other", "label_ko": "Crabshack VF5 금고 코드", "label_en": "Crabshack VF5 safe code", "value": "0072"},
+  {"key": "other", "label_ko": "Crabshack VF5 키패드 코드", "label_en": "Crabshack VF5 keypad code", "value": "0212"}
+ ],
+ "steps_ko": [
+  "Assassin Nipper .38: 보트를 타고 Permit Keys 남동쪽 작은 섬으로 가서 난파선 칸을 열어 소음 권총을 꺼냅니다.",
+  "Smuggler Gorse 425: 그 바로 북쪽 보트 옆에 있고, Turnt Nipper .38은 고속도로 북쪽 모래 지대의 나무에 걸린 차 안에 있습니다.",
+  "Crabshack VF5: Pelican Valley Outpost 활동에서 금고 코드 0072와 키패드 코드 0212를 얻어 오두막의 키패드 문을 엽니다.",
+  "Conspiracist Type 9와 H-AT Launcher: 지도 LEONIDA 글자의 D 아래 산업 지대, 위성 안테나 트레일러 뒤 지하 해치에 있습니다.",
+  "La Polilla Negra는 Watson Bay 시설 위층, Marabunta Grande KZ-59는 Hamlet 시설 탁자, Kingfishers Laird 350은 Hamlet 바로 남쪽 저택에 있습니다.",
+  "Kingfishers W-22는 Chapter 1 진행이 필요한 강도 기회 장소에, Donnie's H&L .38은 Chapter 1 마지막 미션의 Donnie 차 트렁크에 있습니다."
+ ],
+ "steps_en": [
+  "Assassin Nipper .38: take a boat to the small island at the south-east of Permit Keys, open the compartment in the wrecked boat and grab the suppressed pistol.",
+  "Smuggler Gorse 425 is beside a boat just north of it; the Turnt Nipper .38 is in a car hanging in a tree in a sandy area north along the highway.",
+  "Crabshack VF5: get safe code 0072 and keypad code 0212 through the Pelican Valley Outpost side activity and open the keypad door at the shack.",
+  "Conspiracist Type 9 and H-AT Launcher: in an underground hatch behind a satellite-dish trailer in the industrial area under the D of the LEONIDA map label.",
+  "La Polilla Negra is upstairs in a compound in Watson Bay, Marabunta Grande KZ-59 on a table in a compound in Hamlet, and Kingfishers Laird 350 at an estate just south of Hamlet.",
+  "Kingfishers W-22 is at a robbery opportunity that needs Chapter 1 progress; Donnie's H&L .38 is in the trunk of Donnie's car in the final Chapter 1 mission."
+ ],
+ "tips_ko": ["Assassin Nipper .38이 있는 섬은 보트로만 갈 수 있습니다."],
+ "tips_en": ["The Assassin Nipper .38 island can only be reached by boat."],
+ "timeline": [
+  {"t": 3, "ko": "Assassin Nipper .38", "en": "Assassin Nipper .38"},
+  {"t": 6, "ko": "Permit Keys 남동쪽 작은 섬 지도", "en": "Map: small island at the south-east of Permit Keys"},
+  {"t": 19, "ko": "Smuggler Gorse 425", "en": "Smuggler Gorse 425"},
+  {"t": 29, "ko": "나무에 걸린 차의 Turnt Nipper .38", "en": "Turnt Nipper .38 in the car in a tree"},
+  {"t": 40, "ko": "Pelican Valley의 Crabshack VF5와 코드", "en": "Crabshack VF5 and codes in Pelican Valley"},
+  {"t": 101, "ko": "지하 해치의 Conspiracist Type 9와 H-AT Launcher", "en": "Conspiracist Type 9 and H-AT Launcher in the hatch"},
+  {"t": 123, "ko": "Watson Bay의 La Polilla Negra", "en": "La Polilla Negra in Watson Bay"},
+  {"t": 153, "ko": "Hamlet 남쪽 저택의 Kingfishers Laird 350", "en": "Kingfishers Laird 350 at the estate south of Hamlet"}
+ ]
+}

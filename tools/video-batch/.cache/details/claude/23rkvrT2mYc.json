@@ -1,0 +1,90 @@
+{
+ "id": "23rkvrT2mYc",
+ "summary_ko": "무서운 이스터에그 몇 가지를 소개하는 쇼츠입니다. Belville 북쪽 사탕수수밭의 소년 목소리, Hay Market 건물 엘리베이터의 풍선, 새벽 안개 속 유령 여인, 광산의 연쇄살인마 유령을 보여 줍니다.",
+ "summary_en": "A short covering scary easter eggs: a boy's voice in the cane fields north of Belville, a balloon by the Hay Market elevator, a ghost lady in the early-morning fog, and the serial killer's ghost at the mine.",
+ "items": [
+  {
+   "name": "Little boy's voice in the tall grass",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Hay Market balloon and rooftop elevator",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Ghost lady in the fog",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Serial killer's ghost at the mine",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "spawn_time",
+   "value": "Ghost lady: 2:00-4:00 AM",
+   "value_ko": "유령 여인: 새벽 2~4시"
+  },
+  {
+   "key": "spawn_time",
+   "value": "Little boy's voice: at night",
+   "value_ko": "소년 목소리: 밤"
+  },
+  {
+   "key": "requirement",
+   "value": "Serial killer's ghost: visit the mine days after killing the serial killer",
+   "value_ko": "연쇄살인마 유령: 연쇄살인마를 처치하고 며칠 뒤 광산 방문"
+  }
+ ],
+ "steps_ko": [
+  "연쇄살인마를 처치하고 며칠 뒤 광산에 가면 그의 유령이 보입니다.",
+  "밤에 Belville 북쪽 사탕수수밭 근처의 키 큰 풀숲으로 가면 '여기야… 뒤를 돌아봐… 움직이지 마'라는 소년 목소리가 들립니다.",
+  "Vice City 근처 Hay Market 건물에서 왼쪽 엘리베이터 앞의 풍선을 찾고, 옆 엘리베이터로 옥상 층에 올라갑니다.",
+  "새벽 2~4시에 지도의 Moreau River·Kalaga 저수지 부근으로 가면 안개 속에 유령 여인이 나타나고, 이후 조수석에 앉아 있습니다."
+ ],
+ "steps_en": [
+  "Visit the mine a few days after killing the serial killer to see his ghost.",
+  "At night, go to the tall grass near the cane fields north of Belville; a boy's voice says 'I'm right over here... turn around... don't move'.",
+  "At the Hay Market building near Vice City, find the balloon in front of the elevator on the left and take the elevator next to it to the rooftop floor.",
+  "Between 2:00 and 4:00 AM, near Moreau River and the Kalaga reservoir on the map, a ghost lady appears in the fog and later sits in your passenger seat."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "광산의 연쇄살인마 유령",
+   "en": "Serial killer's ghost at the mine"
+  },
+  {
+   "t": 8,
+   "ko": "첫 번째: 밤의 사탕수수밭",
+   "en": "First: cane fields at night"
+  },
+  {
+   "t": 10,
+   "ko": "일시정지 지도: Belville 북쪽",
+   "en": "Pause map: north of Belville"
+  },
+  {
+   "t": 24,
+   "ko": "두 번째: Hay Market 건물",
+   "en": "Second: Hay Market building"
+  },
+  {
+   "t": 42,
+   "ko": "세 번째: 새벽 안개 속 유령 여인",
+   "en": "Third: ghost lady in the fog"
+  },
+  {
+   "t": 44,
+   "ko": "지도: Moreau River, Kalaga, Reservoir",
+   "en": "Map: Moreau River, Kalaga, Reservoir"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "LVfIDS0YxUA",
+ "summary_ko": "Port Vice City 컨테이너 부두 북쪽의 쌓인 선적 컨테이너 안에 숨겨진 무기 보관함입니다. 헤엄쳐 부두로 가서 컨테이너를 올라가면 Mercenary LMG, Frag Grenade (Full), Body Armor가 있습니다.",
+ "summary_en": "A weapon stash hidden in a stacked shipping container in the northern part of the Port Vice City container docks. Swim to the dock and climb the containers to find a Mercenary LMG, Frag Grenade (Full) and Body Armor.",
+ "items": [
+  {
+   "name": "Mercenary LMG",
+   "type_ko": "경기관총",
+   "type_en": "LMG"
+  },
+  {
+   "name": "Frag Grenade",
+   "type_ko": "투척 무기",
+   "type_en": "Throwable"
+  },
+  {
+   "name": "Body Armor",
+   "type_ko": "방어구",
+   "type_en": "Armor"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도에서 Port Vice City 북쪽 구역(Starfish Island·Waxman Island 근처)에 웨이포인트를 찍습니다.",
+  "컨테이너가 쌓인 부두까지 헤엄쳐 갑니다.",
+  "쌓인 선적 컨테이너를 타고 올라갑니다.",
+  "보관함이 있는 컨테이너 안에서 Body Armor, Frag Grenade, Mercenary LMG를 줍습니다."
+ ],
+ "steps_en": [
+  "On the pause map, set a waypoint in the northern part of Port Vice City (near Starfish Island and Waxman Island).",
+  "Swim to the dock with the container stacks.",
+  "Climb up the stacked shipping containers.",
+  "Inside the stash container, pick up the Body Armor, frag grenades and Mercenary LMG."
+ ],
+ "tips_ko": [
+  "제목의 '가장 사기적인 무기'가 어느 것인지는 영상에서 말하지 않습니다."
+ ],
+ "tips_en": [
+  "The video does not say which item is the 'most broken weapon' from the title."
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "제목과 Frag Grenade (Full)",
+   "en": "Title and Frag Grenade (Full)"
+  },
+  {
+   "t": 6,
+   "ko": "지도의 Port Vice City 웨이포인트",
+   "en": "Port Vice City waypoint on the map"
+  },
+  {
+   "t": 14,
+   "ko": "부두로 헤엄치기",
+   "en": "Swimming to the dock"
+  },
+  {
+   "t": 19,
+   "ko": "컨테이너 오르기",
+   "en": "Climbing the containers"
+  },
+  {
+   "t": 21,
+   "ko": "Body Armor·Frag Grenade·Mercenary LMG",
+   "en": "Body Armor, frag grenade, Mercenary LMG"
+  }
+ ]
+}

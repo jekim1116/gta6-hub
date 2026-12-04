@@ -1,0 +1,67 @@
+{
+ "id": "yEyw8K459iw",
+ "summary_ko": "Randy's Wish List의 Bravado Banshee를 훔치는 영상입니다. 차량은 Southside의 Sunrise Premium Autos 전시장 안에 있습니다.",
+ "summary_en": "Shows how to steal the Bravado Banshee for Randy's Wish List. The car is inside the Sunrise Premium Autos showroom in Southside.",
+ "items": [
+  {
+   "name": "Bravado Banshee",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "sell_price",
+   "value": "$6,650"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 'Steal the Bravado Banshee from Sunrise Premium Autos in Southside' 목표를 확인합니다.",
+  "Southside의 Sunrise Premium Autos 전시장으로 갑니다(지도에서 동쪽에 Peacock Bay).",
+  "전시장 안의 Bravado Banshee를 훔칩니다.",
+  "Randy에게 배달해 의뢰를 마칩니다."
+ ],
+ "steps_en": [
+  "On the pause map, check the objective 'Steal the Bravado Banshee from Sunrise Premium Autos in Southside'.",
+  "Go to the Sunrise Premium Autos showroom in Southside (Peacock Bay to the east on the map).",
+  "Steal the Bravado Banshee from inside the showroom.",
+  "Deliver it to Randy to complete the job."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도의 Randy's Wish List 카드와 차량 위치",
+   "en": "Map shows the Randy's Wish List card and car blip"
+  },
+  {
+   "t": 12,
+   "ko": "Sunrise Autos 전시장 간판",
+   "en": "Sunrise Autos showroom signage"
+  },
+  {
+   "t": 29,
+   "ko": "BRAVADO BANSHEE 차량명",
+   "en": "Vehicle name BRAVADO BANSHEE"
+  },
+  {
+   "t": 34,
+   "ko": "Randy에게 가져가라는 안내",
+   "en": "'Take this vehicle to Randy'"
+  },
+  {
+   "t": 48,
+   "ko": "배달 목표와 판매가 $6,650",
+   "en": "Delivery objective with sell value $6,650"
+  }
+ ]
+}

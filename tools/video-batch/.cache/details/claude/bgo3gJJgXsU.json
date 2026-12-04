@@ -1,0 +1,40 @@
+{
+ "id": "bgo3gJJgXsU",
+ "summary_ko": "Port Vice City 크루즈 항구 섬 서쪽 끝 건물에서 금색 무지개 시계(제작자는 Rolex라고 부름)와 Ichiro Yamada 수집 카드를 얻는 방법입니다. 계단, 사다리, 지붕을 거쳐 차고로 들어가며, 영상에서는 이 카드를 $10,000짜리라고 소개합니다.",
+ "summary_en": "How to get a gold rainbow watch (the creator calls it a Rolex) and the Ichiro Yamada collectible card from a building at the west end of the Port Vice City cruise-port island. The route goes up stairs, ladders and roofs into a garage; the video calls the card a $10,000 card.",
+ "items": [
+  {"name": "Gold rainbow watch", "type_ko": "시계", "type_en": "Watch"},
+  {"name": "Ichiro Yamada card (Liberty City Swingers)", "type_ko": "수집 카드", "type_en": "Collectible card"}
+ ],
+ "facts": [
+  {"key": "other", "label_ko": "카드 가치(영상 설명)", "label_en": "Card value (per video)", "value": "$10,000"}
+ ],
+ "steps_ko": [
+  "지도에서 Port Vice City 크루즈 항구 섬의 표시 지점으로 갑니다.",
+  "계단을 올라 막힌 양문 앞에서 난간을 넘고, 오른쪽 사다리로 지붕에 오릅니다.",
+  "왼쪽으로 꺾어 계단을 올라 곡선 모양 건물로 뛰어내린 뒤 바로 아래로 떨어집니다.",
+  "왼쪽 사다리로 맨 아래까지 내려가 뒤돌아 차고 문을 엽니다.",
+  "탁자 위 수집 카드를 줍고, 책상 아래 상자를 부숴 현금을, 다른 상자에서 보석을 챙깁니다.",
+  "요가 매트 옆의 시계를 줍고 차고로 빠져나옵니다."
+ ],
+ "steps_en": [
+  "Go to the marked spot on the Port Vice City cruise-port island.",
+  "Run up the staircase to the blocked double door, hop the guard rail and climb the ladder on the right to the roof.",
+  "Veer left, run up the stairs, jump onto the curved building and drop straight down.",
+  "Take the ladder on the left to the bottom, turn around and open the garage.",
+  "Grab the collectible card on the table, break the box under the desk for cash and the other box for jewelry.",
+  "Take the watch by the yoga mats and leave through the garage."
+ ],
+ "tips_ko": ["경비가 없으면 CCTV 카메라를 쏴서 부수세요."],
+ "tips_en": ["If no guards are around, shoot out the CCTV cameras."],
+ "timeline": [
+  {"t": 0, "ko": "금색 무지개 시계와 $10,000 카드 소개", "en": "Intro: gold rainbow watch and $10,000 card"},
+  {"t": 6, "ko": "Ichiro Yamada 카드", "en": "Ichiro Yamada card"},
+  {"t": 8, "ko": "Port Vice City 지도 표시", "en": "Map marker in Port Vice City"},
+  {"t": 12, "ko": "계단, 사다리, 지붕 경로", "en": "Route: stairs, ladder, roof"},
+  {"t": 45, "ko": "탁자 위 카드", "en": "Card on the table"},
+  {"t": 50, "ko": "상자 속 현금", "en": "Cash from the box"},
+  {"t": 57, "ko": "보석", "en": "Jewelry"},
+  {"t": 64, "ko": "요가 매트 옆 시계", "en": "Watch by the yoga mats"}
+ ]
+}

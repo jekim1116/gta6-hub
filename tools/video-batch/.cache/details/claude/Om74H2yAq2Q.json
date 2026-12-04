@@ -1,0 +1,71 @@
+{
+ "id": "Om74H2yAq2Q",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰로 South Leonard County Buckskin Swamp에서 레이스하는 무리의 BF '77 Bandito를 훔치는 영상입니다. 차가 구역을 돌아다니므로 운전자를 쏴서 빼앗은 뒤 Moses에게 배달합니다.",
+ "summary_en": "Steals the BF '77 Bandito from a group racing around Buckskin Swamp, South Leonard County, for the 'Steal Vehicles for Moses' job. The car drives around the area, so you can shoot the driver, then deliver it to Moses.",
+ "items": [
+  {
+   "name": "BF '77 Bandito",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Steal Vehicles for Moses"
+  },
+  {
+   "key": "contact",
+   "value": "Moses"
+  },
+  {
+   "key": "sell_price",
+   "value": "$3,350"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Buckskin Swamp 표기 바로 북쪽의 탐색 구역(Emerald River 인근)으로 갑니다.",
+  "구역 안을 달리는 레이서 무리의 BF Bandito를 찾습니다.",
+  "운전자를 쏘고 차를 빼앗습니다.",
+  "'Deliver the vehicle to Moses' 목표대로 Moses에게 배달하면 작업이 끝납니다."
+ ],
+ "steps_en": [
+  "Go to the search area just north of the Buckskin Swamp label on the map (near Emerald River).",
+  "Find the racers driving the BF Bandito inside the area.",
+  "Shoot the driver and take the car.",
+  "Deliver it to Moses ('Deliver the vehicle to Moses') to complete the job."
+ ],
+ "tips_ko": [
+  "차량이 구역 안을 계속 돌아다니므로 운전자를 쏴도 됩니다."
+ ],
+ "tips_en": [
+  "The car keeps driving around the area; you can shoot the driver."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "지도의 STEAL VEHICLES FOR MOSES / BF BANDITO 카드",
+   "en": "Map card STEAL VEHICLES FOR MOSES / BF BANDITO"
+  },
+  {
+   "t": 26,
+   "ko": "'운전자를 쏴도 된다' 안내",
+   "en": "Overlay: 'you can shoot the driver'"
+  },
+  {
+   "t": 74,
+   "ko": "차량 카드 BF '77 BANDITO",
+   "en": "Vehicle card BF '77 BANDITO"
+  },
+  {
+   "t": 84,
+   "ko": "'Take this vehicle to Moses'",
+   "en": "'Take this vehicle to Moses'"
+  },
+  {
+   "t": 87,
+   "ko": "Moses 배달 목표, 판매가 $3,350",
+   "en": "Deliver-to-Moses objective, sell value $3,350"
+  }
+ ]
+}

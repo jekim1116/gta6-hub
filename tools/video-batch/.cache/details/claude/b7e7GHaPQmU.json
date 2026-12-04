@@ -1,0 +1,45 @@
+{
+ "id": "b7e7GHaPQmU",
+ "summary_ko": "Vice City의 Rockridge 남쪽, Little Cuba 바로 북쪽에 있는 경비가 지키는 건물에서 현금과 전설급 돌격소총 Guardia Brothers FRA Assault Rifle을 얻는 영상입니다. 금고와 탁자의 현금, 돈가방, Marked Bills, 보석을 챙기고, 그곳의 Benefactor Nightlight Schafter도 잠금 해제되어 있습니다.",
+ "summary_en": "Gets cash and the legendary Guardia Brothers FRA Assault Rifle from a guarded building in Vice City, south of Rockridge and just north of Little Cuba. Loot the safe and tables, stash bags, marked bills and jewelry; a Benefactor Nightlight Schafter there is unlocked.",
+ "items": [
+  {"name": "Guardia Brothers FRA Assault Rifle", "type_ko": "돌격소총", "type_en": "Assault rifle"},
+  {"name": "Benefactor Nightlight Schafter", "type_ko": "세단", "type_en": "Sedan"}
+ ],
+ "facts": [
+  {"key": "access", "value": "Nightlight Schafter: Unlocked", "value_ko": "잠금 해제"},
+  {"key": "security", "value": "Nightlight Schafter: Deactivated", "value_ko": "해제됨"},
+  {"key": "tracker", "value": "Nightlight Schafter: None", "value_ko": "없음"},
+  {"key": "sell_price", "value": "Nightlight Schafter: $8,500"},
+  {"key": "register_fee", "value": "Nightlight Schafter: $3,650"},
+  {"key": "other", "label_ko": "잠입 보너스", "label_en": "Stealth bonus", "value": "+$2,761 / +$6,287"},
+  {"key": "other", "label_ko": "돈가방", "label_en": "Stash bags", "value": "$12,600"},
+  {"key": "other", "label_ko": "Marked Bills 판매", "label_en": "Marked bills sold", "value": "$26,640 (Yasmani)"}
+ ],
+ "steps_ko": [
+  "지도에서 Rockridge와 Little Cuba 사이의 웨이포인트로 갑니다.",
+  "지붕으로 뛰어 건물에 들어가 적을 처리하거나 몰래 지나갑니다.",
+  "금고와 탁자의 현금, 돈가방, 보석, Marked Bills를 챙깁니다.",
+  "Guardia Brothers FRA Assault Rifle을 줍습니다.",
+  "Marked Bills와 보석은 나중에 팝니다. 영상에서는 Yasmani에게 Marked Bills를 팝니다."
+ ],
+ "steps_en": [
+  "Go to the waypoint between Rockridge and Little Cuba.",
+  "Jump across the roof into the building and clear or sneak past the enemies.",
+  "Loot the cash from the safe and tables, stash bags, jewelry and marked bills.",
+  "Pick up the Guardia Brothers FRA Assault Rifle.",
+  "Sell the marked bills and jewelry afterwards; in the video the marked bills go to Yasmani."
+ ],
+ "tips_ko": ["들키지 않고 처리하면 잠입 보너스가 붙습니다."],
+ "tips_en": ["Staying unseen gives stealth bonuses."],
+ "timeline": [
+  {"t": 5, "ko": "지도의 웨이포인트", "en": "Waypoint on the map"},
+  {"t": 21, "ko": "Nightlight Schafter 차량 카드", "en": "Nightlight Schafter vehicle card"},
+  {"t": 30, "ko": "지붕 점프", "en": "Roof jump"},
+  {"t": 39, "ko": "금고 털기와 잠입 보너스", "en": "Safe looted, stealth bonus"},
+  {"t": 63, "ko": "Guardia Brothers FRA Assault Rifle 줍기", "en": "Guardia Brothers FRA Assault Rifle pickup"},
+  {"t": 68, "ko": "돈가방", "en": "Stash bags"},
+  {"t": 83, "ko": "보석과 Marked Bills", "en": "Jewelry and marked bills"},
+  {"t": 95, "ko": "Yasmani에게 Marked Bills 판매", "en": "Marked bills sold to Yasmani"}
+ ]
+}

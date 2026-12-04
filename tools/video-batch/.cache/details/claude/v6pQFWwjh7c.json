@@ -1,0 +1,35 @@
+{
+ "id": "v6pQFWwjh7c",
+ "summary_ko": "'Steal Vehicles for Moses' 의뢰에서 Port Gellhorn의 Bastion St에 있는 Declasse Yosemite 1500을 찾아 훔친 뒤 Moses에게 배달하는 과정을 보여 줍니다. 배달하면 $1,850을 받습니다.",
+ "summary_en": "Shows the 'Steal Vehicles for Moses' job: finding the Declasse Yosemite 1500 on Bastion St in Port Gellhorn, stealing it and delivering it to Moses for $1,850.",
+ "items": [{"name": "Declasse Yosemite 1500", "type_ko": "픽업트럭", "type_en": "Pickup truck"}],
+ "facts": [
+  {"key": "mission", "value": "Steal Vehicles for Moses"},
+  {"key": "contact", "value": "Moses"},
+  {"key": "access", "value": "Slim Jim / Smash Window", "value_ko": "Slim Jim 또는 창문 깨기"},
+  {"key": "reward", "value": "$1,850"}
+ ],
+ "steps_ko": [
+  "휴대폰 갤러리에 Declasse Yosemite 1500 'Nutbusta' 판매 글이 올라오면 지도가 갱신됩니다.",
+  "Port Gellhorn 서쪽 해변 근처 Bastion St의 보라색 수색 구역으로 갑니다.",
+  "트럭을 찾아 Slim Jim이나 Smash Window로 탑니다.",
+  "Moses에게 가져가 배달합니다."
+ ],
+ "steps_en": [
+  "When a 'For Sale' post for the Declasse Yosemite 1500 'Nutbusta' appears in the phone gallery, the map updates.",
+  "Go to the purple search area on Bastion St, near the beach on the west side of Port Gellhorn.",
+  "Find the truck and get in with Slim Jim or Smash Window.",
+  "Take it to Moses."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 5, "ko": "지도의 Steal Vehicles for Moses 목표", "en": "Steal Vehicles for Moses objective on the map"},
+  {"t": 35, "ko": "휴대폰 갤러리의 판매 글", "en": "For Sale post in the phone gallery"},
+  {"t": 39, "ko": "Bastion St 수색 구역", "en": "Search area on Bastion St"},
+  {"t": 58, "ko": "Slim Jim / Smash Window 선택", "en": "Slim Jim / Smash Window prompt"},
+  {"t": 64, "ko": "차량 이름 표시", "en": "Vehicle name on screen"},
+  {"t": 74, "ko": "Moses에게 가져가라는 목표", "en": "Take this vehicle to Moses"},
+  {"t": 109, "ko": "Moses가 $1,850 지급", "en": "Moses pays $1,850"}
+ ]
+}

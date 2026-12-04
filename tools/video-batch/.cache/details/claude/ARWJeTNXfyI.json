@@ -1,0 +1,42 @@
+{
+ "id": "ARWJeTNXfyI",
+ "summary_ko": "Port Gellhorn의 Watkins Auto Parts를 운영하는 Moses의 차량 절도 의뢰를 끝내면 받는 무료 Emperor Sultan을 얻는 방법과 Vice Auto Customs 튜닝 빌드를 보여 줍니다. 의뢰를 마치면 Moses의 차고에 'The Gift' 아이콘이 생기고, 초록색 셔터 안에 Sultan이 있습니다.",
+ "summary_en": "Shows how to get the free Emperor Sultan from Moses, who runs Watkins Auto Parts in Port Gellhorn, after finishing his stolen-car requests, then a full Vice Auto Customs build. Once the requests are done a 'The Gift' icon appears on his garage and the Sultan is behind the green shutter.",
+ "items": [{"name": "Emperor Sultan", "type_ko": "스포츠 세단", "type_en": "Sports sedan"}],
+ "facts": [
+  {"key": "contact", "value": "Moses"},
+  {"key": "mission", "value": "Work for Moses → The Gift", "value_ko": "Moses 의뢰 → The Gift"},
+  {"key": "register_fee", "value": "$1,600", "value_ko": "Moses에게 등록"},
+  {"key": "other", "label_ko": "속도", "label_en": "Speed", "value": "4.9"},
+  {"key": "other", "label_ko": "가속", "label_en": "Acceleration", "value": "6.1"},
+  {"key": "other", "label_ko": "포장도로 접지력", "label_en": "Road grip", "value": "4.6"},
+  {"key": "other", "label_ko": "비포장 접지력", "label_en": "Off-road grip", "value": "4.5"},
+  {"key": "other", "label_ko": "내구성", "label_en": "Durability", "value": "3.0"}
+ ],
+ "steps_ko": [
+  "Port Gellhorn의 Watkins Auto Parts에서 Moses의 차량 절도 의뢰(Work for Moses)를 진행합니다. 영상에서는 Karin Futo, Annis Hellion, Declasse Vamos를 훔쳐 갑니다.",
+  "의뢰를 마치면 지도에서 Moses의 차고에 생긴 'The Gift' 아이콘으로 갑니다.",
+  "초록색 셔터를 올려 Emperor Sultan을 꺼냅니다.",
+  "잃어버리지 않도록 바로 옆 Moses에게서 등록하거나 Pay 'n' Spray에서 등록합니다.",
+  "등록 후에는 Scooter Bros 앱으로 차를 불러올 수 있고, Vice Auto Customs에서 튜닝합니다."
+ ],
+ "steps_en": [
+  "Do Moses's stolen-car requests (Work for Moses) at Watkins Auto Parts in Port Gellhorn. In the video these are a Karin Futo, an Annis Hellion and a Declasse Vamos.",
+  "After the requests, go to the new 'The Gift' icon on Moses's garage on the map.",
+  "Lift the green shutter to take the Emperor Sultan.",
+  "Register it with Moses next door or at a Pay 'n' Spray so it is not lost.",
+  "Once registered it can be called with the Scooter Bros app; tune it at Vice Auto Customs."
+ ],
+ "tips_ko": ["등록하지 않으면 차량을 잃어버릴 수 있다는 경고가 나옵니다."],
+ "tips_en": ["A warning says the car can be lost if it is not registered."],
+ "timeline": [
+  {"t": 13, "ko": "Watkins Auto Parts와 Work for Moses", "en": "Watkins Auto Parts and Work for Moses"},
+  {"t": 35, "ko": "지도의 The Gift 아이콘", "en": "The Gift icon on the map"},
+  {"t": 43, "ko": "초록색 셔터 안의 Emperor Sultan", "en": "Emperor Sultan behind the green shutter"},
+  {"t": 49, "ko": "분실 경고와 등록 안내", "en": "Lost-vehicle warning and register prompt"},
+  {"t": 63, "ko": "Watkins Auto Parts 등록 메뉴와 차량 성능", "en": "Register menu and car stats at Watkins Auto Parts"},
+  {"t": 67, "ko": "Scooter Bros 앱", "en": "Scooter Bros app"},
+  {"t": 85, "ko": "Vice Auto Customs 튜닝", "en": "Vice Auto Customs tuning"},
+  {"t": 92, "ko": "완성 빌드", "en": "The finished build"}
+ ]
+}

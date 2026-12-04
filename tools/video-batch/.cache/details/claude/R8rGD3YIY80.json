@@ -1,0 +1,107 @@
+{
+ "id": "R8rGD3YIY80",
+ "summary_ko": "Randy's Wish List의 Bravado Banshee 위치와 훔치는 법입니다. Southside의 Sunrise Autos 전시장 안 창가에 항상 있으며, 키를 복제해 유리를 뚫고 나간 뒤 Leonida Auto World의 Randy에게 가져갑니다.",
+ "summary_en": "Where to find and how to steal the Bravado Banshee for Randy's Wish List. It is always parked by the windows inside the Sunrise Autos showroom in Southside; clone the key, drive out through the glass and take it to Randy at Leonida Auto World.",
+ "items": [
+  {
+   "name": "Bravado Banshee",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced",
+   "value_ko": "고급"
+  },
+  {
+   "key": "sell_price",
+   "value": "$6,650"
+  },
+  {
+   "key": "register_fee",
+   "value": "$24,500"
+  },
+  {
+   "key": "reward",
+   "value": "~$6,000",
+   "value_ko": "약 6,000달러(내레이션 기준)",
+   "uncertain": true
+  },
+  {
+   "key": "requirement",
+   "value": "Key Cloner (Chapter 3)",
+   "value_ko": "Key Cloner 필요(챕터 3에서 획득)"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "Southside의 Sunrise Autos로 갑니다.",
+  "정문으로 들어가 창가의 Banshee를 스캔합니다.",
+  "문으로 다가가 Clone Key를 선택하고 미니게임을 클리어합니다.",
+  "전시장 유리를 뚫고 그대로 나갑니다.",
+  "경찰을 따돌립니다.",
+  "Leonida Auto World의 Randy 차고에 주차합니다."
+ ],
+ "steps_en": [
+  "Go to Sunrise Autos in Southside.",
+  "Walk in the front door and scan the Banshee by the windows.",
+  "Walk to the door, pick Clone Key and beat the mini-game.",
+  "Drive straight out through the showroom glass.",
+  "Lose the cops.",
+  "Park it in Randy's garage at Leonida Auto World."
+ ],
+ "tips_ko": [
+  "유리를 뚫고 나가면 Capital Offense 업적이 열립니다.",
+  "수배 별이 몇 개 붙습니다."
+ ],
+ "tips_en": [
+  "Driving through the glass unlocks the Capital Offense achievement.",
+  "You get a couple of wanted stars."
+ ],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지도의 Sunrise Autos 목적지",
+   "en": "Sunrise Autos waypoint on the map"
+  },
+  {
+   "t": 11,
+   "ko": "정문으로 입장",
+   "en": "Walking in the front door"
+  },
+  {
+   "t": 19,
+   "ko": "Banshee 스캔 정보",
+   "en": "Banshee scan panel"
+  },
+  {
+   "t": 22,
+   "ko": "키 복제 후 유리 돌파",
+   "en": "Clone the key, smash through the window"
+  },
+  {
+   "t": 32,
+   "ko": "경찰 따돌리기",
+   "en": "Losing the cops"
+  },
+  {
+   "t": 39,
+   "ko": "Randy에게 배달 완료",
+   "en": "Delivered to Randy"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "vvwMxJOQfjU",
+ "summary_ko": "Randy's Wish List의 Ocelot Jugular 위치 영상입니다. 흰색 Ocelot Bloodless Jugular가 Leonard County Belville의 사유 도로 안쪽 주택 차고에 열린 채로 주차되어 있습니다.",
+ "summary_en": "Shows where to find the Ocelot Jugular for Randy's Wish List. The white Ocelot Bloodless Jugular is parked in an open residential garage off a private road in Belville, Leonard County.",
+ "items": [
+  {
+   "name": "Ocelot Bloodless Jugular",
+   "type_ko": "차량",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Clone Key / Smash Window",
+   "value_ko": "키 복제 또는 창문 깨기"
+  },
+  {
+   "key": "mission",
+   "value": "Randy's Wish List"
+  }
+ ],
+ "steps_ko": [
+  "Leonard County의 Belville로 갑니다.",
+  "'PRIVATE ROAD' 표지판이 있는 사유 도로로 들어갑니다.",
+  "열린 차고 안의 흰색 차에 다가가 Clone Key 또는 Smash Window를 고릅니다."
+ ],
+ "steps_en": [
+  "Go to Belville in Leonard County.",
+  "Take the private road with the 'PRIVATE ROAD' sign.",
+  "Walk up to the white car in the open garage and choose Clone Key or Smash Window."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "지도에 Leonard County",
+   "en": "Map shows Leonard County"
+  },
+  {
+   "t": 6,
+   "ko": "지도 확대, Belville 위치",
+   "en": "Map zooms to Belville"
+  },
+  {
+   "t": 17,
+   "ko": "PRIVATE ROAD 표지판",
+   "en": "PRIVATE ROAD sign"
+  },
+  {
+   "t": 42,
+   "ko": "차고 안 차량과 Clone Key / Smash Window 안내",
+   "en": "Car in the garage with Clone Key / Smash Window prompts"
+  },
+  {
+   "t": 51,
+   "ko": "OCELOT BLOODLESS JUGULAR 차량명",
+   "en": "Name card OCELOT BLOODLESS JUGULAR"
+  }
+ ]
+}

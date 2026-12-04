@@ -1,0 +1,22 @@
+{
+ "id": "k4yQd93gv90",
+ "summary_ko": "South Vice-Dale County의 Peacock Estates 반도 남쪽 끝 집 차고에 있는 파란색 Pegassi Tempesta를 보여 주는 짧은 영상입니다. 화면 문구와 지도만 나오고 얻는 방법 설명은 없습니다.",
+ "summary_en": "A short clip showing a blue Pegassi Tempesta in a house garage on the southern tip of the Peacock Estates peninsula in South Vice-Dale County. It only shows an overlay and the map, with no how-to.",
+ "items": [{"name": "Pegassi Tempesta", "type_ko": "슈퍼카", "type_en": "Supercar"}],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 South Vice-Dale County의 Peacock Estates 반도 남쪽 끝으로 갑니다.",
+  "집 차고 안에서 파란색 Pegassi Tempesta를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to the southern tip of the Peacock Estates peninsula in South Vice-Dale County.",
+  "Find the blue Pegassi Tempesta inside the house garage."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {"t": 0, "ko": "차고 안의 파란색 슈퍼카", "en": "Blue supercar in the garage"},
+  {"t": 6, "ko": "지도에서 플레이어 위치 표시", "en": "Map shows the player marker"},
+  {"t": 12, "ko": "Peacock Estates 지명", "en": "Peacock Estates label"}
+ ]
+}

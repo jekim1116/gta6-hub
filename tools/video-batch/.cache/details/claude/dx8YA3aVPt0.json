@@ -1,0 +1,52 @@
+{
+ "id": "dx8YA3aVPt0",
+ "summary_ko": "Cottonmouth Lake 북쪽 Gullet Marsh 한가운데 작은 목조 오두막에서 희귀 총 2자루, Swamp Bait Akulus 리볼버와 Cruel Huntsman's SM-69 저격총을 줍는 짧은 영상입니다. 두 총의 이름은 화면 끝에서 잘려 보입니다.",
+ "summary_en": "A short clip picking up two rare guns, the Swamp Bait Akulus revolver and the Cruel Huntsman's SM-69 sniper, at a small wooden house in the middle of Gullet Marsh north of Cottonmouth Lake. Both names are cut off at the screen edge.",
+ "items": [
+  {
+   "name": "Swamp Bait Akulus Revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "Cruel Huntsman's SM-69 Sniper",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "지도에서 Cottonmouth Lake 북쪽 Gullet Marsh의 표시 지점에 목적지를 찍습니다.",
+  "늪 한가운데의 작은 집으로 갑니다.",
+  "데크에서 리볼버를 줍고, 같은 데크에서 저격총도 줍습니다."
+ ],
+ "steps_en": [
+  "Set a destination at the marked spot in Gullet Marsh, north of Cottonmouth Lake.",
+  "Go to the small house in the middle of the swamp.",
+  "Pick up the revolver on the deck, and the sniper rifle on the same deck."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지도: Gullet Marsh 목적지 0.26 mi",
+   "en": "Map: Gullet Marsh destination 0.26 mi"
+  },
+  {
+   "t": 7,
+   "ko": "늪 한가운데 작은 집",
+   "en": "Small house in the middle of the swamp"
+  },
+  {
+   "t": 10,
+   "ko": "'SWAMP BAIT AKULUS REVOL…' 획득",
+   "en": "'SWAMP BAIT AKULUS REVOL...' pickup"
+  },
+  {
+   "t": 15,
+   "ko": "'CRUEL HUNTSMAN'S SM-69 S…' 획득",
+   "en": "'CRUEL HUNTSMAN'S SM-69 S...' pickup"
+  }
+ ]
+}

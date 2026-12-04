@@ -1,0 +1,64 @@
+{
+ "id": "HuoexIwbEMk",
+ "summary_ko": "헬리콥터를 찾고 훔치는 방법을 보여 주는 영상입니다. Vice-Dale County의 Tequesta 일대에서 Buckingham Volatus를 훔쳐 날아갑니다.",
+ "summary_en": "Shows helicopter locations and how to steal them. The player takes a Buckingham Volatus around the Tequesta district of Vice-Dale County.",
+ "items": [
+  {
+   "name": "Buckingham Volatus",
+   "type_ko": "헬리콥터",
+   "type_en": "Helicopter"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Vice-Dale County의 Tequesta(Tequesta Retreat, Port Vice City 쪽)로 갑니다.",
+  "주기된 헬리콥터에 타고 이륙합니다."
+ ],
+ "steps_en": [
+  "Go to Tequesta in Vice-Dale County (toward Tequesta Retreat and Port Vice City).",
+  "Get into the parked helicopter and take off."
+ ],
+ "tips_ko": [
+  "훔치면 범죄가 신고됩니다. 낮게 날면 경찰에게 발견될 확률이 줄어듭니다."
+ ],
+ "tips_en": [
+  "Stealing it reports a crime; flying at a lower altitude reduces the chance of being spotted by law enforcement."
+ ],
+ "timeline": [
+  {
+   "t": 8,
+   "ko": "타이틀 카드",
+   "en": "Title card"
+  },
+  {
+   "t": 16,
+   "ko": "일시정지 지도",
+   "en": "Pause map"
+  },
+  {
+   "t": 46,
+   "ko": "지도에 Tequesta 표시",
+   "en": "Map shows Tequesta"
+  },
+  {
+   "t": 82,
+   "ko": "Buckingham Volatus 차량명 표시",
+   "en": "Vehicle name 'Buckingham Volatus' shown"
+  },
+  {
+   "t": 106,
+   "ko": "범죄 신고",
+   "en": "Crime reported"
+  },
+  {
+   "t": 109,
+   "ko": "낮게 날라는 팁",
+   "en": "Tip: fly at a lower altitude"
+  },
+  {
+   "t": 123,
+   "ko": "두 번째 지도(Port Vice City, Tequesta Retreat)",
+   "en": "Second map (Port Vice City, Tequesta Retreat)"
+  }
+ ]
+}

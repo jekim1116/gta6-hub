@@ -1,0 +1,81 @@
+{
+ "id": "mtIeuFo4IFI",
+ "summary_ko": "사격장 챌린지로 무기 골드 카모를 해금하는 방법을 화면 자막으로 보여 줍니다. Vice City 북서쪽 Griffin Shooting Range를 중심으로 Rodgers Ranch & Shooting Range와 Cops & Robbers Range도 소개합니다.",
+ "summary_en": "Shows, with on-screen text, how to unlock gold camo for weapons through shooting range challenges, centred on Griffin Shooting Range on the north-west edge of Vice City, with Rodgers Ranch & Shooting Range and Cops & Robbers Range also shown.",
+ "items": [
+  {
+   "name": "Gold Camo",
+   "type_ko": "무기 위장",
+   "type_en": "Weapon camo"
+  }
+ ],
+ "facts": [
+  {
+   "key": "requirement",
+   "value": "Complete / master the shooting range challenges",
+   "value_ko": "사격장 챌린지 완료·마스터"
+  },
+  {
+   "key": "other",
+   "value": "6 / 6",
+   "label_ko": "Griffin 사격장 수",
+   "label_en": "Griffin ranges available"
+  }
+ ],
+ "steps_ko": [
+  "사격장으로 갑니다: Vice City 북서쪽 Griffin Shooting Range(South Leonard County 표기 남쪽), 또는 Draper Bay 근처 Rodgers Ranch & Shooting Range, Cops & Robbers Range.",
+  "사격장 챌린지를 합니다('Take out the targets at four stations', 불스아이·시간 보너스).",
+  "챌린지를 완료·마스터하면 골드 카모가 해금됩니다.",
+  "Griffin에서 무기를 커스터마이즈할 때 골드 카모를 적용합니다."
+ ],
+ "steps_en": [
+  "Go to a shooting range: Griffin Shooting Range on the north-west edge of Vice City (south of the South Leonard County label), or Rodgers Ranch & Shooting Range near Draper Bay, or Cops & Robbers Range.",
+  "Play the range challenges ('Take out the targets at four stations', bullseye and time bonuses).",
+  "Completing / mastering them unlocks the gold camo.",
+  "Apply it while customizing weapons at Griffin."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "'GOLD CAMO' 타이틀",
+   "en": "'GOLD CAMO' title"
+  },
+  {
+   "t": 29,
+   "ko": "지도: GRIFFIN SHOOTING RANGE, Ranges available 6/6",
+   "en": "Map: GRIFFIN SHOOTING RANGE, Ranges available 6/6"
+  },
+  {
+   "t": 38,
+   "ko": "'Take out the targets at four stations'",
+   "en": "'Take out the targets at four stations'"
+  },
+  {
+   "t": 45,
+   "ko": "지도: RODGERS RANCH & SHOOTING RANGE",
+   "en": "Map: RODGERS RANCH & SHOOTING RANGE"
+  },
+  {
+   "t": 51,
+   "ko": "COPS & ROBBERS RANGE",
+   "en": "COPS & ROBBERS RANGE"
+  },
+  {
+   "t": 60,
+   "ko": "GRIFFIN 커스터마이즈",
+   "en": "GRIFFIN CUSTOMIZING"
+  },
+  {
+   "t": 73,
+   "ko": "사격장 플레이 'Shoot the targets', BULLSEYE",
+   "en": "Range play 'Shoot the targets', BULLSEYE"
+  },
+  {
+   "t": 82,
+   "ko": "UNLOCK / MASTER / COMPLETING 안내",
+   "en": "UNLOCK / MASTER / COMPLETING text"
+  }
+ ]
+}

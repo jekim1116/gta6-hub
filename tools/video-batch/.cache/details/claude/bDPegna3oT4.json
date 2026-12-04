@@ -1,0 +1,106 @@
+{
+ "id": "bDPegna3oT4",
+ "summary_ko": "Randy's Wish List 강도 의뢰로 South Vice-Dale County Peacock Estates의 저택에서 Piccia Furia를 훔치는 영상입니다. 현장 경비원을 처리하고 키 복제나 창문 깨기로 탄 뒤 Randy에게 가져갑니다.",
+ "summary_en": "Steals the Piccia Furia from a mansion in Peacock Estates, South Vice-Dale County, as a Randy's Wish List robbery. Deal with the security guard, clone the key or smash the window, then take it to Randy.",
+ "items": [
+  {
+   "name": "Piccia Furia",
+   "type_ko": "자동차",
+   "type_en": "Car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "mission",
+   "value": "Randy's Wish List: Steal the Piccia Furia from a mansion in Peacock Estates",
+   "value_ko": "Randy's Wish List: Peacock Estates 저택에서 Piccia Furia 훔치기"
+  },
+  {
+   "key": "contact",
+   "value": "Randy"
+  },
+  {
+   "key": "access",
+   "value": "Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Advanced"
+  },
+  {
+   "key": "register_fee",
+   "value": "$20,950",
+   "uncertain": true
+  },
+  {
+   "key": "other",
+   "value": "$66,250",
+   "label_ko": "차량 가치",
+   "label_en": "Value",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "ROBBERIES > RANDY'S WISH LIST에서 Piccia Furia를 고릅니다.",
+  "South Vice-Dale County의 Peacock Estates(Palladia Ln·Gable Dr 부근 해안가) 저택으로 갑니다.",
+  "'Search the area for the Furia' 목표대로 주변을 수색해 차를 찾습니다.",
+  "현장 경비원은 진정시키거나(defuse) 도발(provoke)하는 선택지로 처리합니다.",
+  "키를 복제(Clone Key)하거나 창문을 깨고(Smash Window) 탄 뒤 Randy에게 가져갑니다."
+ ],
+ "steps_en": [
+  "Pick the Piccia Furia under ROBBERIES > RANDY'S WISH LIST.",
+  "Go to the mansion in Peacock Estates, South Vice-Dale County (waterfront around Palladia Ln and Gable Dr).",
+  "Search the area for the car ('Search the area for the Furia').",
+  "Deal with the security guard using the defuse or provoke prompts.",
+  "Clone the key or smash the window, then take the vehicle to Randy."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 0,
+   "ko": "Randy's Wish List 메뉴의 Piccia Furia",
+   "en": "Piccia Furia in the Randy's Wish List menu"
+  },
+  {
+   "t": 26,
+   "ko": "HUD 지역명 Peacock Estates, Palladia Ln",
+   "en": "HUD area Peacock Estates, Palladia Ln"
+  },
+  {
+   "t": 34,
+   "ko": "일시정지 지도의 목적지",
+   "en": "Pause map destination"
+  },
+  {
+   "t": 52,
+   "ko": "미션 목표 'Steal the Piccia Furia from a mansion in Peacock Estates'",
+   "en": "Objective 'Steal the Piccia Furia from a mansion in Peacock Estates'"
+  },
+  {
+   "t": 71,
+   "ko": "차량 정보 (Cloner / Alarmed / Advanced, 가격)",
+   "en": "Vehicle stats (Cloner / Alarmed / Advanced, prices)"
+  },
+  {
+   "t": 81,
+   "ko": "경비원 defuse / provoke 선택지",
+   "en": "Security guard defuse / provoke prompts"
+  },
+  {
+   "t": 93,
+   "ko": "Clone Key / Smash Window",
+   "en": "Clone Key / Smash Window"
+  },
+  {
+   "t": 103,
+   "ko": "'Take this vehicle to Randy'",
+   "en": "'Take this vehicle to Randy'"
+  }
+ ]
+}

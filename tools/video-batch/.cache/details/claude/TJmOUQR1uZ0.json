@@ -1,0 +1,84 @@
+{
+ "id": "TJmOUQR1uZ0",
+ "summary_ko": "34개의 Luxury Watches 중 하나인 Crowex Octane \"Kaleidoscope\" 위치 영상입니다. Casanova Island 저택 2층 침실의 Sessanta Nove 쇼핑백 옆 작은 탁자에 있습니다.",
+ "summary_en": "Shows one of the 34 Luxury Watches, the Crowex Octane \"Kaleidoscope\": on a small table next to Sessanta Nove shopping bags in the upstairs bedroom of a mansion on Casanova Island.",
+ "items": [
+  {
+   "name": "Crowex Octane \"Kaleidoscope\"",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "Luxury Watches 1/34",
+   "value_ko": "Luxury Watches 34개 중 1번째"
+  },
+  {
+   "key": "access",
+   "value": "Pfister Neon: Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Pfister Neon: Alarmed",
+   "value_ko": "Pfister Neon: 경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Pfister Neon: Advanced"
+  }
+ ],
+ "steps_ko": [
+  "Casanova Island의 저택으로 갑니다.",
+  "마스크를 쓰고 대문 대신 울타리를 넘습니다.",
+  "현관문을 'Break Open'으로 엽니다(락픽이나 열쇠 불필요, 집에 아무도 없음).",
+  "운동 기구를 지나 계단으로 2층 침실에 갑니다.",
+  "Sessanta Nove 쇼핑백 옆 작은 탁자의 시계를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the mansion on Casanova Island.",
+  "Put on a mask, skip the gate and hop the fence.",
+  "Break open the front door (no lockpick or keys needed; nobody is home).",
+  "Go past the gym gear and up the stairs to the bedroom.",
+  "Take the watch from the small table next to the Sessanta Nove shopping bags."
+ ],
+ "tips_ko": [
+  "진입로의 Pfister '88 Comet과 Pfister Neon은 경보 장치와 Advanced 추적기가 달려 있습니다."
+ ],
+ "tips_en": [
+  "The Pfister '88 Comet and Pfister Neon in the driveway are alarmed with advanced trackers."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도에서 Casanova Island 표시",
+   "en": "Map shows Casanova Island"
+  },
+  {
+   "t": 10,
+   "ko": "마스크 착용, 울타리 넘기",
+   "en": "Mask on, hopping the fence"
+  },
+  {
+   "t": 16,
+   "ko": "Pfister Neon 정보 카드",
+   "en": "Pfister Neon info card"
+  },
+  {
+   "t": 26,
+   "ko": "운동 기구, 계단, 침실",
+   "en": "Gym gear, stairs, bedroom"
+  },
+  {
+   "t": 36,
+   "ko": "CROWEX OCTANE \"KALEIDOSCOPE\" 획득 카드",
+   "en": "Pickup card CROWEX OCTANE \"KALEIDOSCOPE\""
+  },
+  {
+   "t": 41,
+   "ko": "Collections 진행 화면, Luxury Watches 1/34",
+   "en": "Collections progress, Luxury Watches 1/34"
+  }
+ ]
+}

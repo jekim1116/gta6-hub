@@ -1,0 +1,78 @@
+{
+ "id": "GxoUusz9Js4",
+ "summary_ko": "초반에 얻을 수 있는 비밀 총 3정의 위치 영상입니다. Southwind 동쪽 Permit Keys 작은 섬 난파선의 Assassin Nipper, Keys 최북단 섬 뒤집힌 보트 옆의 Smuggler Shotgun, Mariana County Wetman Bay 낚시 오두막의 Kingfishers W-22 Small Game Rifle입니다.",
+ "summary_en": "Shows three secret guns you can get early: the Assassin Nipper in a wrecked boat on a tiny island in Permit Keys east of Southwind, the Smuggler Shotgun next to a tipped-over boat on the northernmost island of the Keys, and the Kingfishers W-22 Small Game Rifle in a fishing shack at Wetman Bay, Mariana County.",
+ "items": [
+  {
+   "name": "Assassin Nipper",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Smuggler Shotgun",
+   "type_ko": "산탄총",
+   "type_en": "Shotgun"
+  },
+  {
+   "name": "Kingfishers W-22 Small Game Rifle",
+   "type_ko": "소총",
+   "type_en": "Rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "Assassin Nipper 부착물",
+   "label_en": "Assassin Nipper attachment",
+   "value": "Suppressor",
+   "value_ko": "소음기 장착"
+  },
+  {
+   "key": "other",
+   "label_ko": "Kingfishers W-22 부착물",
+   "label_en": "Kingfishers W-22 attachments",
+   "value": "Scope and suppressor",
+   "value_ko": "조준경과 소음기"
+  }
+ ],
+ "steps_ko": [
+  "Southwind 동쪽, 고속도로 둑길 바로 북쪽의 Permit Keys 작은 섬으로 갑니다.",
+  "해변의 난파선 갑판에 올라 해치를 열고 Assassin Nipper를 얻습니다.",
+  "Keys 최북단 섬의 뒤집힌 보트 옆에서 Smuggler Shotgun을 줍습니다.",
+  "보트를 타고 Mariana County Wetman Bay의 낚시 오두막으로 가서 케이스 속 Kingfishers W-22 Small Game Rifle을 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the tiny island in Permit Keys east of Southwind, just north of the highway causeway.",
+  "Climb on deck of the wrecked boat on the beach and open the hatch for the Assassin Nipper.",
+  "Pick up the Smuggler Shotgun next to the tipped-over boat on the northernmost island of the Keys.",
+  "Take a boat to the fishing shack at Wetman Bay, Mariana County, and take the Kingfishers W-22 Small Game Rifle from the case."
+ ],
+ "tips_ko": [
+  "Wetman Bay 낚시 오두막은 경비가 있으니 보트로 가고 방탄복을 챙기세요."
+ ],
+ "tips_en": [
+  "The Wetman Bay fishing shack is guarded; come by boat and bring armor."
+ ],
+ "timeline": [
+  {
+   "t": 4,
+   "ko": "1번: Permit Keys 섬의 Assassin Nipper",
+   "en": "No. 1: Assassin Nipper on a Permit Keys island"
+  },
+  {
+   "t": 16,
+   "ko": "2번: 최북단 섬의 Smuggler Shotgun",
+   "en": "No. 2: Smuggler Shotgun on the northernmost island"
+  },
+  {
+   "t": 25,
+   "ko": "3번: Wetman Bay 낚시 오두막",
+   "en": "No. 3: Wetman Bay fishing shack"
+  },
+  {
+   "t": 35,
+   "ko": "KINGFISHERS W-22 SMALL GAME RIFLE 획득",
+   "en": "KINGFISHERS W-22 SMALL GAME RIFLE obtained"
+  }
+ ]
+}

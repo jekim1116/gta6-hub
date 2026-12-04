@@ -1,0 +1,80 @@
+{
+ "id": "3BIggvXOMPY",
+ "summary_ko": "Lapwing Pussycat Mammatus 비행기 위치 영상입니다. 비행기는 Mariana County 습지 섬들의 동쪽 끝, Gambit Bay 바로 북서쪽의 낡은 격납고 안에 있습니다.",
+ "summary_en": "Shows where to find the Lapwing Pussycat Mammatus plane: inside an old hangar at the east edge of Mariana County's swampy islands, just north-west of Gambit Bay.",
+ "items": [
+  {
+   "name": "Lapwing Pussycat Mammatus",
+   "type_ko": "비행기",
+   "type_en": "Plane"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Unlocked",
+   "value_ko": "잠금 없음"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "other",
+   "label_ko": "시대",
+   "label_en": "Era",
+   "value": "1960s Restored"
+  },
+  {
+   "key": "other",
+   "label_ko": "좌석",
+   "label_en": "Seats",
+   "value": "2"
+  },
+  {
+   "key": "other",
+   "label_ko": "적재 공간",
+   "label_en": "Storage",
+   "value": "4"
+  },
+  {
+   "key": "other",
+   "label_ko": "차체 상태",
+   "label_en": "Body condition",
+   "value": "Top"
+  }
+ ],
+ "steps_ko": [
+  "Mariana County 동쪽 끝, Gambit Bay 북서쪽(Grassrivers와 South Vice-Dale County 남쪽)으로 갑니다.",
+  "금 간 콘크리트 계류장 쪽으로 열린 낡은 격납고 안에서 비행기를 찾습니다."
+ ],
+ "steps_en": [
+  "Go to the east edge of Mariana County, north-west of Gambit Bay (south of Grassrivers and South Vice-Dale County).",
+  "Find the plane inside the old hangar that opens onto a cracked concrete apron."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "격납고 안 비행기와 정보 카드",
+   "en": "Plane in the hangar with its info card"
+  },
+  {
+   "t": 34,
+   "ko": "콘크리트 계류장을 향한 격납고",
+   "en": "Hangar facing the concrete apron"
+  },
+  {
+   "t": 47,
+   "ko": "일시정지 지도에서 위치 표시",
+   "en": "Pause map shows the spot"
+  },
+  {
+   "t": 52,
+   "ko": "지도에 Boundary Rd 표시",
+   "en": "Map shows Boundary Rd"
+  }
+ ]
+}

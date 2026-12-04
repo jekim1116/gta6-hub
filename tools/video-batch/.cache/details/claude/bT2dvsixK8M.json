@@ -1,0 +1,89 @@
+{
+ "id": "bT2dvsixK8M",
+ "summary_ko": "Little Haiti의 울타리 쳐진 건물 안에 있는 고장 난 로봇 Domestobot 이스터에그입니다. Domestobot을 조준하고 손가락 욕을 하면 숨겨진 칸이 열려 현금, 코카인, 하나뿐인 Crowex Submerge 시계를 얻습니다.",
+ "summary_en": "The Domestobot easter egg: a broken robot inside a fenced building in Little Haiti. Lock onto it and flip it off to open a hidden compartment with cash, cocaine and the one-of-one Crowex Submerge watch.",
+ "items": [
+  {
+   "name": "Domestobot",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Crowex Submerge",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "$1,800 Marked Bills"
+  },
+  {
+   "key": "reward",
+   "value": "$1,200 Cocaine"
+  },
+  {
+   "key": "reward",
+   "value": "Crowex Submerge (1 of 1)",
+   "value_ko": "세상에 하나뿐인 Crowex Submerge 시계"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도의 Little Haiti 표시 지점으로 갑니다.",
+  "울타리를 넘고 지붕에 올라가 반대편으로 내려갑니다.",
+  "옆문을 부숴 연 뒤(snap gun 사용) 이중문을 지나갑니다.",
+  "구석의 Domestobot을 L2로 조준하고 손가락 욕을 합니다.",
+  "열린 숨겨진 칸에서 현금, 코카인, Crowex Submerge를 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the marked spot in Little Haiti on the pause map.",
+  "Hop the fence, climb onto the roof and drop down the other side.",
+  "Break open the side door (snap gun) and go through the double doors.",
+  "Lock onto Domestobot in the corner with L2 and flip him off.",
+  "Take the cash, cocaine and Crowex Submerge from the hidden compartment."
+ ],
+ "tips_ko": [
+  "Crowex Submerge는 아무 옷장에서나 착용할 수 있습니다."
+ ],
+ "tips_en": [
+  "The Crowex Submerge can be worn from any wardrobe."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "하나뿐인 시계를 숨긴 로봇 소개",
+   "en": "Robot hiding a one-of-one watch"
+  },
+  {
+   "t": 6,
+   "ko": "지도의 Little Haiti 지점",
+   "en": "Little Haiti spot on the map"
+  },
+  {
+   "t": 8,
+   "ko": "울타리·지붕·옆문 진입",
+   "en": "Fence, roof and side door"
+  },
+  {
+   "t": 16,
+   "ko": "Domestobot 발견",
+   "en": "Domestobot found"
+  },
+  {
+   "t": 28,
+   "ko": "L2로 조준",
+   "en": "L2 lock on"
+  },
+  {
+   "t": 35,
+   "ko": "보상: 현금·코카인·Crowex Submerge",
+   "en": "Loot: cash, cocaine, Crowex Submerge"
+  },
+  {
+   "t": 41,
+   "ko": "옷장에서 시계 착용",
+   "en": "Wearing the watch at a wardrobe"
+  }
+ ]
+}

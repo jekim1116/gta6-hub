@@ -1,0 +1,116 @@
+{
+ "id": "hIFMxHxdNYM",
+ "summary_ko": "소음기 달린 La Polilla Negra VF-G1 Special Carbine을 무료로 얻는 영상입니다. Mariana County 남쪽 외곽, Grassrivers와 Watson Bay 사이의 '외딴 집' Robbery Opportunity에서 경비를 처치하고 저택에서 루팅합니다.",
+ "summary_en": "Shows how to get the silenced La Polilla Negra VF-G1 Special Carbine for free. Clear the guards at the 'isolated house' Robbery Opportunity in the southern outskirts of Mariana County, between Grassrivers and Watson Bay, and loot it from the mansion.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1 Special Carbine",
+   "type_ko": "카빈",
+   "type_en": "Carbine"
+  },
+  {
+   "name": "Duke Mustang .357 Revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  },
+  {
+   "name": "KZ-59 Assault Rifle",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  },
+  {
+   "name": "Duke 1922 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Hammer",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "Frag Grenade",
+   "type_ko": "투척 무기",
+   "type_en": "Throwable"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "금고 코드",
+   "label_en": "Safe code",
+   "value": "1819"
+  },
+  {
+   "key": "reward",
+   "value": "$3,000–$4,000 cash",
+   "value_ko": "현금 약 $3,000~$4,000",
+   "uncertain": true
+  },
+  {
+   "key": "mission",
+   "value": "Robbery Opportunity (isolated house)",
+   "value_ko": "Robbery Opportunity(외딴 집)"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도를 Mariana County로 확대하고 Grassrivers와 Watson Bay 사이의 '외딴 집' Robbery Opportunity로 갑니다.",
+  "저택 안의 경비를 처치합니다. 적들이 Duke Mustang .357 Revolver, KZ-59 Assault Rifle, Duke 1922 Pistol, Hammer, Frag Grenade를 떨어뜨립니다.",
+  "집 안에서 La Polilla Negra VF-G1 Special Carbine을 줍습니다.",
+  "휴대폰 메시지에 나온 코드 1819를 입력해 현금을 챙깁니다."
+ ],
+ "steps_en": [
+  "Zoom the pause map into Mariana County and go to the 'isolated house' Robbery Opportunity between Grassrivers and Watson Bay.",
+  "Clear the guards in the mansion; they drop a Duke Mustang .357 Revolver, KZ-59 Assault Rifle, Duke 1922 Pistol, Hammer and frag grenades.",
+  "Pick up the La Polilla Negra VF-G1 Special Carbine in the house.",
+  "Enter code 1819 from the phone message to take the cash."
+ ],
+ "tips_ko": [
+  "무기 이름의 VF-G1 부분은 저해상도 화면에서 읽은 것이라 VF-61일 수도 있습니다."
+ ],
+ "tips_en": [
+  "The VF-G1 suffix was read from low-res text and could be VF-61."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "La Polilla Negra Special Carbine 무기 카드",
+   "en": "La Polilla Negra Special Carbine weapon card"
+  },
+  {
+   "t": 14,
+   "ko": "Mariana County 지도와 Robbery Opportunity",
+   "en": "Mariana County map and Robbery Opportunity"
+  },
+  {
+   "t": 23,
+   "ko": "Grassrivers와 Watson Bay 사이 표시",
+   "en": "Marker between Grassrivers and Watson Bay"
+  },
+  {
+   "t": 53,
+   "ko": "저택",
+   "en": "Mansion"
+  },
+  {
+   "t": 85,
+   "ko": "경비 처치와 무기 드롭",
+   "en": "Guards and weapon drops"
+  },
+  {
+   "t": 130,
+   "ko": "La Polilla Negra 획득",
+   "en": "La Polilla Negra pickup"
+  },
+  {
+   "t": 139,
+   "ko": "휴대폰 메시지의 코드 1819",
+   "en": "Code 1819 in a phone message"
+  },
+  {
+   "t": 142,
+   "ko": "코드 입력 후 현금",
+   "en": "Enter the code for cash"
+  }
+ ]
+}

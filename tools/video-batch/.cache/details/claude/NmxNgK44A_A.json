@@ -1,0 +1,78 @@
+{
+ "id": "NmxNgK44A_A",
+ "summary_ko": "최대 스태미나를 영구적으로 올려 주는 비밀 이스터에그입니다. Corsair Key 화장실의 #NOFLUSHERS QR 코드를 스캔하는 것으로 시작해 Frank's Waffles, The Stack, 하수 처리 시설을 거쳐 'Max stamina increased'를 얻습니다.",
+ "summary_en": "A secret easter egg that permanently raises max stamina. It starts by scanning the #NOFLUSHERS QR code in a Corsair Key restroom and runs through Frank's Waffles, The Stack and a sewage treatment facility to 'Max stamina increased'.",
+ "items": [
+  {
+   "name": "#NOFLUSHERS QR code",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "Max stamina increased (201 → 203)",
+   "value_ko": "최대 스태미나 증가(201 → 203)"
+  },
+  {
+   "key": "other",
+   "label_ko": "Frank's Waffles 코드",
+   "label_en": "Frank's Waffles code",
+   "value": "00-00-02"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 Corsair Key(T.H. Power Station 남동쪽)의 화장실에 목적지를 찍고 갑니다.",
+  "칸막이 벽의 'STOP! DON'T FLUSH - SCAN TO LEARN THE TRUTH! #NOFLUSHERS' 포스터 QR 코드를 휴대폰으로 스캔합니다.",
+  "Automated Machine 메시지대로 Vice City의 Frank's Waffles로 가서 코드를 물으면 00-00-02라고 답합니다.",
+  "The Stack으로 이어지고, Otto와 이동한 뒤 Dr. Merle과 하수 처리 시설에 들어갑니다.",
+  "Dr. Merle을 따라 지하의 'fluid'에 들어가면 최대 스태미나가 오릅니다."
+ ],
+ "steps_en": [
+  "Set a destination on the restroom at Corsair Key (south-east of T.H. Power Station) and go there.",
+  "Scan the QR code on the 'STOP! DON'T FLUSH - SCAN TO LEARN THE TRUTH! #NOFLUSHERS' poster with your phone.",
+  "As the Automated Machine message says, go to Frank's Waffles in Vice City and give the code 00-00-02 when asked.",
+  "This leads to The Stack, a drive with Otto, and entering the sewage treatment facility with Dr. Merle.",
+  "Follow Dr. Merle underground into 'the fluid' to raise max stamina."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "스태미나 증가 장면 미리보기",
+   "en": "Stamina increase preview"
+  },
+  {
+   "t": 4,
+   "ko": "지도의 Corsair Key 목적지",
+   "en": "Corsair Key destination on the map"
+  },
+  {
+   "t": 11,
+   "ko": "#NOFLUSHERS QR 코드 스캔",
+   "en": "Scanning the #NOFLUSHERS QR code"
+  },
+  {
+   "t": 14,
+   "ko": "Automated Machine 메시지(코드 00-00-02)",
+   "en": "Automated Machine message (code 00-00-02)"
+  },
+  {
+   "t": 21,
+   "ko": "The Stack",
+   "en": "The Stack"
+  },
+  {
+   "t": 33,
+   "ko": "Dr. Merle과 시설 진입",
+   "en": "Entering the facility with Dr. Merle"
+  },
+  {
+   "t": 50,
+   "ko": "Max stamina increased",
+   "en": "Max stamina increased"
+  }
+ ]
+}

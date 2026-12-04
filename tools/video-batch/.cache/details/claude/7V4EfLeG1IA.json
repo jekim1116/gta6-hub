@@ -1,0 +1,46 @@
+{
+ "id": "7V4EfLeG1IA",
+ "summary_ko": "Randy's Wish List의 Benefactor Dubsta를 훔치는 방법입니다. Starfish Island로 들어오는 다리 쪽 저택 차고에 항상 세워져 있으며, 스캔하면 Gilded Dubsta로 표시되고 Chapter 3에서 얻는 Key Cloner가 필요합니다.",
+ "summary_en": "How to steal the Benefactor Dubsta for Randy's Wish List. It is always parked in the garage of the mansion where the bridge comes onto Starfish Island; the scan shows it as a Gilded Dubsta and it needs the Key Cloner from Chapter 3.",
+ "items": [{"name": "Benefactor Dubsta (Gilded Dubsta)", "type_ko": "SUV", "type_en": "SUV"}],
+ "facts": [
+  {"key": "mission", "value": "Randy's Wish List"},
+  {"key": "contact", "value": "Randy"},
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "tracker", "value": "Standard", "value_ko": "일반"},
+  {"key": "requirement", "value": "Key Cloner (Chapter 3)", "value_ko": "Chapter 3에서 얻는 Key Cloner"},
+  {"key": "sell_price", "value": "$5,650"}
+ ],
+ "steps_ko": [
+  "지도에서 Waxman Island 옆 Starfish Island의 빨간 원 안, 다리가 섬에 닿는 곳의 저택으로 갑니다.",
+  "저택 대문을 넘어 진입로를 올라갑니다.",
+  "차고 문에서 Break In을 골라 원을 채워 문을 올립니다.",
+  "운전석 문에서 Clone Key를 골라 미니게임을 풉니다.",
+  "Leonida Auto World의 Randy 차고에 차를 세웁니다."
+ ],
+ "steps_en": [
+  "Go to the mansion in the red circle on Starfish Island, next to Waxman Island, where the bridge comes onto the island.",
+  "Hop the mansion gate and run up the driveway.",
+  "At the garage door pick Break In and fill the circle to lift it.",
+  "Pick Clone Key at the driver's door and beat the minigame.",
+  "Drive it into Randy's garage at Leonida Auto World."
+ ],
+ "tips_ko": [
+  "Randy의 목록에는 'Unknown location'으로 나옵니다.",
+  "차가 손상되면 Randy가 덜 줍니다."
+ ],
+ "tips_en": [
+  "Randy's list shows it as 'Unknown location'.",
+  "Randy pays less if it is damaged."
+ ],
+ "timeline": [
+  {"t": 0, "ko": "Starfish Island 차고 소개", "en": "Intro: garage on Starfish Island"},
+  {"t": 6, "ko": "Randy 목록의 Unknown location 카드", "en": "Unknown location card on Randy's list"},
+  {"t": 10, "ko": "지도의 빨간 원", "en": "Red circle on the map"},
+  {"t": 16, "ko": "저택 대문 넘기", "en": "Hop the mansion gate"},
+  {"t": 21, "ko": "Break In과 스캔: Key Cloner 필요", "en": "Break In and scan: Key Cloner needed"},
+  {"t": 32, "ko": "Clone Key", "en": "Clone Key"},
+  {"t": 38, "ko": "Leonida Auto World의 Randy 차고", "en": "Randy's garage at Leonida Auto World"},
+  {"t": 45, "ko": "목록에서 완료 처리", "en": "Marked off the list"}
+ ]
+}

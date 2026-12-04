@@ -1,0 +1,57 @@
+{
+ "id": "rSC91hZ1lZw",
+ "summary_ko": "놓치기 쉬운 전설 무기 2자루를 보여 주는 쇼츠입니다. Mariana County Beach에서 나무에 걸린 차를 쏘면 Turnt Nipper .38 Pistol을, Pelican Valley의 오두막 안에서 Swamp Bait Akulus Revolver를 얻습니다.",
+ "summary_en": "A short with two easy-to-miss legendary weapons: shoot the vehicle stuck in a tree at Mariana County Beach for the Turnt Nipper .38 Pistol, and find the Swamp Bait Akulus Revolver inside a shack in Pelican Valley.",
+ "items": [
+  {
+   "name": "Turnt Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  },
+  {
+   "name": "Swamp Bait Akulus Revolver",
+   "type_ko": "리볼버",
+   "type_en": "Revolver"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "Mariana County Beach(지도의 Capri 남쪽 해변 섬 북서쪽 끝)로 갑니다.",
+  "나무에 걸린 차량을 찾아 총으로 쏘면 Turnt Nipper .38 Pistol을 얻습니다.",
+  "Pelican Valley(Gullet Marsh 근처)의 오두막 안에서 Swamp Bait Akulus Revolver를 얻습니다."
+ ],
+ "steps_en": [
+  "Go to Mariana County Beach (north-west tip of the beach islet south of Capri on the map).",
+  "Find the vehicle stuck in the tree and shoot it to get the Turnt Nipper .38 Pistol.",
+  "Get the Swamp Bait Akulus Revolver inside a shack in Pelican Valley (near Gullet Marsh)."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "'Mariana County Beach'로 이동",
+   "en": "Heading to 'Mariana County Beach'"
+  },
+  {
+   "t": 5,
+   "ko": "지도: Capri 남쪽 해변 섬 목적지",
+   "en": "Map: beach islet destination south of Capri"
+  },
+  {
+   "t": 9,
+   "ko": "TURNT NIPPER .38 PISTOL",
+   "en": "TURNT NIPPER .38 PISTOL"
+  },
+  {
+   "t": 11,
+   "ko": "Pelican Valley의 오두막",
+   "en": "Shack in Pelican Valley"
+  },
+  {
+   "t": 16,
+   "ko": "SWAMP BAIT AKULUS REVOLVER, 'You've unlocked a unique weapon variant'",
+   "en": "SWAMP BAIT AKULUS REVOLVER, 'You've unlocked a unique weapon variant'"
+  }
+ ]
+}

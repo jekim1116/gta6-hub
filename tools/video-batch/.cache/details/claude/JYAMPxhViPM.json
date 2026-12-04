@@ -1,0 +1,44 @@
+{
+ "id": "JYAMPxhViPM",
+ "summary_ko": "Randy's Wish List 의뢰에서 Crosstown 경찰서 주차장 7층에 있는 Pegassi Infernus를 훔치는 방법을 보여 줍니다. 옆문 코드 5270으로 들어가 계단으로 7층에 올라가 Key Cloner로 열고, 옥상 경사로로 뛰어내려 Randy에게 배달합니다.",
+ "summary_en": "Shows how to steal the Pegassi Infernus for Randy's Wish List from level 7 of the Crosstown Police Station parking garage. Enter the side door with code 5270, take the stairs to level 7, open it with the Key Cloner, jump off the roof ramp and deliver it to Randy.",
+ "items": [{"name": "Pegassi '96 Infernus", "type_ko": "슈퍼카", "type_en": "Supercar"}],
+ "facts": [
+  {"key": "mission", "value": "Randy's Wish List"},
+  {"key": "contact", "value": "Randy"},
+  {"key": "access", "value": "Key Cloner"},
+  {"key": "security", "value": "Alarmed", "value_ko": "경보 장치"},
+  {"key": "tracker", "value": "Advanced", "value_ko": "고급"},
+  {"key": "sell_price", "value": "$15,600"},
+  {"key": "other", "label_ko": "문 코드", "label_en": "Door code", "value": "5270"},
+  {"key": "reward", "value": "$7,500 bonus if clean", "value_ko": "흠집 없이 배달하면 보너스 $7,500"}
+ ],
+ "steps_ko": [
+  "카메라에 찍히지 않도록 마스크를 씁니다.",
+  "Crosstown 경찰서 주차장 옆문에 코드 5270을 입력합니다.",
+  "계단으로 7층에 올라가 창가에 있는 Infernus를 스캔합니다.",
+  "Key Cloner로 Clone Key를 골라 미니게임을 풉니다.",
+  "옥상으로 올라가 경사로에서 뛰어내려 빠져나옵니다.",
+  "Leonida Auto World에 있는 Randy의 차고로 배달합니다."
+ ],
+ "steps_en": [
+  "Put on a mask for the cameras.",
+  "Enter code 5270 on the side door of the Crosstown Police Station garage.",
+  "Take the stairs to level 7 and scan the Infernus by the windows.",
+  "Pick Clone Key with the Key Cloner and beat the minigame.",
+  "Drive up to the roof and jump off the ramp to escape.",
+  "Deliver it to Randy's garage at Leonida Auto World."
+ ],
+ "tips_ko": ["자막에 따르면 깨끗한 상태로 배달하면 $7,500 보너스가 붙습니다."],
+ "tips_en": ["Per the captions, delivering it clean adds a $7,500 bonus."],
+ "timeline": [
+  {"t": 0, "ko": "Crosstown 경찰 주차장 7층 소개", "en": "Intro: level 7 of the Crosstown police garage"},
+  {"t": 6, "ko": "지도의 Randy's Wish List 의뢰", "en": "Randy's Wish List job on the map"},
+  {"t": 11, "ko": "문 코드 5270", "en": "Door code 5270"},
+  {"t": 17, "ko": "계단으로 7층", "en": "Stairs to level 7"},
+  {"t": 22, "ko": "스캔: Key Cloner 필요", "en": "Scan: Key Cloner needed"},
+  {"t": 27, "ko": "Clone Key", "en": "Clone Key"},
+  {"t": 32, "ko": "옥상 경사로에서 점프", "en": "Jump off the roof ramp"},
+  {"t": 37, "ko": "Randy에게 배달", "en": "Deliver to Randy"}
+ ]
+}

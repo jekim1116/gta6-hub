@@ -1,0 +1,81 @@
+{
+ "id": "kGKdWPgWwMc",
+ "summary_ko": "Mariana County 맹그로브 섬의 작은 건물에서 전설급 SMG와 $10,000 현금 가방을 얻는 영상입니다. 컴퓨터와 메모로 금고 코드를 찾아 금고를 열면 Crabshack VF5 SMG와 Stash Bag이 나옵니다.",
+ "summary_en": "Shows how to get a legendary SMG and a $10,000 stash bag from a small building in the mangrove islands of Mariana County. Find the safe code via the computer and a note, open the vault and take the Crabshack VF5 SMG and the Stash Bag.",
+ "items": [
+  {
+   "name": "Crabshack VF5 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "Stash Bag",
+   "type_ko": "현금 가방",
+   "type_en": "Cash bag"
+  }
+ ],
+ "facts": [
+  {
+   "key": "reward",
+   "value": "Stash Bag: $10,000"
+  },
+  {
+   "key": "other",
+   "label_ko": "금고 코드 단서",
+   "label_en": "Safe code clue",
+   "value": "SAFE CODE = DOUBLE SUCCESS",
+   "value_ko": "장보기 목록 메모"
+  }
+ ],
+ "steps_ko": [
+  "Mariana County 맹그로브 섬(Pelican Valley 서쪽)의 표시된 지점으로 갑니다.",
+  "건물 안 컴퓨터에 로그온해 금고 코드 단서를 찾습니다.",
+  "장보기 목록 메모의 'SAFE CODE = DOUBLE SUCCESS'를 확인합니다.",
+  "코드를 입력해 금고를 열고 SMG와 $10,000 Stash Bag을 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the marked spot in the Mariana County mangrove islands (west of Pelican Valley).",
+  "Log on to the computer inside to look for the safe code.",
+  "Check the grocery-list note: 'SAFE CODE = DOUBLE SUCCESS'.",
+  "Enter the code to open the safe and take the SMG and the $10,000 Stash Bag."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 6,
+   "ko": "지도에서 Mariana County 맹그로브 위치",
+   "en": "Map shows the Mariana County mangrove spot"
+  },
+  {
+   "t": 9,
+   "ko": "확대한 지도",
+   "en": "Zoomed-in map"
+  },
+  {
+   "t": 20,
+   "ko": "컴퓨터 LOGON 화면",
+   "en": "Computer LOGON screen"
+  },
+  {
+   "t": 30,
+   "ko": "SAFE CODE = DOUBLE SUCCESS 메모",
+   "en": "Note: SAFE CODE = DOUBLE SUCCESS"
+  },
+  {
+   "t": 59,
+   "ko": "목적지 웨이포인트",
+   "en": "Destination waypoint"
+  },
+  {
+   "t": 64,
+   "ko": "CRABSHACK VF5 SMG",
+   "en": "CRABSHACK VF5 SMG"
+  },
+  {
+   "t": 67,
+   "ko": "$10,000 STASH BAG",
+   "en": "$10,000 STASH BAG"
+  }
+ ]
+}

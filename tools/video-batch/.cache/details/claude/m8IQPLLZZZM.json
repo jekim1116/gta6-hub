@@ -1,0 +1,80 @@
+{
+ "id": "m8IQPLLZZZM",
+ "summary_ko": "골드 무기 3개의 비밀 위치입니다. La Perle 집 침실의 Chromium W-10 SMG, VCIA 근처 Black Eagle Ammu-Nation 창고의 Black Eagle Import M306 TMR, Permit Keys 난파선의 Assassin Nipper .38 Pistol을 얻습니다.",
+ "summary_en": "Three secret gold gun locations: the Chromium W-10 SMG in a bedroom of a La Perle house, the Black Eagle Import M306 TMR in the Black Eagle Ammu-Nation warehouse near VCIA, and the Assassin Nipper .38 Pistol in a shipwreck at Permit Keys.",
+ "items": [
+  {
+   "name": "Chromium W-10 SMG",
+   "type_ko": "기관단총",
+   "type_en": "SMG"
+  },
+  {
+   "name": "Black Eagle Import M306 TMR",
+   "type_ko": "저격소총",
+   "type_en": "Sniper rifle"
+  },
+  {
+   "name": "Assassin Nipper .38 Pistol",
+   "type_ko": "권총",
+   "type_en": "Pistol"
+  }
+ ],
+ "facts": [
+  {
+   "key": "count",
+   "value": "3"
+  }
+ ],
+ "steps_ko": [
+  "1번: Vice City La Perle의 웨이포인트 집에 몰래 들어가 안의 두 명을 처리합니다.",
+  "침실 침대 위 총기 케이스에서 소음기 달린 금색 Chromium W-10 SMG를 챙깁니다.",
+  "2번: South Leonard County VCIA 근처의 Black Eagle Ammu-Nation 창고로 가서 아래층으로 내려가 게이트를 지납니다.",
+  "지게차로 팔레트와 상자를 들어 올리고 금색 Black Eagle Import M306 TMR을 챙깁니다.",
+  "3번: Permit Keys 웨이포인트의 난파선을 열어 소음기 달린 금색 Assassin Nipper .38 Pistol을 얻습니다."
+ ],
+ "steps_en": [
+  "1: Sneak into the waypoint house in La Perle, Vice City, and deal with the two guys inside.",
+  "Take the gold Chromium W-10 SMG with silencer from the gun case on the bedroom bed.",
+  "2: Go to the Black Eagle Ammu-Nation warehouse near VCIA in South Leonard County, head downstairs and past the gate.",
+  "Lift the pallets and boxes with the forklift and take the gold Black Eagle Import M306 TMR.",
+  "3: Open the shipwreck at the Permit Keys waypoint for the silenced gold Assassin Nipper .38 Pistol."
+ ],
+ "tips_ko": [
+  "La Perle 집 부엌에는 코카인도 있습니다."
+ ],
+ "tips_en": [
+  "There is also cocaine in the La Perle house's kitchen."
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "지도의 La Perle 웨이포인트",
+   "en": "La Perle waypoint on the map"
+  },
+  {
+   "t": 4,
+   "ko": "집에 잠입",
+   "en": "Sneaking into the house"
+  },
+  {
+   "t": 17,
+   "ko": "Chromium W-10 SMG 획득",
+   "en": "Chromium W-10 SMG pickup"
+  },
+  {
+   "t": 25,
+   "ko": "VCIA 근처 Black Eagle Ammu-Nation(M306 TMR)",
+   "en": "Black Eagle Ammu-Nation near VCIA (M306 TMR)"
+  },
+  {
+   "t": 30,
+   "ko": "창고 아래층으로",
+   "en": "Downstairs in the warehouse"
+  },
+  {
+   "t": 52,
+   "ko": "Permit Keys 난파선의 Assassin Nipper .38 Pistol",
+   "en": "Assassin Nipper .38 Pistol in the Permit Keys shipwreck"
+  }
+ ]
+}

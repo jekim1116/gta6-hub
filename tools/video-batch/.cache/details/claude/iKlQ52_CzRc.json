@@ -1,0 +1,70 @@
+{
+ "id": "iKlQ52_CzRc",
+ "summary_ko": "GTA 6 비밀·이스터에그 3가지를 보여 주는 짧은 영상입니다. 밤 12시 Vice Beach 건물 엘리베이터 정전, Moreau 지역의 마리오 럭키 블록 모자, Lake Tallaloko 옆 Millport의 미스터리 물질 파쿠르입니다.",
+ "summary_en": "A short clip with three secrets: the midnight elevator blackout in a Vice Beach building, a Mario lucky block giving hats in the Moreau area, and a mystery-substance parkour trip at Millport by Lake Tallaloko.",
+ "items": [
+  {
+   "name": "Midnight elevator blackout",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Mario lucky block (Mario-style hats for Jason and Lucia)",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  },
+  {
+   "name": "Mystery substance parallel-universe parkour",
+   "type_ko": "이스터에그",
+   "type_en": "Easter egg"
+  }
+ ],
+ "facts": [
+  {
+   "key": "spawn_time",
+   "value": "Elevator egg: 12:00 a.m.",
+   "value_ko": "엘리베이터: 밤 12:00"
+  }
+ ],
+ "steps_ko": [
+  "밤 12:00에 Vice Beach의 표시된 건물로 가서 풍선 쪽으로 걸어갑니다.",
+  "오른쪽 엘리베이터를 호출해 타면 전기가 점점 나가다가 이벤트가 일어납니다.",
+  "Mount Kalaga National Park 바로 북쪽 Moreau 지역에서 벽 위의 럭키 블록 아래에 웅크렸다가 점프하면 Jason과 Lucia의 마리오 모자를 얻습니다.",
+  "East Lummox County, Lake Tallaloko 옆 Millport 북쪽 끝에서 미스터리 물질을 쓰면 평행 우주 파쿠르가 시작됩니다."
+ ],
+ "steps_en": [
+  "At 12:00 a.m., go to the marked building in Vice Beach and walk to the balloon.",
+  "Call the elevator on the right and walk in; the power cuts out until the event happens.",
+  "In the Moreau area just north of Mount Kalaga National Park, crouch under the lucky block up a wall and jump to get Mario hats for Jason and Lucia.",
+  "At the north end of Millport by Lake Tallaloko, East Lummox County, the mystery substance starts a parallel-universe parkour."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "밤 12시 엘리베이터 이스터에그",
+   "en": "Midnight elevator egg"
+  },
+  {
+   "t": 4,
+   "ko": "일시정지 지도: Vice Beach 위치",
+   "en": "Pause map: spot in Vice Beach"
+  },
+  {
+   "t": 16,
+   "ko": "마리오 럭키 블록",
+   "en": "Mario lucky block"
+  },
+  {
+   "t": 17,
+   "ko": "지도: Moreau, Mount Kalaga National Park 북쪽",
+   "en": "Map: Moreau, north of Mount Kalaga National Park"
+  },
+  {
+   "t": 28,
+   "ko": "미스터리 물질, 지도: Millport",
+   "en": "Mystery substance, map: Millport"
+  }
+ ]
+}

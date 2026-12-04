@@ -1,0 +1,46 @@
+{
+ "id": "UZx_bD6pL2A",
+ "summary_ko": "Emperor Sultan 스폰 위치 영상입니다. North Kelly County의 Frogswater 북동쪽, Manifest Canyon 남쪽 구불구불한 도로의 차량 표시 지점에 나타납니다.",
+ "summary_en": "Spawn location video for the Emperor Sultan. It appears at a highlighted vehicle blip on a winding road north-east of Frogswater and south of Manifest Canyon in North Kelly County.",
+ "items": [
+  {
+   "name": "Emperor Sultan",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도를 North Kelly County로 확대합니다.",
+  "Frogswater 북동쪽, Manifest Canyon 남쪽의 차량 표시 지점으로 갑니다.",
+  "도로에 있는 Emperor Sultan을 찾습니다."
+ ],
+ "steps_en": [
+  "Zoom the pause map in to North Kelly County.",
+  "Go to the vehicle blip north-east of Frogswater, south of Manifest Canyon.",
+  "Find the Emperor Sultan on the road there."
+ ],
+ "tips_ko": [
+  "차량이 없으면 나타날 때까지 저장 후 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If it is not there, save and load until it shows up."
+ ],
+ "timeline": [
+  {
+   "t": 3,
+   "ko": "지도를 North Kelly County로 확대",
+   "en": "Map zooms to North Kelly County"
+  },
+  {
+   "t": 10,
+   "ko": "Frogswater 근처 차량 표시 지점",
+   "en": "Vehicle blip near Frogswater"
+  },
+  {
+   "t": 27,
+   "ko": "Emperor Sultan 차량 카드",
+   "en": "Emperor Sultan vehicle card"
+  }
+ ]
+}

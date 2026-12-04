@@ -1,0 +1,57 @@
+{
+ "id": "saRf5HsaJmQ",
+ "summary_ko": "숨겨진 금색 돌격소총 La Polilla Negra VF-G1 위치 영상입니다. Watson Bay 마을 북동쪽, 큰길 북쪽 집 안 창가의 총 진열장에 있습니다.",
+ "summary_en": "Shows where the hidden golden rifle La Polilla Negra VF-G1 is: in a gun case by a window inside a house north-east of Watson Bay town, north of the main road.",
+ "items": [
+  {
+   "name": "La Polilla Negra VF-G1",
+   "type_ko": "돌격소총",
+   "type_en": "Assault rifle"
+  }
+ ],
+ "facts": [
+  {
+   "key": "other",
+   "label_ko": "현금",
+   "label_en": "Cash",
+   "value": "$2,963"
+  }
+ ],
+ "steps_ko": [
+  "지도에서 Watson Bay 북동쪽(동쪽에 Pelican River)의 웨이포인트로 갑니다.",
+  "집 안으로 들어가 창가의 총 진열장에서 금색 소총을 챙깁니다."
+ ],
+ "steps_en": [
+  "Go to the waypoint north-east of Watson Bay, with Pelican River to the east.",
+  "Enter the house and take the gold rifle from the gun case by the window."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "UNIQUE RIFLE 타이틀 카드와 현금 $2,963",
+   "en": "UNIQUE RIFLE title card and $2,963 cash"
+  },
+  {
+   "t": 7,
+   "ko": "일시정지 지도의 웨이포인트",
+   "en": "Pause map waypoint"
+  },
+  {
+   "t": 20,
+   "ko": "금색 소총을 든 모습",
+   "en": "Holding the gold rifle"
+  },
+  {
+   "t": 23,
+   "ko": "총 진열장의 LA POLILLA NEGRA VF 획득 안내",
+   "en": "LA POLILLA NEGRA VF pickup prompt at the gun case"
+  },
+  {
+   "t": 27,
+   "ko": "두 번째 획득 안내(이름 잘림)",
+   "en": "Second pickup prompt (name cut off)"
+  }
+ ]
+}

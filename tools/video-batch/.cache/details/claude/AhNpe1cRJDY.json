@@ -1,0 +1,71 @@
+{
+ "id": "AhNpe1cRJDY",
+ "summary_ko": "'98 Vapid Stanier 스폰 위치 영상입니다. Leonard County의 Port Gellhorn 라벨 동남쪽, 도로 교차로 근처 숲 지대에 나타납니다.",
+ "summary_en": "Spawn location video for the '98 Vapid Stanier. It appears in a wooded area near a road junction just east-south-east of the Port Gellhorn label in Leonard County.",
+ "items": [
+  {
+   "name": "'98 Vapid Stanier",
+   "type_ko": "세단",
+   "type_en": "Sedan"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Locked",
+   "value_ko": "잠김"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "None",
+   "value_ko": "없음"
+  },
+  {
+   "key": "sell_price",
+   "value": "$950"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도를 Leonard County에서 Port Gellhorn·Draper Bay 쪽으로 확대합니다.",
+  "Port Gellhorn 라벨 동남쪽의 표시 지점으로 갑니다.",
+  "그 자리의 '98 Vapid Stanier를 찾습니다."
+ ],
+ "steps_en": [
+  "Zoom the pause map from Leonard County in to Port Gellhorn and Draper Bay.",
+  "Go to the marked spot east-south-east of the Port Gellhorn label.",
+  "Find the '98 Vapid Stanier there."
+ ],
+ "tips_ko": [
+  "차량이 없으면 나타날 때까지 저장 후 다시 불러오세요."
+ ],
+ "tips_en": [
+  "If it is not there, save and load until it shows up."
+ ],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "Leonard County 지도",
+   "en": "Leonard County map"
+  },
+  {
+   "t": 11,
+   "ko": "Port Gellhorn 근처 목표 지점",
+   "en": "Target spot near Port Gellhorn"
+  },
+  {
+   "t": 19,
+   "ko": "Vapid '98 Stanier 차량 정보",
+   "en": "Vapid '98 Stanier vehicle card"
+  },
+  {
+   "t": 23,
+   "ko": "'98 Vapid Stanier 설명 카드",
+   "en": "'98 Vapid Stanier description card"
+  }
+ ]
+}

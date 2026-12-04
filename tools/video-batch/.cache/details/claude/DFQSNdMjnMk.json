@@ -1,0 +1,59 @@
+{
+ "id": "DFQSNdMjnMk",
+ "summary_ko": "Vice Beach 서쪽 Casanova Island 북쪽 저택 안 원형 테이블 위의 럭셔리 시계를 무료로 얻는 영상입니다. 게임 속 시계 이름은 나오지 않습니다.",
+ "summary_en": "Shows a free luxury watch on a round table inside a mansion on the north side of Casanova Island, west of Vice Beach. The in-game watch name is not shown.",
+ "items": [
+  {
+   "name": "Luxury Watch",
+   "type_ko": "시계",
+   "type_en": "Watch"
+  }
+ ],
+ "facts": [],
+ "steps_ko": [
+  "일시정지 지도에서 Casanova Island 북쪽에 웨이포인트를 찍습니다.",
+  "저택 대문 앞에 도착해 옆벽을 따라 좁은 통로로 들어갑니다.",
+  "집 안 원형 테이블의 시계를 집습니다(세모 - Watch).",
+  "획득한 시계는 Accessories 메뉴에 표시됩니다."
+ ],
+ "steps_en": [
+  "Set a waypoint on the north side of Casanova Island on the pause map.",
+  "Arrive at the mansion gate and squeeze along the narrow side passage.",
+  "Pick up the watch from the round table inside (Triangle - Watch).",
+  "The watch then appears in the Accessories menu."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 5,
+   "ko": "지도의 Casanova Island 북쪽",
+   "en": "North Casanova Island on the map"
+  },
+  {
+   "t": 10,
+   "ko": "웨이포인트 설정",
+   "en": "Waypoint set"
+  },
+  {
+   "t": 13,
+   "ko": "저택 대문 도착",
+   "en": "Arriving at the mansion gate"
+  },
+  {
+   "t": 16,
+   "ko": "옆 통로로 진입",
+   "en": "Along the side wall"
+  },
+  {
+   "t": 27,
+   "ko": "원형 테이블의 시계",
+   "en": "Watch on the round table"
+  },
+  {
+   "t": 29,
+   "ko": "Accessories 메뉴",
+   "en": "Accessories menu"
+  }
+ ]
+}

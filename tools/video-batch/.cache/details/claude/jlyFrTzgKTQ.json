@@ -1,0 +1,94 @@
+{
+ "id": "jlyFrTzgKTQ",
+ "summary_ko": "Lake Tallaloko 이스터에그로 Tallaloko Knife를 얻는 과정을 보여 줍니다. 스쿠버 장비로 수중 시설에 들어가 'Facility 1' 메시지를 읽은 뒤, Millport 북서쪽 Lake Tallaloko 동쪽 호숫가의 경비가 많은 오두막 2층 키패드 문 안에서 칼과 금고를 찾습니다.",
+ "summary_en": "Shows the Lake Tallaloko Easter egg chain for the Tallaloko Knife: use scuba gear to reach an underwater facility and read the 'Facility 1' messages, then go to a heavily guarded cabin on the east shore of Lake Tallaloko, north-west of Millport, where the knife and a safe are upstairs behind a keypad door.",
+ "items": [
+  {
+   "name": "Tallaloko Knife",
+   "type_ko": "근접 무기",
+   "type_en": "Melee weapon"
+  },
+  {
+   "name": "Scuba Gear",
+   "type_ko": "장비",
+   "type_en": "Gear"
+  }
+ ],
+ "facts": [
+  {
+   "key": "weapon_type",
+   "value": "Melee",
+   "value_ko": "근접"
+  },
+  {
+   "key": "reward",
+   "value": "$67,200",
+   "value_ko": "영상 제목 기준",
+   "uncertain": true
+  }
+ ],
+ "steps_ko": [
+  "스쿠버 장비를 착용하고 수중 시설로 들어갑니다.",
+  "시설 컴퓨터에서 'Facility 1' 메시지를 읽습니다.",
+  "East Lummox County, Millport 북서쪽 Lake Tallaloko 동쪽 호숫가의 오두막으로 갑니다.",
+  "경비를 처리하고 2층의 키패드 문을 엽니다.",
+  "Tallaloko Knife를 줍고 금고에서 보석과 현금을 챙깁니다."
+ ],
+ "steps_en": [
+  "Put on the scuba gear and enter the underwater facility.",
+  "Read the 'Facility 1' messages on the facility computer.",
+  "Go to the cabin on the east shore of Lake Tallaloko in East Lummox County, north-west of Millport.",
+  "Deal with the guards and open the keypad door upstairs.",
+  "Pick up the Tallaloko Knife and take the jewelry and cash from the safe."
+ ],
+ "tips_ko": [
+  "오두막에는 경비가 많습니다.",
+  "키패드 코드는 영상 화면에서 정확히 읽을 수 없습니다."
+ ],
+ "tips_en": [
+  "The cabin has tons of guards.",
+  "The keypad code is not clearly readable in the video."
+ ],
+ "timeline": [
+  {
+   "t": 2,
+   "ko": "TALLALOKO KNIFE 획득 장면",
+   "en": "TALLALOKO KNIFE pickup"
+  },
+  {
+   "t": 16,
+   "ko": "스쿠버 장비로 수중 진입",
+   "en": "Scuba gear, going underwater"
+  },
+  {
+   "t": 40,
+   "ko": "컴퓨터의 'Facility 1' 메시지",
+   "en": "'Facility 1' messages on the computer"
+  },
+  {
+   "t": 72,
+   "ko": "METEORITE 문구",
+   "en": "'METEORITE' text"
+  },
+  {
+   "t": 114,
+   "ko": "지도에서 Lake Tallaloko 웨이포인트",
+   "en": "Map waypoint at Lake Tallaloko"
+  },
+  {
+   "t": 126,
+   "ko": "경비가 많은 오두막",
+   "en": "Cabin with tons of guards"
+  },
+  {
+   "t": 143,
+   "ko": "2층 키패드 문",
+   "en": "Upstairs keypad door"
+  },
+  {
+   "t": 160,
+   "ko": "금고 속 보석과 현금",
+   "en": "Safe with jewelry and cash"
+  }
+ ]
+}

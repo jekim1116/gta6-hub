@@ -1,0 +1,69 @@
+{
+ "id": "zQuGITZvm5s",
+ "summary_ko": "VCIA 공항 바로 남쪽, South Vice-Dale County의 'NEW & USED' 중고차 매장 앞마당에 있는 Pfister Growler를 찾아갑니다. 제목대로 Randy's Wish List용 차량이며, 차량 정보 패널에 접근 방법·보안·가격이 나옵니다.",
+ "summary_en": "Shows the Pfister Growler on the forecourt of a 'NEW & USED' car dealership just south of VCIA airport in South Vice-Dale County. Per the title it is for Randy's Wish List; the vehicle panel shows access, security and prices.",
+ "items": [
+  {
+   "name": "Pfister Growler",
+   "type_ko": "스포츠카",
+   "type_en": "Sports car"
+  }
+ ],
+ "facts": [
+  {
+   "key": "access",
+   "value": "Key Cloner"
+  },
+  {
+   "key": "security",
+   "value": "Alarmed",
+   "value_ko": "경보 장치"
+  },
+  {
+   "key": "tracker",
+   "value": "Standard"
+  },
+  {
+   "key": "sell_price",
+   "value": "$5,700"
+  },
+  {
+   "key": "register_fee",
+   "value": "$29,450"
+  },
+  {
+   "key": "contact",
+   "value": "Randy",
+   "value_ko": "Randy's Wish List(제목)"
+  }
+ ],
+ "steps_ko": [
+  "일시정지 지도에서 VCIA 공항 바로 남쪽(Grassrivers·Hamlet 방향) 지점을 찾습니다.",
+  "그 자리의 'NEW & USED' 중고차 매장으로 갑니다.",
+  "앞마당에 앞유리에 SALE 표시가 붙은 은색 Pfister Growler가 있습니다. 탈취에는 Key Cloner가 필요합니다."
+ ],
+ "steps_en": [
+  "On the pause map, find the spot just south of VCIA airport (towards Grassrivers and Hamlet).",
+  "Go to the 'NEW & USED' car dealership there.",
+  "The silver Pfister Growler with a SALE windshield is on the forecourt; taking it needs the Key Cloner."
+ ],
+ "tips_ko": [],
+ "tips_en": [],
+ "timeline": [
+  {
+   "t": 1,
+   "ko": "일시정지 지도에서 VCIA 남쪽 지점 확대",
+   "en": "Pause map zooms in south of VCIA"
+  },
+  {
+   "t": 15,
+   "ko": "'NEW & USED' 매장으로 이동",
+   "en": "Walking to the 'NEW & USED' dealership"
+  },
+  {
+   "t": 32,
+   "ko": "차량 정보 패널 (Key Cloner / Alarmed / Standard, 가격)",
+   "en": "Vehicle panel (Key Cloner / Alarmed / Standard, prices)"
+  }
+ ]
+}
