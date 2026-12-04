@@ -23,6 +23,27 @@ test.describe('FR-06 저장·발견 체크·메모',()=>{
     await expect(page.locator('#placeNote')).toHaveValue('입구는 뒤쪽');
     await expect(page.locator('#savedCount')).toHaveText('1');
   });
+  test('"내 기록"은 저장한 장소·진행률·내보내기를 한 창에 모은다',async({page})=>{
+    await ready(page);
+    const r=pickUnique(5);
+    await openViaSearch(page,r);
+    await page.locator('[data-action=save]').click();
+    await page.locator('[data-action=close]').click();
+    await page.locator('#recordsBtn').click();
+    const m=page.locator('#modal');
+    await expect(m.locator('h2')).toHaveText('내 기록');
+    await expect(m.locator('[data-records-tab=saved]')).toHaveAttribute('aria-selected','true');
+    await expect(m.locator('.records-list .result-row')).toHaveCount(1);
+    await expect(m.locator('.records-list .result-name')).toHaveText(r.name);
+    await expect(m.locator('#exportBtn')).toBeVisible();
+    await m.locator('[data-records-tab=progress]').click();
+    await expect(m.locator('.progress-total')).toBeVisible();
+    await expect(m.locator('#exportBtn')).toBeVisible();
+    await m.locator('[data-records-tab=saved]').click();
+    await m.locator('.records-list .result-row').click();                   // 저장한 장소를 누르면 창이 닫히고 상세가 열린다
+    await expect(m).not.toBeVisible();
+    await expect(page.locator('#detail h2')).toHaveText(r.name);
+  });
 });
 
 test.describe('FR-07 기록 내보내기/가져오기',()=>{

@@ -67,6 +67,8 @@ test.describe('1-3 세부 종류 필터',()=>{
   });
 });
 
+// 진행률은 하단 "내 기록" 모달의 탭이다.
+const openProgress=async page=>{await page.locator('#recordsBtn').click();await page.locator('[data-records-tab=progress]').click()};
 test.describe('1-4 수집 진행률',()=>{
   // cards whose name no other place's search text contains, so a name search finds exactly that card
   const hay=rows.map(r=>[r.name,r.type,r.area].join(' ').toLowerCase());
@@ -74,9 +76,10 @@ test.describe('1-4 수집 진행률',()=>{
   test('분류·세부 종류별 발견 수와 전체 수를 보여준다',async({page})=>{
     await seedFound(page,[...cards,...pkgs,...playlists].map(r=>r.id));
     await ready(page);
-    await page.locator('#progressBtn').click();
+    await openProgress(page);
     const m=page.locator('#modal');
-    await expect(m.locator('h2')).toHaveText('수집 진행률');
+    await expect(m.locator('h2')).toHaveText('내 기록');
+    await expect(m.locator('[data-records-tab=progress]')).toHaveAttribute('aria-selected','true');
     await expect(m.locator('.progress-total .progress-count')).toHaveText(`${3+2+playlists.length} / ${fmt(rows.length)}`);
     const col=m.locator('[data-progress-group=collectibles]');
     await expect(col.locator('summary .progress-count')).toHaveText(`${3+2+playlists.length} / ${fmt(n(r=>r.group==='collectibles'))}`);
@@ -90,8 +93,7 @@ test.describe('1-4 수집 진행률',()=>{
   test('"남은 장소 보기"는 그 종류에서 아직 발견하지 않은 곳만 보여준다',async({page})=>{
     await seedFound(page,cards.map(r=>r.id));
     await ready(page);
-    await page.locator('[data-nav=saved]').click();                          // 저장 목록 보기 중이어도
-    await page.locator('#progressBtn').click();
+    await openProgress(page);
     await page.locator('[data-progress-group=collectibles] summary').click();
     await page.locator('[data-progress-kind=card] [data-remaining]').click();
     await expect(page.locator('#modal')).not.toBeVisible();
@@ -108,7 +110,7 @@ test.describe('1-4 수집 진행률',()=>{
     await page.locator('label.switch-label').click();
     await expect.poll(()=>count(page)).toBeGreaterThan(0);
     // 분류 전체의 남은 장소
-    await page.locator('#progressBtn').click();
+    await openProgress(page);
     await page.locator('[data-progress-group=collectibles] .more-button').click();
     await expect.poll(()=>count(page)).toBe(n(r=>r.group==='collectibles')-3);
     await expect(page.locator('[data-kind-all=collectibles]')).toHaveAttribute('aria-pressed','true');
@@ -120,7 +122,7 @@ test.describe('1-4 수집 진행률',()=>{
     const r=pickUnique(2);
     await openViaSearch(page,r);
     await page.locator('[data-action=found]').click();
-    await page.locator('#progressBtn').click();
+    await openProgress(page);
     const g=page.locator(`[data-progress-group=${r.group}]`);
     await expect(g.locator('summary .progress-count')).toHaveText(`1 / ${fmt(n(x=>x.group===r.group))}`);
     await page.locator('#progressRegion').selectOption('Vice City');

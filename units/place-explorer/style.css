@@ -21,6 +21,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .nav-link svg{width:24px;height:24px}.nav-link em{font-style:normal;font-size:12px}
 .nav-link.active{color:var(--naver);background:var(--naver-soft)}.nav-link.active:after{display:none}.nav-link:not(.active):hover{background:#f5f6f7}
 .nav-link span{font-size:11px;background:#eef0f1;color:var(--n-sub);padding:0 5px}
+/* nav label text inside <em> (e.g. "내 기록" next to its count badge) is plain text, not a badge */
+.nav-link em{white-space:nowrap}.nav-link em>[data-i18n]{font-size:inherit;background:none;color:inherit;padding:0;border-radius:0}
 .header-right{flex-direction:column;gap:8px}.prototype{font-size:8px;letter-spacing:.5px;text-align:center;color:#a0a4a8;max-width:56px;line-height:1.3}
 .workspace{height:100dvh;flex:1;min-width:0;position:relative}
 /* search panel */
@@ -55,14 +57,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .map-mode{padding:3px}.map-mode button{color:#666;border-radius:6px;height:36px;padding:0 14px}.map-mode button.active{background:var(--naver);color:#fff}
 .region-picker{height:44px;color:#333;margin-left:0}.region-picker svg{color:var(--naver)}.region-picker select{color:#333}.region-picker select option{background:#fff}
 .map-top .map-icon{height:44px;width:44px}.map-icon:hover,.map-actions .map-icon:hover{background:#f2f3f4}
-.map-actions{right:16px;bottom:96px;padding:0;overflow:hidden}.map-actions .map-icon{width:42px;height:42px;border-radius:0;color:#333}.control-divider{background:var(--n-line);margin:0}
+.map-actions{right:16px;bottom:44px;padding:0;overflow:hidden}.map-actions .map-icon{width:42px;height:42px;border-radius:0;color:#333}.control-divider{background:var(--n-line);margin:0}
 .map-location{top:auto;bottom:12px;left:16px;flex-direction:row;gap:8px;align-items:center;background:#ffffffe6;color:#555;padding:3px 9px;border-radius:4px;box-shadow:0 1px 3px #0002}
 .light-map .map-location{color:#555}.map-location span:first-child{font-size:10px;letter-spacing:1px}.map-location span:last-child{font-size:11px}
 .map-bottom{bottom:44px;left:16px;right:16px;justify-content:flex-end}.map-tip{display:none}
 .report-button{background:var(--naver);color:#fff;border-radius:22px;height:44px;padding:0 18px;box-shadow:var(--n-shadow)}.report-button:hover{background:var(--naver-dark)}
 .light-map .district-label{color:#666;font-weight:600;letter-spacing:1px;text-shadow:-1px 0 #fff,1px 0 #fff,0 -1px #fff,0 1px #fff,0 0 3px #fff}.light-map .district-label.main{color:#444;font-weight:700;letter-spacing:3px;text-shadow:-1.5px 0 #fff,1.5px 0 #fff,0 -1.5px #fff,0 1.5px #fff,0 0 4px #fff}
 /* place detail card */
-.detail{top:64px;right:16px;bottom:96px;border-radius:12px;box-shadow:0 4px 20px #0000003d}
+.detail{top:64px;right:16px;bottom:16px;border-radius:12px;box-shadow:0 4px 20px #0000003d}
 .detail-hero{background:#f2f4f5}.detail-hero:before{background-image:none}.detail-close{background:#fff;box-shadow:var(--n-shadow)}
 .badge{background:#fff8e1;border-color:#f3e0a0;color:#8a6d00}
 .detail-actions button{background:#f2f4f5;border-radius:6px}.detail-actions button.selected{background:var(--naver-soft);color:var(--naver-dark)}
@@ -85,7 +87,7 @@ dialog{border-radius:12px;border-color:var(--n-line)}dialog a{color:var(--naver-
  .mobile-filter{display:block;font-weight:700;height:44px;padding:0 14px;font-size:14px;color:var(--naver-dark)}
  .chip-row{order:3;flex:1 0 100%;max-width:none}
  .region-picker{margin-left:auto;height:44px}
- .map-actions{right:10px;bottom:92px}.map-bottom{left:10px;right:10px;bottom:44px}.map-location{left:10px}
+ .map-actions{right:10px;bottom:44px}.map-bottom{left:10px;right:10px;bottom:44px}.map-location{left:10px}
  .detail{left:10px;right:10px;bottom:10px;top:auto;border-radius:16px 16px 12px 12px}
  .list-overlay{inset:100px 10px 10px}
 }
@@ -224,6 +226,14 @@ dialog h3.about-sub{font-size:15px;margin:18px 0 0}
 .records-stats div{background:#f2f8f4;border-radius:12px;padding:12px;text-align:center}
 .records-stats strong{display:block;font-size:24px;color:#03a64a}
 .records-stats span{font-size:12px;color:#5d6e64}
+/* "My records" modal: saved places / progress tabs, then export-import. */
+.records-tabs{display:flex;gap:4px;margin:4px 0 0;padding:3px;background:#eef0f1;border-radius:10px}
+.records-tab{flex:1;padding:9px 8px;border-radius:8px;font-size:13px;font-weight:600;color:var(--n-sub)}
+.records-tab span{font-size:11px;font-weight:600;color:var(--n-sub);background:#fff;padding:1px 6px;border-radius:5px;margin-left:2px}
+.records-tab[aria-selected=true]{background:#fff;color:var(--n-ink);box-shadow:0 1px 3px #0002}.records-tab[aria-selected=true] span{background:var(--naver-soft);color:var(--naver-dark)}
+.records-panel{margin-top:6px}.records-panel .progress-intro{margin-top:8px}
+.records-list .result-row{width:100%;margin:0}.records-list .empty{padding:26px 10px}
+.records-manage{margin-top:18px;padding-top:14px;border-top:1px solid var(--n-line)}.records-manage h3{font-size:14px;margin:0 0 4px}.records-manage .primary-button{margin-top:10px}
 @media(max-width:740px){.map-area .map-location{display:none}}
 /* GTA6 mark for the header and loading screen: plain text in the site's own colours (not the game's logo). */
 .brand-mark,.loading-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;letter-spacing:0;padding:0;font-weight:800}

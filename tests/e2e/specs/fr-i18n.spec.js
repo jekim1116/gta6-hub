@@ -52,8 +52,9 @@ test.describe('다국어',()=>{
   test('?lang=en 링크는 저장된 선택 없이도 영어로 열린다',async({page})=>{
     await ready(page,'/?lang=en');
     await expect(page.locator('html')).toHaveAttribute('lang','en');
-    await page.locator('#progressBtn').click();
-    await expect(page.locator('#modalContent h2')).toHaveText('Collection progress');
+    await page.locator('#recordsBtn').click();
+    await expect(page.locator('#modalContent h2')).toHaveText('My records');
+    await expect(page.locator('[data-records-tab=progress]')).toHaveText('Progress');
   });
 });
 

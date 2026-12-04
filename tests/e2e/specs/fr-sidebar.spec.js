@@ -33,9 +33,9 @@ test('데스크톱: 활성 탐험 버튼을 누르면 접히고, 다시 누르�
   await explore.click();
   await expect(page.locator('#sidebar')).toBeVisible();
   await explore.click();
-  await page.locator('[data-nav=saved]').click();                           // 다른 메뉴는 펼치면서 바뀐다
-  await expect(page.locator('#sidebar')).toBeVisible();
-  await expect(page.locator('#resultsTitle')).toHaveText('저장한 장소');
+  await page.locator('#recordsBtn').click();                                // 내 기록은 모달이라 사이드바를 건드리지 않는다
+  await expect(page.locator('#modal')).toBeVisible();
+  await expect(page.locator('#sidebar')).toBeHidden();
 });
 
 test.describe('모바일',()=>{
