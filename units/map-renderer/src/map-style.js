@@ -5,7 +5,9 @@ const KINDS=['highway','main','street','minor'];
 // for older data.
 // Road width in px per zoom stop: [zoom, highway, main, street, minor]. Roads widen quickly when zooming in,
 // as on mainstream web maps. CASING is the total outline (both sides) added under each road.
-export const ROAD_WIDTH=[[1,.8,.5,.3,.3],[3,2,1.4,.7,.7],[4,3.2,2.4,1.6,1.6],[5,5,4,3,3],[6,7.5,6,4.5,4.5],[7,11,9,7,7],[8,15,12,10,10],[10,22,18,15,15]];
+// The poster pipeline draws every lane of a highway as its own line (as printed), so a highway lane is only a little
+// wider than a street: at a zoom where the lanes draw apart they must read as lanes, not as one orange band.
+export const ROAD_WIDTH=[[1,.8,.5,.3,.3],[3,1.6,1.2,.7,.7],[4,2.4,2,1.6,1.6],[5,3.8,3.4,3,3],[6,5.5,5,4.5,4.5],[7,8.5,7.8,7,7],[8,12.5,11,10,10],[10,19,17,15,15]];
 export const CASING=[[1,.4],[4,1],[5,1.6],[7,2],[10,3]];
 // Small roads fade in as you zoom, so the overview shows only the main network: [zoom, street, minor].
 export const MINOR_FADE=[[2.2,0,0],[3,1,1]];

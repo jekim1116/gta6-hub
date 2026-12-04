@@ -47,8 +47,14 @@ def classify(a):
     letter_fill = ((mn >= 170) & (r - b > 15) & (g - b > 15)) | ((b > r + 15) & (b > g + 15) & (mn >= 150))
     other_text = (b - g > 40) | ((r > 180) & (b > 140) & (g < 140)) | \
                  ((b - r > 40) & (g - r > 20) & (g - r <= 55) & (mx < 150))
+    # Thin roads over green ground are drawn 2-3 px wide and blend with the green, so they fail the 'light' test
+    # in places and break into dashes. They are still redder than the ground around them: a red-channel ridge
+    # (pixel minus a 9 px opening, the local ground) on green ground, neutral enough not to be a letter.
+    bg = cv2.morphologyEx(a, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9))).astype(np.int16)
+    bg_green = (bg[..., 1] - bg[..., 0] > 15) & (bg[..., 1] > bg[..., 2] + 3)
+    thin = (r - bg[..., 0] >= 30) & (mn >= 150) & (mx - mn <= 45) & bg_green & ~water
     for cls, m in [(LAND, ~dark), (URBAN, urban), (GREEN, green), (SAND, sand), (BUILDING, building),
-                   (WATER, water), (ROAD, light), (RAIL, rail)]:
+                   (WATER, water), (ROAD, light | thin), (RAIL, rail)]:
         c[m] = cls
     c[dark | letter_fill | other_text] = UNKNOWN
     ink = dark | ((mx - mn > 90) & ~water & ~green)
@@ -72,7 +78,7 @@ def shield_mask(light, ink):
 def label_mask(c, dark, texty_or_light, ink):
     """Place names: letters are light shapes with a dark outline all round. Find light components whose
     surrounding ring is mostly dark, plus the dark outlines themselves (dark clusters, not thin lines)."""
-    n, lab = cv2.connectedComponents(texty_or_light.astype(np.uint8), connectivity=8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(texty_or_light.astype(np.uint8), connectivity=8)
     ring = cv2.dilate(texty_or_light.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool) & ~texty_or_light
     near = ndimage.grey_dilation(lab, size=(5, 5))
     rl = near[ring]
@@ -80,6 +86,11 @@ def label_mask(c, dark, texty_or_light, ink):
     drk = np.bincount(rl[(dark | ink)[ring]], minlength=n)
     size = np.bincount(lab.ravel(), minlength=n)
     letter = (drk > 0.45 * np.maximum(tot, 1)) & (size < 60000)
+    # A white route has dark edge lines of its own, so a piece of it cut off by a name and a shield has a dark
+    # ring too (U.S. 35 beside SOUTHSIDE: 5900 px, 74% dark). A letter fills its box; a road piece is long and
+    # sparse in its box.
+    w, h = st[:, cv2.CC_STAT_WIDTH], st[:, cv2.CC_STAT_HEIGHT]
+    letter &= ~((np.maximum(w, h) > 150) & (size < 0.15 * w * h))
     letter[0] = False
     m = letter[lab]
     # Dark outline clusters: dark pixels that are dense in a 9 px window (thin coast or contour lines are not).
@@ -99,7 +110,12 @@ def label_mask(c, dark, texty_or_light, ink):
     big = (st[:, cv2.CC_STAT_WIDTH] > 60) & (st[:, cv2.CC_STAT_HEIGHT] > 60)
     big[0] = False
     grow = cv2.dilate(big[l2].astype(np.uint8), np.ones((15, 15), np.uint8)).astype(bool)
-    return cv2.dilate(m.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool) | grow
+    full = cv2.dilate(m.astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool) | grow
+    # The letters themselves (fills and outlines, with a 2 px rim). The rest of the mask is enclosed ground and
+    # shadow room: a road drawn there is real. A name's outline and the dark edge lines of a route beside it can
+    # close a loop between them, and the hole fill then covered the route for the name's whole length.
+    core = cv2.dilate((letter[lab] | outline).astype(np.uint8), np.ones((5, 5), np.uint8)).astype(bool)
+    return full, core
 
 
 def fill_unknown(c, unknown):
@@ -130,11 +146,14 @@ def main():
     x0, y0, x1, y1 = FRAME
     a = a[y0:y1, x0:x1]
     c, dark, texty, ink = classify(a)
-    labels = label_mask(c, dark, texty, ink) | shield_mask(c == ROAD, ink)
+    labels, core = label_mask(c, dark, texty, ink)
+    labels |= shield_mask(c == ROAD, ink)
     for fx0, fy0, fx1, fy1 in FURNITURE:
         c[fy0 - y0:fy1 - y0, fx0 - x0:fx1 - x0] = WATER
         labels[fy0 - y0:fy1 - y0, fx0 - x0:fx1 - x0] = False
-    unknown = (c == UNKNOWN) | labels
+    # Under a label everything is unknown ground, except a road that runs through the label's box past the
+    # letters (the box, not the letters, is what the vectorizer joins lines across).
+    unknown = (c == UNKNOWN) | (labels & ~((c == ROAD) & ~core))
     # Rails: drop pieces that run along water (the coast is drawn with a dark maroon shadow line).
     rail = c == RAIL
     nearwater = cv2.dilate((c == WATER).astype(np.uint8), np.ones((7, 7), np.uint8)).astype(bool)
