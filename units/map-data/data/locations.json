@@ -4,11 +4,11 @@
   "name": "Pfister Growler",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 463.5,
-  "y": 575.5,
+  "x": 462.8,
+  "y": 573.6,
   "ll": [
-   -17.050781,
-   -21.779905
+   -17.296875,
+   -21.158288
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=zQuGITZvm5s",
@@ -17,18 +17,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "zQuGITZvm5s",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pfister-growler-2",
   "name": "Pfister Growler",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 576.5,
-  "y": 492,
+  "x": 575.9,
+  "y": 490.5,
   "ll": [
-   22.675781,
-   7.013668
+   22.464844,
+   7.536764
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=YMnOtuAbqZQ"
@@ -36,18 +36,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "YMnOtuAbqZQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-lustrous-toros",
   "name": "Pegassi Lustrous Toros",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 554.7,
-  "y": 478.3,
+  "x": 541.5,
+  "y": 473.7,
   "ll": [
-   15.011719,
-   11.764117
+   10.371094,
+   13.342589
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=5JhTlwzc0tE"
@@ -55,18 +55,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "5JhTlwzc0tE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-lustrous-toros-gold",
   "name": "Pegassi Lustrous Toros (gold)",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 540.7,
-  "y": 474.1,
+  "x": 541,
+  "y": 474.7,
   "ll": [
-   10.089844,
-   13.205721
+   10.195313,
+   13.000276
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=xVL4W_1jlSE"
@@ -74,18 +74,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "xVL4W_1jlSE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-emperor-sultan",
   "name": "Emperor Sultan",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 297.6,
-  "y": 401.2,
+  "x": 297.9,
+  "y": 400,
   "ll": [
-   -75.375,
-   36.258449
+   -75.269531,
+   36.597889
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=SBRrLsJJdbk"
@@ -93,18 +93,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "SBRrLsJJdbk",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-emperor-sultan-2",
   "name": "Emperor Sultan",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 388.2,
-  "y": 368.8,
+  "x": 386,
+  "y": 368.2,
   "ll": [
-   -43.523438,
-   44.890126
+   -44.296875,
+   45.039373
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=UZx_bD6pL2A"
@@ -112,18 +112,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "UZx_bD6pL2A",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-emperor-sultan-3",
   "name": "Emperor Sultan",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 311.8,
-  "y": 414.7,
+  "x": 310.2,
+  "y": 412.9,
   "ll": [
-   -70.382813,
-   32.339129
+   -70.945313,
+   32.872206
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=ARWJeTNXfyI"
@@ -131,7 +131,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "ARWJeTNXfyI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-vitello",
@@ -139,10 +139,10 @@
   "group": "vehicles",
   "kind": "vehicle",
   "x": 574.7,
-  "y": 478.9,
+  "y": 479,
   "ll": [
    22.042969,
-   11.557533
+   11.523088
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=X35luUWomA8"
@@ -150,7 +150,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "X35luUWomA8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-vitello-2",
@@ -169,18 +169,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "_l5_2UEKF0E",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-vitello-3",
   "name": "Pegassi Vitello",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 495.5,
-  "y": 508.5,
+  "x": 493.2,
+  "y": 498.4,
   "ll": [
-   -5.800781,
-   1.230374
+   -6.609375,
+   4.77571
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=LJs981miHZE"
@@ -188,17 +188,17 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "LJs981miHZE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-declasse-74-vamos",
   "name": "Declasse 74 Vamos",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 291.8,
+  "x": 291.3,
   "y": 499.4,
   "ll": [
-   -77.414063,
+   -77.589844,
    4.425281
   ],
   "source_urls": [
@@ -207,18 +207,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "rjAl9QALLYM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-74-declasse-vamos",
   "name": "'74 Declasse Vamos",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 430.5,
-  "y": 628.6,
+  "x": 429.6,
+  "y": 627.3,
   "ll": [
-   -28.652344,
-   -37.885259
+   -28.96875,
+   -37.523668
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=b5sQEF7QKqg"
@@ -226,18 +226,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "b5sQEF7QKqg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-tempesta",
   "name": "Pegassi Tempesta",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 454.4,
-  "y": 292.5,
+  "x": 453.6,
+  "y": 292.1,
   "ll": [
-   -20.25,
-   60.844911
+   -20.53125,
+   60.913346
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=R4mmjSkN6zQ"
@@ -245,17 +245,17 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "R4mmjSkN6zQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-tempesta-2",
   "name": "Pegassi Tempesta",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 534.1,
+  "x": 532.6,
   "y": 476.1,
   "ll": [
-   7.769531,
+   7.242188,
    12.520246
   ],
   "source_urls": [
@@ -264,18 +264,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "ATfzL23LiTE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-tempesta-3",
   "name": "Pegassi Tempesta",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 479.9,
-  "y": 599.7,
+  "x": 479.8,
+  "y": 598.7,
   "ll": [
-   -11.285156,
-   -29.443425
+   -11.320313,
+   -29.136809
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=k4yQd93gv90"
@@ -283,18 +283,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "k4yQd93gv90",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-karin-85-futo",
   "name": "Karin '85 Futo",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 272,
-  "y": 370.9,
+  "x": 274.1,
+  "y": 371.4,
   "ll": [
-   -84.375,
-   44.364704
+   -83.636719,
+   44.238903
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=bRkcMuXasZg"
@@ -302,18 +302,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "bRkcMuXasZg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-karin-futo",
   "name": "Karin Futo",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 272.3,
-  "y": 367.3,
+  "x": 274.8,
+  "y": 368.8,
   "ll": [
-   -84.269531,
-   45.262515
+   -83.390625,
+   44.890126
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=WAzFrBinhlw"
@@ -321,17 +321,17 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "WAzFrBinhlw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-82-canis-crawler",
   "name": "'82 Canis Crawler",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 315.5,
+  "x": 314.8,
   "y": 375,
   "ll": [
-   -69.082031,
+   -69.328125,
    43.325178
   ],
   "source_urls": [
@@ -340,18 +340,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "kLTJOxmjeAA",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-canis-82-crawler",
   "name": "Canis '82 Crawler",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 312.2,
-  "y": 371.4,
+  "x": 311.9,
+  "y": 371,
   "ll": [
-   -70.242188,
-   44.238903
+   -70.347656,
+   44.339565
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=0OHtp5pB-MM"
@@ -359,7 +359,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "0OHtp5pB-MM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-canis-82-crawler-2",
@@ -378,18 +378,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "m5nm_6L7okw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-western-nightblade",
   "name": "Western Nightblade",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 418.7,
-  "y": 392.2,
+  "x": 416.6,
+  "y": 391,
   "ll": [
-   -32.800781,
-   38.76779
+   -33.539063,
+   39.095963
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=vVhbjTGm-bI",
@@ -398,18 +398,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "vVhbjTGm-bI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-declasse-yosemite-1500",
   "name": "Declasse Yosemite 1500",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 297.1,
-  "y": 399.7,
+  "x": 293.4,
+  "y": 400.5,
   "ll": [
-   -75.550781,
-   36.682517
+   -76.851563,
+   36.456636
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=v6pQFWwjh7c",
@@ -418,18 +418,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "v6pQFWwjh7c",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-declasse-yosemite-1500-2",
   "name": "Declasse Yosemite 1500",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 458.7,
-  "y": 683.6,
+  "x": 453.3,
+  "y": 685.7,
   "ll": [
-   -18.738281,
-   -51.530618
+   -20.636719,
+   -51.987587
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=pbBBuTfavBM"
@@ -437,18 +437,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "pbBBuTfavBM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ascot-queen-bee-paragon",
   "name": "Ascot Queen Bee Paragon",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 544.6,
-  "y": 406.4,
+  "x": 542.5,
+  "y": 405.4,
   "ll": [
-   11.460938,
-   34.770496
+   10.722656,
+   35.058779
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=pUVLTec-FvE"
@@ -456,18 +456,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "pUVLTec-FvE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ascot-paragon",
   "name": "Ascot Paragon",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 541.7,
-  "y": 497.1,
+  "x": 541.9,
+  "y": 499.3,
   "ll": [
-   10.441406,
-   5.230999
+   10.511719,
+   4.460332
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=aHNzuK0grWI"
@@ -475,18 +475,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "aHNzuK0grWI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-annis-95-hellion",
   "name": "Annis '95 Hellion",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 440.7,
-  "y": 688.3,
+  "x": 441,
+  "y": 688.2,
   "ll": [
-   -25.066406,
-   -52.546964
+   -24.960938,
+   -52.52558
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=ySFiJrlv4yM"
@@ -494,18 +494,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "ySFiJrlv4yM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-annis-hellion",
   "name": "Annis Hellion",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 308.4,
-  "y": 427.3,
+  "x": 310.1,
+  "y": 426,
   "ll": [
-   -71.578125,
-   28.520831
+   -70.980469,
+   28.921631
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=61kxK4_eWPs",
@@ -514,56 +514,38 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "61kxK4_eWPs",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-bf-77-bandito",
   "name": "BF '77 Bandito",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 387.7,
-  "y": 460.3,
+  "x": 400.4,
+  "y": 460.4,
   "ll": [
-   -43.699219,
-   17.878386
+   -39.234375,
+   17.844924
   ],
   "source_urls": [
-   "https://www.youtube.com/watch?v=S6qmqOP--Yk"
-  ],
-  "description": null,
-  "ai_unreviewed": true,
-  "created_by_video": "S6qmqOP--Yk",
-  "created_at": "2026-12-03"
- },
- {
-  "id": "ai-bf-77-bandito-2",
-  "name": "BF '77 Bandito",
-  "group": "vehicles",
-  "kind": "vehicle",
-  "x": 398.8,
-  "y": 458.2,
-  "ll": [
-   -39.796875,
-   18.57961
-  ],
-  "source_urls": [
+   "https://www.youtube.com/watch?v=S6qmqOP--Yk",
    "https://www.youtube.com/watch?v=Om74H2yAq2Q"
   ],
   "description": null,
   "ai_unreviewed": true,
-  "created_by_video": "Om74H2yAq2Q",
-  "created_at": "2026-12-03"
+  "created_by_video": "S6qmqOP--Yk",
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-96-infernus",
   "name": "Pegassi '96 Infernus",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 282.5,
-  "y": 492.6,
+  "x": 281.5,
+  "y": 490.9,
   "ll": [
-   -80.683594,
-   6.804262
+   -81.035156,
+   7.397332
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=2bjZ_2WLWhw"
@@ -571,7 +553,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "2bjZ_2WLWhw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-pegassi-infernus",
@@ -591,7 +573,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "THRicyjwypU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-invetero-coquette-d10",
@@ -599,10 +581,10 @@
   "group": "vehicles",
   "kind": "vehicle",
   "x": 504.4,
-  "y": 468,
+  "y": 468.6,
   "ll": [
    -2.671875,
-   15.284185
+   15.08061
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=YNJ63aLXXcQ"
@@ -610,7 +592,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "YNJ63aLXXcQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-coquette-d10",
@@ -629,18 +611,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "ye7p76oKrP0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-granforma-tsunami-zorrusso",
   "name": "Granforma Tsunami Zorrusso",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 481.6,
-  "y": 597.9,
+  "x": 481.9,
+  "y": 597.6,
   "ll": [
-   -10.6875,
-   -28.890855
+   -10.582031,
+   -28.798472
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=ajTwtnZQNOk",
@@ -649,17 +631,17 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "ajTwtnZQNOk",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-granforma-zorrusso",
   "name": "Granforma Zorrusso",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 571.7,
+  "x": 573.6,
   "y": 510.7,
   "ll": [
-   20.988281,
+   21.65625,
    0.457026
   ],
   "source_urls": [
@@ -668,39 +650,57 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "0W6zWVpx0mc",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-bravado-banshee",
   "name": "Bravado Banshee",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 464.8,
-  "y": 572.7,
+  "x": 468,
+  "y": 573,
   "ll": [
-   -16.59375,
-   -20.862918
+   -15.46875,
+   -20.96144
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=yEyw8K459iw",
-   "https://www.youtube.com/watch?v=R8rGD3YIY80",
-   "https://www.youtube.com/watch?v=_3HEth1ZsJM"
+   "https://www.youtube.com/watch?v=R8rGD3YIY80"
   ],
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "yEyw8K459iw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-bravado-banshee-2",
+  "name": "Bravado Banshee",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 460.8,
+  "y": 573.9,
+  "ll": [
+   -18,
+   -21.256614
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=_3HEth1ZsJM"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "_3HEth1ZsJM",
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-piccia-furia",
   "name": "Piccia Furia",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 480,
-  "y": 599.2,
+  "x": 479.8,
+  "y": 599.5,
   "ll": [
-   -11.25,
-   -29.290232
+   -11.320313,
+   -29.382175
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=bDPegna3oT4"
@@ -708,18 +708,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "bDPegna3oT4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-piccia-furia-2",
   "name": "Piccia Furia",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 494.4,
-  "y": 511.3,
+  "x": 492.4,
+  "y": 500.9,
   "ll": [
-   -6.1875,
-   0.246093
+   -6.890625,
+   3.89933
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=Bg_JV5Mp8fM"
@@ -727,18 +727,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Bg_JV5Mp8fM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-bravado-gauntlet-hellfire",
   "name": "Bravado Gauntlet Hellfire",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 436.7,
-  "y": 622.1,
+  "x": 435.8,
+  "y": 620.9,
   "ll": [
-   -26.472656,
-   -36.059757
+   -26.789063,
+   -35.717974
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=gV4iHdaMbgg"
@@ -746,18 +746,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "gV4iHdaMbgg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-bravado-gauntlet-hellfire-2",
   "name": "Bravado Gauntlet Hellfire",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 496.8,
-  "y": 467.6,
+  "x": 496.2,
+  "y": 467.9,
   "ll": [
-   -5.34375,
-   15.419792
+   -5.554688,
+   15.318095
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=XOGPo3XX7sQ"
@@ -765,18 +765,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "XOGPo3XX7sQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-bravado-gauntlet-hellfire-3",
   "name": "Bravado Gauntlet Hellfire",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 573.7,
-  "y": 496.3,
+  "x": 574.2,
+  "y": 497,
   "ll": [
-   21.691406,
-   5.511014
+   21.867188,
+   5.266008
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=QOlp_o2cyyw"
@@ -784,18 +784,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "QOlp_o2cyyw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-lapwing-pussycat-mammatus",
   "name": "Lapwing Pussycat Mammatus",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 426,
-  "y": 658.9,
+  "x": 425.8,
+  "y": 657.3,
   "ll": [
-   -30.234375,
-   -45.804297
+   -30.304688,
+   -45.410792
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=3BIggvXOMPY"
@@ -803,18 +803,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "3BIggvXOMPY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-lapwing-mammatus",
   "name": "Lapwing Mammatus",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 288.1,
-  "y": 410.2,
+  "x": 287.6,
+  "y": 407.6,
   "ll": [
-   -78.714844,
-   33.66584
+   -78.890625,
+   34.423224
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=_hGIC4duwLw"
@@ -822,18 +822,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "_hGIC4duwLw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-lapwing-mammatus-2",
   "name": "Lapwing Mammatus",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 374,
-  "y": 387,
+  "x": 373.9,
+  "y": 386.8,
   "ll": [
-   -48.515625,
-   40.178873
+   -48.550781,
+   40.232573
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=6SKi7klbHQw"
@@ -841,7 +841,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "6SKi7klbHQw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-fighter-jet",
@@ -860,18 +860,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Hfk1AyUAls8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-fighter-jet-2",
   "name": "fighter jet",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 301.8,
-  "y": 718.8,
+  "x": 301.9,
+  "y": 719.6,
   "ll": [
-   -73.898438,
-   -58.594597
+   -73.863281,
+   -58.740847
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=idpGnMXQVW8"
@@ -879,18 +879,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "idpGnMXQVW8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-98-vapid-stanier",
   "name": "'98 Vapid Stanier",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 347.8,
-  "y": 403.7,
+  "x": 348.2,
+  "y": 402.5,
   "ll": [
-   -57.726563,
-   35.54653
+   -57.585938,
+   35.88905
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=AhNpe1cRJDY"
@@ -898,18 +898,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "AhNpe1cRJDY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-vapid-98-stanier",
   "name": "Vapid '98 Stanier",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 447.6,
-  "y": 693.7,
+  "x": 448.2,
+  "y": 693.8,
   "ll": [
-   -22.640625,
-   -53.686298
+   -22.429688,
+   -53.707112
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=1tsxEaKWOAg"
@@ -917,18 +917,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "1tsxEaKWOAg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-vapid-stanier-g2",
   "name": "Vapid Stanier G2",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 442.8,
-  "y": 685.3,
+  "x": 443.2,
+  "y": 685.2,
   "ll": [
-   -24.328125,
-   -51.900901
+   -24.1875,
+   -51.879204
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=LwMJanezcYo"
@@ -936,18 +936,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "LwMJanezcYo",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-buckingham-volatus",
   "name": "Buckingham Volatus",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 495.7,
-  "y": 536.6,
+  "x": 495.3,
+  "y": 539.9,
   "ll": [
-   -5.730469,
-   -8.615782
+   -5.871094,
+   -9.761032
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=HuoexIwbEMk"
@@ -955,7 +955,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "HuoexIwbEMk",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-helicopter",
@@ -974,18 +974,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Ob1mqwosCOM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-buckingham-valkyrie",
   "name": "Buckingham Valkyrie",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 314.5,
-  "y": 730,
+  "x": 313.3,
+  "y": 729,
   "ll": [
-   -69.433594,
-   -60.586967
+   -69.855469,
+   -60.413852
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=DlpcRPdwSPs"
@@ -993,18 +993,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "DlpcRPdwSPs",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-russo-s-1922-pistol",
   "name": "Russo's 1922 Pistol",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 519.3,
-  "y": 348.9,
+  "x": 518.3,
+  "y": 348.2,
   "ll": [
-   2.566406,
-   49.633485
+   2.214844,
+   49.792613
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=Xl0cSscFAkE"
@@ -1012,18 +1012,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Xl0cSscFAkE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-tank",
   "name": "Tank",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 338.3,
-  "y": 568,
+  "x": 338.2,
+  "y": 568.1,
   "ll": [
-   -61.066406,
-   -19.311143
+   -61.101563,
+   -19.344318
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=cuGE-yUGHaI"
@@ -1031,18 +1031,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "cuGE-yUGHaI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-dodo-seaplane",
   "name": "Dodo Seaplane",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 309.3,
-  "y": 528.4,
+  "x": 308.8,
+  "y": 528.1,
   "ll": [
-   -71.261719,
-   -5.755919
+   -71.4375,
+   -5.650972
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=htmmaG7wcPk"
@@ -1050,7 +1050,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "htmmaG7wcPk",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-mammoth-dodo",
@@ -1069,18 +1069,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "7GgkZTiQP9g",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ocelot-bloodless-jugular",
   "name": "Ocelot Bloodless Jugular",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 470,
-  "y": 418.2,
+  "x": 469.8,
+  "y": 418.4,
   "ll": [
-   -14.765625,
-   31.293573
+   -14.835938,
+   31.23347
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=EK0moMtLmGY",
@@ -1089,18 +1089,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "EK0moMtLmGY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ocelot-jugular",
   "name": "Ocelot Jugular",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 477.5,
-  "y": 431,
+  "x": 473.3,
+  "y": 428.1,
   "ll": [
-   -12.128906,
-   27.371767
+   -13.605469,
+   28.273423
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=uaIY5pjhpsg"
@@ -1108,18 +1108,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "uaIY5pjhpsg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-grotti-itali-rsx",
   "name": "Grotti Itali RSX",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 528,
-  "y": 467.6,
+  "x": 528.1,
+  "y": 467.4,
   "ll": [
-   5.625,
-   15.419792
+   5.660156,
+   15.487563
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=7GoFfm5tR8Y"
@@ -1127,18 +1127,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "7GoFfm5tR8Y",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-grotti-itali-rsx-2",
   "name": "Grotti Itali RSX",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 495.7,
-  "y": 470.6,
+  "x": 494.9,
+  "y": 469.4,
   "ll": [
-   -5.730469,
-   14.400631
+   -6.011719,
+   14.808874
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=5SCPjpWB8PU"
@@ -1146,18 +1146,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "5SCPjpWB8PU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-grotti-itali-rsx-3",
   "name": "Grotti Itali RSX",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 306.6,
-  "y": 432.6,
+  "x": 305.1,
+  "y": 430,
   "ll": [
-   -72.210937,
-   26.871121
+   -72.738281,
+   27.683528
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=39tZ8cKnrFk"
@@ -1165,18 +1165,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "39tZ8cKnrFk",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-benefactor-gilded-dubsta",
   "name": "Benefactor Gilded Dubsta",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 533.8,
-  "y": 500,
+  "x": 535.2,
+  "y": 501.4,
   "ll": [
-   7.664062,
-   4.214943
+   8.15625,
+   3.723938
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=1JdNaPpL-HE"
@@ -1184,7 +1184,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "1JdNaPpL-HE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-benefactor-dubsta",
@@ -1203,18 +1203,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "7V4EfLeG1IA",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-benefactor-dubsta-2",
   "name": "Benefactor Dubsta",
   "group": "vehicles",
   "kind": "vehicle",
-  "x": 507.5,
-  "y": 534.4,
+  "x": 507.4,
+  "y": 536.2,
   "ll": [
-   -1.582031,
-   -7.850322
+   -1.617188,
+   -8.476719
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=MHEmgC4k-G0"
@@ -1222,18 +1222,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "MHEmgC4k-G0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-leonida-pest-control-tented-house-breaking-bad-ref",
   "name": "Leonida Pest Control tented house (Breaking Bad reference)",
   "group": "secrets",
   "kind": "treasure",
-  "x": 309.5,
-  "y": 515.4,
+  "x": 308.2,
+  "y": 515.1,
   "ll": [
-   -71.191406,
-   -1.195226
+   -71.648438,
+   -1.089778
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=dspOT0NffsU"
@@ -1241,7 +1241,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "dspOT0NffsU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-serial-killer-karen",
@@ -1260,18 +1260,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "atBEPBxM-5I",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-little-friend-w-10-smg",
   "name": "Little Friend W-10 SMG",
   "group": "secrets",
   "kind": "treasure",
-  "x": 594.3,
-  "y": 513.9,
+  "x": 574.1,
+  "y": 502.2,
   "ll": [
-   28.933594,
-   -0.667954
+   21.832031,
+   3.443238
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=35ymcIc4syw"
@@ -1279,7 +1279,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "35ymcIc4syw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-little-boy-s-voice-in-the-tall-grass-cane-fields",
@@ -1298,18 +1298,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "23rkvrT2mYc",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ufo-easter-egg-side-quest",
   "name": "UFO Easter egg (side quest)",
   "group": "secrets",
   "kind": "treasure",
-  "x": 341.5,
-  "y": 415.7,
+  "x": 340.4,
+  "y": 412.3,
   "ll": [
-   -59.941406,
-   32.041608
+   -60.328125,
+   33.049191
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=s-w5p_3Cb4Y"
@@ -1317,18 +1317,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "s-w5p_3Cb4Y",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-domestobot",
   "name": "Domestobot",
   "group": "secrets",
   "kind": "treasure",
-  "x": 460.8,
-  "y": 502.8,
+  "x": 458.7,
+  "y": 502.9,
   "ll": [
-   -18,
-   3.232659
+   -18.738281,
+   3.197558
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=bT2dvsixK8M"
@@ -1336,18 +1336,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "bT2dvsixK8M",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-internal-affairs-ff-sr-sniper",
   "name": "Internal Affairs FF-SR Sniper",
   "group": "secrets",
   "kind": "treasure",
-  "x": 555.8,
-  "y": 435.4,
+  "x": 555.9,
+  "y": 435.5,
   "ll": [
-   15.398437,
-   25.98965
+   15.433594,
+   25.958045
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=_fPVWEwmpcI"
@@ -1355,18 +1355,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "_fPVWEwmpcI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-killer-clown-in-the-haymarket-hotel-elevator",
   "name": "Killer clown in the Haymarket Hotel elevator",
   "group": "secrets",
   "kind": "treasure",
-  "x": 553.5,
-  "y": 495.6,
+  "x": 553.4,
+  "y": 495.7,
   "ll": [
-   14.589844,
-   5.755919
+   14.554688,
+   5.720939
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=X6m9l1HpbnI"
@@ -1374,18 +1374,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "X6m9l1HpbnI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-hidden-hairstyle-magazine-braided-cornrows-top",
   "name": "Hidden hairstyle magazine (Braided Cornrows Top)",
   "group": "secrets",
   "kind": "treasure",
-  "x": 462.3,
-  "y": 682.5,
+  "x": 456.4,
+  "y": 684.8,
   "ll": [
-   -17.472656,
-   -51.289406
+   -19.546875,
+   -51.792309
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=srsp0F-ctBU"
@@ -1393,18 +1393,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "srsp0F-ctBU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-max-stamina-increased",
   "name": "Max stamina increased",
   "group": "secrets",
   "kind": "treasure",
-  "x": 483.7,
-  "y": 643.7,
+  "x": 483.2,
+  "y": 640,
   "ll": [
-   -9.949219,
-   -41.954588
+   -10.125,
+   -40.979898
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=NmxNgK44A_A"
@@ -1412,26 +1412,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "NmxNgK44A_A",
-  "created_at": "2026-12-03"
- },
- {
-  "id": "ai-lyle-s-h-l-38-revolver",
-  "name": "Lyle's H&L .38 Revolver",
-  "group": "secrets",
-  "kind": "treasure",
-  "x": 384.3,
-  "y": 272.7,
-  "ll": [
-   -44.894531,
-   64.060668
-  ],
-  "source_urls": [
-   "https://www.youtube.com/watch?v=UBqD7hW1rb0"
-  ],
-  "description": null,
-  "ai_unreviewed": true,
-  "created_by_video": "UBqD7hW1rb0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-scarface-movie-easter-egg",
@@ -1450,7 +1431,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "iK_rn8Ra4U8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-abandoned-radio-tower-alien-easter-egg-max-all-sta",
@@ -1469,18 +1450,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Y_25Hycwb24",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-alien-stat-boost-max-health-max-stamina-max-focus-",
   "name": "Alien stat boost (Max health / Max stamina / Max focus increased)",
   "group": "secrets",
   "kind": "treasure",
-  "x": 430.6,
-  "y": 643.6,
+  "x": 430.2,
+  "y": 645,
   "ll": [
-   -28.617188,
-   -41.928438
+   -28.757813,
+   -42.293564
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=-Xrya4xJQrI"
@@ -1488,18 +1469,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "-Xrya4xJQrI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-house-packed-with-dolls-and-bags-of-skittles",
   "name": "House packed with dolls and bags of Skittles",
   "group": "secrets",
   "kind": "treasure",
-  "x": 465.7,
-  "y": 427.1,
+  "x": 462.4,
+  "y": 424.4,
   "ll": [
-   -16.277344,
-   28.582592
+   -17.4375,
+   29.412804
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=4RHl1gsqsp4"
@@ -1507,18 +1488,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "4RHl1gsqsp4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-cursed-knife",
   "name": "Cursed Knife",
   "group": "secrets",
   "kind": "treasure",
-  "x": 535.2,
-  "y": 310.7,
+  "x": 535.7,
+  "y": 310.2,
   "ll": [
-   8.15625,
-   57.572423
+   8.332031,
+   57.66656
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=LSCcSeWUHs8"
@@ -1526,18 +1507,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "LSCcSeWUHs8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-midnight-elevator-blackout-easter-egg-balloon-buil",
   "name": "Midnight elevator blackout easter egg (balloon building)",
   "group": "secrets",
   "kind": "treasure",
-  "x": 569.9,
-  "y": 506.9,
+  "x": 553.9,
+  "y": 497.1,
   "ll": [
-   20.355469,
-   1.792676
+   14.730469,
+   5.230999
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=iKlQ52_CzRc"
@@ -1545,18 +1526,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "iKlQ52_CzRc",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-tallaloko-knife",
   "name": "Tallaloko Knife",
   "group": "secrets",
   "kind": "treasure",
-  "x": 474,
-  "y": 293.1,
+  "x": 473.2,
+  "y": 294.6,
   "ll": [
-   -13.359375,
-   60.741982
+   -13.640625,
+   60.483209
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=jlyFrTzgKTQ"
@@ -1564,18 +1545,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "jlyFrTzgKTQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-the-alien-mystery",
   "name": "The Alien Mystery",
   "group": "secrets",
   "kind": "treasure",
-  "x": 338.7,
-  "y": 408,
+  "x": 337.6,
+  "y": 405.3,
   "ll": [
-   -60.925781,
-   34.307144
+   -61.3125,
+   35.087552
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=MIJEHc3l8fw"
@@ -1583,18 +1564,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "MIJEHc3l8fw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-secret-underwater-base",
   "name": "Secret Underwater Base",
   "group": "secrets",
   "kind": "treasure",
-  "x": 546.1,
-  "y": 337.8,
+  "x": 543.1,
+  "y": 342.1,
   "ll": [
-   11.988281,
-   52.095707
+   10.933594,
+   51.157299
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=9mAKRAswrZM"
@@ -1602,18 +1583,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "9mAKRAswrZM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-alien-abduction",
   "name": "Alien Abduction",
   "group": "secrets",
   "kind": "treasure",
-  "x": 337.1,
-  "y": 406,
+  "x": 336.7,
+  "y": 402.3,
   "ll": [
-   -61.488281,
-   34.885931
+   -61.628906,
+   35.945994
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=P6PG4NbX1GM"
@@ -1621,18 +1602,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "P6PG4NbX1GM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-satan-boss-fight",
   "name": "Satan boss fight",
   "group": "secrets",
   "kind": "treasure",
-  "x": 312.8,
-  "y": 383.8,
+  "x": 314.9,
+  "y": 381.2,
   "ll": [
-   -70.03125,
-   41.032958
+   -69.292969,
+   41.718851
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=zhd-YslF9X4"
@@ -1640,18 +1621,500 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "zhd-YslF9X4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-novak-laurent-argonaut",
+  "name": "Novak Laurent Argonaut",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 499.4,
+  "y": 601.1,
+  "ll": [
+   -4.429688,
+   -29.871134
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=pFyds08gu7c",
+   "https://www.youtube.com/watch?v=k4_L2Kq30p0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "pFyds08gu7c",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-watch",
+  "name": "Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 539.8,
+  "y": 439.3,
+  "ll": [
+   9.773437,
+   24.750822
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=FBeB96UetFA"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "FBeB96UetFA",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crowex-octane-kaleidoscope",
+  "name": "Crowex Octane 'Kaleidoscope'",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 538,
+  "y": 470.5,
+  "ll": [
+   9.140625,
+   14.43468
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=cmE1o8lTx5g",
+   "https://www.youtube.com/watch?v=JKiXM6D9XQo",
+   "https://www.youtube.com/watch?v=TJmOUQR1uZ0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "cmE1o8lTx5g",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-diamond-luxury-watch",
+  "name": "Diamond Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 500,
+  "y": 598.7,
+  "ll": [
+   -4.21875,
+   -29.136809
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=YxMqh6Y7eQk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "YxMqh6Y7eQk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 280.2,
+  "y": 499.5,
+  "ll": [
+   -81.492188,
+   4.390229
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=-z4SyskNdHw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "-z4SyskNdHw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-diamond-watch",
+  "name": "Diamond Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 500.6,
+  "y": 601.1,
+  "ll": [
+   -4.007813,
+   -29.871134
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=gIKnyttFMos"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "gIKnyttFMos",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-2",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 501.1,
+  "y": 599.6,
+  "ll": [
+   -3.832031,
+   -29.412804
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=DvSDBHvE_hc",
+   "https://www.youtube.com/watch?v=jwp_CMob4yY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "DvSDBHvE_hc",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-green-dial-luxury-watch",
+  "name": "Green Dial Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 458.5,
+  "y": 501.2,
+  "ll": [
+   -18.808594,
+   3.794099
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=S5GFqYbzA0w"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "S5GFqYbzA0w",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crowex-watch",
+  "name": "Crowex Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 537.4,
+  "y": 472.5,
+  "ll": [
+   8.929688,
+   13.752725
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=9BoSq5XBeSU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "9BoSq5XBeSU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rainbow-luxury-watch",
+  "name": "Rainbow Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 537.8,
+  "y": 472.8,
+  "ll": [
+   9.070312,
+   13.650257
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=5awvmyYXR2c"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "5awvmyYXR2c",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crowex-luxury-watch",
+  "name": "Crowex Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 538.2,
+  "y": 472.7,
+  "ll": [
+   9.210938,
+   13.684418
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=AhCkpzdi738"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "AhCkpzdi738",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crowex-octane-kaleidoscope-2",
+  "name": "Crowex Octane 'Kaleidoscope'",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 546.1,
+  "y": 471.4,
+  "ll": [
+   11.988281,
+   14.128053
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=62ORzda7Yh0"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "62ORzda7Yh0",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-3",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 532.8,
+  "y": 473.1,
+  "ll": [
+   7.3125,
+   13.547745
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Rq-ngB8mez4",
+   "https://www.youtube.com/watch?v=th8i5GoJfvY"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Rq-ngB8mez4",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-4",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 455.5,
+  "y": 683.7,
+  "ll": [
+   -19.863281,
+   -51.552484
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=-9INn9BWN00"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "-9INn9BWN00",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-5",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 458.4,
+  "y": 506.4,
+  "ll": [
+   -18.84375,
+   1.968363
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=R0fmpTPgOKs",
+   "https://www.youtube.com/watch?v=FSw_aHJqhaU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "R0fmpTPgOKs",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rainbow-dial-luxury-watch",
+  "name": "Rainbow Dial Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 539.2,
+  "y": 472.4,
+  "ll": [
+   9.5625,
+   13.786871
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=oqNPMGOxLrk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "oqNPMGOxLrk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-6",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 518.3,
+  "y": 525.7,
+  "ll": [
+   2.214844,
+   -4.810744
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=UH-yAVddqvw"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "UH-yAVddqvw",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-7",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 539,
+  "y": 471.9,
+  "ll": [
+   9.492188,
+   13.957525
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=DFQSNdMjnMk"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "DFQSNdMjnMk",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-crowex-submerge",
+  "name": "Crowex Submerge",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 458.8,
+  "y": 503.5,
+  "ll": [
+   -18.703125,
+   2.986927
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=ZpUOLvO4mc8"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "ZpUOLvO4mc8",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-8",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 313.7,
+  "y": 417,
+  "ll": [
+   -69.714844,
+   31.653381
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=Ic5xLbf2EQE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "Ic5xLbf2EQE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-luxury-watch-9",
+  "name": "Luxury Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 531.7,
+  "y": 480,
+  "ll": [
+   6.925781,
+   11.178402
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=DUZXURe-_oE"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "DUZXURe-_oE",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-novak-laurent-argonaut-2",
+  "name": "Novak Laurent Argonaut",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 291.6,
+  "y": 500.7,
+  "ll": [
+   -77.484375,
+   3.969477
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=9I2aDUavdmA"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "9I2aDUavdmA",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rare-sports-car",
+  "name": "Rare Sports Car",
+  "group": "vehicles",
+  "kind": "vehicle",
+  "x": 454.5,
+  "y": 677.8,
+  "ll": [
+   -20.214844,
+   -50.244395
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=ZUgt6GeiIww"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "ZUgt6GeiIww",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-rainbow-gold-watch",
+  "name": "Rainbow Gold Watch",
+  "group": "collectibles",
+  "kind": "package",
+  "x": 520.5,
+  "y": 526.5,
+  "ll": [
+   2.988281,
+   -5.090944
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=bgo3gJJgXsU"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "bgo3gJJgXsU",
+  "created_at": "2026-12-04"
+ },
+ {
+  "id": "ai-la-polilla-negra-vf-g1",
+  "name": "La Polilla Negra VF-G1",
+  "group": "weapons",
+  "kind": "weapon",
+  "x": 370.8,
+  "y": 608.2,
+  "ll": [
+   -49.640625,
+   -32.011802
+  ],
+  "source_urls": [
+   "https://www.youtube.com/watch?v=KchlAcPRjfA",
+   "https://www.youtube.com/watch?v=saRf5HsaJmQ"
+  ],
+  "description": null,
+  "ai_unreviewed": true,
+  "created_by_video": "KchlAcPRjfA",
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-la-polilla-negra-vf-g1-assault-rifle",
   "name": "La Polilla Negra VF-G1 Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 373.6,
-  "y": 611.1,
+  "x": 371.1,
+  "y": 607.1,
   "ll": [
-   -48.65625,
-   -32.872206
+   -49.535156,
+   -31.683303
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=Hhtu2o8QRsg",
@@ -1660,18 +2123,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Hhtu2o8QRsg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-chromium-w-10-smg",
   "name": "Chromium W-10 SMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 490.1,
-  "y": 466.9,
+  "x": 487.8,
+  "y": 461.4,
   "ll": [
-   -7.699219,
-   15.656891
+   -8.507813,
+   17.509963
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=m8IQPLLZZZM"
@@ -1679,18 +2142,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "m8IQPLLZZZM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-goodwin-comshot12-combat-shotgun",
   "name": "Goodwin Comshot12 Combat Shotgun",
   "group": "weapons",
   "kind": "weapon",
-  "x": 433.2,
-  "y": 470.4,
+  "x": 431.9,
+  "y": 469.6,
   "ll": [
-   -27.703125,
-   14.468724
+   -28.160156,
+   14.740886
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=CI8JSACoR2Q"
@@ -1698,7 +2161,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "CI8JSACoR2Q",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-black-eagle-import-kalinga-gold-pistol-on-screen-n",
@@ -1717,18 +2180,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "uTRXwj49rlc",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-cockroach-xtreme-556-as-gold",
   "name": "Cockroach Xtreme 556 AS (gold)",
   "group": "weapons",
   "kind": "weapon",
-  "x": 483.8,
-  "y": 547.4,
+  "x": 485,
+  "y": 547.1,
   "ll": [
-   -9.914063,
-   -12.348588
+   -9.492188,
+   -12.245539
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=mDtEWdaGp0c"
@@ -1736,39 +2199,41 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "mDtEWdaGp0c",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-assassin-nipper-38-pistol",
   "name": "Assassin Nipper .38 Pistol",
   "group": "weapons",
   "kind": "weapon",
-  "x": 343.6,
-  "y": 730.2,
+  "x": 341.4,
+  "y": 728.6,
   "ll": [
-   -59.203125,
-   -60.621479
+   -59.976563,
+   -60.344347
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=tYTlyqfmIXs",
    "https://www.youtube.com/watch?v=8T84MoOrd5c",
+   "https://www.youtube.com/watch?v=-Msmyfg49sY",
+   "https://www.youtube.com/watch?v=GsW3sdKz3cU",
    "https://www.youtube.com/watch?v=dRY6hMN63ic"
   ],
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "tYTlyqfmIXs",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-comshot-12-shotgun-gold",
   "name": "Comshot 12 Shotgun (gold)",
   "group": "weapons",
   "kind": "weapon",
-  "x": 422.1,
-  "y": 712.8,
+  "x": 422.9,
+  "y": 713.9,
   "ll": [
-   -31.605469,
-   -57.478041
+   -31.324219,
+   -57.685359
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=eIlpqVY5PgA"
@@ -1776,7 +2241,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "eIlpqVY5PgA",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-golden-ak-47",
@@ -1795,7 +2260,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "n3yxJJoXxVE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-golden-suppressed-ar",
@@ -1814,18 +2279,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "IR1E2Zi-SkA",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-marabunta-grande-kz-59",
   "name": "Marabunta Grande KZ-59",
   "group": "weapons",
   "kind": "weapon",
-  "x": 435.9,
-  "y": 619.9,
+  "x": 435.1,
+  "y": 621.3,
   "ll": [
-   -26.753906,
-   -35.43203
+   -27.035156,
+   -35.832066
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=Y22FFxKXOxs"
@@ -1833,18 +2298,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Y22FFxKXOxs",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-turnt-nipper-38-pistol",
   "name": "Turnt Nipper .38 Pistol",
   "group": "weapons",
   "kind": "weapon",
-  "x": 283.9,
-  "y": 538.1,
+  "x": 283.3,
+  "y": 537.5,
   "ll": [
-   -80.191406,
-   -9.136809
+   -80.402344,
+   -8.928487
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=TVyisX_VfiY",
@@ -1853,26 +2318,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "TVyisX_VfiY",
-  "created_at": "2026-12-03"
- },
- {
-  "id": "ai-la-polilla-negra-vf-g1",
-  "name": "La Polilla Negra VF-G1",
-  "group": "weapons",
-  "kind": "weapon",
-  "x": 372.2,
-  "y": 609.6,
-  "ll": [
-   -49.148438,
-   -32.428195
-  ],
-  "source_urls": [
-   "https://www.youtube.com/watch?v=saRf5HsaJmQ"
-  ],
-  "description": null,
-  "ai_unreviewed": true,
-  "created_by_video": "saRf5HsaJmQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-vom-feuer-la-polilla-negra-vf-g1",
@@ -1891,18 +2337,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Mao7Jv4NNLg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-mercenary-lmg",
   "name": "Mercenary LMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 540.6,
-  "y": 520.7,
+  "x": 541,
+  "y": 520.9,
   "ll": [
-   10.054688,
-   -3.057142
+   10.195313,
+   -3.127352
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=m_kBoZBD_I4"
@@ -1910,18 +2356,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "m_kBoZBD_I4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-gold-camo",
   "name": "Gold Camo",
   "group": "weapons",
   "kind": "weapon",
-  "x": 441.4,
-  "y": 475.3,
+  "x": 441.8,
+  "y": 473.4,
   "ll": [
-   -24.820313,
-   12.79466
+   -24.679688,
+   13.445189
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=mtIeuFo4IFI"
@@ -1929,18 +2375,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "mtIeuFo4IFI",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-gold-swamp-bait-akulus-revolver",
   "name": "Gold Swamp Bait Akulus Revolver",
   "group": "weapons",
   "kind": "weapon",
-  "x": 402.2,
-  "y": 642.4,
+  "x": 401.7,
+  "y": 642.1,
   "ll": [
-   -38.601563,
-   -41.6138
+   -38.777344,
+   -41.534899
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=2eew-IX74PU"
@@ -1948,18 +2394,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "2eew-IX74PU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-la-polilla-negra-vf-g1-golden-vf-g1",
   "name": "La Polilla Negra VF-G1 (golden VF-G1)",
   "group": "weapons",
   "kind": "weapon",
-  "x": 373.8,
-  "y": 610.9,
+  "x": 370.9,
+  "y": 606.1,
   "ll": [
-   -48.585938,
-   -32.813132
+   -49.605469,
+   -31.383655
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=e5U3S9JMT-w"
@@ -1967,7 +2413,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "e5U3S9JMT-w",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-stoner-k17-mcd-pistol",
@@ -1986,18 +2432,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "uXZMY26cgkM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-assassin-nipper-38",
   "name": "Assassin Nipper .38",
   "group": "weapons",
   "kind": "weapon",
-  "x": 343.4,
-  "y": 730.7,
+  "x": 340.9,
+  "y": 726,
   "ll": [
-   -59.273438,
-   -60.707599
+   -60.152344,
+   -59.888937
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=hRUAVHVmztw",
@@ -2006,38 +2452,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "hRUAVHVmztw",
-  "created_at": "2026-12-03"
- },
- {
-  "id": "ai-assassin-nipper-38-pistol-2",
-  "name": "Assassin Nipper .38 Pistol",
-  "group": "weapons",
-  "kind": "weapon",
-  "x": 339.5,
-  "y": 723.8,
-  "ll": [
-   -60.644531,
-   -59.498649
-  ],
-  "source_urls": [
-   "https://www.youtube.com/watch?v=-Msmyfg49sY",
-   "https://www.youtube.com/watch?v=GsW3sdKz3cU"
-  ],
-  "description": null,
-  "ai_unreviewed": true,
-  "created_by_video": "-Msmyfg49sY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-low-point-nipper-38-pistol",
   "name": "Low Point Nipper .38 Pistol",
   "group": "weapons",
   "kind": "weapon",
-  "x": 475.5,
-  "y": 502.3,
+  "x": 474.2,
+  "y": 502.8,
   "ll": [
-   -12.832031,
-   3.408145
+   -13.289063,
+   3.232659
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=-8xOQqAL8Ck"
@@ -2045,18 +2471,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "-8xOQqAL8Ck",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-legendary-smg",
   "name": "Legendary SMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 389.9,
-  "y": 642.9,
+  "x": 389.5,
+  "y": 642.3,
   "ll": [
-   -42.925781,
-   -41.745086
+   -43.066406,
+   -41.58751
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=GJsRRqqYVYw"
@@ -2064,18 +2490,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "GJsRRqqYVYw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-mercenary-lmg-6",
   "name": "Mercenary LMG 6",
   "group": "weapons",
   "kind": "weapon",
-  "x": 541.1,
-  "y": 520.8,
+  "x": 541.2,
+  "y": 520.4,
   "ll": [
-   10.230469,
-   -3.092248
+   10.265625,
+   -2.951818
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=We7sqBog0Ig"
@@ -2083,7 +2509,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "We7sqBog0Ig",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-iaa-sms-01-sniper",
@@ -2102,7 +2528,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "_QQh0gj5Jj4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-m306-tmr",
@@ -2121,7 +2547,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "-ji0Iqlt-P0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-assassin-nipper",
@@ -2140,7 +2566,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "GxoUusz9Js4",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-conspiracist-type-9-smg",
@@ -2159,7 +2585,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "0mUWsotfASQ",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-kingfishers-w-22-small-game-rifle",
@@ -2178,18 +2604,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "-5ZvTEmdK2A",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-shotgun",
   "name": "Shotgun",
   "group": "weapons",
   "kind": "weapon",
-  "x": 325.5,
-  "y": 705.9,
+  "x": 323.2,
+  "y": 701.5,
   "ll": [
-   -65.566406,
-   -56.150445
+   -66.375,
+   -55.279115
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=H9eemIl62wU"
@@ -2197,18 +2623,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "H9eemIl62wU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-cockroach-xtreme-556",
   "name": "Cockroach Xtreme 556",
   "group": "weapons",
   "kind": "weapon",
-  "x": 481.4,
-  "y": 543.6,
+  "x": 482.4,
+  "y": 544.6,
   "ll": [
-   -10.757813,
-   -11.040412
+   -10.40625,
+   -11.385263
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=X-4ckfmKOEY"
@@ -2216,18 +2642,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "X-4ckfmKOEY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-kz-59-assault-rifle",
   "name": "KZ-59 Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 373.3,
-  "y": 612.7,
+  "x": 370.4,
+  "y": 607.7,
   "ll": [
-   -48.761719,
-   -33.343378
+   -49.78125,
+   -31.862629
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=GzdNp68De-g"
@@ -2235,17 +2661,17 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "GzdNp68De-g",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-swamp-bait-akulus-revol-name-cut-off-on-screen-rev",
   "name": "Swamp Bait Akulus Revol… (name cut off on screen; revolver)",
   "group": "weapons",
   "kind": "weapon",
-  "x": 402,
+  "x": 401.8,
   "y": 642.6,
   "ll": [
-   -38.671875,
+   -38.742188,
    -41.666346
   ],
   "source_urls": [
@@ -2254,18 +2680,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "dx8YA3aVPt0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-la-polilla-negra-vf-gi-assault-rifle",
   "name": "La Polilla Negra VF-GI Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 372.9,
-  "y": 609.9,
+  "x": 370.4,
+  "y": 605.9,
   "ll": [
-   -48.902344,
-   -32.517173
+   -49.78125,
+   -31.32361
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=Y8e3rv0gv6Y"
@@ -2273,18 +2699,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "Y8e3rv0gv6Y",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-chronic-vatra-smg",
   "name": "Chronic Vatra SMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 346.1,
-  "y": 554.4,
+  "x": 345.3,
+  "y": 553.8,
   "ll": [
-   -58.324219,
-   -14.740886
+   -58.605469,
+   -14.536796
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=eytuXToG1yY"
@@ -2292,18 +2718,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "eytuXToG1yY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-kingpin-heathen-assault-rifle",
   "name": "Kingpin Heathen Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 529.8,
-  "y": 475.6,
+  "x": 529.2,
+  "y": 475.9,
   "ll": [
-   6.257812,
-   12.691789
+   6.046875,
+   12.588877
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=y6OaouCzliE"
@@ -2311,18 +2737,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "y6OaouCzliE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-cockroach-xtreme-556-assault-rifle",
   "name": "Cockroach Xtreme 556 Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 483.8,
-  "y": 544,
+  "x": 482.7,
+  "y": 544.7,
   "ll": [
-   -9.914063,
-   -11.178402
+   -10.300781,
+   -11.419726
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=A3sQgVVHnQg"
@@ -2330,18 +2756,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "A3sQgVVHnQg",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-la-polilla-negra-vf-g1-special-carbine",
   "name": "La Polilla Negra VF-G1 Special Carbine",
   "group": "weapons",
   "kind": "weapon",
-  "x": 373.4,
-  "y": 611.5,
+  "x": 370.5,
+  "y": 606.6,
   "ll": [
-   -48.726563,
-   -32.990236
+   -49.746094,
+   -31.533599
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=hIFMxHxdNYM"
@@ -2349,18 +2775,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "hIFMxHxdNYM",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-legendary-sniper-rifle",
   "name": "Legendary Sniper Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 419,
-  "y": 641.2,
+  "x": 419.3,
+  "y": 642.6,
   "ll": [
-   -32.695313,
-   -41.297619
+   -32.589844,
+   -41.666346
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=un9-W41g-XE"
@@ -2368,18 +2794,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "un9-W41g-XE",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-dirty-drifter-shotgun",
   "name": "Dirty Drifter Shotgun",
   "group": "weapons",
   "kind": "weapon",
-  "x": 394.9,
-  "y": 255.4,
+  "x": 391.4,
+  "y": 256.1,
   "ll": [
-   -41.167969,
-   66.597185
+   -42.398438,
+   66.499245
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=TA2Y7d3tbaU"
@@ -2387,18 +2813,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "TA2Y7d3tbaU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-buntosaurus-bat",
   "name": "Buntosaurus Bat",
   "group": "weapons",
   "kind": "weapon",
-  "x": 372.7,
-  "y": 395.1,
+  "x": 372.5,
+  "y": 394.8,
   "ll": [
-   -48.972656,
-   37.968452
+   -49.042969,
+   38.051552
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=0WuehqYsL-A"
@@ -2406,18 +2832,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "0WuehqYsL-A",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-hunter-s-sniper-scoped-sniper-reward",
   "name": "Hunter's Sniper (scoped sniper reward)",
   "group": "weapons",
   "kind": "weapon",
-  "x": 426.8,
-  "y": 637.6,
+  "x": 426.4,
+  "y": 635.3,
   "ll": [
-   -29.953125,
-   -40.339845
+   -30.09375,
+   -39.720709
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=tqPpwh_g1r0"
@@ -2425,18 +2851,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "tqPpwh_g1r0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-guardia-brothers-fra-assault-rifle",
   "name": "Guardia Brothers FRA Assault Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 480,
-  "y": 505.1,
+  "x": 479.5,
+  "y": 506.5,
   "ll": [
-   -11.25,
-   2.425057
+   -11.425781,
+   1.933227
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=b7e7GHaPQmU"
@@ -2444,7 +2870,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "b7e7GHaPQmU",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-cruel-huntsman-s-sm-69-hunting-sniper-rifle",
@@ -2463,7 +2889,7 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "fWEXqN47fpY",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-crabshack-vf5",
@@ -2482,18 +2908,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "kGKdWPgWwMc",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-mercenary-lmg-2",
   "name": "Mercenary LMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 544.8,
-  "y": 525.5,
+  "x": 545.3,
+  "y": 525.8,
   "ll": [
-   11.53125,
-   -4.740675
+   11.707031,
+   -4.845775
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=LVfIDS0YxUA"
@@ -2501,18 +2927,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "LVfIDS0YxUA",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-ff-sr-sniper",
   "name": "FF-SR Sniper",
   "group": "weapons",
   "kind": "weapon",
-  "x": 347.1,
-  "y": 617.5,
+  "x": 345.4,
+  "y": 613.2,
   "ll": [
-   -57.972656,
-   -34.741612
+   -58.570313,
+   -33.4901
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=LiY1RXa9gGw"
@@ -2520,18 +2946,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "LiY1RXa9gGw",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-vf5-smg",
   "name": "VF5 SMG",
   "group": "weapons",
   "kind": "weapon",
-  "x": 386.9,
-  "y": 644.1,
+  "x": 386.8,
+  "y": 643.9,
   "ll": [
-   -43.980469,
-   -42.059082
+   -44.015625,
+   -42.006856
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=awtqc2cQmt0"
@@ -2539,18 +2965,18 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "awtqc2cQmt0",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  },
  {
   "id": "ai-tranquilizer-rifle",
   "name": "Tranquilizer Rifle",
   "group": "weapons",
   "kind": "weapon",
-  "x": 396.5,
-  "y": 622.2,
+  "x": 394.4,
+  "y": 618.9,
   "ll": [
-   -40.605469,
-   -36.088173
+   -41.34375,
+   -35.145066
   ],
   "source_urls": [
    "https://www.youtube.com/watch?v=xASL_aDK_J8"
@@ -2558,6 +2984,6 @@
   "description": null,
   "ai_unreviewed": true,
   "created_by_video": "xASL_aDK_J8",
-  "created_at": "2026-12-03"
+  "created_at": "2026-12-04"
  }
 ]

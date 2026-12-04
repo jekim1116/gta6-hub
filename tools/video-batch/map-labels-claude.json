@@ -1,21 +1,107 @@
 {
  "version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "In-game map labels missing from the poster, positioned by locate.mjs from 2+ videos (well located by AI, or placed by a reviewer). AI-derived: anchors for estimates and hints in the review tool, not site data.",
  "labels": [
   {
+   "name": "ABISMO KEY",
+   "x": 375.3,
+   "y": 746.4,
+   "n": 2,
+   "spread": 0.7,
+   "refs": [
+    "DlpcRPdwSPs",
+    "SCFMO8oZxkQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BALSERO",
+   "x": 439.3,
+   "y": 481.9,
+   "n": 5,
+   "spread": 3.7,
+   "refs": [
+    "Om74H2yAq2Q",
+    "5SCPjpWB8PU",
+    "R0fmpTPgOKs",
+    "FSw_aHJqhaU",
+    "CI8JSACoR2Q"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BAYSIDE",
+   "x": 505.3,
+   "y": 470,
+   "n": 3,
+   "spread": 0.5,
+   "refs": [
+    "ATfzL23LiTE",
+    "XOGPo3XX7sQ",
+    "5SCPjpWB8PU"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BELVILLE",
+   "x": 472.8,
+   "y": 417.9,
+   "n": 2,
+   "spread": 1.4,
+   "refs": [
+    "vVhbjTGm-bI",
+    "92AwhNkGMEo"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BLUEGRASS",
+   "x": 439.2,
+   "y": 579.6,
+   "n": 2,
+   "spread": 2.7,
+   "refs": [
+    "G3YF3QnbwbY",
+    "yEyw8K459iw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BOBCAT BIGHT",
+   "x": 296.5,
+   "y": 546.9,
+   "n": 2,
+   "spread": 0.2,
+   "refs": [
+    "htmmaG7wcPk",
+    "9I2aDUavdmA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "BONANZA",
+   "x": 391.4,
+   "y": 252.4,
+   "n": 2,
+   "spread": 3.5,
+   "refs": [
+    "jlyFrTzgKTQ",
+    "TA2Y7d3tbaU"
+   ],
+   "reviewed": 0
+  },
+  {
    "name": "BORRACHERO SOUND",
    "x": 262,
-   "y": 433,
-   "n": 9,
-   "spread": 3.4,
+   "y": 431.6,
+   "n": 7,
+   "spread": 3.7,
    "refs": [
-    "SBRrLsJJdbk",
     "ARWJeTNXfyI",
     "0OHtp5pB-MM",
     "v6pQFWwjh7c",
     "XwSitf0XB6c",
-    "61kxK4_eWPs",
     "7i7k36IX2Oo",
     "_hGIC4duwLw",
     "39tZ8cKnrFk"
@@ -23,55 +109,149 @@
    "reviewed": 0
   },
   {
+   "name": "BUCKSKIN SWAMP",
+   "x": 391.3,
+   "y": 477.1,
+   "n": 2,
+   "spread": 0.6,
+   "refs": [
+    "S6qmqOP--Yk",
+    "Om74H2yAq2Q"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CAPRI",
+   "x": 296.7,
+   "y": 506.8,
+   "n": 6,
+   "spread": 1,
+   "refs": [
+    "rjAl9QALLYM",
+    "2bjZ_2WLWhw",
+    "htmmaG7wcPk",
+    "dspOT0NffsU",
+    "9I2aDUavdmA",
+    "TVyisX_VfiY"
+   ],
+   "reviewed": 0
+  },
+  {
    "name": "CAPRI SOUND",
    "x": 264.3,
-   "y": 489.2,
-   "n": 5,
-   "spread": 0.6,
+   "y": 488.7,
+   "n": 6,
+   "spread": 2.9,
    "refs": [
     "rjAl9QALLYM",
     "7i7k36IX2Oo",
     "2bjZ_2WLWhw",
-    "TVyisX_VfiY",
-    "rSC91hZ1lZw"
+    "-z4SyskNdHw",
+    "9I2aDUavdmA",
+    "TVyisX_VfiY"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CASANOVA ISLAND",
+   "x": 539.7,
+   "y": 473.9,
+   "n": 3,
+   "spread": 1.7,
+   "refs": [
+    "xVL4W_1jlSE",
+    "5awvmyYXR2c",
+    "DUZXURe-_oE"
    ],
    "reviewed": 0
   },
   {
    "name": "CATALAN BAY",
-   "x": 553.5,
-   "y": 564.7,
-   "n": 4,
-   "spread": 0.3,
+   "x": 540.3,
+   "y": 544.4,
+   "n": 6,
+   "spread": 1.2,
    "refs": [
     "LJs981miHZE",
+    "_3HEth1ZsJM",
     "Bg_JV5Mp8fM",
-    "35ymcIc4syw",
-    "iKlQ52_CzRc"
+    "iKlQ52_CzRc",
+    "m_kBoZBD_I4",
+    "LVfIDS0YxUA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CATALAN KEY",
+   "x": 508.4,
+   "y": 579.8,
+   "n": 3,
+   "spread": 1,
+   "refs": [
+    "zQuGITZvm5s",
+    "G3YF3QnbwbY",
+    "UaCZI_kTdT0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "CORSAIR KEY",
+   "x": 484,
+   "y": 640,
+   "n": 4,
+   "spread": 1.1,
+   "refs": [
+    "b5sQEF7QKqg",
+    "k4yQd93gv90",
+    "UaCZI_kTdT0",
+    "jwp_CMob4yY"
    ],
    "reviewed": 0
   },
   {
    "name": "COTTONMOUTH LAKE",
-   "x": 405.7,
-   "y": 663.6,
-   "n": 3,
-   "spread": 1.1,
+   "x": 405,
+   "y": 663.7,
+   "n": 2,
+   "spread": 0.2,
    "refs": [
     "gV4iHdaMbgg",
-    "2eew-IX74PU",
     "dx8YA3aVPt0"
    ],
    "reviewed": 0
   },
   {
-   "name": "DRAPER BAY",
-   "x": 282.3,
-   "y": 384.3,
-   "n": 11,
-   "spread": 3.5,
+   "name": "CRUDE ISLANDS",
+   "x": 249.7,
+   "y": 444.4,
+   "n": 2,
+   "spread": 0.3,
    "refs": [
-    "SBRrLsJJdbk",
+    "v6pQFWwjh7c",
+    "_hGIC4duwLw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "DOWNTOWN",
+   "x": 496.9,
+   "y": 514.3,
+   "n": 3,
+   "spread": 3,
+   "refs": [
+    "JYAMPxhViPM",
+    "1JdNaPpL-HE",
+    "MHEmgC4k-G0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "DRAPER BAY",
+   "x": 282.8,
+   "y": 383.2,
+   "n": 9,
+   "spread": 3.8,
+   "refs": [
     "bRkcMuXasZg",
     "WAzFrBinhlw",
     "kLTJOxmjeAA",
@@ -80,52 +260,120 @@
     "7i7k36IX2Oo",
     "_hGIC4duwLw",
     "AhNpe1cRJDY",
-    "MIJEHc3l8fw",
-    "zhd-YslF9X4"
+    "MIJEHc3l8fw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "DRAPER ISLAND",
+   "x": 278.4,
+   "y": 362.9,
+   "n": 3,
+   "spread": 0.1,
+   "refs": [
+    "bRkcMuXasZg",
+    "WAzFrBinhlw",
+    "kLTJOxmjeAA"
    ],
    "reviewed": 0
   },
   {
    "name": "EMERALD RIVER",
-   "x": 367.8,
-   "y": 456.1,
-   "n": 2,
-   "spread": 2.3,
+   "x": 372.8,
+   "y": 456.7,
+   "n": 3,
+   "spread": 1.7,
    "refs": [
     "S6qmqOP--Yk",
-    "Om74H2yAq2Q"
+    "Om74H2yAq2Q",
+    "Ic5xLbf2EQE"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "EMERALD SPRINGS",
+   "x": 394.4,
+   "y": 433.5,
+   "n": 4,
+   "spread": 2.8,
+   "refs": [
+    "vVhbjTGm-bI",
+    "S6qmqOP--Yk",
+    "EK0moMtLmGY",
+    "MIJEHc3l8fw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "FROGSWATER",
+   "x": 371.4,
+   "y": 384.4,
+   "n": 7,
+   "spread": 3.4,
+   "refs": [
+    "UZx_bD6pL2A",
+    "kLTJOxmjeAA",
+    "vVhbjTGm-bI",
+    "XwSitf0XB6c",
+    "MIJEHc3l8fw",
+    "Ic5xLbf2EQE",
+    "0WuehqYsL-A"
    ],
    "reviewed": 0
   },
   {
    "name": "GAMBIT BAY",
-   "x": 432.4,
-   "y": 676.9,
-   "n": 10,
-   "spread": 2.4,
+   "x": 433,
+   "y": 676.5,
+   "n": 6,
+   "spread": 2.6,
    "refs": [
     "pbBBuTfavBM",
     "ySFiJrlv4yM",
     "1tsxEaKWOAg",
     "LwMJanezcYo",
     "srsp0F-ctBU",
-    "-Xrya4xJQrI",
-    "eIlpqVY5PgA",
-    "un9-W41g-XE",
-    "tqPpwh_g1r0",
-    "xASL_aDK_J8"
+    "ZUgt6GeiIww"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "GELLHORN",
+   "x": 328.3,
+   "y": 448.5,
+   "n": 3,
+   "spread": 1.2,
+   "refs": [
+    "S6qmqOP--Yk",
+    "_hGIC4duwLw",
+    "MIJEHc3l8fw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "GRASSRIVERS",
+   "x": 372.8,
+   "y": 591.8,
+   "n": 6,
+   "spread": 2.6,
+   "refs": [
+    "_3HEth1ZsJM",
+    "gV4iHdaMbgg",
+    "3BIggvXOMPY",
+    "Hhtu2o8QRsg",
+    "Y8e3rv0gv6Y",
+    "LiY1RXa9gGw"
    ],
    "reviewed": 0
   },
   {
    "name": "GULLET MARSH",
-   "x": 397.8,
-   "y": 632,
-   "n": 5,
-   "spread": 0.8,
+   "x": 397.5,
+   "y": 631.6,
+   "n": 4,
+   "spread": 0.7,
    "refs": [
     "b5sQEF7QKqg",
-    "2eew-IX74PU",
     "GJsRRqqYVYw",
     "dx8YA3aVPt0",
     "awtqc2cQmt0"
@@ -133,13 +381,54 @@
    "reviewed": 0
   },
   {
-   "name": "LAKE LEONIDA",
-   "x": 453.6,
-   "y": 361.4,
-   "n": 4,
-   "spread": 2.1,
+   "name": "HAMLET",
+   "x": 428.3,
+   "y": 613.8,
+   "n": 5,
+   "spread": 2.7,
    "refs": [
-    "0OHtp5pB-MM",
+    "b5sQEF7QKqg",
+    "_3HEth1ZsJM",
+    "bDPegna3oT4",
+    "gV4iHdaMbgg",
+    "Y22FFxKXOxs"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "KEY LENTO",
+   "x": 435.3,
+   "y": 708.3,
+   "n": 5,
+   "spread": 4.1,
+   "refs": [
+    "pbBBuTfavBM",
+    "ySFiJrlv4yM",
+    "1tsxEaKWOAg",
+    "LwMJanezcYo",
+    "ZUgt6GeiIww"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "LA PERLE",
+   "x": 486,
+   "y": 466.1,
+   "n": 2,
+   "spread": 0.8,
+   "refs": [
+    "XOGPo3XX7sQ",
+    "5SCPjpWB8PU"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "LAKE LEONIDA",
+   "x": 452.5,
+   "y": 361.3,
+   "n": 3,
+   "spread": 2,
+   "refs": [
     "vVhbjTGm-bI",
     "92AwhNkGMEo",
     "6SKi7klbHQw"
@@ -147,42 +436,116 @@
    "reviewed": 0
   },
   {
-   "name": "NEHRLING RIVER",
-   "x": 332.4,
-   "y": 525.6,
+   "name": "LITTLE CUBA",
+   "x": 475.5,
+   "y": 512.9,
    "n": 4,
-   "spread": 1.2,
+   "spread": 2.9,
    "refs": [
-    "rjAl9QALLYM",
-    "htmmaG7wcPk",
-    "dspOT0NffsU",
-    "eytuXToG1yY"
+    "R0fmpTPgOKs",
+    "FSw_aHJqhaU",
+    "-8xOQqAL8Ck",
+    "b7e7GHaPQmU"
    ],
    "reviewed": 0
   },
   {
-   "name": "PEACOCK ESTATES",
-   "x": 475.1,
-   "y": 595.4,
+   "name": "LITTLE HARDIN ISLAND",
+   "x": 531.7,
+   "y": 329.4,
    "n": 2,
-   "spread": 1.6,
+   "spread": 3.8,
    "refs": [
-    "G3YF3QnbwbY",
-    "ajTwtnZQNOk"
+    "LSCcSeWUHs8",
+    "jlyFrTzgKTQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "MANIFEST CANYON",
+   "x": 342.7,
+   "y": 354,
+   "n": 3,
+   "spread": 1.9,
+   "refs": [
+    "UZx_bD6pL2A",
+    "bRkcMuXasZg",
+    "kLTJOxmjeAA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "MAROON KEY",
+   "x": 378.5,
+   "y": 730.3,
+   "n": 2,
+   "spread": 0.6,
+   "refs": [
+    "DlpcRPdwSPs",
+    "SCFMO8oZxkQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "MILLPORT",
+   "x": 474.8,
+   "y": 311,
+   "n": 2,
+   "spread": 2,
+   "refs": [
+    "R4mmjSkN6zQ",
+    "jlyFrTzgKTQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "MOREAU",
+   "x": 405.7,
+   "y": 271,
+   "n": 2,
+   "spread": 3,
+   "refs": [
+    "jlyFrTzgKTQ",
+    "TA2Y7d3tbaU"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "NEHRLING RIVER",
+   "x": 331.8,
+   "y": 525.5,
+   "n": 3,
+   "spread": 1.5,
+   "refs": [
+    "rjAl9QALLYM",
+    "htmmaG7wcPk",
+    "dspOT0NffsU"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PEACOCK BAY",
+   "x": 481.7,
+   "y": 577.8,
+   "n": 3,
+   "spread": 4.2,
+   "refs": [
+    "zQuGITZvm5s",
+    "UaCZI_kTdT0",
+    "yEyw8K459iw"
    ],
    "reviewed": 0
   },
   {
    "name": "PELICAN RIVER",
-   "x": 386.4,
-   "y": 620.5,
-   "n": 6,
-   "spread": 2.2,
+   "x": 385.2,
+   "y": 618.4,
+   "n": 5,
+   "spread": 1.1,
    "refs": [
     "b5sQEF7QKqg",
     "gV4iHdaMbgg",
     "Hhtu2o8QRsg",
-    "saRf5HsaJmQ",
     "GJsRRqqYVYw",
     "Y8e3rv0gv6Y"
    ],
@@ -190,70 +553,361 @@
   },
   {
    "name": "PEREGRINE BAY",
-   "x": 470.6,
-   "y": 646.3,
-   "n": 3,
-   "spread": 1.8,
+   "x": 470,
+   "y": 644.7,
+   "n": 2,
+   "spread": 0.2,
    "refs": [
     "b5sQEF7QKqg",
-    "gV4iHdaMbgg",
-    "NmxNgK44A_A"
+    "gV4iHdaMbgg"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PERMIT KEYS",
+   "x": 333.5,
+   "y": 712.1,
+   "n": 2,
+   "spread": 0.8,
+   "refs": [
+    "DlpcRPdwSPs",
+    "SCFMO8oZxkQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PORT GELLHORN",
+   "x": 308.2,
+   "y": 391.8,
+   "n": 9,
+   "spread": 3.3,
+   "refs": [
+    "bRkcMuXasZg",
+    "WAzFrBinhlw",
+    "kLTJOxmjeAA",
+    "XwSitf0XB6c",
+    "61kxK4_eWPs",
+    "_hGIC4duwLw",
+    "AhNpe1cRJDY",
+    "MIJEHc3l8fw",
+    "Ic5xLbf2EQE"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "PORT VICE CITY",
+   "x": 538.6,
+   "y": 531.9,
+   "n": 6,
+   "spread": 2.7,
+   "refs": [
+    "0W6zWVpx0mc",
+    "HuoexIwbEMk",
+    "MHEmgC4k-G0",
+    "m_kBoZBD_I4",
+    "A3sQgVVHnQg",
+    "LVfIDS0YxUA"
    ],
    "reviewed": 0
   },
   {
    "name": "RIALTO ISLANDS",
-   "x": 531.2,
-   "y": 471.4,
-   "n": 6,
-   "spread": 1.8,
+   "x": 530.2,
+   "y": 471.6,
+   "n": 8,
+   "spread": 2.4,
    "refs": [
     "ATfzL23LiTE",
     "YNJ63aLXXcQ",
     "XOGPo3XX7sQ",
     "QOlp_o2cyyw",
     "5SCPjpWB8PU",
-    "y6OaouCzliE"
+    "5awvmyYXR2c",
+    "62ORzda7Yh0",
+    "TJmOUQR1uZ0"
    ],
    "reviewed": 0
   },
   {
-   "name": "SALTON MEMORIAL ISIAND",
-   "x": 537,
-   "y": 483.8,
-   "n": 2,
+   "name": "ROCKRIDGE",
+   "x": 474.3,
+   "y": 486.8,
+   "n": 8,
+   "spread": 2.3,
+   "refs": [
+    "ATfzL23LiTE",
+    "YNJ63aLXXcQ",
+    "XOGPo3XX7sQ",
+    "5SCPjpWB8PU",
+    "R0fmpTPgOKs",
+    "FSw_aHJqhaU",
+    "-8xOQqAL8Ck",
+    "b7e7GHaPQmU"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SALTON",
+   "x": 455.1,
+   "y": 516.2,
+   "n": 5,
+   "spread": 3.1,
+   "refs": [
+    "MHEmgC4k-G0",
+    "R0fmpTPgOKs",
+    "FSw_aHJqhaU",
+    "-8xOQqAL8Ck",
+    "A3sQgVVHnQg"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SANDBARS",
+   "x": 226,
+   "y": 423.6,
+   "n": 3,
+   "spread": 0.2,
+   "refs": [
+    "v6pQFWwjh7c",
+    "XwSitf0XB6c",
+    "_hGIC4duwLw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SHOELESS KEYS",
+   "x": 441.3,
+   "y": 665.5,
+   "n": 3,
+   "spread": 0.5,
+   "refs": [
+    "pbBBuTfavBM",
+    "srsp0F-ctBU",
+    "ZUgt6GeiIww"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SOUTHSIDE",
+   "x": 456,
+   "y": 583.4,
+   "n": 4,
    "spread": 1.2,
    "refs": [
-    "xVL4W_1jlSE",
-    "aHNzuK0grWI"
+    "zQuGITZvm5s",
+    "G3YF3QnbwbY",
+    "UaCZI_kTdT0",
+    "yEyw8K459iw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "SOUTHWIND",
+   "x": 315.2,
+   "y": 715.4,
+   "n": 4,
+   "spread": 4.7,
+   "refs": [
+    "idpGnMXQVW8",
+    "DlpcRPdwSPs",
+    "-Msmyfg49sY",
+    "SCFMO8oZxkQ"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "STARFISH ISLAND",
+   "x": 538.3,
+   "y": 500,
+   "n": 8,
+   "spread": 3,
+   "refs": [
+    "ATfzL23LiTE",
+    "aHNzuK0grWI",
+    "YNJ63aLXXcQ",
+    "QOlp_o2cyyw",
+    "1JdNaPpL-HE",
+    "oqNPMGOxLrk",
+    "We7sqBog0Ig",
+    "LVfIDS0YxUA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "TEQUESTA",
+   "x": 484.5,
+   "y": 550.9,
+   "n": 4,
+   "spread": 2,
+   "refs": [
+    "G3YF3QnbwbY",
+    "HuoexIwbEMk",
+    "MHEmgC4k-G0",
+    "A3sQgVVHnQg"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "TEQUESTA RETREAT",
+   "x": 508.6,
+   "y": 550.8,
+   "n": 4,
+   "spread": 1.6,
+   "refs": [
+    "zQuGITZvm5s",
+    "HuoexIwbEMk",
+    "MHEmgC4k-G0",
+    "A3sQgVVHnQg"
    ],
    "reviewed": 0
   },
   {
    "name": "TOLA BAY",
-   "x": 321.4,
-   "y": 563.7,
-   "n": 5,
-   "spread": 2,
+   "x": 321,
+   "y": 562.9,
+   "n": 4,
+   "spread": 3.1,
    "refs": [
     "cuGE-yUGHaI",
     "htmmaG7wcPk",
     "TVyisX_VfiY",
-    "eytuXToG1yY",
     "LiY1RXa9gGw"
    ],
    "reviewed": 0
   },
   {
    "name": "TORTOISE LAKE",
-   "x": 309.9,
-   "y": 503.5,
-   "n": 3,
-   "spread": 0.8,
+   "x": 308.5,
+   "y": 502.6,
+   "n": 4,
+   "spread": 1.3,
    "refs": [
     "2bjZ_2WLWhw",
     "htmmaG7wcPk",
-    "dspOT0NffsU"
+    "dspOT0NffsU",
+    "9I2aDUavdmA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "VCIA",
+   "x": 430.7,
+   "y": 533.7,
+   "n": 3,
+   "spread": 1,
+   "refs": [
+    "LJs981miHZE",
+    "_3HEth1ZsJM",
+    "Bg_JV5Mp8fM"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "VESPUCCI ISLAND",
+   "x": 528.9,
+   "y": 476,
+   "n": 4,
+   "spread": 3.5,
+   "refs": [
+    "XOGPo3XX7sQ",
+    "5awvmyYXR2c",
+    "DUZXURe-_oE",
+    "TJmOUQR1uZ0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "VICE BEACH",
+   "x": 553.3,
+   "y": 475.3,
+   "n": 9,
+   "spread": 2.5,
+   "refs": [
+    "YMnOtuAbqZQ",
+    "X35luUWomA8",
+    "LJs981miHZE",
+    "Bg_JV5Mp8fM",
+    "7GoFfm5tR8Y",
+    "_fPVWEwmpcI",
+    "X6m9l1HpbnI",
+    "iKlQ52_CzRc",
+    "62ORzda7Yh0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "VICE CITY",
+   "x": 482.7,
+   "y": 494.3,
+   "n": 5,
+   "spread": 1.5,
+   "refs": [
+    "YMnOtuAbqZQ",
+    "LJs981miHZE",
+    "Bg_JV5Mp8fM",
+    "iKlQ52_CzRc",
+    "mtIeuFo4IFI"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "WASHINGTON BEACH",
+   "x": 568.3,
+   "y": 452.1,
+   "n": 2,
+   "spread": 0.5,
+   "refs": [
+    "ATfzL23LiTE",
+    "62ORzda7Yh0"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "WATSON BAY",
+   "x": 366.1,
+   "y": 617.3,
+   "n": 5,
+   "spread": 0.7,
+   "refs": [
+    "_3HEth1ZsJM",
+    "KchlAcPRjfA",
+    "Hhtu2o8QRsg",
+    "Y8e3rv0gv6Y",
+    "LiY1RXa9gGw"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "WAXMAN ISLAND",
+   "x": 533.1,
+   "y": 511.3,
+   "n": 9,
+   "spread": 4.3,
+   "refs": [
+    "aHNzuK0grWI",
+    "QOlp_o2cyyw",
+    "1JdNaPpL-HE",
+    "MHEmgC4k-G0",
+    "oqNPMGOxLrk",
+    "m_kBoZBD_I4",
+    "We7sqBog0Ig",
+    "A3sQgVVHnQg",
+    "LVfIDS0YxUA"
+   ],
+   "reviewed": 0
+  },
+  {
+   "name": "WILD HOG POINT",
+   "x": 277.6,
+   "y": 415,
+   "n": 5,
+   "spread": 0.7,
+   "refs": [
+    "ARWJeTNXfyI",
+    "XwSitf0XB6c",
+    "_hGIC4duwLw",
+    "39tZ8cKnrFk",
+    "MIJEHc3l8fw"
    ],
    "reviewed": 0
   }

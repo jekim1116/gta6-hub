@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "videos": [
   {
    "id": "zQuGITZvm5s",
@@ -886,7 +886,7 @@
     "map_scene_s": 27,
     "confidence": 0.8,
     "how_to_get_ko": "주차된 차량입니다. 잠금 상태(Locked), 경보 장치(Alarmed), 추적기 없음, 판매가 $750, 등록 비용 $5,750.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
    }
@@ -1104,7 +1104,7 @@
     "map_scene_s": 2,
     "confidence": 0.8,
     "how_to_get_ko": "Steal Vehicles for Moses 의뢰: Orchard Avenue 일대에서 '95 Hellion을 찾아 침입한 뒤 Moses에게 가져갑니다.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
     "model": "claude-local-frames",
     "analyzed_at": "2026-12-03"
    }
@@ -1156,7 +1156,7 @@
    "category": "vehicles",
    "item_name": "BF '77 Bandito",
    "place_ids": [
-    "ai-bf-77-bandito-2"
+    "ai-bf-77-bandito"
    ],
    "link_method": "ai",
    "status": "auto",
@@ -1174,7 +1174,7 @@
     "map_scene_s": 8,
     "confidence": 0.85,
     "how_to_get_ko": "'Steal Vehicles for Moses' 작업의 일부입니다. Buckskin Swamp에서 레이스하는 무리의 BF '77 Bandito를 구역 안에서 찾아 훔친 뒤(차량이 구역을 돌아다니며 운전자를 쏴도 됨) Moses에게 배달하면 작업이 완료됩니다. 판매 가치는 $3,350로 표시됩니다.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
    }
@@ -1493,7 +1493,7 @@
     "map_scene_s": 0,
     "confidence": 0.85,
     "how_to_get_ko": "Randy's Wish List 작업의 일부입니다. Southside의 Sunrise Premium Autos에서 Bravado Banshee를 훔친 뒤 Randy에게 전달하면 작업이 완료됩니다(판매가 $6,650).",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
    }
@@ -1544,7 +1544,7 @@
    "category": "vehicles",
    "item_name": "Bravado Banshee",
    "place_ids": [
-    "ai-bravado-banshee"
+    "ai-bravado-banshee-2"
    ],
    "link_method": "ai",
    "status": "auto",
@@ -2949,7 +2949,7 @@
     "map_scene_s": 20,
     "confidence": 0.7,
     "how_to_get_ko": "표시된 지점으로 가서 잡지를 스캔하세요. 잡지마다 시그니처 헤어스타일이나 수염이 해금되며, 이후 아무 이발소에서나 사용할 수 있습니다.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
    }
@@ -2985,44 +2985,6 @@
     "map_scene_s": 4,
     "confidence": 0.75,
     "how_to_get_ko": "Corsair Key 웨이포인트의 화장실로 가서 'STOP! DON'T FLUSH - SCAN TO LEARN THE TRUTH! #NOFLUSHERS' 포스터의 QR 코드를 휴대폰으로 스캔합니다. 'Automated Machine'에게서 Vice City의 Frank's Waffles로 가서 코드를 물으면 00-00-02라고 답하라는 메시지가 옵니다. 이후 The Stack, Otto와의 이동, Dr. Merle과 하수 처리 시설 진입으로 이어지며, Dr. Merle을 따라 지하의 'fluid'에 들어가면 'Max stamina increased'(스태미나 201 -> 203)가 표시됩니다.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
-    "model": "claude-local-keyframes",
-    "analyzed_at": "2026-12-03"
-   }
-  },
-  {
-   "id": "UBqD7hW1rb0",
-   "title": "GTA 6 Easter Egg: Bonnie and Clyde",
-   "channel": "GTA6ecrets",
-   "published": "2026-12-02",
-   "duration_s": 72,
-   "format": "short",
-   "start_s": 0,
-   "category": "secrets",
-   "item_name": "Lyle's H&L .38 Revolver",
-   "place_ids": [
-    "ai-lyle-s-h-l-38-revolver"
-   ],
-   "link_method": "ai",
-   "status": "auto",
-   "fetched_at": "2026-12-03",
-   "analysis": {
-    "item": "Lyle's H&L .38 Revolver, Martha's Vamos, Martha's 1922 Pistol, Brianna Blue collector's card, Leonida Lovebirds Strike Again scrapbook",
-    "location_desc": "An old wooden shed with green doors tucked in the trees in Bonanza, Lummox County, just north of the MacAlister Gold Mine; the second stop is the Outlaws Cabin just north of Moreau.",
-    "location_ko": "Lummox County의 Bonanza, MacAlister Gold Mine 바로 북쪽 숲속에 있는 초록색 문의 낡은 목조 창고이며, 두 번째 장소는 Moreau 바로 북쪽의 Outlaws Cabin입니다.",
-    "area": "Bonanza, Lummox County",
-    "landmarks": [
-     "Bonanza",
-     "Moreau",
-     "MacAlister Gold Mine",
-     "Mount Kalaga (Table Rock)",
-     "Mt. Kalaga National Park",
-     "old wooden shed with green doors",
-     "Outlaws Cabin north of Moreau"
-    ],
-    "map_scene_s": 33,
-    "confidence": 0.75,
-    "how_to_get_ko": "1) Bonanza의 창고로 가서 옆문으로 들어갑니다(정문은 닫혀 있음). 2) 낡은 머슬카 뒤 테이블 위의 스크랩북 'Leonida Lovebirds Strike Again'을 읽습니다. 3) 차 트렁크를 열면 Lyle's H&L .38 Revolver가 있습니다. 4) 차(Martha's Vamos, Pay 'n' Spray에서 등록하면 보관 가능)를 타고 Moreau 북쪽의 Outlaws Cabin으로 가서 밖의 명판을 읽고, 열린 지하실 해치로 손전등을 들고 내려갑니다. 5) 사다리로 오두막 안에 올라가 벽난로를 조사하면 굴뚝에서 Martha's 1922 Pistol이 떨어집니다. 같은 방에 Brianna Blue 수집 카드도 있습니다.",
     "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
@@ -3430,6 +3392,1090 @@
     "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
+   }
+  },
+  {
+   "id": "pFyds08gu7c",
+   "title": "GTA 6: Lucia's $600,000 Watches Are FREE (Exact Locations) 💎",
+   "channel": "ItsRazm",
+   "published": "2026-11-30",
+   "duration_s": 53,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Novak Laurent Argonaut",
+   "place_ids": [
+    "ai-novak-laurent-argonaut"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Novak Laurent Argonaut, B&G Ark Royal Ashore Chrono, Crowex Ambassador",
+    "location_desc": "The first watch (Novak Laurent Argonaut) is in the mansion by the lighthouse at the south-western tip of Catalan Key, on the couch on the balcony; the other two are in houses on the south side and north tip of Vespucci Island.",
+    "location_ko": "첫 번째 시계(Novak Laurent Argonaut)는 Catalan Key 남서쪽 끝 등대 옆 저택 발코니의 소파 위에 있고, 나머지 두 개는 Vespucci Island 남쪽과 북쪽 끝의 집에 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [
+     "Catalan Key",
+     "lighthouse",
+     "mansion",
+     "Vespucci Island"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.85,
+    "how_to_get_ko": "시계 1: 울타리를 넘어 뒤쪽으로 돌아가 지붕에 올라간 뒤 발코니로 내려가면 소파 위에 있습니다. 시계 2(Vespucci Island 남쪽): 담을 넘어 스냅 건으로 현관문을 열고 위층 파란 의자 옆 테이블 위에 있습니다. 시계 3(Vespucci Island 북쪽 끝): 문을 넘어 같은 스냅 건으로 문을 열고 위층으로 가면 침실 문 옆 작은 테이블 위에 있습니다. 럭셔리 시계 34개 중 10개를 모으면 시간 치트가 해금됩니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "FBeB96UetFA",
+   "title": "Best Watch Locations In GTA 6⌚️🔥#gta6#gtavi",
+   "channel": "Braidymimi",
+   "published": "2026-11-28",
+   "duration_s": 58,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Watch",
+   "place_ids": [
+    "ai-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Watch",
+    "location_desc": "Location 3: a waypoint on the east shore of the Leaf Links island facing Penmarch Isle; the watch sits on a red cabinet inside a garage reached by lifting the garage door.",
+    "location_ko": "위치 3: Leaf Links 섬 동쪽 해안, Penmarch Isle 맞은편의 웨이포인트 지점으로, 차고 문을 들어 올려 들어간 차고 안 빨간 수납장 위에 시계(Watch)가 놓여 있습니다.",
+    "area": "Leaf Links, Vice-Dale County",
+    "landmarks": [
+     "Leaf Links",
+     "Penmarch Isle",
+     "Vice Beach",
+     "Vice-Dale County"
+    ],
+    "map_scene_s": 49,
+    "confidence": 0.6,
+    "how_to_get_ko": "지도 목적지로 가서 차고 문을 들어 올린 뒤 수납장 위의 Watch를 획득하세요. (같은 영상의 위치 1은 키패드 코드 731997을 사용합니다.)",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "cmE1o8lTx5g",
+   "title": "How to Get RARE GOLD RAINBOW ROLEX Watch in GTA 6!",
+   "channel": "Wizzite",
+   "published": "2026-11-25",
+   "duration_s": 53,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Octane 'Kaleidoscope'",
+   "place_ids": [
+    "ai-crowex-octane-kaleidoscope"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Octane 'Kaleidoscope', Gold Collectible Card, Anabolics",
+    "location_desc": "A big white house with a balcony on Casanova Island, between Vice City and Vice Beach; the watch is on the table by the window in the upstairs bedroom.",
+    "location_ko": "Vice City와 Vice Beach 사이 Casanova Island에 있는 발코니가 있는 큰 흰색 저택이며, 시계는 위층 침실 창가 테이블 위에 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Rialto Islands",
+     "Starfish Island",
+     "Vice Beach",
+     "Vice City",
+     "big white house with a balcony"
+    ],
+    "map_scene_s": 7,
+    "confidence": 0.85,
+    "how_to_get_ko": "발코니가 있는 큰 흰색 저택으로 갑니다(앞에 Pfister Growler, Pfister Comet, SUV가 주차되어 있음). 차 뒤의 담을 넘어 집 옆으로 돌아 뒤쪽으로 가서 뒷문을 발로 차 엽니다. 조용히 이동해 위층으로 올라가 오른쪽 첫 번째 문(헬스장)으로 들어가 그곳의 여성을 기절시킵니다(헬스장에는 아나볼릭과 골드 수집 카드가 있음). 이후 복도를 건너 침실로 가면 창가 테이블 위에 시계가 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "YxMqh6Y7eQk",
+   "title": "How to Get the $1.2 Million Diamond Patek Philippe Watch in GTA 6",
+   "channel": "HELLOO",
+   "published": "2026-11-30",
+   "duration_s": 28,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Diamond Luxury Watch",
+   "place_ids": [
+    "ai-diamond-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Diamond Luxury Watch, Cash, Clutch Bag",
+    "location_desc": "A guarded house on Catalan, in Vice-Dale County; the watch lies on a couch inside the house, reached by jumping the gate, slipping past the guards and climbing onto the garage roof via a car.",
+    "location_ko": "Vice-Dale County의 Catalan에 있는 경비가 지키는 저택으로, 시계는 집 안 소파 위에 있으며 대문을 넘고 경비를 피해 차량을 밟고 Garage 지붕으로 올라가 들어갈 수 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [
+     "Catalan Key",
+     "guarded house with gate",
+     "garage roof"
+    ],
+    "map_scene_s": 7,
+    "confidence": 0.7,
+    "how_to_get_ko": "Catalan에 있는 저택으로 가서 대문을 뛰어넘고 경비를 피한 뒤, 차 위로 올라가 Garage 지붕을 통해 경로를 따라 안으로 들어가면 소파 위에 시계가 있습니다. 현금과 클러치 백도 함께 챙길 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "-z4SyskNdHw",
+   "title": "Hidden Locations Luxury Watches in GTA 6 #gta6",
+   "channel": "DZ",
+   "published": "2026-11-29",
+   "duration_s": 41,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "Two houses right next to each other at the western tip of the island town on the east shore of Capri Sound, each holding a luxury watch in an upstairs bedroom.",
+    "location_ko": "Capri Sound 동쪽 연안 섬 마을의 서쪽 끝에 서로 붙어 있는 두 채의 집으로, 각 집 위층 침실에 고급 시계가 있습니다.",
+    "area": "Capri Sound",
+    "landmarks": [
+     "Capri Sound"
+    ],
+    "map_scene_s": 15,
+    "confidence": 0.75,
+    "how_to_get_ko": "현관문을 부수고 들어가(화면 표시: snap gun 사용) 위층 침실로 올라가 시계를 챙깁니다. 바로 길 아래 두 번째 집도 같은 방법입니다. 시계 하나는 Lucia용, 다른 하나는 Jason용입니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "gIKnyttFMos",
+   "title": "How to get the BEST FULL Diamond Watch in GTA 6!",
+   "channel": "Schlayer",
+   "published": "2026-11-27",
+   "duration_s": 64,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Diamond Watch",
+   "place_ids": [
+    "ai-diamond-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Diamond Watch, Cash ($199)",
+    "location_desc": "A waterfront house at the bottom (south-west) side of Catalan Key, on the island's western tip next to the highway; the watch is on a little couch on the house's balcony overlooking the water.",
+    "location_ko": "Catalan Key 남서쪽(아래쪽) 끝, 고속도로 옆 섬 서쪽 끝에 있는 해안가 주택이며, 시계는 바다가 보이는 이 집 발코니의 작은 소파 위에 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [],
+    "map_scene_s": 14,
+    "confidence": 0.8,
+    "how_to_get_ko": "Catalan Key 아래쪽에 있는 집으로 갑니다(출입 권한이 없어도 들어갈 수 있음). 안으로 들어가 집 뒤쪽으로 돌아가며 그곳 남자에게 들키지 않게 하고, 난간 위로 올라간 뒤 집 지붕으로 점프해 반대편까지 넘어갑니다. 주변에 사람이 있으니 조용히 움직이세요. 시계는 작은 소파 위에 있으니 집으면 됩니다. 근처 가방에서 현금 $199도 얻을 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "DvSDBHvE_hc",
+   "title": "GTA 6 $1M PATEK PHILLIPE Location! 🤑🤑🤑",
+   "channel": "Termite Gamer",
+   "published": "2026-11-28",
+   "duration_s": 39,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-2"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "The $1M Patek Philippe watch is on the sofa of a waterfront mansion at the western tip of a small island reached by a causeway, south-east of Peacock Bay below the Catalan Key label.",
+    "location_ko": "$1M Patek Philippe 시계는 Peacock Bay 남동쪽, Catalan Key 라벨 아래에 있는 둑길로 연결된 작은 섬의 서쪽 끝 해안 저택 소파 위에 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [
+     "Peacock Bay",
+     "Catalan Key"
+    ],
+    "map_scene_s": 5,
+    "confidence": 0.75,
+    "how_to_get_ko": "지도에 표시된 집으로 가서 발코니에서 쉬고 있는 남자는 무시하고 조용히 들어가면, 소파 위에 시계가 있습니다('WATCH' 프롬프트).",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "S5GFqYbzA0w",
+   "title": "How to Get the FREE Green Dial Rolex Hulk Watch in GTA 6",
+   "channel": "HELLOO",
+   "published": "2026-11-28",
+   "duration_s": 36,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Green Dial Luxury Watch",
+   "place_ids": [
+    "ai-green-dial-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Green Dial Luxury Watch, Domestobot, Cocaine, Cash",
+    "location_desc": "Inside a storeroom of a building in western Vice City, north of the airport, reached by following the road round the building, jumping a fence and breaking open a door on the left with the snap gun.",
+    "location_ko": "Vice City 서쪽, 공항(VCIA) 북쪽에 있는 건물의 창고 안입니다. 건물을 돌아가는 길을 따라가 펜스를 넘은 뒤 왼쪽 문을 snap gun으로 부수고 들어가면 됩니다.",
+    "area": "Vice City",
+    "landmarks": [
+     "Domestobot robot in a storage room",
+     "locked side door (snap gun)",
+     "fence"
+    ],
+    "map_scene_s": 5,
+    "confidence": 0.6,
+    "how_to_get_ko": "Vice City의 표시된 지점으로 가서 건물을 도는 길을 따라가고, 펜스를 넘은 뒤 왼쪽 문을 snap gun으로 부숴 엽니다. 안으로 들어가면 Domestobot 로봇이 있습니다. 대화할 때 친절하게 대하세요(손 신호 사용). 그렇지 않으면 보상을 받지 못합니다. 그러면 숨겨진 칸이 열리고 안에 코카인, 녹색 다이얼 시계, 현금이 들어 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "9BoSq5XBeSU",
+   "title": "How to get the rarest watch in GTA 6 ⌚️",
+   "channel": "ANDY",
+   "published": "2026-11-24",
+   "duration_s": 35,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Watch",
+   "place_ids": [
+    "ai-crowex-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Watch",
+    "location_desc": "A house on the north side of Casanova Island, off Vice Beach; the watch sits on a side table in the first room on the left upstairs, in front of the terrace.",
+    "location_ko": "Vice Beach 앞바다의 Casanova Island 북쪽에 있는 저택입니다. 시계는 2층 왼쪽 첫 번째 방, 테라스 앞 사이드 테이블 위에 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Salton Memorial Island",
+     "Penmarch Isle",
+     "Vice Beach"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.75,
+    "how_to_get_ko": "정문을 뛰어넘은 뒤 현관문을 부수거나 스냅 건(snap gun)으로 강제로 열고 들어갑니다. 계단을 올라가 왼쪽 첫 번째 방에 들어가면 테라스 앞 사이드 테이블에 있는 시계를 집으면 됩니다. 무료입니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "5awvmyYXR2c",
+   "title": "How To Get A Rainbow Rolex Daytona In GTA 6!",
+   "channel": "MIKO",
+   "published": "2026-11-24",
+   "duration_s": 22,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Rainbow Luxury Watch",
+   "place_ids": [
+    "ai-rainbow-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Rainbow Luxury Watch",
+    "location_desc": "The watch is in the upstairs bedroom (turn left at the top of the stairs) of a house on Casanova Island, the small island east of Vespucci Island and Rialto Islands, north of Salton Memorial Island.",
+    "location_ko": "시계는 Casanova Island에 있는 집 2층 침실(계단을 올라가 왼쪽)에 있습니다. Casanova Island는 Vespucci Island와 Rialto Islands 동쪽, Salton Memorial Island 북쪽의 작은 섬입니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Vespucci Island",
+     "Rialto Islands",
+     "Salton Memorial Island"
+    ],
+    "map_scene_s": 5,
+    "confidence": 0.75,
+    "how_to_get_ko": "집으로 가서 안으로 들어간 뒤 계단을 올라가 왼쪽 침실로 들어가 시계를 줍습니다(세모 'WATCH' 버튼). 착용하려면 집 옷장으로 가서 Watches 항목에서 찾으면 됩니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "AhCkpzdi738",
+   "title": "HOW TO GET THE MOST EXPENSIVE WATCH IN GTA 6",
+   "channel": "SurpriseFact - Curiosities ",
+   "published": "2026-11-28",
+   "duration_s": 31,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Luxury Watch",
+   "place_ids": [
+    "ai-crowex-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Luxury Watch, Mansion supercars",
+    "location_desc": "Inside an empty mansion on Casanova Island, entered from the back, with the watch on the second floor; the mansion's garage holds supercars.",
+    "location_ko": "Casanova Island에 있는 빈 저택 안으로, 뒤쪽으로 돌아가 들어갈 수 있으며 시계는 2층에 있습니다. 저택 차고에는 슈퍼카들이 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Rialto Islands",
+     "Vespucci Island",
+     "Salton Memorial Island",
+     "mansion",
+     "mansion garage"
+    ],
+    "map_scene_s": 3,
+    "confidence": 0.8,
+    "how_to_get_ko": "Casanova Island의 저택으로 가서 뒤쪽으로 돌아 들어간 뒤 2층으로 올라가 시계를 챙기세요. 그다음 저택 차고에서 슈퍼카를 타고 나갈 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "62ORzda7Yh0",
+   "title": "How to get RARE GOLD RAINBOW ROLEX WATCH + $3000 Collectable Card in GTA 6 🤯👀",
+   "channel": "OllMS",
+   "published": "2026-11-24",
+   "duration_s": 64,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Octane 'Kaleidoscope'",
+   "place_ids": [
+    "ai-crowex-octane-kaleidoscope-2"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Octane 'Kaleidoscope', Superiors Gold Collectible Card",
+    "location_desc": "A specific house on Casanova Island near Vice Beach, at the eastern end of the island next to Rialto Islands; the watch sits on a small table by the window in an upstairs room and the gold card is in the first room on the right upstairs.",
+    "location_ko": "Vice Beach 근처 Casanova Island의 특정 저택으로, Rialto Islands 옆 섬의 동쪽 끝에 있습니다. 시계는 2층 방 창가의 작은 테이블 위에, 골드 카드는 2층 오른쪽 첫 번째 방에 있습니다.",
+    "area": "Casanova Island, near Vice Beach",
+    "landmarks": [
+     "Vice Beach",
+     "Casanova Island",
+     "Rialto Islands",
+     "Washington Beach"
+    ],
+    "map_scene_s": 14,
+    "confidence": 0.8,
+    "how_to_get_ko": "Casanova Island의 저택으로 가서 정문을 넘어갑니다(세워진 고급차 3대는 팔 수 있음). 왼쪽의 차 두 대를 지나 담을 넘고, 집 옆으로 돌아 뒷문으로 들어갑니다. 들키지 않게 조용히 2층으로 올라가 오른쪽 첫 번째 방에서 골드 수집 카드(약 $3,000에 판매 가능)를 얻고, 복도 건너편 방 창가의 작은 테이블에서 Crowex Octane 'Kaleidoscope' 시계를 챙깁니다. 시계를 계속 가지려면 현재 집으로 돌아가 옷장에서 이 시계를 저장해야 합니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "JKiXM6D9XQo",
+   "title": "🔴 RAINBOW ROLEX LOCATION IN GTA6 🔴 Crowex octane \"kaleidoscope\" watch location in gta6 🔴",
+   "channel": "B Man",
+   "published": "2026-11-24",
+   "duration_s": 82,
+   "format": "video",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Octane 'Kaleidoscope'",
+   "place_ids": [
+    "ai-crowex-octane-kaleidoscope"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Octane 'Kaleidoscope'",
+    "location_desc": "The watch is picked up inside a modern apartment bedroom; the pause map shows the player on the small islands in the bay just west of the Vice Beach label, between Vice City and Vice Beach.",
+    "location_ko": "시계는 모던한 아파트 침실 안에서 획득하며, 일시정지 지도에서 플레이어는 Vice City와 Vice Beach 사이 만(灣)에 있는 작은 섬들, Vice Beach 라벨 바로 서쪽에 위치합니다.",
+    "area": "Vice Beach",
+    "landmarks": [
+     "Vice Beach",
+     "Vice City",
+     "Atlantic Ocean",
+     "Rialto Cswy",
+     "Vice-Dale County"
+    ],
+    "map_scene_s": 32,
+    "confidence": 0.55,
+    "how_to_get_ko": "아파트에 들어가 침실로 이동한 뒤 시계 상호작용 프롬프트로 획득합니다. Luxury Watches 컬렉션에 추가되며(4/134로 표시), 이후 옷장(Accessories > Watches, Gold & Sapphire 버전)에서 착용할 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "Rq-ngB8mez4",
+   "title": "Rainbow Rolex GTA 6 Location",
+   "channel": "YTLukeyy",
+   "published": "2026-11-24",
+   "duration_s": 27,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-3"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Collectible Card",
+    "location_desc": "The watch sits in a small case on a round wooden table inside an apartment on the island just west of the Casanova Island map label, reached through a parking garage; a collectible card lies on a white shelf in the same home.",
+    "location_ko": "시계는 Casanova Island 지도 라벨 바로 서쪽 섬에 있는 아파트 안, 둥근 나무 테이블 위의 작은 케이스에 놓여 있으며 주차장을 지나 들어갑니다. 같은 집의 흰색 선반에는 수집 카드도 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Salton Memorial Island",
+     "Vespucci Island"
+    ],
+    "map_scene_s": 10,
+    "confidence": 0.7,
+    "how_to_get_ko": "아파트에 들어가(영상은 주차장을 지나가며 0:16 무렵 침입 프롬프트가 보임) 둥근 테이블 위의 시계를 집으면 됩니다. 근처 선반에 수집 카드도 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "th8i5GoJfvY",
+   "title": "The EASIEST $800,000 Watch in GTA 6… 👀",
+   "channel": "QNDZY",
+   "published": "2026-11-25",
+   "duration_s": 29,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-3"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "Inside a luxury mansion on Casanova Island; the watch sits on a small round side table in a bedroom with a glass wall.",
+    "location_ko": "Casanova Island에 있는 고급 맨션 내부로, 유리벽이 있는 침실의 작은 원형 사이드 테이블 위에 시계가 놓여 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Vespucci Island"
+    ],
+    "map_scene_s": 10,
+    "confidence": 0.75,
+    "how_to_get_ko": "Casanova Island의 고급 맨션으로 가서 정문 쪽으로 들어갑니다(필요하면 강제로 열고 진입). 안에 있는 여성을 지나 침실 사이드 테이블 위의 시계를 WATCH 프롬프트로 획득합니다. 제작자에 따르면 약 $800,000 가치의 수집품입니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "-9INn9BWN00",
+   "title": "Luxury Watch #03 Location📍 | | GTA 6 Collectibles #GTA6 #GTA6collectibles #shorts",
+   "channel": "GTA VI Clips ",
+   "published": "2026-11-24",
+   "duration_s": 21,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-4"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "Inside a cluttered house on Key Lento (Mariana County): the watch lies on top of a dresser under a shuttered window in a messy tiled-floor bedroom.",
+    "location_ko": "Key Lento(Mariana County)의 어질러진 주택 안, 타일 바닥 침실의 덧창 아래 서랍장 위에 시계가 놓여 있습니다.",
+    "area": "Key Lento, Mariana County",
+    "landmarks": [
+     "Key Lento",
+     "Shoeless Keys",
+     "Gambit Bay"
+    ],
+    "map_scene_s": 14,
+    "confidence": 0.75,
+    "how_to_get_ko": "집 안으로 들어가 창문 아래 서랍장으로 가서 'WATCH' 상호작용 프롬프트로 집으면 됩니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "R0fmpTPgOKs",
+   "title": "How To Find RARE 100k Rolex Watch + CASH In GTA 6!",
+   "channel": "ImBones",
+   "published": "2026-11-27",
+   "duration_s": 35,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-5"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Cash",
+    "location_desc": "A back-alley storeroom in Vice City, just north of the Salton label on the pause map, between Balsero to the west and Little Cuba/Rockridge to the east; the watch is hidden inside a machine in a cluttered storeroom.",
+    "location_ko": "Vice City의 뒷골목 창고로, 일시정지 지도에서 Salton 라벨 바로 북쪽, 서쪽의 Balsero와 동쪽의 Little Cuba/Rockridge 사이에 있습니다. 시계는 어수선한 창고 안 기계 속에 숨겨져 있습니다.",
+    "area": "Salton, Vice City",
+    "landmarks": [
+     "Salton",
+     "Little Cuba",
+     "Rockridge",
+     "Balsero"
+    ],
+    "map_scene_s": 9,
+    "confidence": 0.75,
+    "how_to_get_ko": "표시된 지점에 도착해 울타리를 넘고, 지붕에서 골목으로 내려가 흰 문까지 간 뒤 안으로 들어가 창고의 기계와 상호작용(세모: Watch)해 숨겨진 시계를 얻습니다. 표시된 지폐(marked bills) 현금도 나오는데, 화면 텍스트에 따르면 문제가 될 수 있으니 장물아비(fence)에게 팔아야 합니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "oqNPMGOxLrk",
+   "title": "How to Get the FREE Rainbow Dial Rolex Watch in GTA 6",
+   "channel": "HELLOO",
+   "published": "2026-11-26",
+   "duration_s": 39,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Rainbow Dial Luxury Watch",
+   "place_ids": [
+    "ai-rainbow-dial-luxury-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Rainbow Dial Luxury Watch, Antibiotics, Primo Superiors Pounders Card (Laki Maivia)",
+    "location_desc": "The watch is in an upstairs room of a house on Casanova Island, the small island just east of Rialto Islands near Vice City.",
+    "location_ko": "시계는 Vice City 근처, Rialto Islands 바로 동쪽의 작은 섬인 Casanova Island에 있는 집 2층 방에 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Rialto Islands",
+     "Vespucci Island",
+     "Salton Memorial Island",
+     "Starfish Island",
+     "Waxman Island"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.85,
+    "how_to_get_ko": "집 담장 안으로 들어가 문 자물쇠에 R2를 사용하고, 계단을 올라가 왼쪽 방으로 들어가면 시계가 있습니다(세모 'WATCH' 버튼). 계단 옆 방에는 팔 수 있는 항생제(Antibiotics)와 희귀한 Primo Pounders 카드도 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "UH-yAVddqvw",
+   "title": "How To Find This Luxury Watch in GTA 6",
+   "channel": "ItsWestSider Plays",
+   "published": "2026-11-29",
+   "duration_s": 43,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-6"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Collectible Card",
+    "location_desc": "A garage storeroom in a building at the north-west corner of the Port Vice City port island, inside a cop-guarded area, reached over rooftops; the rose gold luxury watch sits in a crate there, with a rare collectible card on a table.",
+    "location_ko": "Port Vice City 항만 섬 북서쪽 모서리 건물의 차고 창고로, 경찰이 지키는 구역 안에 있어 지붕을 타고 들어갑니다. 장미금 고급 시계는 상자 안에, 희귀 수집 카드는 테이블 위에 있습니다.",
+    "area": "Port Vice City",
+    "landmarks": [
+     "Port Vice City",
+     "Waxman Island",
+     "Tequesta Retreat"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.75,
+    "how_to_get_ko": "계단을 올라가 오른쪽으로 돌아 장애물을 넘고 사다리를 오른 뒤, 이 구역을 지키는 경찰이 많으니 정확히 같은 지붕 경로를 따라갑니다: 아래로 내려가 지붕 위로 올라가고, 다시 내려가 사다리를 미끄러져 내려갑니다. 차고 문을 열면 테이블 위에 수집 카드, 구급상자, 보라색 음료, 현금이 있습니다. 금고를 부수면 현금이 더 있고, 상자를 열면 보석, 클러치백, 고급 시계가 나옵니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "k4_L2Kq30p0",
+   "title": "GTA 6 Most Expensive Watch: Free Diamond Argonaut for Lucia ⌚",
+   "channel": "GTA VI DAILY",
+   "published": "2026-12-02",
+   "duration_s": 37,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Novak Laurent Argonaut",
+   "place_ids": [
+    "ai-novak-laurent-argonaut"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Novak Laurent Argonaut",
+    "location_desc": "At the big waterfront mansion on the very southern tip of Catalan Key; the watch is in a tiny black box on the blue corner sofa on the back balcony, right by the white French door.",
+    "location_ko": "Catalan Key 최남단에 있는 대형 해안가 저택으로, 시계는 뒤쪽 발코니의 흰색 프렌치 도어 바로 옆 파란색 코너 소파 위 작은 검은 상자 안에 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [
+     "Catalan Key",
+     "Peacock Bay",
+     "waterfront mansion",
+     "black front gate",
+     "arched garage doors",
+     "pool",
+     "balcony",
+     "blue corner sofa",
+     "white French door"
+    ],
+    "map_scene_s": 7,
+    "confidence": 0.85,
+    "how_to_get_ko": "Lucia로 플레이합니다. 저택 앞 검은 게이트를 넘고(정문은 시도하지 마세요), 아치형 차고 문 옆 차량 위로 올라가 낮은 지붕으로 점프한 뒤, 집 지붕을 넘어 뒤쪽 수영장 방향으로 달려 발코니로 내려갑니다. 시계는 집 안이 아니라 흰색 프렌치 도어 옆 파란색 코너 소파 위 작은 검은 상자 안에 있으며, 테이블 위 현금도 챙길 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "DFQSNdMjnMk",
+   "title": "*NEW* FREE $500,000 WATCH in GTA 6! ⌚ #gta6 #gaming",
+   "channel": "Bubs",
+   "published": "2026-11-26",
+   "duration_s": 37,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-7"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "A mansion on the north side of Casanova Island, west of Vice Beach; the watch sits on a round table inside the house.",
+    "location_ko": "Casanova Island 북쪽에 있는 저택으로, Vice Beach 서쪽입니다. 시계는 집 안의 원형 테이블 위에 놓여 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Salton Memorial Island",
+     "Vespucci Island",
+     "Vice Beach"
+    ],
+    "map_scene_s": 6,
+    "confidence": 0.6,
+    "how_to_get_ko": "Casanova Island 북쪽에 웨이포인트를 찍고, 저택 옆 좁은 통로를 따라 집 안으로 들어가 원형 테이블 위의 시계를 집으세요(세모 - Watch 프롬프트). 획득 후 Accessories 메뉴에 표시됩니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "ZpUOLvO4mc8",
+   "title": "🚨 FREE Luxury Watch Hidden Inside Domestobot! GTA 6",
+   "channel": "GTAnt ",
+   "published": "2026-11-27",
+   "duration_s": 41,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Submerge",
+   "place_ids": [
+    "ai-crowex-submerge"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Submerge",
+    "location_desc": "A Domestobot cleaning robot in an industrial block on the west side of Vice City, just north of an elevated highway and south of a canal with industrial tanks, north-east of VCIA, holds a hidden compartment with the Crowex Submerge luxury watch.",
+    "location_ko": "Vice City 서쪽 산업 지역, 고가 고속도로 바로 북쪽이자 산업용 탱크가 있는 운하 남쪽(VCIA 북동쪽) 블록에 있는 Domestobot 청소 로봇의 숨겨진 칸에 Crowex Submerge 고급 시계가 들어 있습니다.",
+    "area": "South Leonard County, western Vice City industrial area",
+    "landmarks": [
+     "Domestobot",
+     "VCIA",
+     "Vice City"
+    ],
+    "map_scene_s": 5,
+    "confidence": 0.7,
+    "how_to_get_ko": "Domestobot을 찾아 사용자 지정 손 신호(hand signal)를 하면 로봇이 이를 확인하고 숨겨진 칸이 열리며 Crowex Submerge 시계(+$1,800, Luxury Watches 수집 항목)를 얻습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "Ic5xLbf2EQE",
+   "title": "STOP Ignoring Gold Watches In GTA 6 ⌚",
+   "channel": "DavixX",
+   "published": "2026-11-21",
+   "duration_s": 56,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-8"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Crowex Ambassador 'Breakfast', Crowex Octane",
+    "location_desc": "A luxury watch sits in the southeast office of the abandoned Kingpin Bowling alley in Port Gellhorn, a Kolt & Associates pill-operation hideout on the eastern edge of town.",
+    "location_ko": "Port Gellhorn 동쪽 가장자리에 있는 버려진 Kingpin Bowling 볼링장(Kolt & Associates의 약물 제조 아지트)의 남동쪽 사무실에 고급 시계가 있습니다.",
+    "area": "Port Gellhorn",
+    "landmarks": [
+     "Kingpin Bowling",
+     "Port Gellhorn",
+     "Frogswater",
+     "Emerald River",
+     "haunted hotel south of Crosstown",
+     "Crosstown"
+    ],
+    "map_scene_s": 33,
+    "confidence": 0.7,
+    "how_to_get_ko": "Kingpin Bowling의 Kolt & Associates 아지트를 소탕하면 남동쪽 사무실에서 시계를 얻을 수 있습니다. 샷건을 챙기고 금고를 코드 0300으로 열면 트로피 'Let's Go Bowling'이 해금됩니다. 두 번째 시계(Crowex Ambassador 'Breakfast')는 Crosstown 남쪽 유령 호텔 아래층 금고(코드 955214)에 있습니다. 시계 10개를 모으면 시간 건너뛰기(Skip Time) 치트, 20개를 모으면 시간 정지(Freeze Time) 치트가 해금됩니다(치트는 스토리 완료 후에만 사용 가능하며 사용 시 트로피와 저장이 꺼집니다).",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "DUZXURe-_oE",
+   "title": "Get a FREE $500,000 Watch & Supercar in GTA 6! ⌚🏎️ #gta6",
+   "channel": "Hidden GtaVI Daily ",
+   "published": "2026-11-29",
+   "duration_s": 36,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-9"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Supercar",
+    "location_desc": "A deserted mansion on the southern part of Vespucci Island, on its east shore just south of the bridge toward Casanova Island; enter from the back and the watch sits in a box on a side table on the second floor.",
+    "location_ko": "Vespucci Island 남쪽, Casanova Island로 가는 다리 바로 남쪽 동쪽 해안에 있는 빈 저택입니다. 뒤쪽으로 들어가면 2층 협탁 위 상자 안에 시계가 있습니다.",
+    "area": "Vespucci Island",
+    "landmarks": [
+     "Vespucci Island",
+     "Casanova Island",
+     "Salton Memorial Island",
+     "mansion with garage"
+    ],
+    "map_scene_s": 2,
+    "confidence": 0.75,
+    "how_to_get_ko": "저택으로 가서 뒤쪽으로 돌아 안으로 들어가면(아무도 없음) 2층으로 올라가 시계를 집어('Watch' 프롬프트) 착용합니다. 이후 차고로 가서 슈퍼카 한 대를 가져갈 수 있습니다(Break In / Clone Key 프롬프트).",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "FSw_aHJqhaU",
+   "title": "3 SECRET LOOT SPOTS IN GTA 6! $10,000, Luxury Watch, 2 Rare Cards, Rare Meteorite & More 🔥 #gta6",
+   "channel": "Millzaa",
+   "published": "2026-11-29",
+   "duration_s": 70,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-5"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch, Marked Bills, Cocaine, Meteorite, Pistol, Rocket Launcher, Scuba Gear, Molotovs, Carl Camp collectible card, Tattoo magazine, Adrenaline, Mona Lisa collectible card",
+    "location_desc": "Behind a breakable door underneath the highway on the south side of Balsero in Vice City (map cursor between Balsero and Salton), through double doors to a room with the Domestobot robot, whose hidden compartment holds the watch.",
+    "location_ko": "Vice City의 Balsero 남쪽, 고속도로 아래에 있는 부술 수 있는 문 뒤(지도 커서는 Balsero와 Salton 사이)로 들어가 이중문을 지나면 Domestobot 로봇이 있는 방이 나오며, 로봇의 숨겨진 칸에 시계가 있습니다.",
+    "area": "Salton, Vice City (south side of Balsero)",
+    "landmarks": [
+     "Balsero",
+     "Rockridge",
+     "Little Cuba",
+     "Salton",
+     "highway overpass",
+     "Domestobot",
+     "Gellhorn racetrack",
+     "Featherstone Islands",
+     "Beached Cargo"
+    ],
+    "map_scene_s": 3,
+    "confidence": 0.8,
+    "how_to_get_ko": "고속도로 아래의 문을 부수고 이중문을 통과한 뒤, Domestobot 앞에서 L2를 누른 채 R1을 눌러 손가락 욕(flip off)을 하면 숨겨진 칸이 열리고 안에 시계, Marked Bills, 코카인이 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "jwp_CMob4yY",
+   "title": "HOW TO GET LUXURY WATCH FOR LUCIA IN GTA 6 #gta6",
+   "channel": "TANBAYTAN",
+   "published": "2026-11-29",
+   "duration_s": 61,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Luxury Watch",
+   "place_ids": [
+    "ai-luxury-watch-2"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Luxury Watch",
+    "location_desc": "Inside a gated waterfront mansion with a pool and boat dock on the southern strip of Catalan Key, north-east of Corsair Key; the watch is in a shopping bag beside a teal sofa in an upstairs room.",
+    "location_ko": "Catalan Key 남쪽 길게 뻗은 섬 끝, Corsair Key 북동쪽에 있는 수영장과 보트 선착장이 딸린 대문 있는 해안 저택 안입니다. 시계는 위층 방의 청록색 소파 옆 쇼핑백에 들어 있습니다.",
+    "area": "Catalan Key",
+    "landmarks": [
+     "Catalan Key",
+     "Corsair Key",
+     "gated waterfront mansion with pool and boat dock"
+    ],
+    "map_scene_s": 52,
+    "confidence": 0.75,
+    "how_to_get_ko": "저택 정문으로 들어가 지붕 위로 올라간 뒤 청록색 소파가 있는 방으로 들어가 쇼핑백의 WATCH 표시에서 세모(Triangle) 버튼을 누르면 됩니다. 이후 시계가 Lucia의 손목에 채워집니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "9I2aDUavdmA",
+   "title": "GTA 6 Luxury Watch #4 of 32 (Novak Laurent Argonaut) Location | Capri",
+   "channel": "Kade",
+   "published": "2026-11-27",
+   "duration_s": 12,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Novak Laurent Argonaut",
+   "place_ids": [
+    "ai-novak-laurent-argonaut-2"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Novak Laurent Argonaut",
+    "location_desc": "The Novak Laurent Argonaut luxury watch (#4 of 32) is in the northwest part of Capri, just northwest of the Capri map label near the residential canals, west of Tortoise Lake.",
+    "location_ko": "Novak Laurent Argonaut 고급 시계(32개 중 4번)는 Capri 북서쪽, Capri 지도 라벨 바로 북서쪽 주거 운하 지역 근처에 있으며 Tortoise Lake 서쪽입니다.",
+    "area": "Capri",
+    "landmarks": [
+     "Capri",
+     "Capri Sound",
+     "Tortoise Lake",
+     "Bobcat Bight"
+    ],
+    "map_scene_s": 4,
+    "confidence": 0.8,
+    "how_to_get_ko": "",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "TJmOUQR1uZ0",
+   "title": "GTA 6 Has 34 Hidden \"ROLEX\" Watches ⌚",
+   "channel": "6 Star Science",
+   "published": "2026-11-28",
+   "duration_s": 53,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Crowex Octane \"Kaleidoscope\"",
+   "place_ids": [
+    "ai-crowex-octane-kaleidoscope"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Crowex Octane \"Kaleidoscope\"",
+    "location_desc": "Inside a mansion on Casanova Island: hop the fence, break open the front door, go past the gym gear and up the stairs to the bedroom, where the watch sits on a small table next to Sessanta Nove shopping bags.",
+    "location_ko": "Casanova Island의 한 저택 내부: 담장을 넘어 들어가 현관문을 부수고, 운동 기구를 지나 계단을 올라 침실로 가면 Sessanta Nove 쇼핑백 더미 옆 작은 테이블 위에 시계가 놓여 있습니다.",
+    "area": "Casanova Island",
+    "landmarks": [
+     "Casanova Island",
+     "Rialto Islands",
+     "Vespucci Island",
+     "Sessanta Nove"
+    ],
+    "map_scene_s": 9,
+    "confidence": 0.85,
+    "how_to_get_ko": "마스크를 쓰고 정문 대신 담장을 넘습니다. 현관문은 락픽이나 열쇠 없이 그냥 부수고 열 수 있고 집에는 아무도 없습니다. 계단을 올라 침실의 작은 테이블에서 시계를 획득하세요. Luxury Watches 컬렉션 34개 중 1번째 시계입니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "ZUgt6GeiIww",
+   "title": "How to find Spider-Man’s FERRARI GT + Rare Collectible Card + Rare Watch + $10,000 in GTA 6 🤑🏎️",
+   "channel": "OllMS",
+   "published": "2026-11-29",
+   "duration_s": 73,
+   "format": "short",
+   "start_s": 0,
+   "category": "vehicles",
+   "item_name": "Rare Sports Car",
+   "place_ids": [
+    "ai-rare-sports-car"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Rare Sports Car, Luxury Watch, Lionel Taber Card, Cash Bricks",
+    "location_desc": "A house on Key Lento: the cash bricks, the watch and the card are inside the upstairs home (entered by the back stairs), and the rare car is in the house's garage behind a keypad door at the back.",
+    "location_ko": "Key Lento의 한 주택: 뒤쪽 계단으로 올라가는 위층 집 안에 현금 뭉치, 시계, 카드가 있고, 희귀 차량은 집 뒤쪽 키패드 문이 달린 차고에 있습니다.",
+    "area": "Key Lento",
+    "landmarks": [
+     "Key Lento",
+     "Shoeless Keys",
+     "Gambit Bay"
+    ],
+    "map_scene_s": 16,
+    "confidence": 0.75,
+    "how_to_get_ko": "집 뒤쪽 계단을 올라가 문으로 들어갑니다. 부엌 싱크대, 부엌 조리대, 욕조 옆, 침실에서 현금 뭉치를 챙기고, 두 번째 침실에서 시계, 메인 욕실 변기 뚜껑 위에서 Lionel Taber 카드를 얻습니다. 거실 벽의 차량 사진 세 장을 살펴본 뒤(한 장에 09/23/19 표시) 내려가서 집 뒤쪽 키패드에 092319를 입력하면 차고가 열립니다. 추적 장치가 없어 그대로 몰고 나가 paint and spray 상점에서 본인 명의로 등록할 수 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "bgo3gJJgXsU",
+   "title": "How to find the RAREST RAINBOW GOLD ROLEX in GTA 6 + $10,000 Collectible Card⌚️💳",
+   "channel": "Cinco GTA",
+   "published": "2026-11-30",
+   "duration_s": 72,
+   "format": "short",
+   "start_s": 0,
+   "category": "collectibles",
+   "item_name": "Rainbow Gold Watch",
+   "place_ids": [
+    "ai-rainbow-gold-watch"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "Rainbow Gold Watch, Ichiro Yamada Collectible Card",
+    "location_desc": "Inside a garage-entered room of a building near the west end of the Port Vice City cruise-port island, reached by a staircase, a ladder to the rooftop, a jump onto a curved building and a ladder down to a garage.",
+    "location_ko": "Port Vice City 크루즈 항구 섬 서쪽 끝 근처 건물로, 계단을 올라 사다리로 옥상에 오른 뒤 곡선형 건물로 뛰어넘고 다시 사다리로 내려가 차고를 통해 들어가는 방 안에 있습니다.",
+    "area": "Port Vice City",
+    "landmarks": [
+     "Port Vice City",
+     "cruise ship terminal",
+     "garage"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.75,
+    "how_to_get_ko": "Port Vice City의 표시 지점으로 가서 계단을 올라 막힌 양문 앞에서 난간을 넘고, 오른쪽 사다리로 옥상에 오릅니다. 왼쪽으로 조금 비켜 계단을 달려 올라가 곡선형 건물 위로 점프한 뒤 바로 아래로 뛰어내리고, 왼쪽 사다리를 타고 끝까지 내려가 뒤돌아 차고 문을 엽니다. 테이블 위에 수집 카드가 있고, 책상 아래 상자를 부수면 현금, 다른 상자를 부수면 보석이 나오며, 시계는 요가 매트 옆에 있습니다. 경비가 없으면 CCTV 카메라를 쏴서 없애고, 차고로 탈출하세요.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
+   }
+  },
+  {
+   "id": "KchlAcPRjfA",
+   "title": "BEST GTA 6 LOOT SPOT! Find a Gold Suppressed Scar, $10,000 Cash and Luxury Watch! #gta6 #gta",
+   "channel": "ZyroGTA",
+   "published": "2026-11-27",
+   "duration_s": 43,
+   "format": "short",
+   "start_s": 0,
+   "category": "weapons",
+   "item_name": "La Polilla Negra VF-G1",
+   "place_ids": [
+    "ai-la-polilla-negra-vf-g1"
+   ],
+   "link_method": "ai",
+   "status": "auto",
+   "fetched_at": "2026-12-04",
+   "analysis": {
+    "item": "La Polilla Negra VF-G1, Body Armor, Cash ($10,000 per title), Luxury Watch",
+    "location_desc": "A building on the waterfront just north of Watson Bay town: go to the right side of the water by a blue tarp, sneak up the staircase, take out the patrolling guard, and loot the rooms upstairs.",
+    "location_ko": "Watson Bay 마을 바로 북쪽 물가에 있는 건물입니다. 파란 방수포가 있는 물가 오른쪽으로 가서 계단으로 몰래 올라가 순찰 중인 경비를 처치하고 위층 방들을 털면 됩니다.",
+    "area": "Watson Bay",
+    "landmarks": [
+     "Watson Bay",
+     "blue tarp",
+     "staircase",
+     "computer desk",
+     "safe"
+    ],
+    "map_scene_s": 8,
+    "confidence": 0.8,
+    "how_to_get_ko": "파란 방수포가 있는 물가 오른쪽으로 가서 계단을 몰래 올라가 순찰 중인 경비를 조용히 처치한 뒤, 계단을 올라 창문으로 들어갑니다. 안에 방탄복과 현금이 있고, 럭셔리 시계는 안쪽 오른편 책상 위에 있습니다. 컴퓨터 메모에 금고 코드 1819가 적혀 있으니 책상에서 입력하면 금고가 열리고 현금이 더 있습니다. 문을 지나 왼쪽으로 돌면 La Polilla 골드 Scar가 있습니다.",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
+    "model": "claude-local-keyframes",
+    "analyzed_at": "2026-12-04"
    }
   },
   {
@@ -4165,7 +5211,7 @@
    "category": "weapons",
    "item_name": "Assassin Nipper .38 Pistol",
    "place_ids": [
-    "ai-assassin-nipper-38-pistol-2"
+    "ai-assassin-nipper-38-pistol"
    ],
    "link_method": "ai",
    "status": "auto",
@@ -4604,7 +5650,7 @@
    "category": "weapons",
    "item_name": "Assassin Nipper .38 Pistol",
    "place_ids": [
-    "ai-assassin-nipper-38-pistol-2"
+    "ai-assassin-nipper-38-pistol"
    ],
    "link_method": "ai",
    "status": "auto",
@@ -5015,7 +6061,7 @@
     "map_scene_s": 5,
     "confidence": 0.8,
     "how_to_get_ko": "자연에 뒤덮인 파란색 자동차의 트렁크를 열면 Dirty Drifter 샷건을 얻을 수 있습니다.",
-    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 보통) · 사람 검토 전",
+    "match_reason": "AI가 영상 속 지도를 읽은 위치 (위치 정확도 좋음) · 사람 검토 전",
     "model": "claude-local-keyframes",
     "analyzed_at": "2026-12-03"
    }

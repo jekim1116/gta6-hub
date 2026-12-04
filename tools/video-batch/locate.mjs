@@ -17,7 +17,12 @@ const OUT=path.join(HERE,'.cache/locate',`${LOCATE_MODEL}-${RES.toLowerCase()}-b
 const QUEUE=process.env.LEONIDA_QUEUE||path.join(HERE,'review-queue.json');
 // Anchors: poster labels, minus counties and the state name. Those are spread over huge areas and the game also
 // prints the current county as a HUD caption, which Gemini reads as a map label.
-const POSTER=JSON.parse(fs.readFileSync(path.join(ROOT,'units/map-data/data/labels.json'),'utf8')).map(r=>({name:r[0],x:r[1],y:r[2],src:'poster'}))
+// Wide names (water, island, district, city, and VICE CITY lettered as a county: kind column of labels.json) cover an area, and the poster and the in-game
+// map letter them at different spots inside it (Catalan Bay 26 units apart). The video shows the in-game label, so for
+// these the anchor is where the in-game map prints it (learned from videos, as for names the poster lacks) when known,
+// else the poster spot (src 'game' / 'poster': both are poster names, so both count as poster anchors in grade); either way a wide anchor weighs WIDE_W in the fit against 1 for a point-like name.
+export const WIDE_KINDS=new Set(['water','island','area','city','county']),WIDE_W=0.5;
+const POSTER=JSON.parse(fs.readFileSync(path.join(ROOT,'units/map-data/data/labels.json'),'utf8')).map(r=>({name:r[0],x:r[1],y:r[2],src:'poster',wide:WIDE_KINDS.has(r[5])}))
  .filter(l=>!/COUNTY$/.test(l.name)&&l.name!=='LEONIDA');
 // In-game map labels that are not on the poster (Draper Bay, Casanova Island...), positioned from frames that were
 // already located well and confirmed by 2+ videos. Rebuilt by `--all` from the cache; never published (ADR-003).
@@ -46,12 +51,17 @@ const NOT_A_PLACE=/^(map|legend|waypoint|destination|recenter|3d view|add marker
 // as places pins every fit to one point. A map label is 1-4 words of letters only, without HUD words.
 const HUD=/\b(jason|lucia|brief|progress|legend|recenter|view|marker|destination|exit|waypoint|zoom|map)\b/i;
 const placeLike=t=>{const s=t.trim();return /^[A-Za-z][A-Za-z' &.-]*[A-Za-z]$/.test(s)&&!/[.,]\s|[.,]$/.test(s)&&s.replace(/[^A-Za-z]/g,'').length>=3&&s.split(/\s+/).length<=4&&!HUD.test(s)};
-const matchLabel=(t,learned)=>POSTER.find(l=>same(l.name,t))||(placeLike(t)?learned.find(l=>same(l.name,t)):null);
+const posterOf=t=>POSTER.find(l=>same(l.name,t));
+const matchLabel=(t,learned)=>{const p=posterOf(t);if(p&&!p.wide)return p;
+ const g=(p||placeLike(t))?learned.find(l=>same(l.name,p?p.name:t)):null;
+ return g?{...g,name:p?p.name:g.name,wide:!!p,src:p?'game':g.src}:p||null};
 
 // x = s*(px-mu)+mx, y = s*(py-mv)+my
-function fit(pairs){const n=pairs.length,m=k=>pairs.reduce((t,p)=>t+p[k],0)/n,mu=m('u'),mv=m('v'),mx=m('x'),my=m('y');
- const den=pairs.reduce((t,p)=>t+(p.u-mu)**2+(p.v-mv)**2,0);if(den<400)return null;
- const s=pairs.reduce((t,p)=>t+(p.u-mu)*(p.x-mx)+(p.v-mv)*(p.y-my),0)/den;if(!(s>0))return null;
+// Weighted least squares: each anchor counts p.w (default 1; wide names WIDE_W). rms stays unweighted, in map units.
+function fit(pairs){const n=pairs.length,w=p=>p.w??1,W=pairs.reduce((t,p)=>t+w(p),0),m=k=>pairs.reduce((t,p)=>t+w(p)*p[k],0)/W,mu=m('u'),mv=m('v'),mx=m('x'),my=m('y');
+ if(pairs.reduce((t,p)=>t+(p.u-mu)**2+(p.v-mv)**2,0)<400)return null;
+ const den=pairs.reduce((t,p)=>t+w(p)*((p.u-mu)**2+(p.v-mv)**2),0);
+ const s=pairs.reduce((t,p)=>t+w(p)*((p.u-mu)*(p.x-mx)+(p.v-mv)*(p.y-my)),0)/den;if(!(s>0))return null;
  const f=(u,v)=>[s*(u-mu)+mx,s*(v-mv)+my],res=pairs.map(p=>{const q=f(p.u,p.v);return Math.hypot(q[0]-p.x,q[1]-p.y)});
  return {s,f,res,rms:Math.sqrt(res.reduce((t,r)=>t+r*r,0)/n)}}
 
@@ -71,9 +81,10 @@ function grade(n,F,reach,poster){if(n>=3&&F.rms<=4&&poster&&reach<=1.5)return 'g
 
 // Pure: turn a cached Gemini answer into a located record (and the fitted transform, for learning labels).
 // truth: the reviewer-approved map point of the marker, if any. It joins the fit as an exact anchor.
-function solveFull(r,learned=LEARNED,truth=null){
+// without: a name left out of the anchors (to learn where the in-game map prints it without using its poster spot).
+function solveFull(r,learned=LEARNED,truth=null,without=null){
  const a=r.result,W=(a.frame_w||1000)/1000,H=(a.frame_h||1000)/1000;
- const anchors=[];for(const l of a.labels||[]){if(isCounty(l.text))continue;const m=matchLabel(l.text,learned);if(!m||anchors.some(x=>x.name===m.name))continue;const [v,u]=ctr(l.box_2d);anchors.push({name:m.name,src:m.src,u:u*W,v:v*H,x:m.x,y:m.y})}
+ const anchors=[];for(const l of a.labels||[]){if(isCounty(l.text))continue;const m=matchLabel(l.text,learned);if(!m||m.name===without||anchors.some(x=>x.name===m.name))continue;const [v,u]=ctr(l.box_2d);anchors.push({name:m.name,src:m.src,u:u*W,v:v*H,x:m.x,y:m.y,w:m.wide?WIDE_W:1,wide:!!m.wide})}
  // terrain control points: a screen point (0-1000 [y,x] of the frame) matched by eye to a map point of our poster map
  // (coast corner, bridge end, junction). They come from the poster geometry, so they count like poster labels.
  for(const c of a.ctrl||[]){if(!Array.isArray(c.screen)||!Array.isArray(c.map))continue;anchors.push({name:'⌖'+(c.name||'terrain'),src:'terrain',u:c.screen[1]*W,v:c.screen[0]*H,x:c.map[0],y:c.map[1]})}
@@ -85,16 +96,16 @@ function solveFull(r,learned=LEARNED,truth=null){
   const cx=R.inliers.reduce((t,p)=>t+p.x,0)/R.inliers.length,cy=R.inliers.reduce((t,p)=>t+p.y,0)/R.inliers.length;
   const spread=Math.max(...R.inliers.map(p=>Math.hypot(p.x-cx,p.y-cy)));reach=Math.hypot(point[0]-cx,point[1]-cy)/Math.max(spread,1)}
  const inside=!!point&&point[0]>=X_RANGE[0]&&point[0]<=X_RANGE[1]&&point[1]>=Y_RANGE[0]&&point[1]<=Y_RANGE[1];
- const quality=F&&inside?grade(R.inliers.length,F,reach,R.inliers.some(p=>p.src==='poster'||p.src==='terrain')):'poor';
+ const quality=F&&inside?grade(R.inliers.length,F,reach,R.inliers.some(p=>p.src==='poster'||p.src==='game'||p.src==='terrain')):'poor';
  const rec={point:inside?point:null,quality,rms:F?+F.rms.toFixed(1):null,reach:isFinite(reach)?+reach.toFixed(2):null,
-  anchors:anchors.map(x=>({name:x.name,src:x.src,used:!!R?.inliers.includes(x)})),
+  anchors:anchors.map(x=>({name:x.name,src:x.src,...(x.wide?{wide:true}:{}),used:!!R?.inliers.includes(x)})),
   labels:(a.labels||[]).map(l=>l.text),marker_kind:a.marker_kind||'',frame:[a.frame_w||null,a.frame_h||null],
   clip_s:r.clip,model:r.model||LOCATE_MODEL,located_at:r.located_at||null};
  if(a.unlocatable){rec.quality='impossible';rec.point=null;rec.reason=String(a.unlocatable).slice(0,200);return {rec,F:null,W,H}}
  return {rec,F,W,H}}
 export const solve=(r,learned,truth)=>solveFull(r,learned,truth).rec;
 
-// Learn labels the poster lacks: project every unmatched label of each good/fair frame, and of each frame whose
+// Learn labels the poster lacks, and the in-game spot of wide poster names: project every such label of each good/fair frame, and of each frame whose
 // marker a reviewer placed (that point joins the fit), onto the map; keep names seen in 2+ videos whose projections
 // agree within AGREE units, at their mean. More approvals -> more frames with a known point -> more labels.
 const AGREE=8,SCREEN_FIXED=15;
@@ -106,8 +117,12 @@ export function learnLabels(cached,learned){
  const seen=[];
  for(const {id,r,truth} of cached){const {rec,F,W,H}=solveFull(r,learned,truth);const usesTruth=rec.anchors.some(x=>x.src==='reviewed'&&x.used);
   if(!F||(rec.quality==='poor'&&!usesTruth))continue;
-  for(const l of r.result.labels||[]){if(isCounty(l.text)||NOT_A_PLACE.test(l.text.trim())||!placeLike(l.text)||POSTER.some(p=>same(p.name,l.text))||isFragment(l.text))continue;
-   const [v,u]=ctr(l.box_2d),[x,y]=F.f(u*W,v*H);seen.push({name:l.text.trim().toUpperCase(),id,x,y,su:u,sv:v,reviewed:usesTruth})}}
+  for(const l of r.result.labels||[]){if(isCounty(l.text)||NOT_A_PLACE.test(l.text.trim()))continue;
+   const p=posterOf(l.text);let G=F;
+   if(p){if(!p.wide)continue;// a wide poster name: fit the frame without it, so its poster spot cannot pull its own estimate
+    const S=solveFull(r,learned,truth,p.name);if(!S.F||(S.rec.quality==='poor'&&!S.rec.anchors.some(x=>x.src==='reviewed'&&x.used)))continue;G=S.F}
+   else if(!placeLike(l.text)||isFragment(l.text))continue;
+   const [v,u]=ctr(l.box_2d),[x,y]=G.f(u*W,v*H);seen.push({name:p?p.name:l.text.trim().toUpperCase(),id,x,y,su:u,sv:v,reviewed:usesTruth})}}
  const groups=[];for(const s of seen){const g=groups.find(g=>same(g.name,s.name));if(g)g.items.push(s);else groups.push({name:s.name,items:[s]})}
  const out=[];
  for(const g of groups){let best=[];for(const c of g.items){const near=g.items.filter(o=>Math.hypot(o.x-c.x,o.y-c.y)<=AGREE);
